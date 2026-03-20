@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R173",
+  "rule_no": "173",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Produce Family Member Certificate — To claim dividend or return of capital of a deceased person",
+    "action_type": "shall produce Family Member Certificate issued by competent authority in the State Government or Union territory",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Claimant of a dividend due to a deceased creditor or a return of capital due to a deceased contributory, where the claim is one lakh rupees or less.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Claiming dividend or return of capital of a deceased person where the amount is <= Rs 1 lakh",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A valid claim for a dividend or return of capital due to a deceased person, where the amount is one lakh rupees or less. ENABLES: The Company Liquidator to apply to the Tribunal to sanction the payment without a succession certificate, and subsequently make the payment.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "in respect of the claim mentioned above, pertaining to a deceased creditor or contributory where the claim amount is one lakh rupees or less, in lieu of succession certificate, the claimant shall produce Family Member Certificate issued by competent authority in the State Government or Union territory, as the case may be",
+    "plain_language_summary": "For claims of Rs 1 lakh or less due to a deceased creditor or shareholder, the claimant must provide a Family Member Certificate from a state or UT authority instead of a succession certificate. This allows the Company Liquidator to seek Tribunal approval and make the payment after getting an indemnity and affidavit from the claimant.",
+    "specific_actions": [
+      "1. Identify that the claim for a dividend or return of capital is for a deceased person and the amount is one lakh rupees or less.",
+      "2. Obtain a Family Member Certificate from the competent authority in the relevant State Government or Union territory.",
+      "3. Provide the Family Member Certificate to the Company Liquidator as proof of entitlement in lieu of a succession certificate.",
+      "4. Upon sanction by the Tribunal, provide a personal indemnity and a duly stamped affidavit to the Company Liquidator to receive payment."
+    ],
+    "source": "rules",
+    "source_rule": "173",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

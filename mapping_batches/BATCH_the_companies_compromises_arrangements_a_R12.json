@@ -1,0 +1,286 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R12",
+  "rule_no": "12",
+  "document": "The Companies (Compromises,",
+  "sections_searched": [
+    "230",
+    "233",
+    "235",
+    "240",
+    "469"
+  ],
+  "total_candidates": 15,
+  "rule": {
+    "rule_no": "12",
+    "rule_title": "Affidavit of service",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Compromises,",
+    "authorising_sections": [
+      "469",
+      "230",
+      "233",
+      "235",
+      "240"
+    ],
+    "full_text": "(1) The Chairperson appointed for the\nmeeting of the company or other person directed to issue the\nadvertisement and the notices of the meeting shall file an affidavit\nbefore the Tribunal not less than seven days before the date fixed for\nthe meeting or the date of the first of the meetings, as the case may be,\nstating that the directions regarding the issue of notices and the\nadvertisement have been duly complied with.\n(2) In case of default under sub-rule (1), the application along with\ncopy of the last order issued shall be posted before the Tribunal for\nsuch orders as it may think fit to make.",
+    "compliance_signals": [
+      "advertisement and the notices of the meeting shall file an affidavit",
+      "copy of the last order issued shall be posted before the Tribunal for"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "230_CA_1",
+      "action_type": "shall disclose to the Tribunal by affidavit— all material facts relating to the company, such as the latest financial position of the company, the latest auditor‘s report on the accounts of the compan",
+      "obligated_party": "other",
+      "applicable_to": "The company or any other person, by whom an application is made under subsection (1),",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The company or any other person, by whom an application is made under subsection (1), shall disclose to the Tribunal by affidavit—\n(a) all material facts relating to the company, such as the latest financial position of the company, the latest audito",
+      "depends_on": [],
+      "enables": [
+        "230_CA_2"
+      ]
+    },
+    {
+      "activity_id": "230_CA_2",
+      "action_type": "shall be sent to all the creditors or class of creditors and to all the members or class of members and the debenture-holders of the company, individually at the address registered with the company wh",
+      "obligated_party": "company",
+      "applicable_to": "a notice of such meeting",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a meeting is proposed to be called in pursuance of an order of the Tribunal under subsection (1), a notice of such meeting shall be sent to all the creditors or class of creditors and to all the members or class of members and the debenture-hol",
+      "depends_on": [],
+      "enables": [
+        "230_CA_3",
+        "230_CA_4",
+        "230_CA_5"
+      ]
+    },
+    {
+      "activity_id": "230_CA_3",
+      "action_type": "shall also be placed on the website of the company, if any, and in case of a listed company, these documents shall be sent to the Securities and Exchange Board and stock exchange where the securities ",
+      "obligated_party": "company",
+      "applicable_to": "such notice and other documents",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that such notice and other documents shall also be placed on the website of the company, if any, and in case of a listed company, these documents shall be sent to the Securities and Exchange Board and stock exchange where the securities of t",
+      "depends_on": [
+        "230_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "230_CA_4",
+      "action_type": "shall provide that the persons to whom the notice is sent may vote in the meeting either themselves or through proxies or by postal ballot to the adoption of the compromise or arrangement within one m",
+      "obligated_party": "company",
+      "applicable_to": "A notice under sub-section (3)",
+      "compliance_type": "one_time",
+      "deadline_text": "within one month from the date of receipt of such notice",
+      "deadline_days": 30,
+      "form_reference": null,
+      "obligation_text": "A notice under sub-section (3) shall provide that the persons to whom the notice is sent may vote in the meeting either themselves or through proxies or by postal ballot to the adoption of the compromise or arrangement within one month from the date ",
+      "depends_on": [
+        "230_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "230_CA_5",
+      "action_type": "shall also be sent to the Central Government, the income-tax authorities, the Reserve Bank of India, the Securities and Exchange Board, the Registrar, the respective stock exchanges, the Official Liqu",
+      "obligated_party": "company",
+      "applicable_to": "A notice under sub-section (3) along with all the documents in such form as may be prescribed",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of thirty days from the date of receipt of such notice",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A notice under sub-section (3) along with all the documents in such form as may be prescribed shall also be sent to the Central Government, the income-tax authorities, the Reserve Bank of India, the Securities and Exchange Board, the Registrar, the r",
+      "depends_on": [
+        "230_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "230_CA_6",
+      "action_type": "shall be sanctioned by the Tribunal unless a certificate by the company's auditor has been filed with the Tribunal to the effect that the accounting treatment, if any, proposed in the scheme of compro",
+      "obligated_party": "auditor",
+      "applicable_to": "a certificate by the company's auditor",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that no compromise or arrangement shall be sanctioned by the Tribunal unless a certificate by the company's auditor has been filed with the Tribunal to the effect that the accounting treatment, if any, proposed in the scheme of compromise or",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "230_CA_7",
+      "action_type": "shall be filed with the Registrar by the company within a period of thirty days of the receipt of the order.",
+      "obligated_party": "company",
+      "applicable_to": "The order of the Tribunal",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of thirty days of the receipt of the order",
+      "deadline_days": 30,
+      "form_reference": null,
+      "obligation_text": "The order of the Tribunal shall be filed with the Registrar by the company within a period of thirty days of the receipt of the order.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "233_CA_1",
+      "action_type": "a notice of the proposed scheme inviting objections or suggestions, if any, from the Registrar and Official Liquidators where registered office of the respective companies are situated or persons affe",
+      "obligated_party": "company",
+      "applicable_to": "the transferor company or companies and the transferee company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": null,
+      "obligation_text": "a notice of the proposed scheme inviting objections or suggestions, if any, from the Registrar and Official Liquidators where registered office of the respective companies are situated or persons affected by the scheme within thirty days is issued by",
+      "depends_on": [],
+      "enables": [
+        "233_CA_2"
+      ]
+    },
+    {
+      "activity_id": "233_CA_2",
+      "action_type": "the objections and suggestions received are considered by the companies in their respective general meetings and the scheme is approved by the respective members or class of members at a general meeti",
+      "obligated_party": "company",
+      "applicable_to": "the companies in their respective general meetings",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "the objections and suggestions received are considered by the companies in their respective general meetings and the scheme is approved by the respective members or class of members at a general meeting holding at least ninety per cent. of the total ",
+      "depends_on": [
+        "233_CA_1"
+      ],
+      "enables": [
+        "233_CA_5"
+      ]
+    },
+    {
+      "activity_id": "233_CA_3",
+      "action_type": "each of the companies involved in the merger files a declaration of solvency, in the prescribed form, with the Registrar of the place where the registered office of the company is situated;",
+      "obligated_party": "company",
+      "applicable_to": "each of the companies involved in the merger",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "each of the companies involved in the merger files a declaration of solvency, in the prescribed form, with the Registrar of the place where the registered office of the company is situated; and",
+      "depends_on": [],
+      "enables": [
+        "233_CA_5"
+      ]
+    },
+    {
+      "activity_id": "233_CA_4",
+      "action_type": "the scheme is approved by majority representing nine-tenths in value of the creditors or class of creditors of respective companies indicated in a meeting convened by the company by giving a notice of",
+      "obligated_party": "company",
+      "applicable_to": "respective companies",
+      "compliance_type": "one_time",
+      "deadline_text": "twenty-one days",
+      "deadline_days": 21,
+      "form_reference": null,
+      "obligation_text": "the scheme is approved by majority representing nine-tenths in value of the creditors or class of creditors of respective companies indicated in a meeting convened by the company by giving a notice of twenty-one days along with the scheme to its cred",
+      "depends_on": [],
+      "enables": [
+        "233_CA_5"
+      ]
+    },
+    {
+      "activity_id": "233_CA_5",
+      "action_type": "shall file a copy of the scheme so approved in the manner as may be prescribed, with the Central Government, Registrar and the Official Liquidator where the registered office of the company is situate",
+      "obligated_party": "company",
+      "applicable_to": "The transferee company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The transferee company shall file a copy of the scheme so approved in the manner as may be prescribed, with the Central Government, Registrar and the Official Liquidator where the registered office of the company is situated.",
+      "depends_on": [
+        "233_CA_2",
+        "233_CA_3",
+        "233_CA_4"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "233_CA_6",
+      "action_type": "shall not on merger or amalgamation, hold any shares in its own name or in the name of any trust either on its behalf or on behalf of any of its subsidiary or associate company and all such shares sha",
+      "obligated_party": "company",
+      "applicable_to": "A transferee company",
+      "compliance_type": "event_based",
+      "deadline_text": "on the merger or amalgamation",
+      "deadline_days": 0,
+      "form_reference": null,
+      "obligation_text": "A transferee company shall not on merger or amalgamation, hold any shares in its own name or in the name of any trust either on its behalf or on behalf of any of its subsidiary or associate company and all such shares shall be cancelled or extinguish",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "233_CA_7",
+      "action_type": "shall file an application with the Registrar along with the scheme registered, indicating the revised authorised capital and pay the prescribed fees due on revised capital:",
+      "obligated_party": "company",
+      "applicable_to": "The transferee company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The transferee company shall file an application with the Registrar along with the scheme registered, indicating the revised authorised capital and pay the prescribed fees due on revised capital:",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "235_CA_1",
+      "action_type": "give notice in the prescribed manner to any dissenting shareholder that it desires to acquire his shares",
+      "obligated_party": "company",
+      "applicable_to": "the transferee company",
+      "compliance_type": "event_based",
+      "deadline_text": "at any time within two months after the expiry of the said four months",
+      "deadline_days": 60,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "the transferee company may, at any time within two months after the expiry of the said four months, give notice in the prescribed manner to any dissenting shareholder that it desires to acquire his shares.",
+      "depends_on": [],
+      "enables": [
+        "235_CA_2"
+      ]
+    }
+  ],
+  "estimated_tokens": 3219
+}

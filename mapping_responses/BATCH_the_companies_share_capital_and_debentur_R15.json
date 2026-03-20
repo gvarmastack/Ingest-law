@@ -1,0 +1,73 @@
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R15",
+  "rule_no": "15",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "The rule creates a new obligation for filing a notice of alteration of share capital, which is not covered by any of the provided candidate activities. The candidates relate to One Person Companies, private placements, and transfer of securities, which are different subject matters.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_64_(CD_1",
+    "activity_title": "Company — File Notice of Alteration of Share Capital with Registrar — Following alteration, increase, or redemption",
+    "action_type": "shall be filed by the company with the Registrar in Form No. SH.7 along with the fee",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company that alters its share capital, has its authorized capital increased by government order, or redeems redeemable preference shares.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. SH.7",
+      "filing_mode": "electronic"
+    },
+    "events": "Alteration of share capital under Section 61(1), Government order increasing authorized capital under Section 62(4) read with 62(6), or redemption of redeemable preference shares.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "61",
+      "62"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An alteration of share capital under Section 61, a government order increasing capital under Section 62, or the redemption of preference shares must have occurred. ENABLES: This filing officially notifies the Registrar of the company's new capital structure.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Where a company alters its share capital in any manner specified in sub-section (1) of section 61, or an order is passed by the Government increasing the authorized capital of the company in pursuance of subsection (4) read with sub-section (6) of section 62 or a company redeems any redeemable preference shares [or a company not having share capital increases number of its members], the notice of such alteration, increase or redemption shall be filed by the company with the Registrar in Form No. SH.7 along with the fee.",
+    "plain_language_summary": "When a company changes its share capital (e.g., by altering it, having it increased by a government order, or redeeming preference shares), it must file a notice with the Registrar using Form SH.7 and pay the required fee.",
+    "specific_actions": [
+      "1. Identify the triggering event: alteration of share capital, government order increasing capital, or redemption of preference shares.",
+      "2. Prepare the notice of alteration, increase, or redemption in Form No. SH.7.",
+      "3. Arrange for payment of the prescribed filing fee.",
+      "4. File Form No. SH.7, along with the fee, with the Registrar."
+    ],
+    "source": "rules",
+    "source_rule": "15",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "64",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a company changes its share capital (e.g., by altering it, having it increased by a government order, or redeeming preference shares), it must file a notice with the Registrar using Form SH.7 and pay the required fee."
+}

@@ -1,0 +1,57 @@
+{
+  "batch_id": "the_companies_registration_offices_and_f_R8",
+  "rule_no": "8",
+  "document": "The Companies (Registration Offices and Fees) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activity 469_CA_1 relates to the Central Government's obligation to lay rules before Parliament. Rule 8 imposes obligations on private parties (company personnel, professionals) regarding the authentication of electronic forms, which is a completely different subject matter.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(OF_3",
+    "activity_title": "Company — Authenticate Electronic Forms — Before filing",
+    "action_type": "shall be authenticated by authorised signatories using digital signature",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every company filing electronic forms under the Act or rules.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Triggered whenever an electronic form is required to be filed.",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "electronic"
+    },
+    "events": "Filing of any electronic form under the Companies Act or its rules.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An authorised person must first obtain a valid Class II or Class III Digital Signature Certificate. ENABLES: Proper authentication allows for the successful filing of any required e-form.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An electronic form shall be authenticated by authorised signatories using digital signature.",
+    "plain_language_summary": "This rule mandates that all electronic forms filed by a company must be authenticated using a digital signature by authorized signatories like the Managing Director, Director, Secretary, or other KMP. The signatories and any certifying professionals are responsible for the correctness of the form's contents and its attachments. Scanned documents must be of the original signed versions.",
+    "specific_actions": [
+      "1. Ensure the person authenticating the e-form (Managing Director, Director, Secretary, or other KMP) has a valid Class II or Class III Digital Signature Certificate.",
+      "2. Authenticate the electronic form using the digital signature of the authorised signatory.",
+      "3. Ensure any professional certifying the e-form also uses their digital signature and takes responsibility for the correctness of the contents.",
+      "4. Verify that all scanned attachments are from original signed documents and are not left blank.",
+      "5. If there is a change in directors or secretaries, ensure the form for their appointment is filed by a continuing director or the secretary."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Registration Offices and Fees) Rules, 2014",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "This rule mandates that all electronic forms filed by a company must be authenticated using a digital signature by authorized signatories like the Managing Director, Director, Secretary, or other KMP. The signatories and any certifying professionals are responsible for the correctness of the form's contents and its attachments. Scanned documents must be of the original signed versions."
+}

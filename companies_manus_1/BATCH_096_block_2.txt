@@ -1,0 +1,359 @@
+```json
+{
+  "batch_id": "BATCH_096",
+  "batch_no": 96,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "IV",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_IV_CA_1",
+          "activity_title": "Independent Director — Uphold ethical standards — Ongoing",
+          "action_type": "shall uphold ethical standards of integrity and probity",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "An independent director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "149_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "An independent director shall: uphold ethical standards of integrity and probity;",
+          "plain_language_summary": "Every independent director has a continuous duty to maintain the highest ethical standards of integrity and honesty in their professional conduct. This is a fundamental requirement of their role.",
+          "specific_actions": [
+            "1. Act with integrity and probity in all professional dealings.",
+            "2. Avoid any action that could compromise ethical standards.",
+            "3. Adhere to the company's code of conduct and ethics policies."
+          ],
+          "dependency_explanation": "REQUIRES: The director must be appointed as an independent director under Section 149. ENABLES: This foundational duty underpins all other professional conduct guidelines in this schedule."
+        },
+        {
+          "activity_id": "SCH_IV_CA_2",
+          "activity_title": "Independent Director — Inform Board of loss of independence — Immediately",
+          "action_type": "must immediately inform the Board accordingly",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "the independent director",
+          "deadline_text": "immediately",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Board",
+          "form_reference": null,
+          "events": "where circumstances arise which make an independent director lose his independence",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "where circumstances arise which make an independent director lose his independence, the independent director must immediately inform the Board accordingly;",
+          "plain_language_summary": "If an event or circumstance occurs that causes an independent director to no longer meet the criteria for independence, they must immediately notify the Board of Directors.",
+          "specific_actions": [
+            "1. Continuously monitor for any circumstances that could affect independence.",
+            "2. Upon identifying such a circumstance, immediately draft a notification to the Board.",
+            "3. Formally submit the notification to the Board of Directors without delay."
+          ],
+          "dependency_explanation": "Standalone obligation triggered by a specific event."
+        },
+        {
+          "activity_id": "SCH_IV_CA_3",
+          "activity_title": "Independent Director — Undertake induction and refresh skills — Regularly",
+          "action_type": "shall undertake appropriate induction and regularly update and refresh their skills, knowledge and familiarity with the company",
+          "compliance_type": "periodic",
+          "obligated_party": "director",
+          "applicable_to": "The independent directors",
+          "deadline_text": "regularly",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The independent directors shall— undertake appropriate induction and regularly update and refresh their skills, knowledge and familiarity with the company;",
+          "plain_language_summary": "Independent directors are required to participate in an initial induction program and then continuously update their skills and knowledge about the company and their responsibilities on an ongoing basis.",
+          "specific_actions": [
+            "1. Attend the initial induction program upon appointment.",
+            "2. Participate in training and professional development programs regularly.",
+            "3. Stay informed about the company’s business, industry, and regulatory environment."
+          ],
+          "dependency_explanation": "Standalone ongoing professional development obligation."
+        },
+        {
+          "activity_id": "SCH_IV_CA_4",
+          "activity_title": "Company — Formalise Independent Director appointment via letter — On appointment",
+          "action_type": "shall be formalised through a letter of appointment",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The appointment of independent directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment of independent directors",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "SCH_IV_CA_5"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The appointment of independent directors shall be formalised through a letter of appointment, which shall set out :",
+          "plain_language_summary": "The company must issue a formal letter of appointment to every independent director upon their appointment, detailing the terms, duties, remuneration, and other specified conditions of their role.",
+          "specific_actions": [
+            "1. Draft a letter of appointment containing all mandated particulars (term, duties, remuneration, etc.).",
+            "2. Issue the formal letter to the independent director upon their appointment being approved.",
+            "3. Ensure the terms align with the Act and what was approved by shareholders."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment must be approved by shareholders (SCH_IV_CA_5). ENABLES: Finalizes the appointment process."
+        },
+        {
+          "activity_id": "SCH_IV_CA_5",
+          "activity_title": "Shareholders — Approve Independent Director appointment — At general meeting",
+          "action_type": "shall be approved at the meeting of the shareholders",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The appointment of independent director(s) of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Shareholders",
+          "form_reference": null,
+          "events": "meeting of the shareholders",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "SCH_IV_CA_4"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The appointment of independent director(s) of the company shall be approved at the meeting of the shareholders.",
+          "plain_language_summary": "The appointment of any independent director must be formally approved by a resolution of the company's shareholders at a general meeting.",
+          "specific_actions": [
+            "1. Include the resolution for appointing the independent director in the notice for a general meeting.",
+            "2. Hold the general meeting and have the shareholders vote on the appointment.",
+            "3. Pass the requisite resolution to approve the appointment."
+          ],
+          "dependency_explanation": "REQUIRES: The Board proposes the appointment. ENABLES: The company can then formalize the appointment with a letter (SCH_IV_CA_4)."
+        },
+        {
+          "activity_id": "SCH_IV_CA_6",
+          "activity_title": "Company — Make ID appointment terms available for inspection — During business hours",
+          "action_type": "shall be open for inspection at the registered office of the company by any member during normal business hours",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The terms and conditions of appointment of independent directors",
+          "deadline_text": "during normal business hours",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "SCH_IV_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "The terms and conditions of appointment of independent directors shall be open for inspection at the registered office of the company by any member during normal business hours.",
+          "plain_language_summary": "The company must keep the terms and conditions of its independent directors' appointments available for any member to inspect at its registered office during normal business hours.",
+          "specific_actions": [
+            "1. Maintain a file containing the appointment letters of all independent directors.",
+            "2. Make this file accessible to any member who requests to inspect it during business hours.",
+            "3. Ensure the registered office staff are aware of this requirement."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment must be formalized with a letter (SCH_IV_CA_4). ENABLES: Shareholder transparency."
+        },
+        {
+          "activity_id": "SCH_IV_CA_7",
+          "activity_title": "Company — Post ID appointment terms on website — On appointment",
+          "action_type": "shall also be posted on the company‘s website",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The terms and conditions of appointment of independent directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "SCH_IV_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The terms and conditions of appointment of independent directors shall also be posted on the company‘s website.",
+          "plain_language_summary": "In addition to physical inspection, the company is required to publish the terms and conditions of its independent directors' appointments on its official website.",
+          "specific_actions": [
+            "1. Prepare a web-friendly version of the terms and conditions of appointment.",
+            "2. Upload the document or text to a designated section of the company's website.",
+            "3. Ensure the link is accessible to the public."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment must be formalized with a letter (SCH_IV_CA_4). ENABLES: Public and stakeholder transparency."
+        },
+        {
+          "activity_id": "SCH_IV_CA_8",
+          "activity_title": "Company — Replace resigned/removed ID — Within 180 days",
+          "action_type": "shall be replaced by a new independent director within a period of not more than one hundred and eighty days from the date of such resignation or removal, as the case may be",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "An independent director who resigns or is removed from the Board of the company",
+          "deadline_text": "within a period of not more than one hundred and eighty days",
+          "deadline_days": 180,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "resignation or removal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Where the company fulfils the requirement of independent directors in its Board even without filling the vacancy created by such resignation or removal, as the case may be, the requirement of replacement by a new independent director shall not apply."
+          ],
+          "obligation_text": "An independent director who resigns or is removed from the Board of the company shall be replaced by a new independent director within a period of not more than one hundred and eighty days from the date of such resignation or removal, as the case may be.",
+          "plain_language_summary": "If an independent director resigns or is removed, the company must appoint a new independent director to fill the vacancy within 180 days, unless the company still meets the minimum requirement for independent directors without filling the vacancy.",
+          "specific_actions": [
+            "1. Note the date of the director's resignation or removal to start the 180-day countdown.",
+            "2. Initiate the process of identifying and selecting a new independent director.",
+            "3. Ensure the new director is appointed within the 180-day deadline."
+          ],
+          "dependency_explanation": "Standalone obligation triggered by a specific event."
+        },
+        {
+          "activity_id": "SCH_IV_CA_9",
+          "activity_title": "Independent Directors — Hold separate meeting — At least once a year",
+          "action_type": "shall hold at least one meeting in a year, without the attendance of non-independent directors and members of management",
+          "compliance_type": "periodic",
+          "obligated_party": "director",
+          "applicable_to": "The independent directors of the company",
+          "deadline_text": "at least one meeting in a year",
+          "deadline_days": 365,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "in a year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The independent directors of the company shall hold at least one meeting in a year, without the attendance of non-independent directors and members of management;",
+          "plain_language_summary": "The independent directors of the company must meet separately at least once a year, without any non-independent directors or management present, to discuss matters such as the performance of other directors and the board.",
+          "specific_actions": [
+            "1. Schedule at least one meeting of only independent directors during the financial year.",
+            "2. Ensure non-independent directors and management are not invited to attend.",
+            "3. Conduct the meeting and discuss the prescribed agenda items (performance review, etc.)."
+          ],
+          "dependency_explanation": "Standalone periodic obligation for independent directors."
+        },
+        {
+          "activity_id": "SCH_IV_CA_10",
+          "activity_title": "Board of Directors — Evaluate ID performance — Periodically",
+          "action_type": "shall be done by the entire Board of Directors, excluding the director being evaluated",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The performance evaluation of independent directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The performance evaluation of independent directors shall be done by the entire Board of Directors, excluding the director being evaluated.",
+          "plain_language_summary": "The performance of each independent director must be evaluated by the rest of the Board of Directors. The director being evaluated does not participate in their own assessment.",
+          "specific_actions": [
+            "1. Establish a process for evaluating the performance of independent directors.",
+            "2. Conduct the evaluation for each independent director annually or as determined.",
+            "3. Exclude the director being evaluated from the evaluation meeting."
+          ],
+          "dependency_explanation": "Standalone periodic obligation for the Board."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_ADHOC_SCH_IV",
+          "chain_name": "Independent Director Appointment Process",
+          "step_no": 1,
+          "activity_id": "SCH_IV_CA_5",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": false
+        },
+        {
+          "chain_id": "CHAIN_ADHOC_SCH_IV",
+          "chain_name": "Independent Director Appointment Process",
+          "step_no": 2,
+          "activity_id": "SCH_IV_CA_4",
+          "is_chain_start": false,
+          "is_chain_end": true,
+          "cross_batch": false
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "SCH_IV_SE_1",
+          "event_name": "Independent Director Meeting",
+          "category": "Board Meeting",
+          "calendar_anchor": "Financial Year",
+          "recurrence_rule": "At least once every financial year",
+          "trigger_phrase": "in a year",
+          "linked_activity_id": "SCH_IV_CA_9"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_IV_UE_1",
+          "trigger": "Loss of Independence",
+          "category": "Director Disqualification",
+          "urgency_level": "critical",
+          "trigger_phrase": "where circumstances arise which make an independent director lose his independence",
+          "linked_activity_id": "SCH_IV_CA_2",
+          "response_window": "immediately"
+        },
+        {
+          "event_id": "SCH_IV_UE_2",
+          "trigger": "Resignation or Removal of Independent Director",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "resignation or removal",
+          "linked_activity_id": "SCH_IV_CA_8",
+          "response_window": "within a period of not more than one hundred and eighty days"
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}
+```

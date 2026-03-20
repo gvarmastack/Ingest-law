@@ -1,0 +1,113 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R23",
+  "rule_no": "23",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The rule creates two distinct obligations not present in the candidate activities. Rule 23 requires a Section 8 company whose license is revoked to apply for status conversion using Form INC.20. Rule 23A requires a director to file a declaration of business commencement in Form INC-20A. Neither of these specific filing obligations exists in the provided candidate list.",
+  "creates_new_activity": true,
+  "new_activity": [
+    {
+      "activity_id": null,
+      "activity_title": "Company — Apply for Status Conversion and Name Change — Upon revocation of Section 8 license",
+      "action_type": "shall apply to the Registrar in Form No. INC.20 along with the fee to convert its status and change of name accordingly",
+      "compliance_type": "event_based",
+      "obligated_party": "company",
+      "applicable_to": "A company registered under section 8 whose licence has been revoked",
+      "deadline_text": null,
+      "deadline_days": null,
+      "frequency": "one_time",
+      "schedule_anchor": "Revocation of Section 8 license",
+      "authority": "Registrar",
+      "form_reference": {
+        "form_no": "Form No. INC.20",
+        "filing_mode": "electronic"
+      },
+      "events": "Revocation of license granted under Section 8",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "8"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: The license granted to the company under Section 8 must have been revoked. ENABLES: This application allows the company to convert its status from a Section 8 company to a regular company and change its name accordingly.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "Where the licence granted to a company registered under section 8 has been revoked, the company shall apply to the Registrar in Form No. INC.20 along with the fee to convert its status and change of name accordingly.",
+      "plain_language_summary": "If a Section 8 company (non-profit) has its license revoked, it must apply to the Registrar using Form INC.20 to convert into a standard company and change its name.",
+      "specific_actions": [
+        "1. Prepare the application in Form No. INC.20.",
+        "2. Arrange for the payment of the prescribed fee.",
+        "3. File Form No. INC.20 with the fee to the Registrar to convert the company's status and change its name."
+      ],
+      "source": "rules",
+      "source_rule": "23",
+      "source_document": "The Companies (Incorporation) Rules, 2014",
+      "authorising_section": "8",
+      "jurisdiction": "central",
+      "state_name": null
+    },
+    {
+      "activity_id": null,
+      "activity_title": "Director — File Declaration of Business Commencement — At the time of commencing business",
+      "action_type": "shall be in Form No.INC-20A and shall be filed as provided in the Companies (Registration Offices and Fees) Rules, 2014",
+      "compliance_type": "one_time",
+      "obligated_party": "director",
+      "applicable_to": "A company required to make a declaration under section 10A",
+      "deadline_text": null,
+      "deadline_days": null,
+      "frequency": "one_time",
+      "schedule_anchor": "Commencement of business",
+      "authority": "Registrar",
+      "form_reference": {
+        "form_no": "Form No.INC-20A",
+        "filing_mode": "electronic"
+      },
+      "events": "Commencement of business by a newly incorporated company",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "10A"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: The company must be subject to Section 10A. If the company requires sectoral regulator approval (e.g., from RBI, SEBI), that approval must be obtained first. ENABLES: Filing this declaration is a prerequisite for the company to commence business operations and exercise borrowing powers.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "The declaration under section 10A by a director shall be in Form No.INC-20A and shall be filed as provided in the Companies (Registration Offices and Fees) Rules, 2014 and the contents of the said form shall be verified by a Company Secretary or a Chartered Accountant or a Cost Accountant, in practice:",
+      "plain_language_summary": "A director of a newly formed company must file a declaration (Form INC-20A) confirming receipt of subscription money before commencing business. This form must be verified by a practicing CS, CA, or CMA. If the company needs approval from regulators like RBI or SEBI, that approval must be attached.",
+      "specific_actions": [
+        "1. Prepare the declaration in Form No. INC-20A.",
+        "2. Have the contents of the form verified by a Company Secretary, Chartered Accountant, or Cost Accountant in practice.",
+        "3. If applicable, obtain and attach the registration or approval from the relevant sectoral regulator (e.g., RBI, SEBI).",
+        "4. File Form INC-20A with the Registrar as per the Companies (Registration Offices and Fees) Rules, 2014."
+      ],
+      "source": "rules",
+      "source_rule": "23A",
+      "source_document": "The Companies (Incorporation) Rules, 2014",
+      "authorising_section": "10A",
+      "jurisdiction": "central",
+      "state_name": null
+    }
+  ]
+}
+```

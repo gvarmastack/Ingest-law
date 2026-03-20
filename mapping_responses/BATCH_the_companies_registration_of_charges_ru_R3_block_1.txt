@@ -1,0 +1,84 @@
+```json
+{
+  "batch_id": "the_companies_registration_of_charges_ru_R3",
+  "rule_no": "3",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "77_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 3(1) explicitly prescribes the forms (CHG-1, CHG-9), the 30-day deadline, and the filing procedure for registering a charge, which directly operationalises the core obligation in Section 77, captured by activity 77_CA_1 ('to register the particulars of the charge...in such form, on payment of such fees and in such manner'). The rule provides the 'how' for the 'what' described in the Act.",
+      "enrichment": {
+        "form_no": "Form No. CHG-1 (for other than Debentures) or Form No. CHG-9 (for debentures)",
+        "filing_mode": "electronic",
+        "deadline_days": 30,
+        "deadline_text": "within a period of thirty days of the date of creation or modification of charge",
+        "deadline_basis": "of the date of creation or modification of charge",
+        "deadline_source": "Rules",
+        "signatories": [
+          "company",
+          "charge holder"
+        ],
+        "attachments": [
+          "A copy of the instrument, if any, creating or modifying the charge"
+        ],
+        "procedure_steps": [
+          "1. Prepare the particulars of the charge in Form No. CHG-1 (for other than Debentures) or Form No. CHG-9 (for debentures).",
+          "2. Ensure the form is duly signed by the company and the charge holder.",
+          "3. Attach a verified copy of the instrument creating or modifying the charge.",
+          "4. File the form and attachments with the Registrar within thirty days of the date of creation or modification of the charge.",
+          "5. Pay the required fee.",
+          "6. If the instrument relates to property outside India, verify the copy by a certificate under the company's seal, or by a director, company secretary, authorised officer of the charge holder, or other interested person.",
+          "7. If the instrument relates to property in India, verify the copy by a certificate under the hand of any director or company secretary."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 78",
+          "section 79"
+        ],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "78_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 3(3) directly operationalises Section 78 by stating that if the company fails to register and the charge-holder does, the charge-holder is entitled to recover the fees. This confirms the procedure for the charge-holder's application mentioned in 78_CA_1.",
+      "enrichment": {
+        "form_no": "Form No. CHG-1 or Form No. CHG-9",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "A copy of the instrument, if any, creating or modifying the charge"
+        ],
+        "procedure_steps": [
+          "1. On company's failure to register the charge, the charge-holder may effect the registration.",
+          "2. The charge-holder is entitled to recover from the company the amount of any fees, additional fees, or ad valorem fees paid to the Registrar for registration."
+        ],
+        "fee_amount": null,
+        "fee_payer": "charge-holder",
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "17_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

@@ -1,0 +1,36 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R7",
+  "rule_no": "7",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "247_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 7(a) requires valuer to possess eligibility, qualification and experience criteria specified in rules 3 and 4, which are prerequisites for making impartial, true and fair valuation. Rule 7(b) requires compliance with Act and rules, directly operationalising 247_CA_1's obligation to make impartial, true and fair valuation."
+    },
+    {
+      "activity_id": "247_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 7(b) requires valuer to comply with provisions of Act and rules, and Rule 7(e) requires adequate steps for grievance redressal, both operationalising 247_CA_2's obligation to exercise due diligence while performing functions as valuer."
+    },
+    {
+      "activity_id": "247_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 7(a) requires valuer to possess prescribed eligibility and qualification criteria, Rule 7(c) restricts valuation to registered asset classes, and Rule 7(f) requires maintenance of records for three years—all procedural conditions that operationalise 247_CA_3's obligation to make valuation in accordance with prescribed rules."
+    },
+    {
+      "activity_id": "247_CA_4",
+      "confidence": "high",
+      "match_reason": "Rule 7(c) restricts valuer from conducting valuation of assets other than those for which registered, and Rule 7(i) requires disclosure of capital employed—both operationalising 247_CA_4's obligation not to undertake valuation where valuer has direct or indirect interest."
+    }
+  ],
+  "does_not_apply_to": [
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity_note": null
+}

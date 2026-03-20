@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_accounts_rules_2014_202603_R13",
+  "rule_no": "13",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "128_CA_1",
+    "128_CA_2",
+    "128_CA_3",
+    "128_CA_4",
+    "128_CA_5",
+    "129_CA_1",
+    "129_CA_2",
+    "129_CA_3",
+    "129_CA_4",
+    "134_CA_1",
+    "134_CA_2",
+    "134_CA_3",
+    "134_CA_4",
+    "134_CA_5",
+    "134_CA_6"
+  ],
+  "no_match_reason": "Rule 13 creates a new obligation for certain classes of companies to appoint an internal auditor, an obligation not present in any of the provided candidate activities which relate to preparing accounts, filing notices, and approving financial statements. The rule is authorized by Section 138, which is not represented in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Appoint an Internal Auditor — Upon meeting specified criteria",
+    "action_type": "shall be required to appoint an internal auditor",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Specific classes of companies: (a) every listed company; (b) every unlisted public company with specified paid-up capital, turnover, or deposits; (c) every private company with specified turnover or borrowings.",
+    "deadline_text": "within six months of commencement of such section",
+    "deadline_days": 180,
+    "frequency": "one_time",
+    "schedule_anchor": "commencement of section 138 or meeting the criteria",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company meeting the financial or listing thresholds specified in Rule 13 for the first time.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "138"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must first meet the criteria for being a listed company, or an unlisted public/private company with financial thresholds as defined in Rule 13. This obligation stems from Section 138. ENABLES: Appointment of an internal auditor allows the Audit Committee or Board to consult with them and for the auditor to conduct internal audits.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided further that nothing in this rule shall apply in respect of preparation of consolidated financial statement by an intermediate wholly-owned subsidiary, other than a wholly-owned subsidiary whose immediate parent is a"
+    ],
+    "obligation_text": "The following class of companies shall be required to appoint an internal auditor [which may be either an individual or a partnership firm or a body corporate], namely:-\n    (a) every listed company;\n    (b) every unlisted public company having-\n    (i) paid up share capital of fifty crore rupees or more during\n\nthe preceding financial year; or\n    (ii) turnover of two hundred crore rupees or more during the\npreceding financial year; or\n    (iv) outstanding deposits of twenty five crore rupees or more\nat any point of time during the preceding financial year; and\n    (c) every private company having-\n    (i) turnover of two hundred crore rupees or more during the\npreceding financial year; or\n    (ii) outstanding loans or borrowings from banks or public\nfinancial institutions exceeding o",
+    "plain_language_summary": "Certain companies, including all listed companies and other public or private companies that meet specific financial thresholds (like turnover, paid-up capital, or borrowings), are required to appoint an internal auditor. This can be an individual, a firm, or a corporate body. Existing companies meeting these criteria must comply within six months.",
+    "specific_actions": [
+      "1. Determine if the company falls into any of the specified classes (listed, unlisted public, private) based on the financial thresholds from the preceding financial year.",
+      "2. If the criteria are met, the Audit Committee or the Board must identify and appoint an internal auditor (who can be an individual, firm, or body corporate).",
+      "3. For existing companies newly covered by this rule, complete the appointment within six months of the commencement of Section 138.",
+      "4. Ensure the internal auditor conducts the audit and prepares their report as per the guidance of the Audit Committee or Board."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Accounts) Rules, 2014",
+    "authorising_section": "138",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

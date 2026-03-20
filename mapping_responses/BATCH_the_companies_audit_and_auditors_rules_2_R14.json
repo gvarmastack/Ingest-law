@@ -1,0 +1,62 @@
+{
+  "batch_id": "the_companies_audit_and_auditors_rules_2_R14",
+  "rule_no": "14",
+  "document": "The Companies (Audit and Auditors) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "143_CA_8",
+      "confidence": "high",
+      "match_reason": "Rule 14 specifies the procedure and form (ADT-4) for the auditor to report fraud to the Central Government. This directly operationalises the obligation in Section 143(12), which is captured by activity 143_CA_8 ('shall immediately report the matter to the Central Government within such time and in such manner as may be prescribed'). The rule provides the prescribed manner.",
+      "enrichment": {
+        "form_no": "Form ADT-4",
+        "filing_mode": "both",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [
+          "auditor"
+        ],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the report in the form of a statement as specified in Form ADT-4.",
+          "2. The report shall be on the letter-head of the auditor containing postal address, e-mail address and contact number.",
+          "3. The report must be signed by the auditor with his seal and shall indicate his Membership Number.",
+          "4. Send the report to the Secretary, Ministry of Corporate Affairs in a sealed cover by Registered Post with Acknowledgement Due or by Speed post.",
+          "5. Follow up the physical submission with an e-mail in confirmation of the same."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 148",
+          "section 204"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "140_CA_1",
+    "140_CA_2",
+    "140_CA_3",
+    "140_CA_4",
+    "140_CA_5",
+    "140_CA_6",
+    "141_CA_1",
+    "143_CA_1",
+    "143_CA_2",
+    "143_CA_3",
+    "143_CA_4",
+    "143_CA_5",
+    "143_CA_6",
+    "143_CA_7"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

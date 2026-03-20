@@ -1,0 +1,228 @@
+{
+  "batch_id": "BATCH_068",
+  "batch_no": 68,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "325",
+      "compliance_activities": [
+        {
+          "activity_id": "325_CA_1",
+          "activity_title": "Liquidator — Enforce pari passu charge for workmen's dues — During winding up",
+          "action_type": "shall be entitled to represent the workmen and enforce such charge",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "where a secured creditor, instead of relinquishing his security and proving his debts, opts to realise his security",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "325_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the liquidator shall be entitled to represent the workmen and enforce such charge;",
+          "plain_language_summary": "During the winding up of an insolvent company, if a secured creditor chooses to sell a secured asset instead of giving it up, the liquidator is required to act on behalf of the workmen to enforce their right to a portion of that security. This ensures that the workmen's dues are protected alongside the secured creditor's claims.",
+          "specific_actions": [
+            "1. Identify if a secured creditor is realizing their security.",
+            "2. Calculate the workmen's portion of the security as per the formula in the Act.",
+            "3. Represent the workmen to enforce the pari passu charge on the security.",
+            "4. Collect the amount realized from enforcing the charge."
+          ],
+          "dependency_explanation": "REQUIRES: A secured creditor must opt to realize their security during winding up. ENABLES: The liquidator can then apply the realized funds to pay the workmen's dues (325_CA_2)."
+        },
+        {
+          "activity_id": "325_CA_2",
+          "activity_title": "Liquidator — Apply realized funds for workmen's dues — After enforcing charge",
+          "action_type": "shall be applied rateably for the discharge of workmen‘s dues",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "any amount realised by the liquidator by way of enforcement of such charge",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any amount realised by the liquidator by way of enforcement of such charge",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "325_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "any amount realised by the liquidator by way of enforcement of such charge shall be applied rateably for the discharge of workmen‘s dues; and",
+          "plain_language_summary": "After the liquidator enforces the charge on behalf of the workmen and realizes money from it, that amount must be used to pay off the workmen's dues proportionally. This is a direct follow-up action to ensure the collected funds reach the intended beneficiaries.",
+          "specific_actions": [
+            "1. Receive the funds realized from enforcing the workmen's charge on the security.",
+            "2. Determine the total outstanding workmen's dues.",
+            "3. Distribute the realized amount rateably (proportionally) among the workmen to settle their dues."
+          ],
+          "dependency_explanation": "REQUIRES: The liquidator must have first enforced the charge and realized funds (325_CA_1). ENABLES: This action discharges the company's liability towards workmen's dues to the extent of the funds realized."
+        },
+        {
+          "activity_id": "325_CA_3",
+          "activity_title": "Secured Creditor — Pay preservation expenses to Liquidator — When realizing security",
+          "action_type": "shall be liable to pay his portion of the expenses incurred by the liquidator, including a provisional liquidator, if any, for the preservation of the security before its realisation by the secured creditor",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "he",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Company Liquidator",
+          "form_reference": null,
+          "events": "if a secured creditor, instead of relinquishing his security and proving his debts, proceeds to realise his security",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that if a secured creditor, instead of relinquishing his security and proving his debts, proceeds to realise his security, he shall be liable to pay his portion of the expenses incurred by the liquidator, including a provisional liquidator, if any, for the preservation of the security before its realisation by the secured creditor.",
+          "plain_language_summary": "If a secured creditor decides to sell a secured asset themselves during winding up, they must reimburse the liquidator for their share of the costs incurred in protecting and maintaining that asset. This ensures the creditor contributes to the expenses that preserved the value of the asset they are now benefiting from.",
+          "specific_actions": [
+            "1. Opt to realize security instead of relinquishing it to the liquidator.",
+            "2. Receive a calculation of preservation expenses from the liquidator.",
+            "3. Verify the calculation based on the formula provided in the section's explanation.",
+            "4. Pay the determined portion of expenses to the liquidator."
+          ],
+          "dependency_explanation": "REQUIRES: The secured creditor must choose to realize their security. ENABLES: This reimburses the liquidation estate for costs, ensuring fairness to other creditors."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "325_UE_1",
+          "trigger": "Secured creditor opts to realize security",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "where a secured creditor, instead of relinquishing his security and proving his debts, opts to realise his security",
+          "linked_activity_id": "325_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "331",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "332",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "334",
+      "compliance_activities": [
+        {
+          "activity_id": "334_CA_1",
+          "activity_title": "Company — Avoid share transfers or member status alteration in voluntary winding up — After commencement of winding up",
+          "action_type": "any transfer of shares in the company, not being a transfer made to or with the sanction of the Company Liquidator, and any alteration in the status of the members of the company, made after the commencement of the winding up, shall be void.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "any transfer of shares in the company... and any alteration in the status of the members of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Company Liquidator",
+          "form_reference": null,
+          "events": "after the commencement of the winding up",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "304_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "In the case of a voluntary winding up, any transfer of shares in the company, not being a transfer made to or with the sanction of the Company Liquidator, and any alteration in the status of the members of the company, made after the commencement of the winding up, shall be void.",
+          "plain_language_summary": "Once a voluntary winding up has started, the company must not allow any transfer of its shares or any change in the status of its members, unless the Company Liquidator has approved it. Any such transfer or alteration made without the liquidator's sanction is legally void.",
+          "specific_actions": [
+            "1. Freeze the register of members upon commencement of voluntary winding up.",
+            "2. Reject any requests for share transfers received after this date.",
+            "3. For any essential transfer, submit an application to the Company Liquidator for sanction.",
+            "4. Only process transfers or status changes upon receiving written sanction from the liquidator."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have commenced voluntary winding up (e.g., by passing a special resolution under Sec 304). ENABLES: This action preserves the status of members and prevents changes in ownership that could complicate the winding-up process."
+        },
+        {
+          "activity_id": "334_CA_2",
+          "activity_title": "Company — Avoid property disposition or share transfers in Tribunal winding up — After commencement of winding up",
+          "action_type": "any disposition of the property, including actionable claims, of the company, and any transfer of shares in the company or alteration in the status of its members, made after the commencement of the winding up, shall, unless the Tribunal otherwise orders, be void.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "any disposition of the property... and any transfer of shares... or alteration in the status of its members",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "after the commencement of the winding up",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "In the case of a winding up by the Tribunal, any disposition of the property, including actionable claims, of the company, and any transfer of shares in the company or alteration in the status of its members, made after the commencement of the winding up, shall, unless the Tribunal otherwise orders, be void.",
+          "plain_language_summary": "Once a winding up by the Tribunal has started, the company is prohibited from disposing of any property, transferring shares, or altering member status. Any such action is automatically void unless the Tribunal specifically orders otherwise.",
+          "specific_actions": [
+            "1. Cease all dispositions of company property, including actionable claims, upon commencement of winding up by the Tribunal.",
+            "2. Freeze the register of members and reject all share transfer requests.",
+            "3. If a transaction is essential, file an application with the Tribunal to obtain an order permitting it.",
+            "4. Do not proceed with any disposition or transfer without a specific order from the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The commencement of winding up proceedings by the Tribunal. ENABLES: This freezes the company's assets and ownership structure, allowing the liquidator to take control in an orderly manner."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "334_UE_1",
+          "trigger": "Commencement of winding up",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "after the commencement of the winding up",
+          "linked_activity_id": "334_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "335",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "341",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

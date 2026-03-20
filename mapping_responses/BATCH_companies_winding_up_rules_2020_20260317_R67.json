@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R67",
+  "rule_no": "67",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_66",
+    "activity_title": "Creditor or Contributory — Give a General or Special Proxy — Before a meeting",
+    "action_type": "may give a general proxy or a special proxy to any person",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A creditor or contributory",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form WIN 35, Form WIN 36",
+      "filing_mode": null
+    },
+    "events": "When a creditor or contributory wishes to appoint a proxy for a meeting during winding up proceedings.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The existence of a creditor or contributory status in a winding-up proceeding. ENABLES: The appointed proxy to act on behalf of the creditor or contributory in meetings.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "A creditor or contributory may give a general proxy or a special proxy to any person, and a general proxy shall be in Form WIN 35 and a special proxy in Form WIN 36.",
+    "plain_language_summary": "A creditor or contributory involved in a company's winding-up can appoint a proxy to represent them. A general proxy must be given using Form WIN 35, and a special proxy must be given using Form WIN 36.",
+    "specific_actions": [
+      "1. Determine if a general or special proxy is required.",
+      "2. Obtain the correct form: Form WIN 35 for a general proxy or Form WIN 36 for a special proxy.",
+      "3. Complete the form with the details of the appointed proxy.",
+      "4. Provide the completed proxy form to the relevant person or authority as per the meeting's notice."
+    ],
+    "source": "rules",
+    "source_rule": "67",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A creditor or contributory involved in a company's winding-up can appoint a proxy to represent them. A general proxy must be given using Form WIN 35, and a special proxy must be given using Form WIN 36."
+}

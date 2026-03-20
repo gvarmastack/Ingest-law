@@ -1,0 +1,343 @@
+```json
+{
+  "batch_id": "BATCH_061",
+  "batch_no": 61,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "272",
+      "compliance_activities": [
+        {
+          "activity_id": "272_CA_1",
+          "activity_title": "Company — Accompany Winding Up Petition with Statement of Affairs — At time of petition",
+          "action_type": "shall be admitted only if accompanied by a statement of affairs in such form and in such manner as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "A petition presented by the company for winding up before the Tribunal",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "A petition presented by the company for winding up before the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A petition presented by the company for winding up before the Tribunal shall be admitted only if accompanied by a statement of affairs in such form and in such manner as may be prescribed.",
+          "plain_language_summary": "When a company itself files a petition with the Tribunal to wind itself up, it must include a 'statement of affairs' along with the petition. This statement must be in the prescribed format. The Tribunal will not admit the petition without this document.",
+          "specific_actions": [
+            "1. Prepare the winding-up petition for the Tribunal.",
+            "2. Prepare a complete Statement of Affairs in the legally prescribed form and manner.",
+            "3. Ensure the Statement of Affairs is attached to the winding-up petition before filing it with the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The decision by the company to file for winding up. ENABLES: The admission of the company's winding-up petition by the Tribunal."
+        },
+        {
+          "activity_id": "272_CA_2",
+          "activity_title": "Petitioner — File copy of Winding Up Petition with Registrar — Concurrently with Tribunal filing",
+          "action_type": "shall also be filed with the Registrar",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "A copy of the petition made under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "A copy of the petition made under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": ["272_CA_3"],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A copy of the petition made under this section shall also be filed with the Registrar and the Registrar shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty days of receipt of such petition.",
+          "plain_language_summary": "Whoever files a winding-up petition with the Tribunal must also file a copy of that same petition with the Registrar of Companies. This allows the Registrar to review the petition and provide their views to the Tribunal within 60 days.",
+          "specific_actions": [
+            "1. Prepare the winding-up petition for filing with the Tribunal.",
+            "2. Make a copy of the finalized petition.",
+            "3. File the copy of the petition with the Registrar of Companies."
+          ],
+          "dependency_explanation": "REQUIRES: A winding-up petition has been made under Section 272. ENABLES: The Registrar to submit views to the Tribunal on the winding-up matter (272_CA_3)."
+        },
+        {
+          "activity_id": "272_CA_3",
+          "activity_title": "Registrar — Submit views on Winding Up Petition to Tribunal — Within 60 days of receipt",
+          "action_type": "shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty days of receipt of such petition",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "the Registrar",
+          "deadline_text": "within sixty days of receipt of such petition",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "receipt of such petition",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "272_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A copy of the petition made under this section shall also be filed with the Registrar and the Registrar shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty days of receipt of such petition.",
+          "plain_language_summary": "After receiving a copy of a winding-up petition, the Registrar of Companies must review it and submit their views on the matter to the Tribunal. This submission must be made within 60 days from when the Registrar received the petition.",
+          "specific_actions": [
+            "1. Receive and docket the copy of the winding-up petition.",
+            "2. Review the petition and the company's records.",
+            "3. Formulate and submit official views to the Tribunal within the 60-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: A copy of the winding-up petition must have been filed with the Registrar (272_CA_2). ENABLES: The Tribunal to consider the Registrar's input before making a decision on the winding-up."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "272_UE_1",
+          "trigger": "Company presents winding-up petition",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "A petition presented by the company for winding up before the Tribunal",
+          "linked_activity_id": "272_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "272_UE_2",
+          "trigger": "Winding-up petition filed with Tribunal",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "A copy of the petition made under this section",
+          "linked_activity_id": "272_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "272_UE_3",
+          "trigger": "Registrar receives copy of winding-up petition",
+          "category": "Winding Up",
+          "urgency_level": "medium",
+          "trigger_phrase": "receipt of such petition",
+          "linked_activity_id": "272_CA_3",
+          "response_window": "within sixty days of receipt of such petition"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "274",
+      "compliance_activities": [
+        {
+          "activity_id": "274_CA_1",
+          "activity_title": "Company — File Objections and Statement of Affairs with Tribunal — Within 30 days of Tribunal order",
+          "action_type": "direct the company to file its objections along with a statement of its affairs within thirty days of the order in such form and in such manner as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within thirty days of the order",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where a petition for winding up is filed before the Tribunal by any person other than the company, the Tribunal shall, if satisfied that a prima facie case for winding up of the company is made out, by an order",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the Tribunal may allow a further period of thirty days in a situation of contingency or special circumstances:"
+          ],
+          "obligation_text": "Where a petition for winding up is filed before the Tribunal by any person other than the company, the Tribunal shall, if satisfied that a prima facie case for winding up of the company is made out, by an order direct the company to file its objections along with a statement of its affairs within thirty days of the order in such form and in such manner as may be prescribed:",
+          "plain_language_summary": "If someone other than the company files a winding-up petition and the Tribunal sees a valid initial case, the Tribunal will order the company to respond. The company must then file its objections and a detailed 'statement of affairs' within 30 days of the Tribunal's order. An extension of another 30 days may be granted in special circumstances.",
+          "specific_actions": [
+            "1. Receive the order from the Tribunal to file objections and a statement of affairs.",
+            "2. Prepare the company's formal objections to the winding-up petition.",
+            "3. Compile the statement of affairs in the prescribed format.",
+            "4. File both documents with the Tribunal within the 30-day deadline (or extended deadline)."
+          ],
+          "dependency_explanation": "REQUIRES: An order from the Tribunal directing the company to file its objections and statement of affairs. ENABLES: The company to formally oppose the winding-up petition."
+        },
+        {
+          "activity_id": "274_CA_2",
+          "activity_title": "Directors/Officers — Submit Audited Books of Account to Liquidator — Within 30 days of winding up order",
+          "action_type": "shall, within a period of thirty days of such order, submit, at the cost of the company, the books of account of the company completed and audited up to the date of the order, to such liquidator and in the manner specified by the Tribunal",
+          "compliance_type": "one_time",
+          "obligated_party": "director",
+          "applicable_to": "The directors and other officers of the company, in respect of which an order for winding up is passed by the Tribunal under clause (d) of sub-section (1) of section 273,",
+          "deadline_text": "within a period of thirty days of such order",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Company Liquidator",
+          "form_reference": null,
+          "events": "an order for winding up is passed by the Tribunal under clause (d) of sub-section (1) of section 273",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The directors and other officers of the company, in respect of which an order for winding up is passed by the Tribunal under clause (d) of sub-section (1) of section 273, shall, within a period of thirty days of such order, submit, at the cost of the company, the books of account of the company completed and audited up to the date of the order, to such liquidator and in the manner specified by the Tribunal.",
+          "plain_language_summary": "Once the Tribunal passes a final winding-up order, the company's directors and officers have 30 days to hand over the company's books of account to the appointed liquidator. These books must be completed and audited right up to the date of the winding-up order. The cost of this is borne by the company.",
+          "specific_actions": [
+            "1. Upon receiving the winding-up order, immediately arrange for the completion of all accounting entries.",
+            "2. Engage an auditor to audit the books of account up to the date of the winding-up order.",
+            "3. Submit the completed and audited books to the appointed liquidator within the 30-day deadline.",
+            "4. Ensure the submission is done in the manner specified by the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have passed a final winding-up order under Section 273(1)(d). ENABLES: The liquidator to take control of the company's financial records and begin the liquidation process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "274_UE_1",
+          "trigger": "Tribunal issues order to file objections",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "Where a petition for winding up is filed before the Tribunal by any person other than the company, the Tribunal shall, if satisfied that a prima facie case for winding up of the company is made out, by an order",
+          "linked_activity_id": "274_CA_1",
+          "response_window": "within thirty days of the order"
+        },
+        {
+          "event_id": "274_UE_2",
+          "trigger": "Tribunal passes winding up order",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "an order for winding up is passed by the Tribunal under clause (d) of sub-section (1) of section 273",
+          "linked_activity_id": "274_CA_2",
+          "response_window": "within a period of thirty days of such order"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "274_PEN_1",
+          "related_activity_id": "274_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "company, which fails to file the statement of affairs as referred to in sub-section (1), shall forfeit the right to oppose the petition",
+          "cross_batch": false,
+          "penalty_text": "If any director or officer of the company contravenes the provisions of this section, the director or the officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "A defaulting director or officer faces imprisonment up to 6 months, a fine between ₹25,000 and ₹5,00,000, or both. Additionally, the company loses its right to oppose the winding-up petition."
+        },
+        {
+          "penalty_id": "274_PEN_2",
+          "related_activity_id": "274_CA_2",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any director or officer of the company contravenes the provisions of this section, the director or the officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "A defaulting director or officer faces imprisonment up to 6 months, a fine between ₹25,000 and ₹5,00,000, or both, for failing to submit audited books to the liquidator."
+        }
+      ]
+    },
+    {
+      "section_no": "275",
+      "compliance_activities": [
+        {
+          "activity_id": "275_CA_1",
+          "activity_title": "Liquidator — File Declaration of Independence — Within 7 days of appointment",
+          "action_type": "shall file a declaration within seven days from the date of appointment in the prescribed form disclosing conflict of interest or lack of independence in respect of his appointment, if any, with the Tribunal",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "such liquidator",
+          "deadline_text": "within seven days from the date of appointment",
+          "deadline_days": 7,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "On appointment as provisional liquidator or Company Liquidator",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "On appointment as provisional liquidator or Company Liquidator, as the case may be, such liquidator shall file a declaration within seven days from the date of appointment in the prescribed form disclosing conflict of interest or lack of independence in respect of his appointment, if any, with the Tribunal and such obligation shall continue throughout the term of his appointment.",
+          "plain_language_summary": "Within seven days of being appointed as a provisional or Company Liquidator, the individual or firm must file a formal declaration with the Tribunal. This declaration, in the prescribed form, must disclose any potential conflict of interest or lack of independence regarding their appointment. This duty to disclose continues for their entire term.",
+          "specific_actions": [
+            "1. Upon appointment, immediately assess any potential conflicts of interest or issues of independence.",
+            "2. Prepare the declaration in the prescribed form.",
+            "3. File the declaration with the Tribunal within seven days of the appointment date.",
+            "4. Maintain a continuous watch for and disclose any new conflicts that arise during the appointment term."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as a provisional or Company Liquidator by the Tribunal. ENABLES: The Tribunal to be assured of the liquidator's impartiality in the winding-up proceedings."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "275_UE_1",
+          "trigger": "Appointment as Provisional or Company Liquidator",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "On appointment as provisional liquidator or Company Liquidator",
+          "linked_activity_id": "275_CA_1",
+          "response_window": "within seven days from the date of appointment"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "276",
+      "compliance_activities": [
+        {
+          "activity_id": "276_CA_1",
+          "activity_title": "Tribunal — Provide Hearing Opportunity Before Liquidator Removal — Prior to passing order",
+          "action_type": "shall, before passing any order under this section, provide a reasonable opportunity of being heard to the provisional liquidator or, as the case may be, Company Liquidator",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Tribunal",
+          "deadline_text": "before passing any order under this section",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "before passing any order under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Tribunal shall, before passing any order under this section, provide a reasonable opportunity of being heard to the provisional liquidator or, as the case may be, Company Liquidator.",
+          "plain_language_summary": "Before the Tribunal can issue an order to remove a liquidator or recover damages from them, it must first give the liquidator a fair chance to present their case. This involves providing them with a reasonable opportunity to be heard.",
+          "specific_actions": [
+            "1. Issue a notice to the liquidator detailing the grounds for potential removal or recovery of damages.",
+            "2. Schedule a hearing.",
+            "3. Allow the liquidator to make submissions and present evidence in their defense.",
+            "4. Consider the liquidator's case before making a final order."
+          ],
+          "dependency_explanation": "REQUIRES: A proposal to remove a liquidator or recover damages from them under this section. ENABLES: A legally sound and fair decision-making process by the Tribunal."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

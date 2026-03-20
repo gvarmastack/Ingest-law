@@ -1,0 +1,527 @@
+{
+  "batch_id": "BATCH_018",
+  "batch_no": 18,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "82",
+      "compliance_activities": [
+        {
+          "activity_id": "82_CA_1",
+          "activity_title": "Company — Intimate Satisfaction of Charge to Registrar — Within 30 days",
+          "action_type": "shall give intimation to the Registrar in the prescribed form, of the payment or satisfaction in full of any charge registered under this Chapter within a period of thirty days from the date of such payment or satisfaction",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "within a period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "from the date of such payment or satisfaction",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the notice referred to in this sub-section shall not be required to be sent, in case the intimation to the Registrar in this regard is in the specified form and signed by the holder of charge."
+          ],
+          "obligation_text": "A company shall give intimation to the Registrar in the prescribed form, of the payment or satisfaction in full of any charge registered under this Chapter within a period of thirty days from the date of such payment or satisfaction and the provisions of sub-section (1) of section 77 shall, as far as may be, apply to an intimation given under this section.",
+          "plain_language_summary": "When a company fully pays off a loan or liability for which a charge was registered, it must inform the Registrar of Companies within 30 days of the payment. This notification must be in the prescribed form. This action formally records that the company's property is no longer encumbered by that specific charge.",
+          "specific_actions": [
+            "1. Confirm the exact date of full payment or satisfaction of the charge.",
+            "2. Prepare the intimation in the prescribed form (Form CHG-4).",
+            "3. If possible, have the form signed by the charge holder to simplify the process with the Registrar.",
+            "4. File the intimation with the Registrar within the 30-day deadline.",
+            "5. Retain confirmation of filing from the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: The charge must be fully paid or satisfied. ENABLES: The Registrar can then officially record the satisfaction of the charge, clearing the company's record for that liability."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_3",
+          "chain_name": "Charge Lifecycle",
+          "step_no": 3,
+          "activity_id": "82_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": true,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "82_UE_1",
+          "trigger": "Payment or satisfaction of a registered charge",
+          "category": "Charge Satisfaction",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of such payment or satisfaction",
+          "linked_activity_id": "82_CA_1",
+          "response_window": "within a period of thirty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "84",
+      "compliance_activities": [
+        {
+          "activity_id": "84_CA_1",
+          "activity_title": "Receiver/Manager Appointee — Notify Company and Registrar of Appointment — Within 30 days",
+          "action_type": "shall, within a period of thirty days from the date of the passing of the order or of the making of the appointment, give notice of such appointment to the company and the Registrar along with a copy of the order or instrument",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "any person obtains an order for the appointment of a receiver of, or of a person to manage, the property, subject to a charge, of a company or if any person appoints such receiver or person under any power contained in any instrument",
+          "deadline_text": "within a period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "from the date of the passing of the order or of the making of the appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "If any person obtains an order for the appointment of a receiver of, or of a person to manage, the property, subject to a charge, of a company or if any person appoints such receiver or person under any power contained in any instrument, he shall, within a period of thirty days from the date of the passing of the order or of the making of the appointment, give notice of such appointment to the company and the Registrar along with a copy of the order or instrument and the Registrar shall, on payment of the prescribed fees, register particulars of the receiver, person or instrument in the register of charges.",
+          "plain_language_summary": "Any person who gets a court order to appoint a receiver or manager for a company's charged property, or appoints one using powers from an instrument, must notify both the company and the Registrar of this appointment. This notice must be given within 30 days of the appointment and include a copy of the order or instrument.",
+          "specific_actions": [
+            "1. Identify the date the court order was passed or the appointment was made.",
+            "2. Prepare a notice of the appointment.",
+            "3. Obtain a copy of the court order or the instrument authorizing the appointment.",
+            "4. Send the notice and the copy of the order/instrument to both the company and the Registrar within 30 days."
+          ],
+          "dependency_explanation": "REQUIRES: An order for the appointment of a receiver/manager must have been passed, or an appointment made under an instrument. ENABLES: The Registrar can officially register the particulars of the receiver or manager."
+        },
+        {
+          "activity_id": "84_CA_2",
+          "activity_title": "Appointed Receiver/Manager — Notify Company and Registrar of Cessation — On ceasing to hold appointment",
+          "action_type": "shall, on ceasing to hold such appointment, give to the company and the Registrar a notice to that effect",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Any person appointed under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "on ceasing to hold such appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Any person appointed under sub-section (1) shall, on ceasing to hold such appointment, give to the company and the Registrar a notice to that effect and the Registrar shall register such notice.",
+          "plain_language_summary": "A person who was appointed as a receiver or manager for a company's property must inform both the company and the Registrar as soon as they no longer hold that position. This ensures the official records are updated to reflect that the receiver/manager is no longer in place.",
+          "specific_actions": [
+            "1. Upon ceasing to be the receiver or manager, immediately prepare a notice to this effect.",
+            "2. Send the notice to the company.",
+            "3. Send the same notice to the Registrar of Companies to ensure the public record is updated."
+          ],
+          "dependency_explanation": "REQUIRES: The person must have previously been appointed as a receiver or manager under this section. ENABLES: The Registrar can register the notice, officially recording the end of the appointment."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "84_UE_1",
+          "trigger": "Appointment of a receiver or manager",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "from the date of the passing of the order or of the making of the appointment",
+          "linked_activity_id": "84_CA_1",
+          "response_window": "within a period of thirty days"
+        },
+        {
+          "event_id": "84_UE_2",
+          "trigger": "Cessation of appointment of receiver or manager",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "on ceasing to hold such appointment",
+          "linked_activity_id": "84_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "85",
+      "compliance_activities": [
+        {
+          "activity_id": "85_CA_1",
+          "activity_title": "Company — Keep Register of Charges — Ongoing",
+          "action_type": "shall keep at its registered office a register of charges in such form and in such manner as may be prescribed, which shall include therein all charges and floating charges affecting any property or assets of the company or any of its undertakings, indicating in each case such particulars as may be prescribed",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "85_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that a copy of the instrument creating the charge shall also be kept at the registered office of the company along with the register of charges."
+          ],
+          "obligation_text": "Every company shall keep at its registered office a register of charges in such form and in such manner as may be prescribed, which shall include therein all charges and floating charges affecting any property or assets of the company or any of its undertakings, indicating in each case such particulars as may be prescribed:",
+          "plain_language_summary": "Every company is required to maintain a register of all charges (like mortgages or liens) that affect its property or assets. This register must be kept at the company's registered office and include specific prescribed details for each charge. A copy of the document that created the charge must also be kept with this register.",
+          "specific_actions": [
+            "1. Create and maintain a register of charges (Form CHG-7) at the registered office.",
+            "2. For every new charge created, enter all prescribed particulars into the register.",
+            "3. Keep a physical or electronic copy of the instrument that created the charge alongside the register.",
+            "4. Ensure the register is always up-to-date."
+          ],
+          "dependency_explanation": "REQUIRES: This is a continuous statutory maintenance requirement. ENABLES: Allows the company to fulfill its obligation to make the register available for inspection as required by 85_CA_2."
+        },
+        {
+          "activity_id": "85_CA_2",
+          "activity_title": "Company — Allow Inspection of Register of Charges — During business hours",
+          "action_type": "shall be open for inspection during business hours—",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The register of charges and instrument of charges, kept under sub-section (1)",
+          "deadline_text": "during business hours",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "85_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "The register of charges and instrument of charges, kept under sub-section (1) shall be open for inspection during business hours—",
+          "plain_language_summary": "The company must make its register of charges and the related charge documents available for inspection by any member, creditor, or other person during business hours. Members and creditors can inspect it for free, while others may be charged a prescribed fee.",
+          "specific_actions": [
+            "1. Ensure the register of charges and instruments are physically available at the registered office.",
+            "2. Define the company's business hours for inspection purposes.",
+            "3. Allow any member or creditor to inspect the register without a fee.",
+            "4. Allow any other person to inspect the register upon payment of the prescribed fee."
+          ],
+          "dependency_explanation": "REQUIRES: The company must first create and maintain the register of charges as per 85_CA_1. ENABLES: Provides transparency to stakeholders like members and creditors regarding the company's secured liabilities."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "87",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "88",
+      "compliance_activities": [
+        {
+          "activity_id": "88_CA_1",
+          "activity_title": "Company — Keep and Maintain Statutory Registers — Ongoing",
+          "action_type": "shall keep and maintain the following registers in such form and in such manner as may be prescribed, namely:— (a) register of members indicating separately for each class of equity and preference shares held by each member residing in or outside India; (b) register of debenture-holders; and (c) register of any other security holders.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall keep and maintain the following registers in such form and in such manner as may be prescribed, namely:—",
+          "plain_language_summary": "Every company must maintain several key registers: a register of members (shareholders), a register of debenture-holders, and a register for any other security holders. These registers must be kept in the prescribed format and manner, serving as the official record of the company's owners and creditors.",
+          "specific_actions": [
+            "1. Create and maintain a register of members (Form MGT-1).",
+            "2. Create and maintain a register of debenture-holders and other security holders (Form MGT-2).",
+            "3. Ensure these registers are kept updated with all changes in ownership or holdings.",
+            "4. Maintain an index for each register as required by sub-section (2)."
+          ],
+          "dependency_explanation": "REQUIRES: This is a fundamental and continuous record-keeping obligation for a company from its incorporation. ENABLES: This activity is a prerequisite for nearly all actions involving members and security holders, such as sending notices, paying dividends, and recording transfers (e.g., as part of CHAIN_4)."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_4",
+          "chain_name": "Share Allotment",
+          "step_no": 5,
+          "activity_id": "88_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": true,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "88_PEN_1",
+          "related_activity_id": "88_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company does not maintain a register of members or debenture-holders or other security holders or fails to maintain them in accordance with the provisions of sub-section (1) or sub-section (2), the company and every officer of the company who is in default shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to three lakh rupees and where the failure is a continuing one, with a further fine which may extend to one thousand rupees for every day, after the first during which the failure continues.",
+          "penalty_summary": "The company and its defaulting officers face a fine between ₹50,000 and ₹3,00,000 for failing to maintain statutory registers, plus a potential ₹1,000 for each day the failure continues."
+        }
+      ]
+    },
+    {
+      "section_no": "89",
+      "compliance_activities": [
+        {
+          "activity_id": "89_CA_1",
+          "activity_title": "Registered Shareholder (Nominee) — Declare Beneficial Owner to Company — As prescribed",
+          "action_type": "shall make a declaration within such time and in such form as may be prescribed to the company specifying the name and other particulars of the person who holds the beneficial interest in such shares.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "person is entered in the register of members of a company as the holder of shares in that company but who does not hold the beneficial interest in such shares",
+          "deadline_text": "within such time",
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "89_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where the name of a person is entered in the register of members of a company as the holder of shares in that company but who does not hold the beneficial interest in such shares, such person shall make a declaration within such time and in such form as may be prescribed to the company specifying the name and other particulars of the person who holds the beneficial interest in such shares.",
+          "plain_language_summary": "If a person is listed as a shareholder in the company's records but is holding the shares on behalf of someone else (the beneficial owner), they must declare this to the company. The declaration must be in the prescribed form and timeframe, and must identify the true beneficial owner.",
+          "specific_actions": [
+            "1. Identify that you are holding shares as a nominee for a beneficial owner.",
+            "2. Prepare the declaration in the prescribed form (Form MGT-4).",
+            "3. Submit the declaration to the company within the prescribed time (30 days of entering the register)."
+          ],
+          "dependency_explanation": "REQUIRES: A person must be registered as a shareholder while not being the beneficial owner. ENABLES: The company receives the declaration, which it must then note and file with the Registrar (89_CA_4)."
+        },
+        {
+          "activity_id": "89_CA_2",
+          "activity_title": "Beneficial Owner — Declare Interest to Company — As prescribed",
+          "action_type": "shall make a declaration to the company specifying the nature of his interest, particulars of the person in whose name the shares stand registered in the books of the company and such other particulars as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Every person who holds or acquires a beneficial interest in share of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "89_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every person who holds or acquires a beneficial interest in share of a company shall make a declaration to the company specifying the nature of his interest, particulars of the person in whose name the shares stand registered in the books of the company and such other particulars as may be prescribed.",
+          "plain_language_summary": "Every person who is the true beneficial owner of a share in a company (even if the share is registered in someone else's name) must declare their interest to the company. This declaration must specify the nature of their interest and the details of the registered holder.",
+          "specific_actions": [
+            "1. Identify that you hold a beneficial interest in a share registered in another person's name.",
+            "2. Prepare the declaration in the prescribed form (Form MGT-5).",
+            "3. Submit the declaration to the company within the prescribed time (30 days of acquiring the interest)."
+          ],
+          "dependency_explanation": "REQUIRES: A person must hold or acquire a beneficial interest in a share. ENABLES: The company receives the declaration, which it must then note and file with the Registrar (89_CA_4)."
+        },
+        {
+          "activity_id": "89_CA_3",
+          "activity_title": "Registered & Beneficial Owner — Declare Change in Interest to Company — Within 30 days",
+          "action_type": "shall, within a period of thirty days from the date of such change, make a declaration to the company in such form and containing such particulars as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the person referred to in sub-section (1) and the beneficial owner specified in sub-section (2)",
+          "deadline_text": "within a period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "from the date of such change",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "89_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where any change occurs in the beneficial interest in such shares, the person referred to in subsection (1) and the beneficial owner specified in sub-section (2) shall, within a period of thirty days from the date of such change, make a declaration to the company in such form and containing such particulars as may be prescribed.",
+          "plain_language_summary": "If there is any change in the beneficial interest of a share (e.g., the beneficial owner sells their interest), both the registered shareholder (nominee) and the beneficial owner must declare this change to the company. This declaration must be made within 30 days of the change.",
+          "specific_actions": [
+            "1. Identify the date the change in beneficial interest occurred.",
+            "2. The registered holder must prepare a declaration of the change (in Form MGT-4).",
+            "3. The beneficial owner must prepare a declaration of the change (in Form MGT-5).",
+            "4. Both parties must submit their declarations to the company within 30 days of the change."
+          ],
+          "dependency_explanation": "REQUIRES: A change in the beneficial interest of a share must have occurred. ENABLES: The company receives the updated declarations, which it must then note and file with the Registrar (89_CA_4)."
+        },
+        {
+          "activity_id": "89_CA_4",
+          "activity_title": "Company — File Return of Beneficial Interest with Registrar — Within 30 days of receipt",
+          "action_type": "shall make a note of such declaration in the register concerned and shall file, within thirty days from the date of receipt of declaration by it, a return in the prescribed form with the Registrar in respect of such declaration",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": "within thirty days from the date of receipt of declaration by it",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of declaration",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "89_CA_1",
+            "89_CA_2",
+            "89_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where any declaration under this section is made to a company, the company shall make a note of such declaration in the register concerned and shall file, within thirty days from the date of receipt of declaration by it, a return in the prescribed form with the Registrar in respect of such declaration with such fees or additional fees as may be prescribed, within the time specified under section 403.",
+          "plain_language_summary": "After a company receives a declaration about beneficial interest (either an initial declaration or a change), it must first record the declaration in its own registers. Then, within 30 days of receiving it, the company must file a return with the Registrar of Companies to report this beneficial interest information.",
+          "specific_actions": [
+            "1. Upon receipt of a declaration (Form MGT-4 or MGT-5), note the date of receipt.",
+            "2. Make a note of the declaration in the appropriate register (e.g., Register of Members).",
+            "3. Prepare the return for the Registrar in the prescribed form (Form MGT-6).",
+            "4. File the return with the Registrar within 30 days of receiving the original declaration."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have received a declaration of beneficial interest from a registered holder or beneficial owner (89_CA_1, 89_CA_2, or 89_CA_3). ENABLES: This filing ensures the central registry maintained by the Registrar is updated with the latest beneficial ownership information."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "89_UE_1",
+          "trigger": "Change in beneficial interest in shares",
+          "category": "Share Transfer",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of such change",
+          "linked_activity_id": "89_CA_3",
+          "response_window": "within a period of thirty days"
+        },
+        {
+          "event_id": "89_UE_2",
+          "trigger": "Receipt of beneficial interest declaration by company",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of receipt of declaration by it",
+          "linked_activity_id": "89_CA_4",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "89_PEN_1",
+          "related_activity_id": "89_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": 50000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any person fails, to make a declaration as required under sub-section (1) or sub-section (2) or sub-section (3), without any reasonable cause, he shall be punishable with fine which may extend to fifty thousand rupees and where the failure is a continuing one, with a further fine which may extend to one thousand rupees for every day after the first during which the failure continues.",
+          "penalty_summary": "A person failing to declare beneficial interest can be fined up to ₹50,000, with an additional fine up to ₹1,000 for each day the failure continues."
+        },
+        {
+          "penalty_id": "89_PEN_2",
+          "related_activity_id": "89_CA_4",
+          "defaulting_party": "company",
+          "fine_min_inr": 500,
+          "fine_max_inr": 1000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company, required to file a return under sub-section (6), fails to do so before the expiry of the time specified under the first proviso to sub-section (1) of section 403, the company and every officer of the company who is in default shall be punishable with fine which shall not be less than five hundred rupees but which may extend to one thousand rupees and where the failure is a continuing one, with a further fine which may extend to one thousand rupees for every day after the first during which the failure continues.",
+          "penalty_summary": "A company failing to file the beneficial interest return is liable for a fine between ₹500 and ₹1,000, and its defaulting officers face a further fine up to ₹1,000 for each day the failure continues."
+        }
+      ]
+    },
+    {
+      "section_no": "90",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "99",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "99_PEN_1",
+          "related_activity_id": "96_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": 5000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If any default is made in holding a meeting of the company in accordance with section 96 or section 97 or section 98 or in complying with any directions of the Tribunal, the company and every officer of the company who is in default shall be punishable with fine which may extend to one lakh rupees and in the case of a continuing default, with a further fine which may extend to five thousand rupees for every day during which such default continues.",
+          "penalty_summary": "For failure to hold an AGM (Sec 96) or comply with related sections, the company and its defaulting officers can be fined up to ₹1,00,000, plus up to ₹5,000 for every day the default continues."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R18",
+  "rule_no": "18",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_44",
+    "activity_title": "Individual — Surrender company property, books, papers, cash or assets to Company Liquidator — Upon winding up order",
+    "action_type": "shall surrender forthwith such property, books or papers, cash or other assets and the benefits so derived",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Every person who is in possession of any property, books or papers, cash or any other assets of the company",
+    "deadline_text": "forthwith",
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": "date of winding up order",
+    "authority": "Company Liquidator",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "An order for winding up a company is made",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up order for the company must have been issued. ENABLES: The Company Liquidator to take control of the company's assets and records for the liquidation process.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "it will be the duty of every person who is in possession of any property, books or papers, cash or any other assets of the company, including the benefits derived therefrom, to surrender forthwith such property, books or papers, cash or other assets and the benefits so derived , as the case may be, to the Company Liquidator.",
+    "plain_language_summary": "Upon a company winding up order, any person holding the company's property, books, papers, cash, or other assets must immediately surrender them to the Company Liquidator.",
+    "specific_actions": [
+      "1. Identify all property, books, papers, cash, or other assets of the company in your possession.",
+      "2. Identify any benefits derived from these assets.",
+      "3. Contact the appointed Company Liquidator.",
+      "4. Surrender all identified items and benefits to the Company Liquidator without delay."
+    ],
+    "source": "rules",
+    "source_rule": "18",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Upon a company winding up order, any person holding the company's property, books, papers, cash, or other assets must immediately surrender them to the Company Liquidator."
+}

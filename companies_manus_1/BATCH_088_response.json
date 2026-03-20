@@ -1,0 +1,56 @@
+{
+  "batch_id": "BATCH_088",
+  "batch_no": 88,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "2",
+      "compliance_activities": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Company/Body Corporate — Align Financial Year to March 31st — Within 2 years of Act's commencement",
+          "action_type": "shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause;",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company or body corporate, existing on the commencement of this Act,",
+          "deadline_text": "within a period of two years from such commencement",
+          "deadline_days": 730,
+          "frequency": "one_time",
+          "schedule_anchor": "commencement of this Act",
+          "authority": null,
+          "form_reference": null,
+          "events": "commencement of this Act",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause;",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st. This alignment had to be completed within two years from the Act's commencement. This was a one-time transitional requirement.",
+          "specific_actions": [
+            "1. Identify the date of commencement of the Companies Act, 2013.",
+            "2. Determine the company's financial year end prior to the Act.",
+            "3. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "4. Ensure this change was completed within the two-year deadline from the Act's commencement."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have been in existence at the commencement of the Companies Act, 2013. ENABLES: Standardized financial reporting across all companies under the Act."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "2_SE_1",
+          "event_name": "Commencement of The Companies Act, 2013",
+          "category": "Other",
+          "calendar_anchor": "commencement of this Act",
+          "recurrence_rule": "One-time event at the start of the Act's enforcement",
+          "trigger_phrase": "existing on the commencement of this Act",
+          "linked_activity_id": "2_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

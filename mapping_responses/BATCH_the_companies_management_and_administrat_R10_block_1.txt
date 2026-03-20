@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R10",
+  "rule_no": "10",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "91_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 10 specifies the procedural requirements (notice and advertisement) for closing the register of members, which directly operationalises the power granted to a company under Section 91. Candidate activity 91_CA_1 is about the company's ability to close the register and mentions a 'previous notice', which this rule details. Therefore, Rule 10 enriches 91_CA_1 by defining 'how' the notice must be given.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": 7,
+        "deadline_text": "at least seven days previous notice",
+        "deadline_basis": "prior to closure of the register",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Give at least seven days previous notice before closing the register of members, debenture holders, or other security holders.",
+          "2. For listed companies or those intending to list, the notice must be given in a manner specified by the Securities and Exchange Board of India.",
+          "3. Publish an advertisement at least once in a vernacular newspaper in the principal vernacular language of the district where the registered office is located, ensuring wide circulation.",
+          "4. Publish an advertisement at least once in an English newspaper circulating in the district where the registered office is located, ensuring wide circulation.",
+          "5. Publish the notice on the company's website."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "The provisions contained in sub-rule (1) shall not be applicable to a private company provided that the notice has been served on all members of the private company not less than seven days prior to closure of the register of members or debenture holders or other security holders."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

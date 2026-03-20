@@ -1,0 +1,76 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R14",
+  "rule_no": "14",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "8_CA_1",
+    "8_CA_2",
+    "8_CA_3",
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": "Rule 14 imposes ongoing compliance obligations on a Registered Valuers Organisation (RVO) to maintain its recognition. None of the candidate activities relate to the obligations of an RVO; they concern actions by a company (Section 8) or an individual valuer (Section 247). Therefore, this rule creates a new, distinct compliance activity for RVOs.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_247_(VV_4",
+    "activity_title": "RVO — Maintain Conditions of Recognition — Ongoing",
+    "action_type": "shall at all times continue to satisfy the eligibility requirements specified under rule 12",
+    "compliance_type": "ongoing",
+    "obligated_party": "rvo",
+    "applicable_to": "A registered valuers organisation granted recognition under rule 13",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": "IBBI",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Maintaining recognition status as an RVO",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_12",
+      "rule_13",
+      "rule_4",
+      "rule_17"
+    ],
+    "depends_on_act_sections": [
+      "8"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The RVO must have first obtained recognition under Rule 13 and must continuously meet the eligibility criteria of Rule 12. It also depends on the existence of members who meet qualifications under Rule 4. ENABLES: Compliance with these conditions allows the RVO to continue operating and admitting registered valuers as members.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The recognition granted under rule 13 shall be subject to the conditions that the registered valuers organisation shall-\n    (a) at all times continue to satisfy the eligibility requirements specified under rule 12;\n    (b) maintain a register of members who are registered valuers, which shall be publicly available;\n    (c) admits only individuals who possess the educational qualifications and experience requirements, in accordance with rule 4 and as specified in its recognition certificate, as members;\n    (d) make such reports to the authority as may be required by it;\n    (e) comply with any directions, including with regard to course to be conducted by valuation organisation under clause (a) of subrule (2) of rule 12, issued by the authority;\n    (f) be converted or registered as company under section 8 of the Act, with governance structure and bye laws specified in Annexure-III, within a period of [two years] from the date of commencement of these rules if it is an organisation referred to in proviso to sub-rule (1) of rule 12;\n    (g) shall have the governance structure and incorporate in its bye laws the requirements specified in Annexure-III within one year of commencement of these rules if it is an organisation referred to in clause (i) of sub-rule (1) of rule 12 and existing on the date of commencement of these rules;\n    (h) display on its website, the status and specified details of every registered valuer being its valuer members including action under rule 17 being taken against him; and\n    (i) comply with such other conditions as may be specified by authority.",
+    "plain_language_summary": "A Registered Valuers Organisation (RVO) must continuously meet several conditions to keep its recognition. These include always satisfying eligibility criteria, maintaining a public register of its valuer members, admitting only qualified individuals, reporting to the authority, complying with directions, and displaying member details on its website. Certain RVOs must also convert to a Section 8 company and adopt a specific governance structure within set deadlines.",
+    "specific_actions": [
+      "1. Continuously satisfy the eligibility requirements under Rule 12.",
+      "2. Maintain a publicly available register of all members who are registered valuers.",
+      "3. Ensure new members possess the qualifications and experience required by Rule 4.",
+      "4. Submit reports to the authority as and when required.",
+      "5. Comply with all directions issued by the authority.",
+      "6. If applicable, convert into a Section 8 company within two years of the rules' commencement.",
+      "7. If applicable, adopt the governance structure from Annexure-III within one year of the rules' commencement.",
+      "8. Display the status and details of every valuer member on the RVO's website, including any disciplinary actions under Rule 17."
+    ],
+    "source": "rules",
+    "source_rule": "14",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A Registered Valuers Organisation (RVO) must continuously meet several conditions to keep its recognition. These include always satisfying eligibility criteria, maintaining a public register of its valuer members, admitting only qualified individuals, reporting to the authority, complying with directions, and displaying member details on its website. Certain RVOs must also convert to a Section 8 company and adopt a specific governance structure within set deadlines."
+}

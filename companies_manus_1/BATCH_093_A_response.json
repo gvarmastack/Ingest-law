@@ -1,0 +1,464 @@
+{
+  "batch_id": "BATCH_093_A",
+  "batch_no": 93,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "I",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_I_CA_1",
+          "activity_title": "Company — Issue Share Certificate to Subscribers — Within 2 months of incorporation",
+          "action_type": "shall be entitled to\nreceive within two months after incorporation, in case of subscribers to the memorandum or after\nallotment or within one month after the application for the registration of transfer or transmission or\nwithin such other period as the conditions of issue shall be provided,—\n\none certificate for all his shares without payment of any charges; or\n\nseveral certificates, each for one or more of his shares, upon payment of twenty rupees for\neach certificate after the first.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every person whose name is entered as a member in the register of members",
+          "deadline_text": "within two months after incorporation",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": "incorporation",
+          "authority": null,
+          "form_reference": null,
+          "events": "after incorporation, in case of subscribers to the memorandum",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every person whose name is entered as a member in the register of members shall be entitled to\nreceive within two months after incorporation, in case of subscribers to the memorandum or after\nallotment or within one month after the application for the registration of transfer or transmission or\nwithin such other period as the conditions of issue shall be provided,—",
+          "plain_language_summary": "For original subscribers to the memorandum, the company must provide a share certificate within two months of its incorporation. The member is entitled to one consolidated certificate for free, or multiple certificates upon payment of twenty rupees for each additional one.",
+          "specific_actions": [
+            "1. After incorporation, identify all subscribers to the memorandum.",
+            "2. Prepare share certificates for the shares subscribed by them.",
+            "3. Issue and deliver the share certificates to the subscribers within the two-month deadline.",
+            "4. Ensure the certificate details are correctly entered in the register of members."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be incorporated (Section 7). ENABLES: Provides the subscriber with legal proof of share ownership."
+        },
+        {
+          "activity_id": "SCH_I_CA_2",
+          "activity_title": "Company — Issue Share Certificate on Allotment/Transfer — Within specified timelines",
+          "action_type": "shall be entitled to\nreceive...after\nallotment or within one month after the application for the registration of transfer or transmission or\nwithin such other period as the conditions of issue shall be provided,—\n\none certificate for all his shares without payment of any charges; or\n\nseveral certificates, each for one or more of his shares, upon payment of twenty rupees for\neach certificate after the first.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every person whose name is entered as a member in the register of members",
+          "deadline_text": "within one month after the application for the registration of transfer or transmission",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "application for registration of transfer or transmission",
+          "authority": null,
+          "form_reference": null,
+          "events": "after allotment or after the application for the registration of transfer or transmission",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "39_CA_1",
+            "56_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every person whose name is entered as a member in the register of members shall be entitled to\nreceive within two months after incorporation, in case of subscribers to the memorandum or after\nallotment or within one month after the application for the registration of transfer or transmission or\nwithin such other period as the conditions of issue shall be provided,—",
+          "plain_language_summary": "Following an allotment of shares or an application for transfer/transmission, the company must issue a share certificate to the member. The deadline is within one month for transfers/transmissions, or as specified for allotments. The member can receive one free certificate or multiple certificates for a fee.",
+          "specific_actions": [
+            "1. Upon receiving an application for transfer or completing an allotment, verify the member's entitlement.",
+            "2. Prepare the share certificate(s) with the correct details.",
+            "3. Issue and deliver the certificate(s) within the legally mandated timeframe (e.g., one month for transfers).",
+            "4. Update the register of members with the new holder's name and certificate details."
+          ],
+          "dependency_explanation": "REQUIRES: A share allotment (Section 39) or a valid share transfer/transmission request (Section 56) must have occurred. ENABLES: Provides the new shareholder with legal proof of ownership."
+        },
+        {
+          "activity_id": "SCH_I_CA_3",
+          "activity_title": "Company — Ensure Share Certificate Specifications — At time of issue",
+          "action_type": "shall be under the seal and shall specify the shares to which it relates and the\namount paid-up thereon.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every certificate",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "issue of share certificate",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "SCH_I_CA_1",
+            "SCH_I_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every certificate shall be under the seal and shall specify the shares to which it relates and the\namount paid-up thereon.",
+          "plain_language_summary": "Every share certificate issued by the company must be affixed with the company's seal. It must also clearly state the specific shares it represents and the amount that has been paid-up on those shares.",
+          "specific_actions": [
+            "1. Before issuing any share certificate, verify the number of shares and the paid-up amount.",
+            "2. Ensure the certificate text accurately reflects these details.",
+            "3. Affix the company's common seal to the certificate as per the Articles of Association.",
+            "4. Ensure proper authorization for the affixing of the seal (e.g., signatures of directors)."
+          ],
+          "dependency_explanation": "REQUIRES: This action is part of the process of issuing a share certificate (SCH_I_CA_1, SCH_I_CA_2). ENABLES: Ensures the legal validity and completeness of the share certificate."
+        },
+        {
+          "activity_id": "SCH_I_CA_4",
+          "activity_title": "Company — Issue Single Certificate for Joint Holders — Upon request",
+          "action_type": "shall not be bound\nto issue more than one certificate, and delivery of a certificate for a share to one of several joint holders\nshall be sufficient delivery to all such holders.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "shares held jointly by several persons",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "In respect of any share or shares held jointly by several persons, the company shall not be bound\nto issue more than one certificate, and delivery of a certificate for a share to one of several joint holders\nshall be sufficient delivery to all such holders.",
+          "plain_language_summary": "When shares are held jointly by multiple people, the company is only obligated to issue one certificate for those shares. Delivering this single certificate to any one of the joint holders is considered sufficient delivery to all of them.",
+          "specific_actions": [
+            "1. When issuing certificates for jointly held shares, prepare a single certificate in the names of all joint holders.",
+            "2. Deliver the certificate to the first-named holder in the register of members.",
+            "3. Record in the register that a single certificate has been issued for the joint holding."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "SCH_I_CA_5",
+          "activity_title": "Company — Issue New Certificate for Lost/Destroyed Ones — Upon proof and indemnity",
+          "action_type": "shall be given",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a\nnew certificate in lieu thereof",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "if any certificate is lost or destroyed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "if any certificate is lost or destroyed then upon proof thereof\nto the satisfaction of the company and on execution of such indemnity as the company deem adequate, a\nnew certificate in lieu thereof shall be given.",
+          "plain_language_summary": "If a shareholder loses or destroys their share certificate, the company must issue a new one in its place. This is conditional upon the shareholder providing satisfactory proof of the loss and signing an indemnity bond to protect the company against any future claims related to the original certificate.",
+          "specific_actions": [
+            "1. Receive a request from a shareholder for a duplicate certificate due to loss or destruction.",
+            "2. Obtain satisfactory proof of loss (e.g., an affidavit) from the shareholder.",
+            "3. Require the shareholder to execute an indemnity bond in a form deemed adequate by the Board.",
+            "4. Upon satisfaction of these conditions, issue a new certificate marked as 'Duplicate' and cancel the original in the records."
+          ],
+          "dependency_explanation": "REQUIRES: Shareholder must provide proof of loss and an indemnity. ENABLES: Re-establishes the shareholder's ability to prove ownership and transfer shares."
+        },
+        {
+          "activity_id": "SCH_I_CA_6",
+          "activity_title": "Company — Recognize Only Registered Holder's Absolute Right — Ongoing",
+          "action_type": "shall not be bound by, or be compelled in any way to recognise (even\nwhen having notice thereof) any equitable, contingent, future or partial interest in any share, or any\ninterest in any fractional part of a share, or (except only as by these regulations or by law otherwise\nprovided) any other rights in respect of any share except an absolute right to the entirety thereof in the\nregistered holder.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Except as required by law, no person shall be recognised by the company as holding any share\nupon any trust, and the company shall not be bound by, or be compelled in any way to recognise (even\nwhen having notice thereof) any equitable, contingent, future or partial interest in any share, or any\ninterest in any fractional part of a share, or (except only as by these regulations or by law otherwise\nprovided) any other rights in respect of any share except an absolute right to the entirety thereof in the\nregistered holder.",
+          "plain_language_summary": "The company is obligated to recognize only the person whose name is in the register of members as the absolute owner of a share. It is not required to take notice of any trusts, third-party interests, or other claims on the shares, unless explicitly required by law.",
+          "specific_actions": [
+            "1. Maintain the register of members as the sole evidence of legal share ownership.",
+            "2. When processing dividends, voting rights, or communications, deal exclusively with the registered holder.",
+            "3. Do not record any notices of trust or lien on the register of members unless legally compelled to do so."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "SCH_I_CA_7",
+          "activity_title": "Company — Disclose Commission Payments — As per Section 40",
+          "action_type": "shall\nbe disclosed in the manner required by that section and rules made thereunder.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the rate per cent. or the amount of the commission paid or agreed to be paid",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "paying commissions conferred by sub-section (6) of section 40",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "40_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The company may exercise the powers of paying commissions conferred by sub-section (6) of\nsection 40, provided that the rate per cent. or the amount of the commission paid or agreed to be paid shall\nbe disclosed in the manner required by that section and rules made thereunder.",
+          "plain_language_summary": "If the company pays a commission for subscribing to shares, as permitted under Section 40, it must disclose the rate or amount of that commission. This disclosure must be made in the specific manner required by Section 40 and its associated rules.",
+          "specific_actions": [
+            "1. When agreeing to pay a commission, ensure the terms are documented.",
+            "2. Identify the disclosure requirements under Section 40 (e.g., in the prospectus or statement in lieu of prospectus).",
+            "3. Make the required disclosure of the commission rate or amount in the relevant document."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be exercising its power to pay commissions under Section 40. ENABLES: Ensures transparency regarding the costs of capital raising."
+        },
+        {
+          "activity_id": "SCH_I_CA_8",
+          "activity_title": "Member — Pay Share Calls — Within 14 days of notice",
+          "action_type": "shall, subject to receiving at least fourteen days‘ notice specifying the time or times\nand place of payment, pay to the company, at the time or times and place so specified, the amount called\non his shares.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Each member",
+          "deadline_text": "at least fourteen days‘ notice",
+          "deadline_days": 14,
+          "frequency": "one_time",
+          "schedule_anchor": "notice of call",
+          "authority": "company",
+          "form_reference": null,
+          "events": "Board makes a call on shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Each member shall, subject to receiving at least fourteen days‘ notice specifying the time or times\nand place of payment, pay to the company, at the time or times and place so specified, the amount called\non his shares.",
+          "plain_language_summary": "When the Board of Directors makes a 'call' for payment on unpaid shares, each member must pay the amount called. The company must give the member at least 14 days' notice, which will specify the amount, time, and place of payment.",
+          "specific_actions": [
+            "1. Upon receiving a call notice from the company, note the payment amount and due date.",
+            "2. Ensure payment is made to the company at the specified time and place.",
+            "3. Retain proof of payment."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have passed a resolution to make a call and issued a valid notice. ENABLES: Fulfills the member's liability on partly-paid shares and avoids penalties or forfeiture."
+        },
+        {
+          "activity_id": "SCH_I_CA_9",
+          "activity_title": "Member — Pay Interest on Unpaid Calls — From due date until payment",
+          "action_type": "shall pay interest thereon from the day appointed for\npayment thereof to the time of actual payment at ten per cent. per annum or at such lower rate, if any, as\nthe Board may determine.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the person from whom the sum is due",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "daily",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "If a sum called in respect of a share is not paid before or on the day appointed for payment",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "SCH_I_CA_8"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "If a sum called in respect of a share is not paid before or on the day appointed for payment\nthereof, the person from whom the sum is due shall pay interest thereon from the day appointed for\npayment thereof to the time of actual payment at ten per cent. per annum or at such lower rate, if any, as\nthe Board may determine.",
+          "plain_language_summary": "If a shareholder fails to pay a share call by the due date, they are obligated to pay interest on the overdue amount. The interest accrues from the due date until the date of actual payment at a rate of 10% per year, unless the Board decides on a lower rate.",
+          "specific_actions": [
+            "1. Identify that a call payment has been missed.",
+            "2. Calculate the interest due from the payment deadline to the actual payment date.",
+            "3. Pay the outstanding call amount plus the calculated interest to the company."
+          ],
+          "dependency_explanation": "REQUIRES: A member must have failed to meet their obligation to pay a share call (SCH_I_CA_8). ENABLES: Compensates the company for the delayed payment."
+        },
+        {
+          "activity_id": "SCH_I_CA_10",
+          "activity_title": "Joint Holders — Be Jointly and Severally Liable for Calls — At time of call",
+          "action_type": "shall be jointly and severally liable to pay all calls in respect thereof.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The joint holders of a share",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "call on a jointly held share",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The joint holders of a share shall be jointly and severally liable to pay all calls in respect thereof.",
+          "plain_language_summary": "When a share is held by more than one person (joint holders), all of them are collectively and individually responsible for paying any calls made on that share. The company can demand the full call amount from any one of the joint holders.",
+          "specific_actions": [
+            "1. As joint holders, coordinate payment of any share calls made by the company.",
+            "2. Understand that the company can pursue any of the joint holders for the full amount if payment is not made.",
+            "3. Ensure timely payment to avoid interest and potential forfeiture proceedings."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "SCH_I_CA_11",
+          "activity_title": "Transferor/Transferee — Execute Instrument of Transfer — For any share transfer",
+          "action_type": "shall be executed by or on behalf of\nboth the transferor and transferee.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The instrument of transfer of any share in the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "transfer of any share",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "56_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The instrument of transfer of any share in the company shall be executed by or on behalf of\nboth the transferor and transferee.",
+          "plain_language_summary": "For any transfer of shares, the legal document effecting the transfer (the instrument of transfer) must be signed by, or on behalf of, both the person selling the shares (transferor) and the person buying them (transferee).",
+          "specific_actions": [
+            "1. Obtain the prescribed instrument of transfer form (e.g., Form SH-4).",
+            "2. The transferor (seller) must sign the form.",
+            "3. The transferee (buyer) must also sign the form.",
+            "4. The duly executed form must then be submitted to the company for registration."
+          ],
+          "dependency_explanation": "REQUIRES: An agreement to transfer shares. ENABLES: This is a critical prerequisite for the company to process and register the share transfer under Section 56."
+        },
+        {
+          "activity_id": "SCH_I_CA_12",
+          "activity_title": "Company — Do Not Suspend Transfer Registration Beyond Limits — Annually",
+          "action_type": "shall not be suspended for more than thirty days at any one time or for\nmore than forty-five days in the aggregate in any year.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "such registration",
+          "deadline_text": "not be suspended for more than thirty days at any one time or for\nmore than forty-five days in the aggregate in any year",
+          "deadline_days": 45,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "suspension of registration of transfers",
+          "event_type": "scheduled",
+          "depends_on": [
+            "91_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that such registration shall not be suspended for more than thirty days at any one time or for\nmore than forty-five days in the aggregate in any year.",
+          "plain_language_summary": "While a company can temporarily suspend the registration of share transfers (i.e., close the register of members), this suspension cannot last for more than 30 days at a time. Furthermore, the total number of days the register is closed cannot exceed 45 days in any given year.",
+          "specific_actions": [
+            "1. When planning to close the register of members, ensure the period does not exceed 30 consecutive days.",
+            "2. Maintain a log of all periods during which the register is closed throughout the year.",
+            "3. Before initiating a new suspension, check the log to ensure the 45-day annual aggregate limit will not be breached.",
+            "4. Ensure compliance with the notice requirements of Section 91 before any suspension."
+          ],
+          "dependency_explanation": "REQUIRES: This is a limitation on the power to close the register of members, which is linked to giving notice under Section 91. ENABLES: Protects the rights of shareholders to transfer their shares freely."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "SCH_I_SE_1",
+          "event_name": "Annual limit on suspension of transfer registration",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "Each financial year",
+          "recurrence_rule": "The total suspension period shall not exceed 45 days in any year.",
+          "trigger_phrase": "in any year",
+          "linked_activity_id": "SCH_I_CA_12"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_I_UE_1",
+          "trigger": "Incorporation of Company",
+          "category": "Incorporation",
+          "urgency_level": "medium",
+          "trigger_phrase": "after incorporation, in case of subscribers to the memorandum",
+          "linked_activity_id": "SCH_I_CA_1",
+          "response_window": "within two months after incorporation"
+        },
+        {
+          "event_id": "SCH_I_UE_2",
+          "trigger": "Share Allotment or Transfer Application",
+          "category": "Share Allotment",
+          "urgency_level": "medium",
+          "trigger_phrase": "after allotment or after the application for the registration of transfer or transmission",
+          "linked_activity_id": "SCH_I_CA_2",
+          "response_window": "within one month after the application for the registration of transfer or transmission"
+        },
+        {
+          "event_id": "SCH_I_UE_3",
+          "trigger": "Issuance of Share Certificate",
+          "category": "Share Allotment",
+          "urgency_level": "medium",
+          "trigger_phrase": "Every certificate",
+          "linked_activity_id": "SCH_I_CA_3",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_I_UE_4",
+          "trigger": "Certificate Lost or Destroyed",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "if any certificate is lost or destroyed",
+          "linked_activity_id": "SCH_I_CA_5",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_I_UE_5",
+          "trigger": "Payment of Commission on Shares",
+          "category": "Share Allotment",
+          "urgency_level": "medium",
+          "trigger_phrase": "paying commissions conferred by sub-section (6) of section 40",
+          "linked_activity_id": "SCH_I_CA_7",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_I_UE_6",
+          "trigger": "Board Makes a Call on Shares",
+          "category": "Board Meeting",
+          "urgency_level": "high",
+          "trigger_phrase": "make calls upon the members",
+          "linked_activity_id": "SCH_I_CA_8",
+          "response_window": "at least fourteen days‘ notice"
+        },
+        {
+          "event_id": "SCH_I_UE_7",
+          "trigger": "Failure to Pay Share Call",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "If a sum called in respect of a share is not paid before or on the day appointed for payment",
+          "linked_activity_id": "SCH_I_CA_9",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_I_UE_8",
+          "trigger": "Transfer of Shares",
+          "category": "Share Transfer",
+          "urgency_level": "critical",
+          "trigger_phrase": "The instrument of transfer of any share in the company",
+          "linked_activity_id": "SCH_I_CA_11",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}

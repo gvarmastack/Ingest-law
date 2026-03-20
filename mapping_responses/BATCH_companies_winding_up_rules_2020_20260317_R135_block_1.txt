@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R135",
+  "rule_no": "135",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — File Document Making a Call — After obtaining leave to make a call",
+    "action_type": "shall file in Tribunal, document making the call in Form WIN 56",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Order granting leave to make a call",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 56",
+      "filing_mode": null
+    },
+    "events": "An order has been made granting leave to make a call",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order from the Tribunal granting leave to make a call (in Form WIN 55). ENABLES: Formalizing the call on contributories as per the leave granted.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "when an order has been made granting leave to make a call, the Company Liquidator shall file in Tribunal, document making the call in Form WIN 56 with such variations as circumstances may require.",
+    "plain_language_summary": "After the Tribunal issues an order in Form WIN 55 allowing a call to be made on contributories, the Company Liquidator must file a document with the Tribunal, using Form WIN 56, to officially make that call.",
+    "specific_actions": [
+      "1. Obtain the order from the Tribunal granting leave to make a call (Form WIN 55).",
+      "2. Prepare the document making the call in Form WIN 56.",
+      "3. Make any necessary variations to the form as required by the circumstances.",
+      "4. File the completed Form WIN 56 with the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "135",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

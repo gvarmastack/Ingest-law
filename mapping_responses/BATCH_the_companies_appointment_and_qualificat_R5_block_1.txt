@@ -1,0 +1,79 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R5",
+  "rule_no": "5",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": "This rule creates a new obligation for an individual intending to be an independent director to apply for inclusion in a data bank and pass a proficiency test. None of the candidate activities from the Act (which focus on company obligations like board composition, director appointment process, and DIN application) cover this specific, individual-centric requirement of data bank registration and proficiency testing. Therefore, it's a new activity originating from the Rules.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Apply for Inclusion in Independent Director Data Bank — Before appointment as Independent Director",
+    "action_type": "shall apply online to the institute for inclusion of his name in the data bank",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "Every individual who has been appointed as an independent director or who intends to get appointed as an independent director.",
+    "deadline_text": "before such appointment",
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": "appointment as independent director",
+    "authority": "the institute",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "electronic"
+    },
+    "events": "Intending to be appointed as an independent director.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "149",
+      "150"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An individual must be eligible to be an independent director under Section 149. ENABLES: Inclusion in the data bank is a prerequisite for an individual to be appointed as an independent director by a company under Section 150.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that any individual, including an individual not having DIN, may voluntarily apply to the institute for inclusion of his name in the data bank.",
+      "Provided that no application for renewal shall be filed by an individual who has paid life-time fees for inclusion of his name in the data bank.",
+      "Provided that an individual shall not be required to pass the online proficiency self-assessment test when he has served for a total period of not less than three years as on the date of inclusion of his name in the data bank,- (A) as a director or key managerial personnel, as on the date of inclusion of his name in the databank, in one or more of the following, namely:- (a) listed public company; or (b) unlisted public company having a paid-up share capital of rupees ten crore or more; or (c) body corporate listed on any recognized stock exchange or in a country which is a member State of the Financial Action Task Force on Money Laundering and the regulator of the securities market in such member State is a member of the International Organization of Securities Commissions; or (d) bodies corporate incorporated outside India having a paid-up share capital of US$ 2 million or more; or (e) statutory corporations set up under an Act of Parliament or any State Legislature carrying on commercial activities;",
+      "Provided further that for the purpose of calculation of the period of three years referred to in the first proviso, any period during which an individual was acting as a director or as a key managerial personnel in two or more companies or bodies corporate or statutory corporations at the same time shall be counted only once.",
+      "Provided also that the following individuals, who are or have been, for at least ten years :— (A) an advocate of a court; or (B) in practice as a chartered accountant; or (C) in practice as a cost accountant; or (D) in practice as a company secretary, shall not be required to pass the online proficiency self-assessment"
+    ],
+    "obligation_text": "Every individual – (a) who has been appointed as an independent director in a company, on the date of commencement of the Companies (Appointment and Qualification of Directors) Fifth Amendment Rules, 2019, shall within a period of thirteen months from such commencement; or (b) who intends to get appointed as an independent director in a company after such commencement, shall before such appointment, apply online to the institute for inclusion of his name in the data bank for a period of one year or five years or for his life-time, and from time to time take steps as specified in sub-rule (2), till he continues to hold the office of an independent director in any company:",
+    "plain_language_summary": "An individual who is or wants to become an independent director must apply online to the designated institute to have their name included in a data bank. This must be done before their appointment. They must also pass an online proficiency self-assessment test within two years of their name being included, unless they meet specific exemption criteria based on experience.",
+    "specific_actions": [
+      "1. Apply online to the institute for inclusion of name in the data bank before appointment as an independent director.",
+      "2. Choose a period for inclusion: one year, five years, or lifetime.",
+      "3. Pay the required fees for inclusion.",
+      "4. Pass an online proficiency self-assessment test conducted by the institute within two years from the date of inclusion in the data bank, unless exempt.",
+      "5. If applicable, file an application for renewal within thirty days from the date of expiry of the inclusion period."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+    "authorising_section": "149",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

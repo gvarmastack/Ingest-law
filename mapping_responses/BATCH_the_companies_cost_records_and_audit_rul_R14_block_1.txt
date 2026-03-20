@@ -1,0 +1,66 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R14",
+  "rule_no": "14",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 14, however, does not deal with the audit process itself but prescribes the detailed methodology for how companies must maintain records for service department expenses. It creates a new, specific obligation for record-keeping that precedes the audit activities.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Records for Service Department Expenses — Ongoing",
+    "action_type": "shall maintain proper records in respect of service departments",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under the Act.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing operation of service departments within the company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148. ENABLES: Proper maintenance of these records is a prerequisite for the cost auditor to conduct the cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records shall be maintained in respect of service departments, that is, cost centres which primarily provides auxiliary services across the enterprise, to indicate expenses incurred in respect of each such service cost centre like engineering, work shop, designing, laboratory, safety, transport,computer cell, welfare and other related centres.",
+    "plain_language_summary": "Companies must keep detailed records for all service departments (e.g., engineering, transport, IT). These records must track all direct and indirect costs for each department, treating each as a separate cost center. The rule specifies how to calculate costs for in-house services, services from contractors, and transfers between units or companies.",
+    "specific_actions": [
+      "1. Identify all service departments (cost centres) within the enterprise, such as engineering, workshop, transport, etc.",
+      "2. Establish a system to maintain proper records for each identified service cost centre.",
+      "3. Aggregate all direct and indirect costs attributable to each service cost centre, including materials, manpower, equipment usage, utilities, and overheads.",
+      "4. For services rendered by contractors, determine the cost based on the invoice price plus any resources provided to the contractor.",
+      "5. Ensure that costs for inter-unit or inter-company transfers include applicable distribution costs and administrative overheads as specified.",
+      "6. Exclude any abnormal costs, imputed costs, interest, and penalties from the service cost centre's total cost.",
+      "7. Reduce the total cost by any credits or recoveries receivable related to that service cost centre."
+    ],
+    "source": "rules",
+    "source_rule": "14",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

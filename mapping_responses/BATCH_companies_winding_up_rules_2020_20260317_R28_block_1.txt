@@ -1,0 +1,64 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R28",
+  "rule_no": "28",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "281_CA_1",
+    "281_CA_2",
+    "281_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Prepare and File Provisional List of Contributories — Within 21 days of winding up order",
+    "action_type": "shall prepare and file in the Tribunal a provisional list of contributories",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "not later than twentyone days after the date of the winding up order",
+    "deadline_days": 21,
+    "frequency": "one_time",
+    "schedule_anchor": "date of the winding up order",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 17",
+      "filing_mode": null
+    },
+    "events": "Tribunal issues a winding up order and does not dispense with the settlement of a list of contributories.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "281"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up order must have been made by the Tribunal. The list must distinguish contributories as required under section 281. ENABLES: This list forms the basis for settling the final list of contributories and making calls on them.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Unless the Tribunal dispenses with the settlement of a list of contributories"
+    ],
+    "obligation_text": "Unless the Tribunal dispenses with the settlement of a list of contributories, the Company Liquidator shall prepare and file in the Tribunal not later than twentyone days after the date of the winding up order a provisional list of contributories of the company with their names and addresses, the number of shares or the extent of interest to be attributed to each contributory, the amount called up and the amount paid up in respect of such shares or interest, and distinguishing in such list the several classes of contributories.",
+    "plain_language_summary": "Within 21 days of a winding up order, the Company Liquidator must prepare and file a provisional list of contributories with the Tribunal using Form WIN 17. This requirement is waived if the Tribunal decides it's not necessary. The list must detail each contributory's name, address, shares, and amounts paid, and must distinguish between different classes of contributories as per Section 281.",
+    "specific_actions": [
+      "1. Verify if the Tribunal has dispensed with the settlement of a list of contributories.",
+      "2. If not dispensed, prepare the provisional list of contributories in Form WIN 17.",
+      "3. Include the names and addresses of contributories, number of shares or extent of interest, amount called up, and amount paid up.",
+      "4. Distinguish between the several classes of contributories.",
+      "5. Divide the list into two parts as required by sub-section (1) of section 281: contributories in their own right, and those who are representatives.",
+      "6. File the completed Form WIN 17 in the Tribunal within 21 days of the winding up order date."
+    ],
+    "source": "rules",
+    "source_rule": "28",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

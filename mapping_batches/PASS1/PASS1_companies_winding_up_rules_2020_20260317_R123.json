@@ -1,0 +1,45 @@
+{
+  "pass": 1,
+  "batch_id": "companies_winding_up_rules_2020_20260317_R123",
+  "rule_no": "123",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "123",
+    "rule_title": "Procedure on failure to prove debt within time fixed",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(None) If any\ncreditor fails to file proof of his debt with the Company Liquidator\nwithin the time specified in the advertisement referred to in rule 100,\nsuch creditor may apply to the Tribunal for relief within fifteen days\nfrom the time specified in such advertisement, and the Tribunal may,\nthereupon, adjudicate upon the debt or direct the liquidator to do so.",
+    "compliance_signals": [],
+    "deadlines": [
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within fifteen days",
+        "amount": "fifteen",
+        "unit": "day",
+        "basis": "from the time specified in such advertisement, and the Tribunal may,\nthereupon, "
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

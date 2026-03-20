@@ -1,0 +1,367 @@
+```json
+{
+  "batch_id": "BATCH_091",
+  "batch_no": 91,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "143",
+      "compliance_activities": [
+        {
+          "activity_id": "143_CA_1",
+          "activity_title": "Auditor — Right of access to company records — At all times",
+          "action_type": "shall have a right of access at all times to the books of account and vouchers of the company, whether kept at the registered office of the company or at any other place and shall be entitled to require from the officers of the company such information and explanation as he may consider necessary for the performance of his duties as auditor",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "Every auditor of a company",
+          "deadline_text": "at all times",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the auditor of a company which is a holding company shall also have the right of access to the records of all its subsidiaries in so far as it relates to the consolidation of its financial statements with that of its subsidiaries."
+          ],
+          "obligation_text": "Every auditor of a company\nshall have a right of access at all times to the books of account and vouchers of the company, whether\nkept at the registered office of the company or at any other place and shall be entitled to require from the\nofficers of the company such information and explanation as he may consider necessary for the\nperformance of his duties as auditor and amongst other matters inquire into the following matters,\nnamely:—",
+          "plain_language_summary": "The auditor of a company has a legal right to access the company's books, accounts, and vouchers at any time, regardless of where they are kept. The auditor is also entitled to demand any information or explanation from the company's officers that they deem necessary to perform their audit duties.",
+          "specific_actions": [
+            "1. Identify all locations where the company's books of account and vouchers are maintained.",
+            "2. Request access to these records as needed during the audit process.",
+            "3. Formally request in writing any information or explanations required from company officers for the audit.",
+            "4. For holding companies, ensure access to subsidiary records for consolidation purposes."
+          ],
+          "dependency_explanation": "REQUIRES: An auditor must be validly appointed for the company. ENABLES: This right of access is fundamental to the auditor's ability to conduct the audit and prepare the audit report (143_CA_2)."
+        },
+        {
+          "activity_id": "143_CA_2",
+          "activity_title": "Auditor — Prepare and submit Audit Report to members — Annually",
+          "action_type": "shall make a report to the members of the company on the accounts examined by him and on every financial statements which are required by or under this Act to be laid before the company in general meeting",
+          "compliance_type": "periodic",
+          "obligated_party": "auditor",
+          "applicable_to": "The auditor",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting",
+          "authority": "members of the company",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "to be laid before the company in general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "128_CA_1"
+          ],
+          "enables": [
+            "134_CA_1",
+            "136_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The auditor shall make a report to the members of the company on the accounts examined by him\nand on every financial statements which are required by or under this Act to be laid before the company\nin general meeting and the report shall after taking into account the provisions of this Act, the accounting\nand auditing standards and matters which are required to be included in the audit report under the\nprovisions of this Act or any rules made thereunder or under any order made under sub-section (11) and\nto the best of his information and knowledge, the said accounts, financial statements give a true and fair\nview of the state of the company‘s affairs as at the end of its financial year and profit or loss and cash\nflow for the year and such other matters as may be prescribed.",
+          "plain_language_summary": "The auditor must prepare a report for the company's members on the financial statements that will be presented at the Annual General Meeting. This report must state whether the accounts give a true and fair view of the company's financial position and performance, based on the audit conducted.",
+          "specific_actions": [
+            "1. Examine the company's financial statements and underlying accounts.",
+            "2. Form an opinion on whether the statements provide a 'true and fair' view.",
+            "3. Draft the audit report including all matters specified in Section 143(3).",
+            "4. Submit the final signed audit report to the company for circulation to members before the AGM."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have prepared its books of account (128_CA_1). ENABLES: The Board's approval of financial statements (134_CA_1) and the circulation of the report to members before the AGM (136_CA_1)."
+        },
+        {
+          "activity_id": "143_CA_3",
+          "activity_title": "Auditor — State specific matters in Audit Report — Annually",
+          "action_type": "shall also state—",
+          "compliance_type": "periodic",
+          "obligated_party": "auditor",
+          "applicable_to": "The auditor",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "143_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The auditor‘s report shall also state—",
+          "plain_language_summary": "The auditor's report must explicitly state findings on a specific list of matters. This includes whether all necessary information was obtained, proper books of account were kept, directors are disqualified, and if there are adequate internal financial controls, among other prescribed items.",
+          "specific_actions": [
+            "1. Verify if all requested information and explanations were received for the audit.",
+            "2. Assess if the company has maintained proper books of account as required by law.",
+            "3. Check for any director disqualifications under Section 164(2).",
+            "4. Evaluate the adequacy and operating effectiveness of the company's internal financial controls system.",
+            "5. Ensure each of these points is explicitly addressed in the final audit report."
+          ],
+          "dependency_explanation": "REQUIRES: This is an integral part of preparing the main audit report (143_CA_2). ENABLES: Provides critical compliance information to members and regulators."
+        },
+        {
+          "activity_id": "143_CA_4",
+          "activity_title": "Auditor — State reasons for negative or qualified report — As required",
+          "action_type": "shall state the reasons therefor.",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "the report",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where any of the matters required to be included in the audit report under this section is answered in the negative or with a qualification",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "143_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where any of the matters required to be included in the audit report under this section is answered\nin the negative or with a qualification, the report shall state the reasons therefor.",
+          "plain_language_summary": "If the auditor gives a negative opinion or includes a qualification on any matter in the audit report, the report must clearly state the detailed reasons for that conclusion. A simple negative answer is not sufficient; a full explanation is required.",
+          "specific_actions": [
+            "1. Identify any matter in the audit report that requires a negative answer or a qualification.",
+            "2. Draft a clear and comprehensive explanation for the reason behind the qualification or negative remark.",
+            "3. Include this explanation directly within the audit report.",
+            "4. Quantify the financial impact of the qualification, if possible."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to issue a qualified or negative opinion as part of the audit report (143_CA_2). ENABLES: Provides transparency to shareholders and regulators regarding issues identified during the audit."
+        },
+        {
+          "activity_id": "143_CA_5",
+          "activity_title": "Government Co. Auditor — Submit report to C&AG — Annually",
+          "action_type": "shall submit a copy of the audit report to the Comptroller and Auditor-General of India",
+          "compliance_type": "periodic",
+          "obligated_party": "auditor",
+          "applicable_to": "the auditor so appointed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "completion of audit",
+          "authority": "Comptroller and Auditor-General of India",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "139_CA_5",
+            "143_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "In the case of a Government company, the Comptroller and Auditor-General of India shall appoint\nthe auditor under sub-section (5) or sub-section (7) of section 139 and direct such auditor the manner in\nwhich the accounts of the Government company are required to be audited and thereupon the auditor so\nappointed shall submit a copy of the audit report to the Comptroller and Auditor-General of India which,\namong other things, include the directions, if any, issued by the Comptroller and Auditor-General of\nIndia, the action taken thereon and its impact on the accounts and financial statement of the company.",
+          "plain_language_summary": "The auditor of a Government company, who is appointed by the Comptroller and Auditor-General of India (C&AG), must submit a copy of their completed audit report to the C&AG. This report must also detail any specific directions received from the C&AG and the impact of actions taken on those directions.",
+          "specific_actions": [
+            "1. Complete the audit of the Government company as per C&AG directions.",
+            "2. Prepare the final audit report, incorporating details of C&AG's directions and actions taken.",
+            "3. Submit a copy of this complete audit report to the office of the C&AG."
+          ],
+          "dependency_explanation": "REQUIRES: The auditor must be appointed by the C&AG under Section 139 and must have completed the audit report (143_CA_2). ENABLES: The C&AG's right to conduct a supplementary audit or comment on the report."
+        },
+        {
+          "activity_id": "143_CA_6",
+          "activity_title": "Government Co. — Circulate C&AG comments to members — Annually",
+          "action_type": "shall be sent by the company to every person entitled to copies of audited financial statements under sub section (1) of section 136 and also be placed before the annual general meeting of the company at the same time and in the same manner as the audit report.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting",
+          "authority": "members of the company",
+          "form_reference": null,
+          "events": "any comments given by the Comptroller and Auditor-General of India upon, or supplement to, the audit report",
+          "event_type": "scheduled",
+          "depends_on": [
+            "136_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that any comments given by the Comptroller and Auditor-General of India upon, or\nsupplement to, the audit report shall be sent by the company to every person entitled to copies of\naudited financial statements under sub section (1) of section 136 and also be placed before the annual\ngeneral meeting of the company at the same time and in the same manner as the audit report.",
+          "plain_language_summary": "If the Comptroller and Auditor-General of India (C&AG) provides any comments on or additions to the audit report of a Government company, the company must send these comments to all members. These comments must also be presented at the Annual General Meeting along with the original audit report.",
+          "specific_actions": [
+            "1. Receive comments or a supplementary report from the C&AG.",
+            "2. Circulate these C&AG comments to every member entitled to receive the financial statements.",
+            "3. Ensure the C&AG's comments are placed before the members at the AGM.",
+            "4. Treat the C&AG's comments with the same procedure as the main audit report."
+          ],
+          "dependency_explanation": "REQUIRES: Receipt of comments from the C&AG. The circulation must follow the same rules as sending financial statements to members (136_CA_1). ENABLES: Fulfills the company's duty of transparency to its members regarding C&AG oversight."
+        },
+        {
+          "activity_id": "143_CA_7",
+          "activity_title": "Branch Auditor — Prepare and send report to Company Auditor — Annually",
+          "action_type": "shall prepare a report on the accounts of the branch examined by him and send it to the auditor of the company who shall deal with it in his report in such manner as he considers necessary.",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "the branch auditor",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "completion of branch audit",
+          "authority": "auditor of the company",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "143_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that the branch auditor shall prepare a report on the accounts of the branch examined by him\nand send it to the auditor of the company who shall deal with it in his report in such manner as he\nconsiders necessary.",
+          "plain_language_summary": "If a company has a branch office audited by a separate branch auditor, that auditor must prepare their own report on the branch's accounts. This branch audit report must then be sent to the main company auditor, who will incorporate it into the overall company audit report.",
+          "specific_actions": [
+            "1. Conduct the audit of the branch office accounts.",
+            "2. Prepare a formal audit report based on the examination of the branch accounts.",
+            "3. Send the completed branch audit report to the statutory auditor of the company."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the branch audit. ENABLES: The main company auditor to finalize the consolidated audit report (143_CA_2)."
+        },
+        {
+          "activity_id": "143_CA_8",
+          "activity_title": "Auditor — Comply with Auditing Standards — Ongoing",
+          "action_type": "shall comply with the auditing standards.",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "Every auditor",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every auditor shall comply with the auditing standards.",
+          "plain_language_summary": "Every auditor, in the performance of their duties, must adhere to the Auditing Standards prescribed by the Central Government or specified by the Institute of Chartered Accountants of India. This is a fundamental and continuous professional obligation.",
+          "specific_actions": [
+            "1. Stay updated on the latest Auditing Standards issued by ICAI and notified by the Central Government.",
+            "2. Plan and conduct all audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit work papers.",
+            "4. Ensure the final audit report is consistent with the requirements of the Auditing Standards."
+          ],
+          "dependency_explanation": "REQUIRES: Valid appointment as an auditor. ENABLES: Ensures the quality, consistency, and reliability of the audit process and report."
+        },
+        {
+          "activity_id": "143_CA_9",
+          "activity_title": "Auditor — Report fraud to Central Government — Immediately",
+          "action_type": "shall immediately report the matter to the Central Government within such time and in such manner as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "an auditor of a company",
+          "deadline_text": "immediately",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "if an auditor of a company, in the course of the performance of his duties as auditor, has reason to believe that an offence involving fraud is being or has been committed against the company by officers or employees of the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "212_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "[(12) Notwithstanding anything contained in this section, if an auditor of a company, in the course of\nthe performance of his duties as auditor, has reason to believe that an offence involving fraud is being or\nhas been committed against the company by officers or employees of the company, he shall immediately\nreport the matter to the Central Government within such time and in such manner as may be prescribed.]",
+          "plain_language_summary": "If an auditor, during their audit, finds reason to believe that a fraud has been committed against the company by its own officers or employees, they have a mandatory duty to report it immediately to the Central Government. Failure to do so results in a significant penalty.",
+          "specific_actions": [
+            "1. Identify a potential offence of fraud committed by officers or employees.",
+            "2. Gather sufficient basis for the 'reason to believe' a fraud has occurred.",
+            "3. Immediately report the matter to the Central Government in the prescribed form and manner (Form ADT-4).",
+            "4. Document the reporting process and retain acknowledgement."
+          ],
+          "dependency_explanation": "REQUIRES: The auditor must have 'reason to believe' a fraud has occurred. ENABLES: Potential investigation by the Serious Fraud Investigation Office (SFIO) under Section 212."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 2,
+          "activity_id": "143_CA_2",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        },
+        {
+          "chain_id": "CHAIN_5",
+          "chain_name": "Fraud Reporting",
+          "step_no": 1,
+          "activity_id": "143_CA_9",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "143_SE_1",
+          "event_name": "Financial Statements laid before AGM",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Annual General Meeting",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "to be laid before the company in general meeting",
+          "linked_activity_id": "143_CA_2"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "143_UE_1",
+          "trigger": "Auditor identifies a qualified or negative matter in report",
+          "category": "Audit Completion",
+          "urgency_level": "high",
+          "trigger_phrase": "Where any of the matters required to be included in the audit report under this section is answered in the negative or with a qualification",
+          "linked_activity_id": "143_CA_4",
+          "response_window": null
+        },
+        {
+          "event_id": "143_UE_2",
+          "trigger": "Auditor has reason to believe fraud has been committed",
+          "category": "Fraud Discovery",
+          "urgency_level": "critical",
+          "trigger_phrase": "if an auditor of a company, in the course of the performance of his duties as auditor, has reason to believe that an offence involving fraud is being or has been committed against the company by officers or employees of the company",
+          "linked_activity_id": "143_CA_9",
+          "response_window": "immediately"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "143_PEN_1",
+          "related_activity_id": "143_CA_9",
+          "defaulting_party": "auditor",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any auditor, cost accountant or company secretary in practice do not comply with the\nprovisions of sub-section (12), he shall be punishable with fine which shall not be less than one lakh\nrupees but which may extend to twenty-five lakh rupees.",
+          "penalty_summary": "An auditor, cost accountant, or company secretary in practice who fails to report fraud as required under sub-section (12) is liable for a fine between ₹1,00,000 and ₹25,00,000."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}
+```

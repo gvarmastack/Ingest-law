@@ -1,0 +1,60 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R6",
+  "rule_no": "6",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "230_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 6(1) explicitly states that the notice of the meeting, pursuant to an order under section 230, shall be in Form No. CAA.2 and sent individually. This directly operationalises the activity in 230_CA_2, which requires a notice of such a meeting to be sent to all creditors and members. Rule 6 prescribes the specific form (CAA.2), the sender (Chairperson, company, etc.), the method of sending (post, courier, email), and the timing (at least one month before the meeting), thereby enriching the general obligation created by the Act.",
+      "enrichment": {
+        "form_no": "Form No. CAA. 2",
+        "filing_mode": "both",
+        "deadline_days": null,
+        "deadline_text": "at least one month before the date fixed for the meeting",
+        "deadline_basis": "before the date fixed for the meeting",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the notice of the meeting in Form No. CAA. 2.",
+          "2. The notice shall be sent by the Chairperson appointed for the meeting, or if the Tribunal so directs, by the company (or its liquidator), or any other person as the Tribunal may direct.",
+          "3. Send the notice individually to each of the creditors or members.",
+          "4. The notice must be sent by registered post, speed post, courier, email, hand delivery, or any other mode directed by the Tribunal.",
+          "5. Ensure the notice is sent to the last known address of the recipient at least one month before the date fixed for the meeting."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 230",
+          "section 247"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

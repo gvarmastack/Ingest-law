@@ -1,0 +1,66 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R25",
+  "rule_no": "25",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 25 creates a new, specific obligation for companies engaged in exports to maintain separate records and prepare separate cost statements for export sales. This obligation is not present in any of the provided candidate activities, which relate to the appointment of a cost auditor, the conduct of the audit, and the submission of the audit report. This rule is about record-keeping for a specific business activity (exports), not the audit process itself.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_13",
+    "activity_title": "Company — Maintain Separate Records and Prepare Cost Statements for Exports — Ongoing",
+    "action_type": "shall be separately maintained so that the cost of export sales can be determined correctly. Separate cost statements shall be prepared for goods or services exported giving details of export expenses incurred or incentive earned.",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies with export sales of goods or services subject to cost records.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Engaging in the export of goods or services.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the maintenance of cost records under Section 148. ENABLES: Correct determination of export sales costs, which is necessary for the overall cost audit and financial reporting.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records showing the expenses incurred on the export sales, if any, of the goods or services under reference shall be separately maintained so that the cost of export sales can be determined correctly. Separate cost statements shall be prepared for goods or services exported giving details of export expenses incurred or incentive earned. Proper records shall be maintained giving details of export commitments license-wise and the fulfilment of these commitments giving the reasons for non-compliance, if any. In case, duty free imports are made, the cost statements shall reflect this fact. If the duty free imports have been made after actual production, the statement shall reflect this fact also.",
+    "plain_language_summary": "A company that exports goods or services must keep separate, detailed records of all expenses related to those exports. It must also prepare separate cost statements for these exports, detailing expenses and any incentives earned. The records must also track export commitments and the status of their fulfillment.",
+    "specific_actions": [
+      "1. Establish and maintain a separate system for recording all expenses incurred on export sales.",
+      "2. Prepare distinct cost statements specifically for exported goods or services.",
+      "3. Ensure the export cost statements detail all export-related expenses and any incentives earned.",
+      "4. Maintain records of all export commitments, organized by license.",
+      "5. Track the fulfillment of each export commitment and document reasons for any non-compliance.",
+      "6. If duty-free imports are utilized, ensure this fact is reflected in the cost statements."
+    ],
+    "source": "rules",
+    "source_rule": "25",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company that exports goods or services must keep separate, detailed records of all expenses related to those exports. It must also prepare separate cost statements for these exports, detailing expenses and any incentives earned. The records must also track export commitments and the status of their fulfillment."
+}

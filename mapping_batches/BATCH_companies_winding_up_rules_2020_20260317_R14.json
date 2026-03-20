@@ -1,0 +1,176 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R14",
+  "rule_no": "14",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "273",
+    "275",
+    "277",
+    "469"
+  ],
+  "total_candidates": 8,
+  "rule": {
+    "rule_no": "14",
+    "rule_title": "Appointment of provisional liquidator or Company Liquidator",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(1) After the admission of a petition for the winding up of\na company by the Tribunal, and upon proof by affidavit of sufficient\nground for the appointment of a provisional liquidator, the Tribunal, if\nit thinks fit, and upon such terms and conditions as in the opinion of\nthe Tribunal shall be just and necessary, may appoint a provisional\nliquidator of the company, pending final orders on the winding up\npetition, in pursuance of clause (c) of sub-section (1) of section 273,\nand where the company is not the applicant, notice of the application\nfor appointment of provisional liquidator shall be given to the\ncompany in Form WIN 7 and the company shall be given a reasonable\nopportunity to make its representation unless the Tribunal, for\nreasons to be recorded in writing, dispenses with such notice.\n(2) The order appointing the provisional liquidator shall set out the\nrestrictions and limitations, if any, on his powers imposed by the\nTribunal in accordance with the sub-section (3) of section 275 and the\norder shall be in Form WIN 8, with such variations as may be\nnecessary.\n(3) An order for the appointment of a provisional liquidator as passed\n\nin accordance with clause (c) of sub-section (1) of section 273 shall also\nstate that it will be the duty of every person, who is in possession of\nany property, books or papers, cash or any other assets of the\ncompany, including the benefits derived therefrom, to surrender\nforthwith such property, books or papers, cash or other assets and the\nbenefits so derived, as the case may be, to the provisional liquidator.\n(4) Where an order for the appointment of provisional liquidator or\nCompany Liquidator, as the case may be, has been made, the Registrar\nshall, as provided in sub section (1) of section 277 within a period not\nexceeding seven days from the date of passing of the order, send\nintimation to the Company Liquidator or provisional liquidator in\nForm WIN 9 by registered post or by speed post or by courier service\nor by electroni",
+    "compliance_signals": [
+      "the Tribunal shall be just and necessary, may appoint a provisional",
+      "for appointment of provisional liquidator shall be given to the",
+      "company in Form WIN 7 and the company shall be given a reasonable",
+      "(2) The order appointing the provisional liquidator shall set out the",
+      "order shall be in Form WIN 8, with such variations as may be",
+      "in accordance with clause (c) of sub-section (1) of section 273 shall also",
+      "shall, as provided in sub section (1) of section 277 within a period not",
+      "shall also be sent to the Registrar of Companies together with a copy of",
+      "may be appointed by the Tribunal shall file a declaration in Form WIN",
+      "may be shall be appointed by the Tribunal from amongst the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "4",
+        "deadline_text": "within a period not\nexceeding seven days",
+        "amount": "a period not\nexceeding seven",
+        "unit": "day",
+        "basis": "from the date of passing of the order, send\nintimation to the Company Liquidator"
+      },
+      {
+        "sub_rule_no": "5",
+        "deadline_text": "within seven days",
+        "amount": "seven",
+        "unit": "day",
+        "basis": "from the\ndate of appointment."
+      }
+    ],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "273_CA_1",
+      "action_type": "shall give notice to the company and afford a reasonable opportunity to it to make its representations, if any",
+      "obligated_party": "other",
+      "applicable_to": "the Tribunal",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that before appointing a provisional liquidator under clause (c), the Tribunal shall give notice to the company and afford a reasonable opportunity to it to make its representations, if any, unless for special reasons to be recorded ",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "275_CA_1",
+      "action_type": "shall file a declaration within seven days from the date of appointment in the prescribed form disclosing conflict of interest or lack of independence in respect of his appointment, if any, with the T",
+      "obligated_party": "liquidator",
+      "applicable_to": "such liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within seven days from the date of appointment",
+      "deadline_days": 7,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "On appointment as provisional liquidator or Company Liquidator, as the case may be, such liquidator shall file a declaration within seven days from the date of appointment in the prescribed form disclosing conflict of interest or lack of independence",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "277_CA_1",
+      "action_type": "shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the progress of liquidation proceedings by the Company Liquidator",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "Within three weeks from the date of passing of winding up order",
+      "deadline_days": 21,
+      "form_reference": null,
+      "obligation_text": "Within three weeks from the date of passing of winding up order, the Company Liquidator shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the progress of liquidation proceedings by the Company ",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "277_CA_2",
+      "action_type": "shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings in following areas of liquidation functions, namely:—",
+      "depends_on": [
+        "277_CA_1"
+      ],
+      "enables": [
+        "277_CA_3"
+      ]
+    },
+    {
+      "activity_id": "277_CA_3",
+      "action_type": "shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": "on monthly basis",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration till the final report for dissolution of the comp",
+      "depends_on": [
+        "277_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "277_CA_4",
+      "action_type": "shall prepare the draft final report for consideration and approval of the winding up committee.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall prepare the draft final report for consideration and approval of the winding up committee.",
+      "depends_on": [],
+      "enables": [
+        "277_CA_5"
+      ]
+    },
+    {
+      "activity_id": "277_CA_5",
+      "action_type": "shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The final report so approved by the winding up committee",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The final report so approved by the winding up committee shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company.",
+      "depends_on": [
+        "277_CA_4"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 2299
+}

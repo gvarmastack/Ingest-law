@@ -1,0 +1,87 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R4",
+  "rule_no": "4",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "272_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4 specifies that the statement of affairs required under section 272(4) shall be in Form WIN 4. Candidate activity 272_CA_1 is the obligation for a company presenting a winding-up petition to accompany it with a statement of affairs 'in such form and in such manner as may be prescribed'. Rule 4 directly prescribes this form, making it the primary match.",
+      "enrichment": {
+        "form_no": "Form WIN 4",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "information up to the date which shall not be more than thirty days prior to the date of filling the petition",
+        "deadline_basis": "date of filing the petition",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "Affidavit of verification",
+          "Affidavit of concurrence in Form WIN 5"
+        ],
+        "procedure_steps": [
+          "1. Prepare the statement of affairs in Form WIN 4.",
+          "2. Ensure the information is up to a date not more than thirty days prior to filing the petition.",
+          "3. Prepare the statement in duplicate.",
+          "4. Verify the statement by an affidavit.",
+          "5. Prepare the affidavit of concurrence in Form WIN 5."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 272",
+          "section 274"
+        ],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "274_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4 also specifies that the statement of affairs required under section 274(1) shall be in Form WIN 4. Candidate activity 274_CA_1 is the obligation for a company to file its objections along with a statement of its affairs 'in such form and in such manner as may be prescribed' when directed by the Tribunal. Rule 4 prescribes this form, making it a direct operationalization of this separate activity.",
+      "enrichment": {
+        "form_no": "Form WIN 4",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "information up to the date which shall not be more than thirty days prior to the date of filling the objection",
+        "deadline_basis": "date of filing the objection",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "Affidavit of verification",
+          "Affidavit of concurrence in Form WIN 5"
+        ],
+        "procedure_steps": [
+          "1. Prepare the statement of affairs in Form WIN 4.",
+          "2. Ensure the information is up to a date not more than thirty days prior to filing the objection.",
+          "3. Prepare the statement in duplicate.",
+          "4. Verify the statement by an affidavit.",
+          "5. Prepare the affidavit of concurrence in Form WIN 5."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 272",
+          "section 274"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "272_CA_2",
+    "272_CA_3",
+    "274_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

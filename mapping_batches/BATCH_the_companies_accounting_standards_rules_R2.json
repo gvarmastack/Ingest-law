@@ -1,0 +1,119 @@
+{
+  "batch_id": "the_companies_accounting_standards_rules_R2",
+  "rule_no": "2",
+  "document": "The Companies (Accounting Standards) Rules, 2021",
+  "sections_searched": [
+    "3",
+    "133",
+    "469"
+  ],
+  "total_candidates": 5,
+  "rule": {
+    "rule_no": "2",
+    "rule_title": "Accounting Standards, which are prescribed, are intended to be in conformity with the provisions of applicable laws",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Accounting Standards) Rules, 2021",
+    "authorising_sections": [
+      "133",
+      "469",
+      "3"
+    ],
+    "full_text": "(None) However, if due to\nsubsequent amendments in the law, a particular accounting standard\nis found to be not in conformity with such law, the provisions of the\nsaid law will prevail and the financial statements shall be prepared in\nconformity with such law.",
+    "compliance_signals": [
+      "said law will prevail and the financial statements shall be prepared in"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "3_CA_1",
+      "action_type": "shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member of",
+      "obligated_party": "promoter",
+      "applicable_to": "the memorandum of One Person Company",
+      "compliance_type": "one_time",
+      "deadline_text": "at the time of incorporation",
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member o",
+      "depends_on": [],
+      "enables": [
+        "3_CA_2"
+      ]
+    },
+    {
+      "activity_id": "3_CA_2",
+      "action_type": "shall also be filed with the Registrar at the time of incorporation of the One Person Company along with its memorandum and articles",
+      "obligated_party": "promoter",
+      "applicable_to": "the written consent of such person",
+      "compliance_type": "one_time",
+      "deadline_text": "at the time of incorporation",
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member o",
+      "depends_on": [
+        "3_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "3_CA_3",
+      "action_type": "to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "the member of One Person Company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such manner as may be prescribed",
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner ",
+      "depends_on": [],
+      "enables": [
+        "3_CA_4"
+      ]
+    },
+    {
+      "activity_id": "3_CA_4",
+      "action_type": "shall intimate the Registrar any such change within such time and in such manner as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such manner as may be prescribed",
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner ",
+      "depends_on": [
+        "3_CA_3"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1241
+}

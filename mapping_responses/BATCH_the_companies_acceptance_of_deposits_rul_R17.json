@@ -1,0 +1,51 @@
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R17",
+  "rule_no": "17",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "73_CA_6",
+      "confidence": "high",
+      "match_reason": "Rule 17 specifies the exact penal interest rate (18%) to be paid if a company fails to repay a deposit, which directly operationalizes the general obligation in 73_CA_6 to repay deposits with interest. 73_CA_6 creates the duty to repay, and Rule 17 defines the penalty for failing that duty.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Identify deposits that are matured and have been claimed by the depositor but remain unpaid.",
+          "2. Calculate the overdue period for the unpaid deposit.",
+          "3. Pay a penal interest at a rate of 18% per annum for the entire overdue period on the unpaid deposit amount."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

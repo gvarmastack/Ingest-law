@@ -1,0 +1,67 @@
+{
+  "pass": 1,
+  "batch_id": "the_national_financial_reporting_authori_R18",
+  "rule_no": "18",
+  "document": "The National Financial Reporting Authority Rules, 2018",
+  "pool_source": "authorising_sections",
+  "rule_party": "authority",
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "18",
+    "rule_title": "Avoidance of conflict of interest",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The National Financial Reporting Authority Rules, 2018",
+    "authorising_sections": [
+      "132",
+      "469"
+    ],
+    "rule_text_summary": "(1) The Authority shall not\nenter into any contract, arrangement or relationship or participate in\nany event that may, or is likely to be perceived to, interfere with its\nability to perform its functions and duties in an effective, fair and\nreasonable manner.\n(2) In particular the Authority or any person associated with it shall\nnot receive any funds, assets, donations, favours, gifts or sponsorships\nfrom any source other than the Central Government and shall not\nenter into any liabilities, obligations or commitments except as\npermitted by the Central Government.",
+    "compliance_signals": [
+      "(1) The Authority shall not",
+      "(2) In particular the Authority or any person associated with it shall",
+      "from any source other than the Central Government and shall not"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "ITS"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "132_CA_1",
+      "action_type": "shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his or their appointment",
+      "obligated_party": "other",
+      "applicable_to": "the chairperson and members",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that the chairperson and members shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his "
+    },
+    {
+      "activity_id": "132_CA_2",
+      "action_type": "shall not be associated with any audit firm (including related consultancy firms) during the course of their appointment and two years after ceasing to hold such appointment",
+      "obligated_party": "other",
+      "applicable_to": "the chairperson and members, who are in full-time employment with National Financial Reporting Authority",
+      "compliance_type": "event_based",
+      "deadline_text": "during the course of their appointment and two years after ceasing to hold such appointment",
+      "form_reference": null,
+      "obligation_text": "Provided also that the chairperson and members, who are in full-time employment with National Financial Reporting Authority shall not be associated with any audit firm (including related consultancy f"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

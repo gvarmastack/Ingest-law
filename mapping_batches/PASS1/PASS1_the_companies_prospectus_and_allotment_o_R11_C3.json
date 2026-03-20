@@ -1,0 +1,82 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_prospectus_and_allotment_o_R11_chunk3of3",
+  "rule_no": "11",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 25,
+  "rule": {
+    "rule_no": "11",
+    "rule_title": "Refund of Application Money",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+    "authorising_sections": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "31",
+      "39",
+      "40",
+      "42",
+      "469"
+    ],
+    "rule_text_summary": "(1) If the stated minimum\namount has not been subscribed and the sum payable on application is\nnot received within the period specified therein, then the application\nmoney shall be repaid within a period of fifteen days from the closure\nof the issue and if any such money is not so repaid within such period,\nthe directors of the company who are officers in default shall jointly\nand severally be liable to repay that money with interest at the rate of\nfifteen percent per annum.\n(2) The application money to be refunded shall be credited only to the\nbank account from which the subscription was remitted.",
+    "compliance_signals": [
+      "money shall be repaid within a period of fifteen days from the closure",
+      "the directors of the company who are officers in default shall jointly",
+      "(2) The application money to be refunded shall be credited only to the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of fifteen days",
+        "amount": "a period of fifteen",
+        "unit": "day",
+        "basis": "from the closure\nof the issue and if any such money is not so repaid within such"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "42_CA_5",
+      "action_type": "shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "a company makes any allotment of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Whenever a company makes any allotment of securities under this section, it shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all "
+    },
+    {
+      "activity_id": "42_CA_6",
+      "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty."
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

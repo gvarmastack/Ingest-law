@@ -1,0 +1,61 @@
+{
+  "batch_id": "the_companies_prospectus_and_allotment_o_R4",
+  "rule_no": "4",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "26_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4 specifies the contents of the auditor's report that must be included in a prospectus. This directly operationalises the requirement in Section 26(1)(b) which mandates that a prospectus shall 'set out the following reports'. Rule 4 defines what those reports are. Therefore, 26_CA_1 is the single most specific and primary match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Obtain a report from the auditors regarding profits and losses, and assets and liabilities.",
+          "2. Ensure the auditor's report includes the amounts or rates of dividends paid for each class of shares for the five financial years preceding the prospectus issue.",
+          "3. Ensure the report gives particulars of each class of shares on which dividends were paid.",
+          "4. Ensure the report gives particulars of cases where no dividends were paid for any class of shares during those five years.",
+          "5. If accounts have not been made up for any part of the five years ending three months before the prospectus issue, include a statement of that fact.",
+          "6. Accompany the statement with accounts for that part-period up to a date not earlier than six months before the prospectus issue, showing profit/loss and asset/liability position.",
+          "7. Obtain a certificate from the auditors confirming that the part-period accounts have been examined and found correct."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that if no accounts have been made up in respect of any part of the period of five years ending on a date three months before the issue of the prospectus, a statement of that fact accompanied by a statement of the accounts of the issuer company in respect of that part of the said period up to a date not earlier than six months of the date of issue of the prospectus indicating the profit or loss for that period and assets and liabilities position as at the end of that period together with a certificate from the auditors that such accounts have been examined and found correct and the said statement may indicate the nature of provision or adjustments made or which are yet to be made."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "26_CA_2",
+    "26_CA_3",
+    "26_CA_4",
+    "27_CA_1",
+    "27_CA_2",
+    "27_CA_3",
+    "27_CA_4",
+    "28_CA_1",
+    "29_CA_1",
+    "31_CA_1",
+    "31_CA_2",
+    "39_CA_1",
+    "39_CA_2",
+    "39_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

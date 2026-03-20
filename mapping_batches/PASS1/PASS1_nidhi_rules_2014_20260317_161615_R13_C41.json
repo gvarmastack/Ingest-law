@@ -1,0 +1,202 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13_chunk41of45",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 41,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Deposits",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) The fixed deposits shall be accepted for a minimum\nperiod of six months and a maximum period of sixty months.\n(2) Recurring deposits shall be accepted for a minimum period of\ntwelve months and a maximum period of sixty months.\n(3) In case of recurring deposits relating to mortgage loans, the\nmaximum period of recurring deposits shall correspond to the\nrepayment period of such loans granted by Nidhi.\n(4) The maximum balance in a savings deposit account at any given\ntime qualifying for interest shall not exceed one lakh rupees at any\npoint of time and the rate of interest shall not exceed two per cent\nabove the rate of interest payable on savings bank account by\nnationalised banks.\n(5) A Nidhi may offer interest on fixed and recurring deposits at a rate\nnot exceeding the maximum rate of interest prescribed by the Reserve\nBank of India which the Non-Banking Financial Companies can pay on\ntheir public deposits.\n(6) A fixed deposit account or a recurring deposit account shall be\nforeclosed by the depositor subject to the following conditions,\nnamely:—\n  (a) a Nidhi shall not repay any deposit within a period of three\nmonths from the date of its acceptance;\n  (b) where at the request of the depositor, a Nidhi repays any\n\ndeposit after a period of three months, the depositor shall not be\nentitled to any interest up to six months from the date of deposit;\n  (c) where at the request of the depositor, a Nidhi makes\nrepayment of a deposit before the expiry of the period for which\nsu",
+    "compliance_signals": [
+      "(1) The fixed deposits shall be accepted for a minimum",
+      "(2) Recurring deposits shall be accepted for a minimum period of",
+      "maximum period of recurring deposits shall correspond to the",
+      "time qualifying for interest shall not exceed one lakh rupees at any",
+      "point of time and the rate of interest shall not exceed two per cent",
+      "(6) A fixed deposit account or a recurring deposit account shall be",
+      "(a) a Nidhi shall not repay any deposit within a period of three",
+      "deposit after a period of three months, the depositor shall not be",
+      "by Nidhi on such deposit shall be reduced by two per cent from"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within a period of three\nmonths",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of its acceptance;"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "360_CA_1",
+      "action_type": "shall exercise such powers and perform such duties as the Central Government may prescribe",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Official Liquidator shall exercise such powers and perform such duties as the Central Government may prescribe."
+    },
+    {
+      "activity_id": "361_CA_1",
+      "action_type": "shall forthwith take into his custody or control all assets, effects and actionable claims to which the company is or appears to be entitled",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "forthwith",
+      "form_reference": null,
+      "obligation_text": "The Official Liquidator shall forthwith take into his custody or control all assets, effects and actionable claims to which the company is or appears to be entitled."
+    },
+    {
+      "activity_id": "361_CA_2",
+      "action_type": "shall, within thirty days of his appointment, submit a report to the Central Government in such manner and form, as may be prescribed, including a report whether in his opinion, any fraud has been committed in promotion, formation or management of the affairs of the company or not",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of his appointment",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Official Liquidator shall, within thirty days of his appointment, submit a report to the Central Government in such manner and form, as may be prescribed, including a report whether in his opinion"
+    },
+    {
+      "activity_id": "362_CA_1",
+      "action_type": "shall expeditiously dispose of all the assets whether movable or immovable within sixty days of his appointment",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within sixty days of his appointment",
+      "form_reference": null,
+      "obligation_text": "The Official Liquidator shall expeditiously dispose of all the assets whether movable or immovable within sixty days of his appointment."
+    },
+    {
+      "activity_id": "362_CA_2",
+      "action_type": "shall serve a notice within thirty days of his appointment calling upon the debtors of the company or the contributories, as the case may be, to deposit within thirty days with him the amount payable to the company",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of his appointment",
+      "form_reference": null,
+      "obligation_text": "The Official Liquidator shall serve a notice within thirty days of his appointment calling upon the debtors of the company or the contributories, as the case may be, to deposit within thirty days with"
+    },
+    {
+      "activity_id": "362_CA_3",
+      "action_type": "shall be deposited in accordance with the provisions of section 349",
+      "obligated_party": "liquidator",
+      "applicable_to": "The amount recovered under this section by the Official Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The amount recovered under this section by the Official Liquidator shall be deposited in accordance with the provisions of section 349."
+    },
+    {
+      "activity_id": "363_CA_1",
+      "action_type": "within thirty days of his appointment shall call upon the creditors of the company to prove their claims in such manner as may be prescribed, within thirty days of the receipt of such call",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of his appointment",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Official Liquidator within thirty days of his appointment shall call upon the creditors of the company to prove their claims in such manner as may be prescribed, within thirty days of the receipt "
+    },
+    {
+      "activity_id": "363_CA_2",
+      "action_type": "shall prepare a list of claims of creditors in such manner as may be prescribed and each creditor shall be communicated of the claims accepted or rejected along with reasons to be recorded in writing",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Official Liquidator shall prepare a list of claims of creditors in such manner as may be prescribed and each creditor shall be communicated of the claims accepted or rejected along with reasons to"
+    },
+    {
+      "activity_id": "364_CA_1",
+      "action_type": "shall make payment to the creditors whose claims have been accepted",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Official Liquidator shall make payment to the creditors whose claims have been accepted."
+    },
+    {
+      "activity_id": "365_CA_1",
+      "action_type": "shall, if he is satisfied that the company is finally wound up, submit a final report to— (i) the Central Government, in case no reference was made to the Tribunal under sub-section (4) of section 364; and (ii) in any other case, the Central Government and the Tribunal",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Official Liquidator shall, if he is satisfied that the company is finally wound up, submit a final report to—\n(i) the Central Government, in case no reference was made to the Tribunal under sub-se"
+    },
+    {
+      "activity_id": "366_CA_1",
+      "action_type": "shall not register in pursuance of this section without the assent of a majority of such of its members as are present in person, or where proxies are allowed, by proxy, at a general meeting summoned for the purpose",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "a company shall not register in pursuance of this section without the assent of a majority of such of its members as are present in person, or where proxies are allowed, by proxy, at a general meeting"
+    },
+    {
+      "activity_id": "367_CA_1",
+      "action_type": "shall certify under his hand that the company applying for registration is incorporated as a company under this Act, and in the case of a limited company that it is limited and thereupon the company shall be so incorporated",
+      "obligated_party": "other",
+      "applicable_to": "the Registrar",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "On compliance with the requirements of this Chapter with respect to registration, and on payment of such fees, if any, as are payable under section 403, the Registrar shall certify under his hand that"
+    },
+    {
+      "activity_id": "373_CA_1",
+      "action_type": "shall be proceeded with or commenced against the company or any contributory of the company in respect of any debt of the company, except by leave of the Tribunal and except on such terms as the Tribunal may impose",
+      "obligated_party": "other",
+      "applicable_to": "no suit or other legal proceeding",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where an order has been made for winding up, or a provisional liquidator has been appointed for, a company registered in pursuance of this Part, no suit or other legal proceeding shall be proceeded wi"
+    },
+    {
+      "activity_id": "374_CA_1",
+      "action_type": "ensure that secured creditors of the company, prior to its registration under this Part, have either consented to or have given their no objection to company's registration under this Part;",
+      "obligated_party": "company",
+      "applicable_to": "Every company which is seeking registration under this Part",
+      "compliance_type": "one_time",
+      "deadline_text": "prior to its registration under this Part",
+      "form_reference": null,
+      "obligation_text": "Every company which is seeking registration under this Part shall,— ensure that secured creditors of the company, prior to its registration under this Part, have either consented to or have given thei"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R4_chunk22of48",
+  "rule_no": "4",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "company",
+  "chunk_no": 22,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Incorporation and incidental matters",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi [**] shall be a\npublic company and shall have a minimum paid up equity share\ncapital of [ten lakh rupees].\n[Provided that every Nidhi existing as on the date of commencement\nof the Nidhi Amendment Rules,2022, shall comply with this\nrequirement within a period of eighteen months from the date of such\ncommencement.]\n(2) On and after the commencement of the Act, no Nidhi shall issue\npreference shares.\n(3) If preference shares had been issued by a Nidhi before the\ncommencement of this Act, such preference shares shall be redeemed\nin accordance with the terms of issue of such shares.\n(4) Except as provided under the proviso to sub-rule (e) to rule 6, no\nNidhi shall have any object in its Memorandum of Association other\nthan the object of cultivating the habit of thrift and savings amongst\nits members, receiving deposits from, and lending to, its members\nonly, for their mutual benefit.\n(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part\nof its name.\n[Provided that a company shall not use the words “Nidhi Limited” in\nits name unless it is declared as such under sub-section (1) of section\n406 of the Act.]",
+    "compliance_signals": [
+      "(1) A Nidhi [**] shall be a",
+      "public company and shall have a minimum paid up equity share",
+      "of the Nidhi Amendment Rules,2022, shall comply with this",
+      "(2) On and after the commencement of the Act, no Nidhi shall issue",
+      "commencement of this Act, such preference shares shall be redeemed",
+      "Nidhi shall have any object in its Memorandum of Association other",
+      "(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part",
+      "[Provided that a company shall not use the words “Nidhi Limited” in"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of eighteen months",
+        "amount": "a period of eighteen",
+        "unit": "month",
+        "basis": "from the date of such\ncommencement.]"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that every Nidhi existing as on the date of commencement of the Nidhi Amendment Rules,2022, shall comply with this requirement within a period of eighteen months from the date of such commencement.] (2) On and after the commencement of the Act, no Nidhi shall issue preference shares. (3) If preference shares had been issued by a Nidhi before the commencement of this Act, such preference shares shall be redeemed in accordance with the terms of issue of such shares. (4) Except as provided under the proviso to sub-rule (e) to rule 6, no Nidhi shall have any object in its Memorandum of Association other than the object of cultivating the habit of thrift and savings amongst its members, receiving deposits from, and lending to, its members only, for their mutual benefit. (5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part of its name. [Provided that a company shall not use the words “Nidhi Limited” in its name unless it is declared as such under sub-section (1) of section 406 of the Act.]"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "160_CA_1",
+      "action_type": "shall inform its members of the candidature of a person for the office of director\nunder sub-section (1) in such manner as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The company shall inform its members of the candidature of a person for the office of director\nunder sub-section (1) in such manner as may be prescribed."
+    },
+    {
+      "activity_id": "161_CA_1",
+      "action_type": "shall vacate the office if and when the director in whose place he has been appointed returns to India",
+      "obligated_party": "director",
+      "applicable_to": "an alternate director",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that an alternate director shall not hold office for a period longer than that permissible to the director in whose place he has been appointed and shall vacate the office if and when"
+    },
+    {
+      "activity_id": "164_CA_1",
+      "action_type": "shall not be eligible for appointment as a director of a company",
+      "obligated_party": "director",
+      "applicable_to": "A person",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A person shall not be eligible for appointment as a director of a company, if —"
+    },
+    {
+      "activity_id": "164_CA_2",
+      "action_type": "shall be eligible to be re-appointed as a director of that company or appointed in other company for a period of five years from the date on which the said company fails to do so.",
+      "obligated_party": "director",
+      "applicable_to": "No person who is or has been a director of a company which—",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No person who is or has been a director of a company which— (a) has not filed financial statements or annual returns for any continuous period of three financial years; or (b) has failed to repay the "
+    },
+    {
+      "activity_id": "165_CA_1",
+      "action_type": "shall hold office as a director, including any alternate directorship, in more than twenty companies at the same time",
+      "obligated_party": "director",
+      "applicable_to": "No person",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No person, after the commencement of this Act, shall hold office as a director, including any alternate directorship, in more than twenty companies at the same time:"
+    },
+    {
+      "activity_id": "166_CA_1",
+      "action_type": "shall act in accordance with the articles of the company.",
+      "obligated_party": "director",
+      "applicable_to": "a director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Subject to the provisions of this Act, a director of a company shall act in accordance with the articles of the company."
+    },
+    {
+      "activity_id": "166_CA_2",
+      "action_type": "shall act in good faith in order to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, the shareholders, the community and for the protection of environment.",
+      "obligated_party": "director",
+      "applicable_to": "A director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A director of a company shall act in good faith in order to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, the s"
+    },
+    {
+      "activity_id": "166_CA_3",
+      "action_type": "shall exercise his duties with due and reasonable care, skill and diligence and shall exercise independent judgment.",
+      "obligated_party": "director",
+      "applicable_to": "A director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A director of a company shall exercise his duties with due and reasonable care, skill and diligence and shall exercise independent judgment."
+    },
+    {
+      "activity_id": "166_CA_4",
+      "action_type": "shall not involve in a situation in which he may have a direct or indirect interest that conflicts, or possibly may conflict, with the interest of the company.",
+      "obligated_party": "director",
+      "applicable_to": "A director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A director of a company shall not involve in a situation in which he may have a direct or indirect interest that conflicts, or possibly may conflict, with the interest of the company."
+    },
+    {
+      "activity_id": "166_CA_5",
+      "action_type": "shall not achieve or attempt to achieve any undue gain or advantage either to himself or to his relatives, partners, or associates",
+      "obligated_party": "director",
+      "applicable_to": "A director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A director of a company shall not achieve or attempt to achieve any undue gain or advantage either to himself or to his relatives, partners, or associates and if such director is found guilty of makin"
+    },
+    {
+      "activity_id": "166_CA_6",
+      "action_type": "shall not assign his office and any assignment so made shall be void.",
+      "obligated_party": "director",
+      "applicable_to": "A director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A director of a company shall not assign his office and any assignment so made shall be void."
+    },
+    {
+      "activity_id": "167_CA_1",
+      "action_type": "shall appoint the required number of directors who shall hold office till the directors are appointed by the company in the general meeting",
+      "obligated_party": "promoter",
+      "applicable_to": "the promoter or, in his absence, the Central Government",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where all the directors of a company vacate their offices under any of the disqualifications specified in sub-section (1), the promoter or, in his absence, the Central Government shall appoint the req"
+    },
+    {
+      "activity_id": "168_CA_1",
+      "action_type": "may resign from his office by giving a notice in writing to the company",
+      "obligated_party": "director",
+      "applicable_to": "A director",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A director may resign from his office by giving a notice in writing to the company and the Board shall on receipt of such notice take note of the same and the company shall intimate the Registrar in s"
+    }
+  ]
+}

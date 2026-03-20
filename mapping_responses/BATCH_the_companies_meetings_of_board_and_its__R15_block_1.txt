@@ -1,0 +1,92 @@
+```json
+{
+  "batch_id": "the_companies_meetings_of_board_and_its__R15",
+  "rule_no": "15",
+  "document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "188_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 15(1) specifies the exact information that must be disclosed in the Board meeting agenda when a resolution for a related party contract under Section 188(1) is proposed. This directly operationalises the procedural aspect of obtaining Board consent mentioned in 188_CA_1, which requires a 'resolution at a meeting of the Board' and is 'subject to such conditions as may be prescribed'. Rule 15 prescribes those conditions.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Disclose the name of the related party and nature of relationship in the Board meeting agenda.",
+          "2. Disclose the nature, duration of the contract and particulars of the contract or arrangement in the agenda.",
+          "3. Disclose the material terms of the contract or arrangement including the value, if any, in the agenda.",
+          "4. Disclose any advance paid or received for the contract or arrangement, if any, in the agenda.",
+          "5. Disclose the manner of determining the pricing and other commercial terms in the agenda.",
+          "6. Disclose whether all factors relevant to the contract have been considered, and if not, provide rationale.",
+          "7. Disclose any other information relevant or important for the Board to take a decision."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "188_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 15(3) defines the specific monetary thresholds that trigger the requirement for prior shareholder approval by resolution, as mentioned in 188_CA_2 ('transactions exceeding such sums, as may be prescribed'). This rule directly prescribes those sums, making it a primary match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. For contracts under section 188(1)(a), obtain prior shareholder approval if transactions exceed ten per cent of the annual consolidated turnover or rupees one hundred crore, whichever is lower.",
+          "2. For contracts under section 188(1)(b), obtain prior shareholder approval if transactions exceed ten per cent of the net worth or rupees one hundred crore, whichever is lower.",
+          "3. For contracts under section 188(1)(c), obtain prior shareholder approval if transactions exceed ten per cent of the net worth or rupees one hundred crore, whichever is lower.",
+          "4. For contracts under section 188(1)(d), obtain prior shareholder approval if transactions exceed ten per cent of the net worth or rupees one hundred crore, whichever is lower.",
+          "5. For contracts under section 188(1)(e), obtain prior shareholder approval if remuneration exceeds two and a half lakh rupees per month.",
+          "6. For contracts under section 188(1)(f), obtain prior shareholder approval if transactions exceed one per cent of the net worth or rupees fifty crore, whichever is lower."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "The limits specified shall apply for transaction or transactions to be entered into either individually or taken together with the previous transactions during a financial year.",
+          "The resolution passed by the holding company shall be sufficient for the purpose of entering into the transaction between the wholly owned subsidiary and the holding company."
+        ],
+        "dependencies_revealed": [
+          "section 101"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "101_CA_1",
+    "101_CA_2",
+    "101_CA_3",
+    "173_CA_1",
+    "173_CA_2",
+    "173_CA_3",
+    "173_CA_4",
+    "188_CA_3",
+    "188_CA_4",
+    "191_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

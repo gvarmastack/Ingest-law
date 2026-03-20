@@ -1,0 +1,43 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R76",
+  "rule_no": "76",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "288_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 76 explicitly operationalises the activity in Section 288(1) by prescribing the specific form (Form WIN 37) for the quarterly progress reports the Company Liquidator must submit to the Tribunal. The candidate activity 288_CA_1 directly reflects this obligation from the Act, stating the report should be in the 'prescribed' form and manner. Rule 76 provides that prescription.",
+      "enrichment": {
+        "form_no": "Form WIN 37",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "quarterly",
+        "deadline_basis": "end of each quarter",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare a quarterly report on the progress of the winding up of the company in Form WIN 37.",
+          "2. Submit the report to the Tribunal."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 288"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

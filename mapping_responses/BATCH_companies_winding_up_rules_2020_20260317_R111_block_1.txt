@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R111",
+  "rule_no": "111",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Examine Proof of Debt — Within 30 days of lodging",
+    "action_type": "shall, as soon as possible but not later than thirty days or within such time as may be allowed by the Tribunal on an application by the liquidator, examine every proof of debt lodged with him and the grounds of the debt",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "not later than thirty days",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "lodging of proof of debt",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 46",
+      "filing_mode": "physical"
+    },
+    "events": "A proof of debt is lodged with the Company Liquidator.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A creditor must have lodged a proof of debt with the liquidator. ENABLES: This examination allows the liquidator to admit or reject claims and proceed with the distribution of assets.",
+    "urgency_level": "high",
+    "exceptions": [
+      "The Tribunal may allow a longer period on an application by the liquidator."
+    ],
+    "obligation_text": "The Company Liquidator shall, as soon as possible but not later than thirty days or within such time as may be allowed by the Tribunal on an application by the liquidator, examine every proof of debt lodged with him and the grounds of the debt and he may call for the production of the documentary proof if any referred to in the affidavit of proof or require further evidence in support of the debt, and if he requires further evidence, or requires that the creditor should attend the investigation in person, he shall fix a day and time at which the creditor is required to attend or to produce further evidence and send a notice to such creditor in Form WIN 46 by pre-paid registered post or speed post so as to reach him not later than seven days before the date fixed.",
+    "plain_language_summary": "The Company Liquidator must examine every proof of debt within 30 days of it being lodged. The liquidator can request more evidence or require the creditor to attend an investigation, providing at least 7 days' notice using Form WIN 46.",
+    "specific_actions": [
+      "1. Examine every proof of debt lodged with the liquidator and the grounds of the debt.",
+      "2. Complete the examination as soon as possible, but no later than 30 days from lodging, unless the Tribunal grants an extension.",
+      "3. If further evidence is needed, call for the production of documentary proof.",
+      "4. If the creditor's personal attendance is required, fix a date and time for the investigation.",
+      "5. Send a notice in Form WIN 46 via registered post or speed post to the creditor, ensuring it arrives at least 7 days before the fixed date."
+    ],
+    "source": "rules",
+    "source_rule": "111",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

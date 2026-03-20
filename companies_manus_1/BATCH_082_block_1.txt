@@ -1,0 +1,133 @@
+```json
+{
+  "batch_id": "BATCH_082",
+  "batch_no": 82,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "434",
+      "compliance_activities": [
+        {
+          "activity_id": "434_CA_1",
+          "activity_title": "Aggrieved Person — File Appeal against Company Law Board Order — Within 60 days of communication",
+          "action_type": "may file an appeal to the High Court within sixty days from the date of communication of the decision or order of the Company Law Board to him on any question of law arising out of such order",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "any person aggrieved by any decision or order of the Company Law Board made before such date",
+          "deadline_text": "within sixty days",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "High Court",
+          "form_reference": null,
+          "events": "communication of the decision or order of the Company Law Board",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the High Court may if it is satisfied that the appellant was prevented by sufficient cause from filing an appeal within the said period, allow it to be filed within a further period not exceeding sixty days;"
+          ],
+          "obligation_text": "any person aggrieved by any decision or order of the Company Law Board made before such date may file an appeal to the High Court within sixty days from the date of communication of the decision or order of the Company Law Board to him on any question of law arising out of such order:",
+          "plain_language_summary": "A person who is unhappy with a decision from the former Company Law Board can file an appeal with the High Court. This appeal must be filed within 60 days of receiving the order. The High Court may allow an additional 60 days if there was a sufficient reason for the delay.",
+          "specific_actions": [
+            "1. Identify the date of communication of the Company Law Board's order.",
+            "2. Prepare the appeal on a question of law arising from the order.",
+            "3. File the appeal with the appropriate High Court within the 60-day deadline.",
+            "4. If delayed, prepare an application explaining the sufficient cause for the delay to request an extension."
+          ],
+          "dependency_explanation": "REQUIRES: A decision or order must have been communicated by the Company Law Board. ENABLES: Judicial review of the Company Law Board's order by the High Court."
+        },
+        {
+          "activity_id": "434_CA_2",
+          "activity_title": "Company — Make Reference to Tribunal for Abated Proceedings — Within 180 days of Act's commencement",
+          "action_type": "may make a reference to the Tribunal under this Act within one hundred and eighty days from the commencement of this Act in accordance with the provisions of this Act",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company in respect of which such appeal or reference or inquiry stands abated under this clause",
+          "deadline_text": "within one hundred and eighty days",
+          "deadline_days": 180,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "commencement of this Act",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided further that no fees shall be payable for making such reference under this Act by a company whose appeal or reference or inquiry stands abated under this clause."
+          ],
+          "obligation_text": "Provided that a company in respect of which such appeal or reference or inquiry stands abated under this clause may make a reference to the Tribunal under this Act within one hundred and eighty days from the commencement of this Act in accordance with the provisions of this Act:",
+          "plain_language_summary": "If a company had a case pending before the BIFR or AAIFR that was abated (stopped) due to this Act, it can file a new reference with the National Company Law Tribunal (NCLT). This must be done within 180 days from when this Act commenced. No fees are required for filing this new reference.",
+          "specific_actions": [
+            "1. Determine if the company had an appeal, reference, or inquiry that abated under this section.",
+            "2. Prepare the reference to be filed with the NCLT as per the Act's provisions.",
+            "3. File the reference with the NCLT within 180 days of the commencement of the Act.",
+            "4. Note that no filing fees are payable for this specific type of reference."
+          ],
+          "dependency_explanation": "REQUIRES: The company's prior case before BIFR/AAIFR must have been abated by the coming into force of this section. ENABLES: Allows the company to seek relief under the new framework of the Companies Act, 2013, before the NCLT."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "434_SE_1",
+          "event_name": "Commencement of the Act",
+          "category": "Other",
+          "calendar_anchor": "commencement of this Act",
+          "recurrence_rule": "One-time event upon the Act's commencement date",
+          "trigger_phrase": "from the commencement of this Act",
+          "linked_activity_id": "434_CA_2"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "434_UE_1",
+          "trigger": "Communication of Company Law Board Order",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of communication of the decision or order of the Company Law Board",
+          "linked_activity_id": "434_CA_1",
+          "response_window": "within sixty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "435",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "436",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "438",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "443",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

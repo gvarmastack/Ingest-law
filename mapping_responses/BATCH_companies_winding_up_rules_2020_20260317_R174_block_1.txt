@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R174",
+  "rule_no": "174",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Apply for Dissolution of the Company — After affairs are fully wound up",
+    "action_type": "shall apply to the Tribunal for orders as to the dissolution of the company",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "within ten days",
+    "deadline_days": 10,
+    "frequency": "one_time",
+    "schedule_anchor": "After the affairs of the company have been fully wound up and final accounts thereof are audited",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Affairs of the company are fully wound up and final accounts are audited.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company's affairs must be fully wound up, and the final accounts must be audited, including obtaining the auditor's certificate. ENABLES: This application leads to the Tribunal issuing an order for the dissolution of the company.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "After the affairs of the company have been fully wound up and final accounts thereof are audited, the Company Liquidator shall apply to the Tribunal within ten days along with audited final accounts and auditors certificate thereon for orders as to the dissolution of the company.",
+    "plain_language_summary": "Once a company's winding up is complete and its final accounts are audited, the Company Liquidator must apply to the Tribunal for a dissolution order. This application must be made within 10 days and include the audited final accounts and the auditor's certificate.",
+    "specific_actions": [
+      "1. Ensure the affairs of the company are fully wound up.",
+      "2. Finalise and audit the company's final accounts.",
+      "3. Obtain the auditor's certificate for the final accounts.",
+      "4. Within 10 days of the audit completion, apply to the Tribunal for a dissolution order.",
+      "5. Submit the audited final accounts and the auditor's certificate along with the application."
+    ],
+    "source": "rules",
+    "source_rule": "174",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

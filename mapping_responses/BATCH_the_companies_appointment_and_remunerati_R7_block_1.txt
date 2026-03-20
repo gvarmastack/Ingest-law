@@ -1,0 +1,76 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_remunerati_R7",
+  "rule_no": "7",
+  "document": "supersession of the Companies (Central Government’s) General Rules",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "196_CA_1",
+    "196_CA_2",
+    "196_CA_3",
+    "196_CA_4",
+    "196_CA_5",
+    "196_CA_6",
+    "197_CA_1",
+    "197_CA_2",
+    "197_CA_3",
+    "197_CA_4",
+    "198_CA_1",
+    "200_CA_1",
+    "203_CA_1",
+    "203_CA_2",
+    "203_CA_3"
+  ],
+  "no_match_reason": "The rule creates a new obligation for making an application to the Central Government for approval of managerial appointments under Chapter XIII. None of the candidate activities cover this specific procedural requirement of filing an application for CG approval in Form MR.2 within 90 days.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Apply to Central Government for Approval of Managerial Appointment — Within 90 days of appointment",
+    "action_type": "shall make an application to the Central Government in Form No. MR.2",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every company making an application to the Central Government under the provisions of Chapter XIII",
+    "deadline_text": "within a period of ninety days from the date of such appointment",
+    "deadline_days": 90,
+    "frequency": "event_based",
+    "schedule_anchor": "date of appointment",
+    "authority": "Central Government",
+    "form_reference": {
+      "form_no": "Form No. MR.2",
+      "filing_mode": null
+    },
+    "events": "Appointment of managerial personnel requiring Central Government approval under Chapter XIII",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "196",
+      "197",
+      "200",
+      "198",
+      "203",
+      "205"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An appointment of managerial personnel has been made under the provisions of Chapter XIII (e.g., Sections 196, 197, 203) that requires Central Government approval. ENABLES: Securing Central Government approval for the said appointment.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Every application made to the Central Government under the provisions of Chapter XIII shall be made in Form No. MR.2 and shall be accompanied by fee as may be specified for the purpose. Every such application seeking approval shall be made to the central government within a period of ninety days from the date of such appointment.",
+    "plain_language_summary": "When a company makes a managerial appointment that requires Central Government approval under Chapter XIII of the Act, it must file an application in Form MR.2 within 90 days of the appointment. The application must be accompanied by the specified fee.",
+    "specific_actions": [
+      "1. Identify that a managerial appointment requires Central Government approval under Chapter XIII.",
+      "2. Prepare the application in Form No. MR.2.",
+      "3. Arrange for the payment of the fee as may be specified.",
+      "4. File the application (Form MR.2) along with the fee to the Central Government within 90 days from the date of the appointment."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "supersession of the Companies (Central Government’s) General Rules",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

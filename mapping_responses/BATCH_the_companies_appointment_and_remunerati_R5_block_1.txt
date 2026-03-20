@@ -1,0 +1,64 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_remunerati_R5",
+  "rule_no": "5",
+  "document": "supersession of the Companies (Central Government’s) General Rules",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "197_CA_4",
+      "confidence": "high",
+      "match_reason": "Rule 5(1) explicitly states 'Every listed company shall disclose in the Board’s report- (i) the ratio of the remuneration of each director to the median remuneration of the employees...'. This directly operationalises the candidate activity 197_CA_4, which states 'Every listed company shall disclose in the Board‘s report, the ratio of the remuneration of each director to the median employee‘s remuneration and such other details as may be prescribed'. The rule prescribes the 'other details' mentioned in the Act.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Disclose in the Board's report the ratio of the remuneration of each director to the median remuneration of the employees of the company for the financial year.",
+          "2. Disclose in the Board's report the percentage increase in remuneration of each director, Chief Financial Officer, Chief Executive Officer, Company Secretary or Manager, if any, in the financial year.",
+          "3. Disclose in the Board's report the number of permanent employees on the rolls of the company.",
+          "4. File particulars of employees posted outside India drawing remuneration above the specified threshold with the Registrar of Companies while filing the financial statement and Board Reports.",
+          "5. Make particulars available to any shareholder on a specific written request before the AGM within three days of receipt.",
+          "6. Make particulars available to any shareholder on a request received after the AGM within seven days of receipt."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "listed company",
+        "exemptions": [
+          "Provided that the particulars of employees posted and working in a country outside India, not being directors or their relatives, drawing more than sixty lakh rupees per financial year or five lakh rupees per month, as the case may be, as may be decided by the Board, shall not be circulated to the members in the Board’s report, but such particulars shall be filed with the Registrar of Companies while filing the financial statement and Board Reports:",
+          "Provided further that such particulars shall be made available to any shareholder on a specific request made by him in writing before the date of such Annual General Meeting wherein financial statements for the relevant financial year are proposed to be adopted by shareholders and such particulars shall be made available by the company within three days from the date of receipt of such request from shareholders:",
+          "Provided also that in case of request received even after the date of completion of Annual General Meeting, such particulars shall be made available to the shareholders within seven days from the date of receipt of such request."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "196_CA_1",
+    "196_CA_2",
+    "196_CA_3",
+    "196_CA_4",
+    "196_CA_5",
+    "196_CA_6",
+    "197_CA_1",
+    "197_CA_2",
+    "197_CA_3",
+    "198_CA_1",
+    "200_CA_1",
+    "203_CA_1",
+    "203_CA_2",
+    "203_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

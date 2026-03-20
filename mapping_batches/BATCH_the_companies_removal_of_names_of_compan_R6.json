@@ -1,0 +1,102 @@
+{
+  "batch_id": "the_companies_removal_of_names_of_compan_R6",
+  "rule_no": "6",
+  "document": "Register of Companies) Rules, 2016",
+  "sections_searched": [
+    "248",
+    "469"
+  ],
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "6",
+    "rule_title": "Form to be certified",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Register of Companies) Rules, 2016",
+    "authorising_sections": [
+      "248",
+      "469"
+    ],
+    "full_text": "(1) or sub-section (2) of section 248 shall be in Form STK 5 or STK 6, as\nthe case may be, and be-\n    (i) placed on the official website of the Ministry of Corporate\nAffairs on a separate link established on such website in this\nregard;\n    (ii) published in the Official Gazette;\n(2) The Registrar of Companies shall, simultaneously intimate the\nconcerned regulatory authorities regulating the company, viz, the\nIncome-tax authorities, central excise authorities and service-tax\nauthorities having jurisdiction over the company, about the proposed\naction of removal or striking off the names of such companies and\nseek objections, if any, to be furnished within a period of thirty days\nfrom the date of issue of the letter of intimation and if no objections\nare received within thirty days from the respective authority, it shall\nbe presumed that they have no objections to the proposed action of\nstriking off or removal of name.\n8. Manner of notarisation, appostilisation or consularisation of\nindemnity bond and declaration in case of foreign nationals or\nnon-resident Indians:– For the purposes of these rules, if the person\nis a foreign national or non-resident Indian, the indemnity bond, and\ndeclaration shall be notarised or appostilised or consularised.\n    Proviso: Provided that in case of any application made under sub-section (2) of section 248 of the Act, the company shall also place the application on its website, if any, till the disposal of the application. [Provided further that the publication of notice under clause (iii) of this sub-rule, in respect of cases falling under sub-section (1) of section 248 shall be in Form No. STK 5A.] (2) The Registrar of Companies shall, simultaneously intimate the concerned regulatory authorities regulating the company, viz, the Income-tax authorities, central excise authorities and service-tax authorities having jurisdiction over the company, about the proposed action of removal or striking off the names of such companies and seek o",
+    "compliance_signals": [
+      "The Form STK 2 shall be certified by a",
+      "(1) or sub-section (2) of section 248 shall be in Form STK 5 or STK 6, as",
+      "section 248 of the Act, the company shall also place the application on",
+      "248 shall be in Form No. STK 5A.]",
+      "(2) The Registrar of Companies shall, simultaneously intimate the",
+      "are received within thirty days from the respective authority, it shall",
+      "declaration shall be notarised or appostilised or consularised."
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "from the date of issue of the letter of intimation and if no objections\nare rece"
+      },
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the respective authority, it shall\nbe presumed that they have no objections"
+      }
+    ],
+    "form_references": [
+      "STK",
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in case of any application made under sub-section (2) of section 248 of the Act, the company shall also place the application on its website, if any, till the disposal of the application. [Provided further that the publication of notice under clause (iii) of this sub-rule, in respect of cases falling under sub-section (1) of section 248 shall be in Form No. STK 5A.] (2) The Registrar of Companies shall, simultaneously intimate the concerned regulatory authorities regulating the company, viz, the Income-tax authorities, central excise authorities and service-tax authorities having jurisdiction over the company, about the proposed action of removal or striking off the names of such companies and seek objections, if any, to be furnished within a period of thirty days from the date of issue of the letter of intimation and if no objections are received within thirty days from the respective authority, it shall be presumed that they have no objections to the proposed action of striking off or removal of name. 8. Manner of notarisation, appostilisation or consularisation of indemnity bond and declaration in case of foreign nationals or non-resident Indians:– For the purposes of these rules, if the person is a foreign national or non-resident Indian, the indemnity bond, and declaration shall be notarised or appostilised or consularised."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "248_CA_1",
+      "action_type": "file an application in the prescribed manner to the Registrar for removing the name of the company from the register of companies on all or any of the grounds specified in sub-section (1)",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Without prejudice to the provisions of sub-section (1), a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up share capital, file an application in the prescri",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "248_CA_2",
+      "action_type": "shall also be obtained and enclosed with the application",
+      "obligated_party": "company",
+      "applicable_to": "a company regulated under a special Act",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that in the case of a company regulated under a special Act, approval of the regulatory body constituted or established under that Act shall also be obtained and enclosed with the application.",
+      "depends_on": [],
+      "enables": [
+        "248_CA_1"
+      ]
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1719
+}

@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R116",
+  "rule_no": "116",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Creditor — Appeal to Tribunal against Company Liquidator's decision — Within 21 days of decision notice",
+    "action_type": "may appeal to the Tribunal against the decision",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A creditor dissatisfied with the decision of the Company Liquidator in respect of his proof",
+    "deadline_text": "not later than twenty-one days from the date of service of the notice upon him of the decision of the liquidator",
+    "deadline_days": 21,
+    "frequency": "event_based",
+    "schedule_anchor": "date of service of the notice of the liquidator's decision",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 49",
+      "filing_mode": null
+    },
+    "events": "Creditor receives a decision from the Company Liquidator regarding their proof that they are dissatisfied with.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A prior decision must have been made by the Company Liquidator regarding the creditor's proof, and a notice of this decision must have been served to the creditor. ENABLES: A successful appeal allows the Tribunal to review and potentially overturn the Company Liquidator's decision.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "If a creditor is dissatisfied with the decision of the Company Liquidator in respect of his proof, the creditor may, not later than twenty-one days from the date of service of the notice upon him of the decision of the liquidator, appeal to the Tribunal against the decision.",
+    "plain_language_summary": "A creditor who disagrees with the Company Liquidator's decision on their proof of claim can appeal to the Tribunal. This appeal must be filed within 21 days of receiving the decision notice, using Form WIN 49, and must be supported by an affidavit stating the grounds for the appeal.",
+    "specific_actions": [
+      "1. Receive the decision notice from the Company Liquidator regarding the proof of claim.",
+      "2. Prepare the appeal in Form WIN 49.",
+      "3. Prepare a supporting affidavit that sets out the grounds of the appeal.",
+      "4. File the appeal (Form WIN 49 and affidavit) with the Tribunal within 21 days from the date of receiving the liquidator's decision notice.",
+      "5. Give notice of the appeal to the Company Liquidator."
+    ],
+    "source": "rules",
+    "source_rule": "116",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

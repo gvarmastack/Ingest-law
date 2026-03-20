@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R133",
+  "rule_no": "133",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Apply for leave to make a call on contributories — Within 7 days of settlement of list of contributories",
+    "action_type": "shall not make any call without obtaining the leave of the Tribunal for the purpose",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "Within seven days of the settlement of the list of contributories",
+    "deadline_days": 7,
+    "frequency": null,
+    "schedule_anchor": "settlement of the list of contributories",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 52",
+      "filing_mode": null
+    },
+    "events": "Settlement of the list of contributories",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The list of contributories must be settled. ENABLES: Obtaining leave from the Tribunal allows the Company Liquidator to make a call on the contributories.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "(1) The Company Liquidator shall not make any call without obtaining the leave of the Tribunal for the purpose.\n(2) Within seven days of the settlement of the list of contributories, the Company Liquidator may apply to the Tribunal for leave to make a call on the contributories and the application shall state the proposed amount of such call and shall be in Form WIN 52 which shall be supported by the affidavit of the Company Liquidator which shall be in Form WIN 53.",
+    "plain_language_summary": "The Company Liquidator must get permission (leave) from the Tribunal before making any call on contributories. The application for this leave must be filed within 7 days of settling the list of contributories, using Form WIN 52, and must be supported by an affidavit in Form WIN 53.",
+    "specific_actions": [
+      "1. Settle the list of contributories.",
+      "2. Within 7 days of settlement, prepare an application in Form WIN 52 for leave to make a call.",
+      "3. State the proposed amount of the call in the application.",
+      "4. Prepare a supporting affidavit in Form WIN 53.",
+      "5. Apply to the Tribunal with Form WIN 52 and the supporting affidavit in Form WIN 53."
+    ],
+    "source": "rules",
+    "source_rule": "133",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R88",
+  "rule_no": "88",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Instruct Bank on Investment of Funds — When making or selling investments",
+    "action_type": "shall be made by the bank upon the written request of the Company Liquidator",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator in a winding up process",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Making or selling investments of the company's funds during winding up",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must have funds in a bank account to invest. ENABLES: This action allows for the investment and management of company funds during liquidation, with proceeds being credited back to the liquidator's account.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "All investments shall be made by the bank upon the written request of the Company Liquidator but the securities shall be retained in the bank in the name and on behalf of the Company Liquidator, and shall not be sold except by the bank and under the written instructions of the Company Liquidator, and when the securities are sold, the proceeds shall be credited by the bank to the account of the Company Liquidator.",
+    "plain_language_summary": "The Company Liquidator must provide written instructions to the bank to make or sell any investments on behalf of the company in liquidation. The bank holds the securities and will only act on the liquidator's written request, crediting any sale proceeds back to the liquidator's account.",
+    "specific_actions": [
+      "1. To make an investment, provide a written request to the bank detailing the investment to be made.",
+      "2. To sell an investment, provide written instructions to the bank to execute the sale.",
+      "3. Ensure the bank retains the securities in the name and on behalf of the Company Liquidator.",
+      "4. Verify that upon sale, the proceeds are credited by the bank to the account of the Company Liquidator."
+    ],
+    "source": "rules",
+    "source_rule": "88",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

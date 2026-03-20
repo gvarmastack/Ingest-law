@@ -1,0 +1,66 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R8",
+  "rule_no": "8",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "230_CA_5",
+      "confidence": "high",
+      "match_reason": "Rule 8 directly operationalises the activity described in Section 230(5), which is captured by candidate activity 230_CA_5. The Act requires a notice to be sent to statutory authorities in the 'prescribed form', and Rule 8 specifies this form is Form No. CAA.3 and details the procedure for sending it. This is a direct and specific match.",
+      "enrichment": {
+        "form_no": "Form No. CAA.3",
+        "filing_mode": "physical",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "copy of the scheme of compromise or arrangement",
+          "the explanatory statement",
+          "the disclosures mentioned under rule 6"
+        ],
+        "procedure_steps": [
+          "1. Prepare the notice in Form No. CAA.3.",
+          "2. Accompany the notice with a copy of the scheme, the explanatory statement, and disclosures under rule 6.",
+          "3. Send the notice to the Central Government, the Registrar of Companies, and Income-tax authorities in all cases.",
+          "4. Send the notice to the Reserve Bank of India, the Securities and Exchange Board of India, the Competition Commission of India, and stock exchanges, as may be applicable.",
+          "5. Send the notice to the authorities forthwith after the notice is sent to the members or creditors.",
+          "6. Send the notice by registered post, speed post, courier, or hand delivery."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "rule 6"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

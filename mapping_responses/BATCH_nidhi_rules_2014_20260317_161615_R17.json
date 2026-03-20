@@ -1,0 +1,63 @@
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R17",
+  "rule_no": "17",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "164_CA_1",
+    "164_CA_2"
+  ],
+  "no_match_reason": "The candidate activities relate to general director appointment procedures (DIN, consent, disqualification) under sections 152 and 164. Rule 17 creates specific, new obligations for directors of Nidhi companies (membership, term limits, re-appointment cooling-off period) that are not present in the general Act sections. These are unique to Nidhis and therefore constitute a new activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_406_ND3_8",
+    "activity_title": "Director — Comply with Nidhi-specific appointment and tenure requirements — Ongoing",
+    "action_type": "shall be a member of Nidhi and shall hold office for a term up to ten consecutive years",
+    "compliance_type": "ongoing",
+    "obligated_party": "director",
+    "applicable_to": "Director of a Nidhi company",
+    "deadline_text": "a term up to ten consecutive years",
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Appointment, tenure, and re-appointment of a director in a Nidhi company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "152",
+      "164"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The person must comply with the general requirements for director appointment under Section 152(4) and not be disqualified under Section 164 of the Act. ENABLES: Compliance with these Nidhi-specific rules allows a person to hold the office of Director on the Board of a Nidhi.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The Director shall be a member of Nidhi. The Director of a Nidhi shall hold office for a term up to ten consecutive years on the Board of Nidhi. The Director shall be eligible for re-appointment only after the expiration of two years of ceasing to be a Director. The person to be appointed as a Director shall comply with the requirements of sub-section (4) of Section 152 of the Act and shall not have been disqualified from appointment as provided in section 164 of the Act.",
+    "plain_language_summary": "A director of a Nidhi company must be a member of that Nidhi. Their term is limited to a maximum of ten consecutive years. After serving a full term, they can only be re-appointed after a cooling-off period of two years. This is in addition to meeting the standard director appointment and disqualification criteria under the Companies Act.",
+    "specific_actions": [
+      "1. Ensure the person to be appointed as a Director is a member of the Nidhi.",
+      "2. Ensure the person complies with Section 152(4) and is not disqualified under Section 164.",
+      "3. Track the director's tenure to ensure it does not exceed ten consecutive years.",
+      "4. If a director ceases to hold office, ensure a two-year period has passed before considering them for re-appointment."
+    ],
+    "source": "rules",
+    "source_rule": "17",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A director of a Nidhi company must be a member of that Nidhi. Their term is limited to a maximum of ten consecutive years. After serving a full term, they can only be re-appointed after a cooling-off period of two years. This is in addition to meeting the standard director appointment and disqualification criteria under the Companies Act."
+}

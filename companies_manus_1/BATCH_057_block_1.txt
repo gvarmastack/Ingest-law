@@ -1,0 +1,208 @@
+```json
+{
+  "batch_id": "BATCH_057",
+  "batch_no": 57,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "248",
+      "compliance_activities": [
+        {
+          "activity_id": "248_CA_1",
+          "activity_title": "Company — File Application for Name Removal — After extinguishing liabilities",
+          "action_type": "file an application in the prescribed manner to the Registrar for removing the name of the company from the register of companies on all or any of the grounds specified in sub-section (1)",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up share capital",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that in the case of a company regulated under a special Act, approval of the regulatory body constituted or established under that Act shall also be obtained and enclosed with the application."
+          ],
+          "obligation_text": "Without prejudice to the provisions of sub-section (1), a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up share capital, file an application in the prescribed manner to the Registrar for removing the name of the company from the register of companies on all or any of the grounds specified in sub-section (1) and the Registrar shall, on receipt of such application, cause a public notice to be issued in the prescribed manner:",
+          "plain_language_summary": "A company can voluntarily apply to the Registrar to have its name removed from the register of companies. Before applying, the company must extinguish all its liabilities and get approval through a special resolution or consent from 75% of members. Companies regulated by a special Act need additional approval from their regulatory body.",
+          "specific_actions": [
+            "1. Extinguish all existing liabilities of the company.",
+            "2. Pass a special resolution or obtain consent from 75% of members (by paid-up share capital) to approve the name removal.",
+            "3. If regulated by a special Act (e.g., banking, insurance), obtain approval from the specific regulatory body.",
+            "4. File an application in the prescribed form with the Registrar of Companies to request the removal of the company's name."
+          ],
+          "dependency_explanation": "REQUIRES: All company liabilities must be extinguished, and a special resolution or 75% member consent must be obtained. For certain companies, regulatory approval is also required. ENABLES: Triggers the Registrar's process to issue a public notice and ultimately strike off the company's name."
+        },
+        {
+          "activity_id": "248_CA_2",
+          "activity_title": "Company (Regulated) — Obtain Regulatory Approval for Name Removal — Before filing application",
+          "action_type": "shall also be obtained and enclosed with the application",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company regulated under a special Act",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "regulatory body constituted or established under that Act",
+          "form_reference": null,
+          "events": "in the case of a company regulated under a special Act",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "248_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that in the case of a company regulated under a special Act, approval of the regulatory body constituted or established under that Act shall also be obtained and enclosed with the application.",
+          "plain_language_summary": "If a company is regulated under a special law (like banking or insurance), it must get approval from its specific regulatory body before applying to the Registrar for name removal. This approval must be included with the application.",
+          "specific_actions": [
+            "1. Identify the specific regulatory body governing the company (e.g., RBI, IRDAI).",
+            "2. Apply to the regulatory body for approval to strike off the company's name.",
+            "3. Obtain the written approval from the regulatory body.",
+            "4. Enclose this approval with the main application (Form STK-2) filed with the Registrar of Companies."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be regulated under a special Act. ENABLES: This approval is a mandatory prerequisite for filing the name removal application under section 248(2)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "248_UE_1",
+          "trigger": "Company extinguishes liabilities and passes resolution for name removal",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up share capital",
+          "linked_activity_id": "248_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "252",
+      "compliance_activities": [
+        {
+          "activity_id": "252_CA_1",
+          "activity_title": "Company — File Tribunal Order for Name Restoration with Registrar — Within 30 days",
+          "action_type": "shall be filed by the company with the Registrar within thirty days from the date of the order",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within thirty days from the date of the order",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "A copy of the order passed by the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A copy of the order passed by the Tribunal shall be filed by the company with the Registrar within thirty days from the date of the order and on receipt of the order, the Registrar shall cause the name of the company to be restored in the register of companies and shall issue a fresh certificate of incorporation.",
+          "plain_language_summary": "If the Tribunal orders the restoration of a company's name that was struck off, the company must file a copy of that order with the Registrar of Companies. This filing must be done within 30 days from the date of the Tribunal's order. Upon receiving the order, the Registrar will restore the company's name and issue a new certificate of incorporation.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the restoration order from the Tribunal.",
+            "2. Note the date of the order to calculate the 30-day deadline.",
+            "3. File the certified copy of the order with the Registrar of Companies within the 30-day period.",
+            "4. Follow up with the Registrar to ensure the company's name is restored and receive the fresh certificate of incorporation."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have successfully appealed to the Tribunal and obtained an order for the restoration of its name. ENABLES: This filing legally obligates the Registrar to restore the company's name to the register and issue a new certificate of incorporation, effectively reviving the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "252_UE_1",
+          "trigger": "Tribunal passes order to restore company name",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "A copy of the order passed by the Tribunal",
+          "linked_activity_id": "252_CA_1",
+          "response_window": "within thirty days from the date of the order"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "256",
+      "compliance_activities": [
+        {
+          "activity_id": "256_CA_1",
+          "activity_title": "Directors/Management — Cooperate with Interim Administrator — During management takeover",
+          "action_type": "shall extend all possible assistance and cooperation to the interim administrator to manage the affairs of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "the directors and the management of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "interim administrator",
+          "form_reference": null,
+          "events": "Where an interim administrator has been directed to take over the management of the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where an interim administrator has been directed to take over the management of the company, the directors and the management of the company shall extend all possible assistance and cooperation to the interim administrator to manage the affairs of the company.",
+          "plain_language_summary": "If the Tribunal directs an interim administrator to take over the management of a sick company, the existing directors and management must provide all possible help and cooperation. This is to ensure the interim administrator can effectively manage the company's affairs.",
+          "specific_actions": [
+            "1. Provide the interim administrator with access to all books, records, and assets of the company.",
+            "2. Respond to all queries and requests for information from the interim administrator promptly.",
+            "3. Assist in the day-to-day management and operations as directed by the interim administrator.",
+            "4. Do not obstruct or interfere with the interim administrator's management of the company."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have issued an order directing the interim administrator to take over the company's management. ENABLES: Facilitates the smooth takeover and management of the sick company's affairs by the court-appointed administrator, which is a key step in the revival process."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_9",
+          "chain_name": "Sick Company Revival",
+          "step_no": 2,
+          "activity_id": "256_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "256_UE_1",
+          "trigger": "Interim administrator directed to take over management",
+          "category": "Insolvency",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where an interim administrator has been directed to take over the management of the company",
+          "linked_activity_id": "256_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "268",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

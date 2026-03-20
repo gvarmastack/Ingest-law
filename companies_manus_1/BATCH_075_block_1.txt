@@ -1,0 +1,306 @@
+```json
+{
+  "batch_id": "BATCH_075",
+  "batch_no": 75,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "366",
+      "compliance_activities": [
+        {
+          "activity_id": "366_CA_1",
+          "activity_title": "Company — Obtain Member Assent for Registration — Before registering under the Companies Act 2013",
+          "action_type": "shall not register in pursuance of this section without the assent of a majority of such of its members as are present in person, or where proxies are allowed, by proxy, at a general meeting summoned for the purpose",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "a general meeting summoned for the purpose",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "where a company not having the liability of its members limited by any Act of Parliament or any other law for the time being in force is about to register as a limited company, the majority required to assent as aforesaid shall consist of not less than three-fourths of the members present in person, or where proxies are allowed, by proxy, at the meeting;",
+            "where a company is about to register as a company limited by guarantee, the assent to its being so registered shall be accompanied by a resolution declaring that each member undertakes to contribute to the assets of the company, in the event of its being wound up while he is a member, or within one year after he ceases to be a member, for payment of the debts and liabilities of the company or of such debts and liabilities as may have been contracted before he ceases to be a member, and of the costs, charges and expenses of winding up, and for the adjustment of the rights of the contributories among themselves, such amount as may be required, not exceeding a specified amount."
+          ],
+          "obligation_text": "a company shall not register in pursuance of this section without the assent of a majority of such of its members as are present in person, or where proxies are allowed, by proxy, at a general meeting summoned for the purpose;",
+          "plain_language_summary": "An existing entity seeking to register as a company under this section must first obtain the approval of its members. This requires calling a general meeting and securing the assent of a majority of members present in person or by proxy. This is a critical prerequisite for registration.",
+          "specific_actions": [
+            "1. Summon a general meeting of all existing members for the specific purpose of approving registration under the Companies Act, 2013.",
+            "2. At the meeting, secure the assent of a majority of members present (or by proxy).",
+            "3. If registering as a limited company from an unlimited structure, ensure the majority is at least three-fourths of members present.",
+            "4. Document the passing of the resolution as proof of member assent."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to register the entity as a company under the Companies Act, 2013. ENABLES: The legal ability to proceed with the registration process under this Part."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "366_UE_1",
+          "trigger": "General meeting for member assent",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "at a general meeting summoned for the purpose",
+          "linked_activity_id": "366_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "372",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "373",
+      "compliance_activities": [
+        {
+          "activity_id": "373_CA_1",
+          "activity_title": "Company/Contributory — Cease Legal Proceedings on Winding Up Order — Immediately upon order",
+          "action_type": "shall be proceeded with or commenced against the company or any contributory of the company in respect of any debt of the company, except by leave of the Tribunal and except on such terms as the Tribunal may impose",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "no suit or other legal proceeding",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where an order has been made for winding up, or a provisional liquidator has been appointed for, a company registered in pursuance of this Part",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where an order has been made for winding up, or a provisional liquidator has been appointed for, a company registered in pursuance of this Part, no suit or other legal proceeding shall be proceeded with or commenced against the company or any contributory of the company in respect of any debt of the company, except by leave of the Tribunal and except on such terms as the Tribunal may impose.",
+          "plain_language_summary": "Once a winding-up order is made or a provisional liquidator is appointed for a company registered under this Part, all lawsuits and legal proceedings against the company or its contributories regarding company debts must stop. No new proceedings can be started without specific permission (leave) from the Tribunal.",
+          "specific_actions": [
+            "1. Identify if a winding-up order has been made or a provisional liquidator has been appointed.",
+            "2. Immediately cease any ongoing lawsuits or legal actions against the company or its contributories concerning company debts.",
+            "3. Refrain from commencing any new legal proceedings related to company debts.",
+            "4. If a proceeding is essential, apply to the Tribunal for leave to proceed and comply with any terms it imposes."
+          ],
+          "dependency_explanation": "REQUIRES: A winding-up order must be made or a provisional liquidator appointed. ENABLES: A statutory stay on legal proceedings, allowing for an orderly winding-up process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "373_UE_1",
+          "trigger": "Winding up order made or provisional liquidator appointed",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where an order has been made for winding up, or a provisional liquidator has been appointed for, a company registered in pursuance of this Part",
+          "linked_activity_id": "373_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "374",
+      "compliance_activities": [
+        {
+          "activity_id": "374_CA_1",
+          "activity_title": "Company — Obtain Consent from Secured Creditors — Prior to registration",
+          "action_type": "ensure that secured creditors of the company, prior to its registration under this Part, have either consented to or have given their no objection to company's registration under this Part;",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every company which is seeking registration under this Part",
+          "deadline_text": "prior to its registration under this Part",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "seeking registration under this Part",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every company which is seeking registration under this Part shall,— ensure that secured creditors of the company, prior to its registration under this Part, have either consented to or have given their no objection to company's registration under this Part;",
+          "plain_language_summary": "Any entity seeking to register as a company under this Part must first ensure it has the consent or a no-objection from all its secured creditors. This must be done before the registration is completed, to protect the rights of those creditors.",
+          "specific_actions": [
+            "1. Identify all secured creditors of the entity.",
+            "2. Formally communicate the intention to register as a company under the Companies Act, 2013.",
+            "3. Obtain written consent or a 'No Objection Certificate' (NOC) from each secured creditor.",
+            "4. Retain these consent letters/NOCs as part of the registration application documentation."
+          ],
+          "dependency_explanation": "REQUIRES: The entity must have secured creditors and be seeking registration. ENABLES: Fulfills a key precondition for the registration application."
+        },
+        {
+          "activity_id": "374_CA_2",
+          "activity_title": "Company — Publish Newspaper Advertisement for Objections — Prior to registration",
+          "action_type": "publish in a newspaper, advertisement one in English and one in vernacular language in such form as may be prescribed giving notice about registration under this Part, seeking objections and address them suitably;",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every company which is seeking registration under this Part",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "seeking registration under this Part",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company which is seeking registration under this Part shall,— publish in a newspaper, advertisement one in English and one in vernacular language in such form as may be prescribed giving notice about registration under this Part, seeking objections and address them suitably;",
+          "plain_language_summary": "An entity planning to register as a company must publish two newspaper advertisements announcing its intention. One ad must be in English and the other in a local vernacular language. The purpose is to invite objections from the public, which the company must then appropriately address.",
+          "specific_actions": [
+            "1. Draft the advertisement notice in the prescribed format.",
+            "2. Identify one English newspaper and one vernacular newspaper with circulation in the district of the principal office.",
+            "3. Publish the advertisements.",
+            "4. Monitor for any objections received in response to the advertisement and resolve them.",
+            "5. Keep copies of the newspaper clippings as proof of publication."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to register as a company. ENABLES: Fulfills a public notice requirement for the registration process."
+        },
+        {
+          "activity_id": "374_CA_3",
+          "activity_title": "Members/Partners — File Affidavit for Dissolution of Old Entity — Upon registration",
+          "action_type": "file an affidavit, duly notarised, from all the members or partners to provide that in the event of registration under this Part, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as partnership firm, limited liability partnership, cooperative society, society or any other business entity, as the case may be.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "all the members or partners",
+          "deadline_text": "in the event of registration under this Part",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "registering or other authority with which the company was earlier registered",
+          "form_reference": null,
+          "events": "in the event of registration under this Part",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every company which is seeking registration under this Part shall,— file an affidavit, duly notarised, from all the members or partners to provide that in the event of registration under this Part, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as partnership firm, limited liability partnership, cooperative society, society or any other business entity, as the case may be.",
+          "plain_language_summary": "All members or partners of an entity converting into a company must provide a notarized affidavit. This affidavit is a legal undertaking that, upon successful registration as a company, they will submit all necessary documents to the original authority (e.g., Registrar of Firms) to formally dissolve the old entity.",
+          "specific_actions": [
+            "1. Draft an affidavit containing the undertaking to dissolve the previous entity.",
+            "2. Have the affidavit signed by all members or partners of the entity.",
+            "3. Get the signed affidavit notarized by a notary public.",
+            "4. File this affidavit as part of the company registration application.",
+            "5. After registration, ensure the dissolution paperwork is filed with the previous authority as undertaken."
+          ],
+          "dependency_explanation": "REQUIRES: The entity must be converting from a different legal form (e.g., partnership, LLP). ENABLES: Provides assurance to the Registrar of Companies that the old entity will not co-exist illegally after conversion."
+        },
+        {
+          "activity_id": "374_CA_4",
+          "activity_title": "Company — Comply with Prescribed Conditions for Registration — During registration process",
+          "action_type": "comply with such other conditions as may be prescribed.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every company which is seeking registration under this Part",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every company which is seeking registration under this Part shall,— comply with such other conditions as may be prescribed.",
+          "plain_language_summary": "In addition to the specific requirements in this section, a company seeking registration must also comply with any other conditions that are laid out in the rules prescribed by the government. This is a catch-all clause to ensure all related procedural requirements are met.",
+          "specific_actions": [
+            "1. Review the relevant Companies (Authorised to Register) Rules for any additional conditions.",
+            "2. Gather any further documents or information required by the rules.",
+            "3. Ensure all prescribed forms are correctly filled and filed.",
+            "4. Fulfill any other procedural steps mandated by the rules for registration of an existing entity."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to register an existing entity as a company. ENABLES: Ensures full compliance with the procedural framework for registration, preventing rejection of the application."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "374_UE_1",
+          "trigger": "Seeking registration of an existing entity as a company",
+          "category": "Incorporation",
+          "urgency_level": "high",
+          "trigger_phrase": "seeking registration under this Part",
+          "linked_activity_id": "374_CA_1",
+          "response_window": "prior to its registration under this Part"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "375",
+      "compliance_activities": [
+        {
+          "activity_id": "375_CA_1",
+          "activity_title": "Unregistered Company — Prohibition on Voluntary Winding Up — At all times",
+          "action_type": "shall be wound up under this Act voluntarily",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No unregistered company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No unregistered company shall be wound up under this Act voluntarily.",
+          "plain_language_summary": "An unregistered company, which includes entities like partnership firms or societies with more than seven members, is strictly prohibited from undergoing a voluntary winding-up process under the Companies Act, 2013. Winding up can only be initiated through an order of the Tribunal.",
+          "specific_actions": [
+            "1. Identify that the entity is an 'unregistered company' as defined in this Part.",
+            "2. Understand that initiating a voluntary winding-up process is not a legal option.",
+            "3. If winding up is necessary, follow the procedure for compulsory winding up by the Tribunal.",
+            "4. Refrain from passing any resolution for voluntary winding up."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "433",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

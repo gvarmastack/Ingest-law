@@ -1,0 +1,59 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R143",
+  "rule_no": "143",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_26",
+    "activity_title": "Individual — Sign and Lodge Deposition Notes — After examination under section 299",
+    "action_type": "shall sign the notes of deposition and lodge them in the office of the Registry",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A person examined under section 299",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Examination under section 299",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "physical"
+    },
+    "events": "Examination of a person under section 299 during winding up proceedings.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "299"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An examination of the person must have been conducted under section 299. ENABLES: Lodging the signed deposition notes makes them part of the official record, accessible to the Company Liquidator and to others upon order of the Tribunal.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "The notes shall not be open to the inspection of any creditor, contributory or other person, except the Company Liquidator, nor shall a copy thereof or extract therefrom be supplied to any person other than the Company Liquidator, save upon orders of the Tribunal."
+    ],
+    "obligation_text": "The notes of the deposition of a person examined under section 299 shall be signed by such person and shall be lodged in the office of the Registry...",
+    "plain_language_summary": "After a person is examined during a company's winding up, they must sign the notes of their deposition. These signed notes must then be filed (lodged) with the Registry's office. Access to these notes is restricted primarily to the Company Liquidator unless the Tribunal orders otherwise.",
+    "specific_actions": [
+      "1. Review the notes of the deposition taken during the examination under section 299.",
+      "2. Sign the deposition notes to confirm their accuracy.",
+      "3. Lodge the signed notes in the office of the Registry."
+    ],
+    "source": "rules",
+    "source_rule": "143",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "After a person is examined during a company's winding up, they must sign the notes of their deposition. These signed notes must then be filed (lodged) with the Registry's office. Access to these notes is restricted primarily to the Company Liquidator unless the Tribunal orders otherwise."
+}

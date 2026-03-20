@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_companies_indian_accounting_standard_R4",
+  "rule_no": "4",
+  "document": "The Companies (Indian Accounting Standards) Rules, 2015",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate 469_CA_1 is about laying rules before Parliament, which is a government action. Rule 4 imposes a direct compliance obligation on private parties (Companies and their auditors) to use Indian Accounting Standards, which is a completely different action and obligated party.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Comply with Indian Accounting Standards (Ind AS) — In preparation of financial statements",
+    "action_type": "shall comply with the Indian Accounting Standards (Ind AS) specified in Annexure to these rules in preparation of their financial statements",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies as specified in sub-rule (1)",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": null,
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Preparation of financial statements for accounting periods beginning on or after the specified dates (1st April 2015, 1st April 2016, etc.)",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "133"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with Section 133, which empowers the Central Government to prescribe accounting standards. ENABLES: Preparation of compliant financial statements, which are a prerequisite for audit and annual filings.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that nothing in this sub-rule, except clause (i), shall apply to companies whose securities are listed or are in the process of being listed on SME exchange as referred to in Chapter XB or on the Institutional Trading Platform without initial public offering in accordance with the provisions of Chapter XC of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2009."
+    ],
+    "obligation_text": "The Companies and their auditors shall comply with the Indian Accounting Standards (Ind AS) specified in Annexure to these rules in preparation of their financial statements and audit respectively, in the following manner, namely:-",
+    "plain_language_summary": "Companies and their auditors must prepare financial statements and conduct audits in compliance with the Indian Accounting Standards (Ind AS). The rule specifies a phased implementation timeline based on company type and net worth, starting from accounting periods beginning on or after April 1, 2015.",
+    "specific_actions": [
+      "1. Determine the company's category based on listing status and net worth as per the criteria in Rule 4.",
+      "2. Identify the mandatory date for adoption of Indian Accounting Standards (Ind AS) based on the company's category.",
+      "3. Prepare all financial statements for accounting periods beginning on or after the mandatory adoption date using the Ind AS specified in the Annexure to the rules.",
+      "4. Ensure the company's auditors also comply with Ind AS when conducting their audit of the financial statements."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Indian Accounting Standards) Rules, 2015",
+    "authorising_section": "133",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

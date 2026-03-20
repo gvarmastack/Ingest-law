@@ -1,0 +1,54 @@
+{
+  "batch_id": "the_companies_appointment_and_remunerati_R9",
+  "rule_no": "9",
+  "document": "supersession of the Companies (Central Government’s) General Rules",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "204_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 9(2) explicitly prescribes the format for the Secretarial Audit Report mentioned in Section 204 as Form No. MR.3. Activity 204_CA_1 is the obligation to attach this Secretarial Audit Report to the Board's report. The rule directly operationalises this by defining the specific form to be used.",
+      "enrichment": {
+        "form_no": "Form No. MR.3",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the Secretarial Audit Report in the format specified in Form No. MR.3."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Every public company having a paid-up share capital of fifty crore rupees or more; or every public company having a turnover of two hundred fifty crore rupees or more; or every company having outstanding loans or borrowings from banks or public financial institutions of one hundred crore rupees or more.",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "196_CA_1",
+    "196_CA_2",
+    "196_CA_3",
+    "196_CA_4",
+    "196_CA_5",
+    "196_CA_6",
+    "197_CA_1",
+    "197_CA_2",
+    "197_CA_3",
+    "197_CA_4",
+    "198_CA_1",
+    "200_CA_1",
+    "203_CA_1",
+    "203_CA_2",
+    "203_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

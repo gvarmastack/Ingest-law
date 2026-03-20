@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_accounts_rules_2014_202603_R10",
+  "rule_no": "10",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "128_CA_1",
+    "128_CA_2",
+    "128_CA_3",
+    "128_CA_4",
+    "128_CA_5",
+    "129_CA_1",
+    "129_CA_2",
+    "129_CA_3",
+    "129_CA_4",
+    "134_CA_1",
+    "134_CA_2",
+    "134_CA_3",
+    "134_CA_4",
+    "134_CA_5",
+    "134_CA_6"
+  ],
+  "no_match_reason": "The rule prescribes the form for a statement of salient features of financial documents to be sent to members, as per the first proviso to Section 136(1). None of the candidate activities from the provided sections (128, 129, 134) specifically cover the action of preparing or sending this particular statement. The candidates relate to preparing books of account, laying financial statements at the AGM, and preparing the Board's report, which are distinct from this obligation. Therefore, this rule creates a new, distinct compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Prepare statement of salient features of financial documents — For circulation to members",
+    "action_type": "shall be in Form AOC-3",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "All companies sending documents under Section 136(1)",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Circulation of documents under Section 136(1)",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form AOC-3",
+      "filing_mode": "electronic"
+    },
+    "events": "Circulation of financial statements and other documents to members under Section 136(1)",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "136"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with the requirement to send financial documents to members under the first proviso of Section 136(1). ENABLES: Fulfills the procedural requirement for how the statement of salient features must be formatted.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Companies which are required to comply with Companies (Indian Accounting Standards) Rules, 2015 shall forward their statement in Form AOC-3A."
+    ],
+    "obligation_text": "The statement containing features of documents referred to in first proviso to sub-section (1) of section 136 shall be in Form AOC-3.",
+    "plain_language_summary": "When a company sends financial documents to its members as required by Section 136(1), it must include a statement of salient features in Form AOC-3. However, companies that follow Indian Accounting Standards (Ind AS) must use Form AOC-3A instead.",
+    "specific_actions": [
+      "1. Determine which form is applicable: Form AOC-3 for standard companies or Form AOC-3A for companies complying with Ind AS.",
+      "2. Prepare the statement of salient features of financial documents as per the applicable form.",
+      "3. Attach or include this statement with the documents being sent to members under Section 136(1)."
+    ],
+    "source": "rules",
+    "source_rule": "10",
+    "source_document": "The Companies (Accounts) Rules, 2014",
+    "authorising_section": "136",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

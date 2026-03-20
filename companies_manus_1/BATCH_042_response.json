@@ -1,0 +1,381 @@
+{
+  "batch_id": "BATCH_042",
+  "batch_no": 42,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "186",
+      "compliance_activities": [
+        {
+          "activity_id": "186_CA_1",
+          "activity_title": "Company — Restrict investments to two layers of investment companies — Ongoing",
+          "action_type": "shall unless otherwise prescribed, make investment through not more than two layers of investment companies",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that the provisions of this sub-section shall not affect,— (i) a company from acquiring any other company incorporated in a country outside India if such other company has investment subsidiaries beyond two layers as per the laws of such country;",
+            "Provided that the provisions of this sub-section shall not affect,— (ii) a subsidiary company from having any investment subsidiary for the purposes of meeting the requirements under any law or under any rule or regulation framed under any law for the time being in force."
+          ],
+          "obligation_text": "Without prejudice to the provisions contained in this Act, a company shall unless otherwise prescribed, make investment through not more than two layers of investment companies:",
+          "plain_language_summary": "A company is generally prohibited from making investments through more than two layers of investment companies. This rule ensures a simple corporate structure. Exceptions apply for acquiring foreign companies with different legal structures or for subsidiaries needing to comply with specific laws.",
+          "specific_actions": [
+            "1. Before making any investment, verify the corporate structure of the target entity.",
+            "2. Ensure the investment does not create a structure with more than two layers of investment companies.",
+            "3. Document the compliance with this layering restriction for audit purposes.",
+            "4. If an exception for foreign acquisition or legal compliance applies, ensure it is properly documented and approved."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "186_CA_2",
+          "activity_title": "Company — Obtain Special Resolution for loans/investments exceeding limits — Event-based",
+          "action_type": "prior approval by means of a special resolution passed at a general meeting shall be necessary.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "prior approval",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Shareholders (General Meeting)",
+          "form_reference": null,
+          "events": "Where the giving of any loan or guarantee or providing any security or the acquisition under subsection (2) exceeds the limits specified in that sub-section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where the giving of any loan or guarantee or providing any security or the acquisition under subsection (2) exceeds the limits specified in that sub-section, prior approval by means of a special resolution passed at a general meeting shall be necessary.",
+          "plain_language_summary": "If a company plans to give a loan, guarantee, or make an investment that exceeds 60% of its paid-up capital, free reserves, and securities premium, or 100% of its free reserves and securities premium (whichever is more), it must first get approval from its shareholders by passing a special resolution in a general meeting.",
+          "specific_actions": [
+            "1. Calculate the proposed transaction amount against the company's financial limits.",
+            "2. If the limits are exceeded, convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the transaction before it is executed.",
+            "4. File the special resolution with the Registrar of Companies using Form MGT-14."
+          ],
+          "dependency_explanation": "REQUIRES: The proposed loan, guarantee, or investment must exceed the statutory limits defined in Section 186(2). ENABLES: Legally authorizes the company to proceed with the high-value transaction."
+        },
+        {
+          "activity_id": "186_CA_3",
+          "activity_title": "Company — Disclose particulars of loans/investments in Financial Statements — Yearly",
+          "action_type": "shall disclose to the members in the financial statement the full particulars of the loans given, investment made or guarantee given or security provided and the purpose for which the loan or guarantee or security is proposed to be utilised by the recipient of the loan or guarantee or security.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The company shall disclose to the members in the financial statement the full particulars of the loans given, investment made or guarantee given or security provided and the purpose for which the loan or guarantee or security is proposed to be utilised by the recipient of the loan or guarantee or security.",
+          "plain_language_summary": "The company must provide a complete disclosure in its annual financial statements about all loans, investments, guarantees, and securities it has provided. This disclosure must include the purpose for which the recipient will use the funds or security, ensuring transparency for the members.",
+          "specific_actions": [
+            "1. Compile a list of all loans, investments, and guarantees made during the financial year.",
+            "2. For each transaction, record the full particulars and the stated purpose.",
+            "3. Incorporate this information as a note or schedule in the annual financial statements.",
+            "4. Ensure the financial statements containing this disclosure are approved by the Board and audited."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the financial year. ENABLES: Provides members with necessary information to approve the financial statements at the AGM."
+        },
+        {
+          "activity_id": "186_CA_4",
+          "activity_title": "Board — Obtain unanimous consent for loans/investments — Per transaction",
+          "action_type": "No investment shall be made or loan or guarantee or security given by the company unless the resolution sanctioning it is passed at a meeting of the Board with the consent of all the directors present at the meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": "investment shall be made or loan or guarantee or security given by the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No investment shall be made or loan or guarantee or security given by the company unless the resolution sanctioning it is passed at a meeting of the Board with the consent of all the directors present at the meeting and the prior approval of the public financial institution concerned where any term loan is subsisting, is obtained:",
+          "plain_language_summary": "To make an investment or give a loan or guarantee, a company must pass a resolution at a Board meeting. This resolution requires the unanimous consent of all directors present at that meeting. This ensures that such financial decisions have the full backing of the attending board members.",
+          "specific_actions": [
+            "1. Convene a Board meeting to consider the proposed investment, loan, or guarantee.",
+            "2. Present the details of the transaction to the Board.",
+            "3. Pass a resolution with the consent of every director present at the meeting.",
+            "4. Record the unanimous passing of the resolution in the minutes of the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: A properly convened Board meeting. ENABLES: Authorizes the company to proceed with the investment, loan, or guarantee, subject to other approvals."
+        },
+        {
+          "activity_id": "186_CA_5",
+          "activity_title": "Company — Furnish details of inter-corporate loans in Financial Statement — Yearly",
+          "action_type": "shall furnish in its financial statement the details of the loan or deposits.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "No company, which is registered under section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) and covered under such class or classes of companies as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "No company, which is registered under section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) and covered under such class or classes of companies as may be prescribed, shall take inter-corporate loan or deposits exceeding the prescribed limit and such company shall furnish in its financial statement the details of the loan or deposits.",
+          "plain_language_summary": "Certain prescribed companies registered with SEBI that take inter-corporate loans or deposits must disclose the details of these transactions in their annual financial statements. This is in addition to the restriction on the amount of such loans or deposits they can accept.",
+          "specific_actions": [
+            "1. Identify if the company is a prescribed entity under this section.",
+            "2. Track all inter-corporate loans and deposits taken during the year.",
+            "3. Compile the details of these transactions for inclusion in the financial statements.",
+            "4. Ensure the details are correctly reported in the annual financial statements."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "186_CA_6",
+          "activity_title": "Company — Maintain Register of Loans and Investments — Ongoing",
+          "action_type": "shall keep a register which shall contain such particulars and shall be maintained in such manner as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company giving loan or giving a guarantee or providing security or making an acquisition under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "giving loan or giving a guarantee or providing security or making an acquisition under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "186_CA_7"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every company giving loan or giving a guarantee or providing security or making an acquisition under this section shall keep a register which shall contain such particulars and shall be maintained in such manner as may be prescribed.",
+          "plain_language_summary": "Any company that gives a loan, provides a guarantee or security, or makes an acquisition under this section must maintain a formal register. This register must contain specific, prescribed details about all such transactions and be kept updated.",
+          "specific_actions": [
+            "1. Create a register for loans, guarantees, and investments (e.g., Form MBP2).",
+            "2. For every new transaction, enter the prescribed particulars into the register promptly.",
+            "3. Ensure the register is maintained accurately and is always up-to-date.",
+            "4. Keep the register at the company's registered office."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have entered into a transaction covered by Section 186. ENABLES: The register must be made available for inspection as per 186_CA_7."
+        },
+        {
+          "activity_id": "186_CA_7",
+          "activity_title": "Company — Keep Register of Loans at Registered Office for Inspection — Ongoing",
+          "action_type": "shall be kept at the registered office of the company and — (a) shall be open to inspection at such office;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The register referred to in sub-section (9)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "186_CA_6"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The register referred to in sub-section (9) shall be kept at the registered office of the company and — (a) shall be open to inspection at such office; and",
+          "plain_language_summary": "The register of loans, guarantees, and investments must be kept at the company's registered office. It must be available for inspection by members, who can also request extracts and copies upon payment of a prescribed fee.",
+          "specific_actions": [
+            "1. Ensure the register of loans and investments is physically located at the registered office.",
+            "2. Establish a procedure for handling inspection requests from members.",
+            "3. Define the process and fees for providing extracts or copies of the register to members upon request.",
+            "4. Maintain a log of all inspections and requests for copies."
+          ],
+          "dependency_explanation": "REQUIRES: The register must have been created and maintained as per 186_CA_6. ENABLES: Fulfills the members' right to information regarding the company's financial transactions."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "186_SE_1",
+          "event_name": "Disclosure in Annual Financial Statements",
+          "category": "Financial Year Close",
+          "calendar_anchor": "Financial Year Close",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "in the financial statement",
+          "linked_activity_id": "186_CA_3"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "186_UE_1",
+          "trigger": "Loan, guarantee, or investment exceeds statutory limits",
+          "category": "Asset Acquisition",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where the giving of any loan or guarantee or providing any security or the acquisition under subsection (2) exceeds the limits specified in that sub-section",
+          "linked_activity_id": "186_CA_2",
+          "response_window": "prior approval"
+        },
+        {
+          "event_id": "186_UE_2",
+          "trigger": "Making an investment or giving a loan/guarantee",
+          "category": "Asset Acquisition",
+          "urgency_level": "critical",
+          "trigger_phrase": "investment shall be made or loan or guarantee or security given by the company",
+          "linked_activity_id": "186_CA_4",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "186_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the company shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees",
+          "penalty_summary": "The company faces a fine of at least ₹25,000, which can go up to ₹5,00,000, for any violation of this section."
+        },
+        {
+          "penalty_id": "186_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 24,
+          "other_consequence": "imprisonment for a term which may extend to two years",
+          "cross_batch": false,
+          "penalty_text": "every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to two years and with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "Every officer in default can be imprisoned for up to 2 years and fined between ₹25,000 and ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "193",
+      "compliance_activities": [
+        {
+          "activity_id": "193_CA_1",
+          "activity_title": "OPC — Record terms of contract with sole member-director — Event-based",
+          "action_type": "shall, unless the contract is in writing, ensure that the terms of the contract or offer are contained in a memorandum or are recorded in the minutes of the first meeting of the Board of Directors of the company held next after entering into contract",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "One Person Company limited by shares or by guarantee",
+          "deadline_text": "in the minutes of the first meeting of the Board of Directors of the company held next after entering into contract",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "enters into a contract with the sole member of the company who is also the director of the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "193_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that nothing in this sub-section shall apply to contracts entered into by the company in the ordinary course of its business."
+          ],
+          "obligation_text": "Where One Person Company limited by shares or by guarantee enters into a contract with the sole member of the company who is also the director of the company, the company shall, unless the contract is in writing, ensure that the terms of the contract or offer are contained in a memorandum or are recorded in the minutes of the first meeting of the Board of Directors of the company held next after entering into contract:",
+          "plain_language_summary": "If a One Person Company (OPC) enters into a contract with its sole member (who is also the director), and the contract isn't already in writing, the company must document the contract's terms. This can be done either in a separate memorandum or by recording them in the minutes of the next Board meeting held after the contract is made. This rule does not apply to contracts made in the company's ordinary course of business.",
+          "specific_actions": [
+            "1. Identify if a contract is with the sole member-director and is not in the ordinary course of business.",
+            "2. If the contract is not in writing, prepare a memorandum detailing its terms.",
+            "3. Alternatively, ensure the terms are an agenda item for the next Board meeting.",
+            "4. Record the contract terms in the minutes of that Board meeting and get them approved."
+          ],
+          "dependency_explanation": "REQUIRES: An OPC entering into a non-ordinary course contract with its sole member-director. ENABLES: Creates a formal record of the contract, which must then be reported to the Registrar as per 193_CA_2."
+        },
+        {
+          "activity_id": "193_CA_2",
+          "activity_title": "OPC — Inform Registrar of contract with sole member-director — Within 15 days of Board approval",
+          "action_type": "shall inform the Registrar about every contract entered into by the company and recorded in the minutes of the meeting of its Board of Directors under sub-section (1) within a period of fifteen days of the date of approval by the Board of Directors.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "within a period of fifteen days of the date of approval by the Board of Directors.",
+          "deadline_days": 15,
+          "frequency": "one_time",
+          "schedule_anchor": "date of approval by the Board of Directors",
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "every contract entered into by the company and recorded in the minutes of the meeting of its Board of Directors under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "193_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The company shall inform the Registrar about every contract entered into by the company and recorded in the minutes of the meeting of its Board of Directors under sub-section (1) within a period of fifteen days of the date of approval by the Board of Directors.",
+          "plain_language_summary": "After an OPC records a contract with its sole member-director in the Board minutes, it must inform the Registrar of Companies about this contract. This filing must be done within 15 days from the date the Board approved the minutes containing the contract details.",
+          "specific_actions": [
+            "1. Note the date of the Board meeting where the contract was approved.",
+            "2. Prepare the necessary filing to inform the Registrar.",
+            "3. File the information with the Registrar of Companies within the 15-day deadline.",
+            "4. Retain proof of filing for company records."
+          ],
+          "dependency_explanation": "REQUIRES: The contract terms must have been recorded in the Board minutes and approved, as per 193_CA_1. ENABLES: Completes the statutory compliance for related-party contracts in an OPC."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "193_UE_1",
+          "trigger": "OPC enters into a contract with its sole member-director",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "enters into a contract with the sole member of the company who is also the director of the company",
+          "linked_activity_id": "193_CA_1",
+          "response_window": "in the minutes of the first meeting of the Board of Directors of the company held next after entering into contract"
+        },
+        {
+          "event_id": "193_UE_2",
+          "trigger": "Contract with sole member-director recorded in Board minutes",
+          "category": "Board Meeting",
+          "urgency_level": "high",
+          "trigger_phrase": "every contract entered into by the company and recorded in the minutes of the meeting of its Board of Directors under sub-section (1)",
+          "linked_activity_id": "193_CA_2",
+          "response_window": "within a period of fifteen days of the date of approval by the Board of Directors."
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

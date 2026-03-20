@@ -1,0 +1,74 @@
+{
+  "batch_id": "companies_transfer_of_pending_proceeding_R4",
+  "rule_no": "4",
+  "document": "Companies (Transfer of Pending Proceedings) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1",
+    "8_CA_2",
+    "8_CA_3",
+    "239_CA_1",
+    "419_CA_1",
+    "434_CA_1",
+    "434_CA_2"
+  ],
+  "no_match_reason": "The rule creates a new, one-time obligation for petitioners in specific pending winding-up cases to submit information to the NCLT by a fixed date. This is a transitional provision and does not match any of the general, ongoing compliance activities listed as candidates, which relate to company incorporation, alteration of articles, or general appeals.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_434_(PP_1",
+    "activity_title": "Petitioner — Submit Information for Transferred Winding-Up Petition — By 15th July 2017",
+    "action_type": "shall submit all information, other than information forming part of the records transferred in accordance with rule 7, required for admission of the petition under sections 7, 8 or 9 of the Code, as the case may be, including details of the proposed insolvency professional to the Tribunal",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "The petitioner in a winding-up petition under clause (e) of section 433 of the Act pending before a High Court, where the petition has not been served on the respondent under rule 26 of the Companies (Court) Rules, 1959.",
+    "deadline_text": "upto 15th day of July, 2017",
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Transfer of a pending winding-up petition from a High Court to the NCLT.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_7"
+    ],
+    "depends_on_act_sections": [
+      "433",
+      "419"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A pending winding-up petition under Sec 433(e) must be transferred from the High Court to the NCLT. The submission of information is contingent on the transfer of records under Rule 7. ENABLES: Submission of this information allows the petition to be admitted under the Insolvency and Bankruptcy Code and avoid abatement.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Any party or parties to the petitions shall, after the 15th day of July, 2017, be eligible to file fresh applications under sections 7, 8 or 9 of the Code, as the case may be, in accordance with the provisions of the Code.",
+      "Where a petition relating to winding up of a company is not transferred to the Tribunal under this rule and remains in the High Court and where there is another petition under clause (e) of section 433 of the Act for winding up against the same company pending as on 15th December, 2016, such other petition shall not be transferred to the Tribunal, even if the petition has not been served on the respondent."
+    ],
+    "obligation_text": "Provided that the petitioner shall submit all information, other than information forming part of the records transferred in accordance with rule 7, required for admission of the petition under sections 7, 8 or 9 of the Code, as the case may be, including details of the proposed insolvency professional to the Tribunal upto 15th day of July, 2017, failing which the petition shall stand abated:",
+    "plain_language_summary": "For certain winding-up petitions transferred from the High Court to the NCLT, the petitioner must submit all required information (including details of the proposed insolvency professional) to the NCLT by July 15, 2017. Failure to do so will cause the petition to be dismissed (abated).",
+    "specific_actions": [
+      "1. Identify if your pending winding-up petition is being transferred from the High Court to the NCLT under this rule.",
+      "2. Gather all information required for admission of the petition under sections 7, 8, or 9 of the Insolvency and Bankruptcy Code.",
+      "3. Identify and include the details of the proposed insolvency professional.",
+      "4. Submit the complete information package to the appropriate Bench of the Tribunal.",
+      "5. Ensure submission is completed on or before the 15th day of July, 2017 to prevent the petition from being abated."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "Companies (Transfer of Pending Proceedings) Rules, 2016",
+    "authorising_section": "434",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "For certain winding-up petitions transferred from the High Court to the NCLT, the petitioner must submit all required information (including details of the proposed insolvency professional) to the NCLT by July 15, 2017. Failure to do so will cause the petition to be dismissed (abated)."
+}

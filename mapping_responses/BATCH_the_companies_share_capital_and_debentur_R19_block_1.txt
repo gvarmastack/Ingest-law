@@ -1,0 +1,71 @@
+```json
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R19",
+  "rule_no": "19",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "20_CA_1",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "45_CA_1",
+    "56_CA_1",
+    "56_CA_2"
+  ],
+  "no_match_reason": "Rule 19 creates a new obligation for a holder of securities to nominate a person using Form SH.13. None of the provided candidate activities from the Act sections cover this specific action of nomination by a security holder. The candidates relate to incorporation-time nomination for OPCs (Section 3), transfer registration (Section 56), or other unrelated matters, but not the post-incorporation nomination process for any security holder as detailed in this rule.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Holder of Securities — Nominate a Person for Vesting of Securities — At any time",
+    "action_type": "shall nominate, in Form No. SH.13, any person as his nominee in whom the securities shall vest in the event of his death",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any holder of securities of a company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Company",
+    "form_reference": {
+      "form_no": "Form No. SH.13",
+      "filing_mode": null
+    },
+    "events": "Holder of securities wishes to nominate a person to inherit securities upon death.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "88"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The individual must be a holder of securities in the company. ENABLES: This nomination allows the company to make an entry in the register of securities holders (maintained under Section 88) and facilitates the transfer of securities upon the holder's death.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Any holder of securities of a company may, at any time, nominate, in Form No. SH.13, any person as his nominee in whom the securities shall vest in the event of his death.",
+    "plain_language_summary": "A person holding securities in a company can nominate someone to inherit those securities upon their death. This is done by submitting Form SH.13 to the company. If securities are held jointly, all joint holders must sign the nomination form. The company must record this nomination within two months of receiving the form.",
+    "specific_actions": [
+      "1. Obtain Form No. SH.13.",
+      "2. Fill out the form, specifying the nominee.",
+      "3. If securities are held jointly, ensure all joint holders sign the nomination form.",
+      "4. Submit the duly filled and signed nomination form to the company."
+    ],
+    "source": "rules",
+    "source_rule": "19",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "72",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

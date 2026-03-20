@@ -1,0 +1,167 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R14",
+  "rule_no": "14",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "sections_searched": [
+    "148",
+    "469"
+  ],
+  "total_candidates": 7,
+  "rule": {
+    "rule_no": "14",
+    "rule_title": "Service Department Expenses",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_sections": [
+      "469",
+      "148"
+    ],
+    "full_text": "    (a) Proper records shall be maintained in respect of service\ndepartments, that is, cost centres which primarily provides auxiliary\nservices across the enterprise, to indicate expenses incurred in respect\nof each such service cost centre like engineering, work shop,\ndesigning, laboratory, safety, transport,computer cell, welfare and\nother related centres.\n    (b) Each identifiable service cost centre shall be treated as a distinct\ncost object for measurement of the cost of services subject to the\nprinciple of materiality.\n    (c) Cost of service cost centre shall be the aggregate of direct and\nindirect cost attributable to services being rendered by such cost\ncentre.\n    (d) Cost of in-house services shall include cost of materials,\nconsumable stores, spares, manpower, equipment usage, utilities, and\nother resources used in such service.\n    (e) Cost of other resources shall include related overheads.\n    (f) Cost of services rendered by contractors within the facilities of the\nentity shall include charges payable to the contractor and cost of\nmaterials, consumable stores, spares, manpower, equipment usage,\nutilities, and other resources provided to the contractors for such\nservices.\n    (g) Cost of services rendered by contractors at their premises shall be\ndetermined at invoice or agreed price including duties and taxes, and\nother expenditure directly attributable thereto net of discounts (other\n\nthan cash discount), taxes and duties refundable or to be credited. This\ncost shall also include the cost of resources provided to the\ncontractors.\n    (h) Cost of services for the purpose of inter unit transfers shall also\ninclude distribution costs incurred for such transfers.\n    (i) Cost of services for the purpose of inter-company transfers shall\nalso include distribution cost incurred for such transfers and\nadministrative overheads.\n    (j) Cost of services rendered to outside parties shall also include\ndistribution cost incurred for such transfers, administrativ",
+    "compliance_signals": [
+      "(a) Proper records shall be maintained in respect of service",
+      "(b) Each identifiable service cost centre shall be treated as a distinct",
+      "(c) Cost of service cost centre shall be the aggregate of direct and",
+      "(g) Cost of services rendered by contractors at their premises shall be",
+      "cost shall also include the cost of resources provided to the",
+      "(h) Cost of services for the purpose of inter unit transfers shall also",
+      "(i) Cost of services for the purpose of inter-company transfers shall",
+      "(j) Cost of services rendered to outside parties shall also include",
+      "shall not form part of the cost of service cost centre.",
+      "(l) The cost of service cost centre shall not include imputed costs.",
+      "the price and usage variances related to the services cost centre shall",
+      "reasons shall be treated as part of abnormal cost.",
+      "receivable with respect to any service cost centre shall be reduced",
+      "(o) The cost of production and distribution of the service shall be",
+      "whichever is higher and unabsorbed cost, if any, shall be treated as",
+      "(p) Any abnormal cost where it is material and quantifiable shall not",
+      "parties shall not form part of the cost of the service cost centre.",
+      "quantifiable, shall be reduced from the total cost of that service cost",
+      "measurement of the cost of service cost centre shall be made, only if it",
+      "economically feasible manner shall be the guiding principle.",
+      "directly traceable to a cost object, it shall be assigned on the most",
+      "rendered. The parameter shall be equitable, reasonable and"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "PART"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "148_CA_1",
+      "action_type": "shall be conducted by a Cost Accountant in practice who shall be appointed by the Board",
+      "obligated_party": "board",
+      "applicable_to": "the Board",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may be prescribed:",
+      "depends_on": [],
+      "enables": [
+        "148_CA_2"
+      ]
+    },
+    {
+      "activity_id": "148_CA_2",
+      "action_type": "shall comply with the cost auditing standards",
+      "obligated_party": "auditor",
+      "applicable_to": "the auditor conducting the cost audit",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+      "depends_on": [
+        "148_CA_1"
+      ],
+      "enables": [
+        "148_CA_3"
+      ]
+    },
+    {
+      "activity_id": "148_CA_3",
+      "action_type": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+      "depends_on": [
+        "148_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "148_CA_4",
+      "action_type": "shall be submitted by the cost accountant in practice to the Board of Directors of the company",
+      "obligated_party": "auditor",
+      "applicable_to": "the cost accountant in practice",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+      "depends_on": [
+        "148_CA_2"
+      ],
+      "enables": [
+        "148_CA_5"
+      ]
+    },
+    {
+      "activity_id": "148_CA_5",
+      "action_type": "shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along wi",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along with full information and explanation on e",
+      "depends_on": [
+        "148_CA_4"
+      ],
+      "enables": [
+        "148_CA_6"
+      ]
+    },
+    {
+      "activity_id": "148_CA_6",
+      "action_type": "shall furnish the same within such time as may be specified by that Government",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time as may be specified by that Government",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion that any further information or explanation is nec",
+      "depends_on": [
+        "148_CA_5"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 2154
+}

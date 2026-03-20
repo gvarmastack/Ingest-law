@@ -1,0 +1,540 @@
+```json
+{
+  "batch_id": "BATCH_035",
+  "batch_no": 35,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "164",
+      "compliance_activities": [
+        {
+          "activity_id": "164_CA_1",
+          "activity_title": "Director — Ensure eligibility for appointment — At time of appointment",
+          "action_type": "shall not be eligible for appointment as a director of a company",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "A person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment as a director",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that if a person has been convicted of any offence and sentenced in respect thereof to imprisonment for a period of seven years or more, he shall not be eligible to be appointed as a director in any company;",
+            "Provided that the disqualifications referred to in clauses (d), (e) and (g) of sub-section (1) shall not take effect—"
+          ],
+          "obligation_text": "A person shall not be eligible for appointment as a director of a company, if —",
+          "plain_language_summary": "A person is prohibited from being appointed as a director if they meet any of the specified disqualification criteria, such as being of unsound mind, an undischarged insolvent, or having been convicted of certain offenses. This is a standing prohibition that must be checked before any director appointment.",
+          "specific_actions": [
+            "1. Verify that the person is not declared of unsound mind by a court.",
+            "2. Confirm the person is not an undischarged insolvent or has a pending insolvency application.",
+            "3. Check for any convictions with imprisonment of six months or more within the last five years, or seven years or more at any time.",
+            "4. Ensure the person has paid all share calls due for more than six months.",
+            "5. Confirm compliance with Section 152(3) regarding DIN declaration."
+          ],
+          "dependency_explanation": "REQUIRES: This is a foundational eligibility requirement for directorship. ENABLES: Being eligible under this section is a prerequisite for a valid appointment as a director under Section 152."
+        },
+        {
+          "activity_id": "164_CA_2",
+          "activity_title": "Director — Avoid disqualification due to company's non-compliance — Ongoing",
+          "action_type": "shall be eligible to be re-appointed as a director of that company or appointed in other company for a period of five years from the date on which the said company fails to do so.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "No person who is or has been a director of a company which—",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "company fails to file financial statements or annual returns for three continuous years, or fails to repay deposits/debentures/dividends for one year or more",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "137_CA_1",
+            "92_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No person who is or has been a director of a company which— (a) has not filed financial statements or annual returns for any continuous period of three financial years; or (b) has failed to repay the deposits accepted by it or pay interest thereon or to redeem any debentures on the due date or pay interest due thereon or pay any dividend declared and such failure to pay or redeem continues for one year or more, shall be eligible to be re-appointed as a director of that company or appointed in other company for a period of five years from the date on which the said company fails to do so.",
+          "plain_language_summary": "A director of a company that has failed to file financial statements or annual returns for three straight years, or has defaulted on repaying deposits, debentures, or dividends for over a year, becomes ineligible for reappointment in that company or appointment in any other company for five years.",
+          "specific_actions": [
+            "1. Monitor the company's filing status for annual returns (Form MGT-7) and financial statements (Form AOC-4).",
+            "2. Ensure the company repays all deposits and debentures and pays all declared dividends on time.",
+            "3. If a default occurs, track the duration to prevent it from continuing for one year or more.",
+            "4. If disqualified, the director must not accept any new or re-appointment for a period of five years."
+          ],
+          "dependency_explanation": "REQUIRES: This disqualification is triggered by the company's failure to comply with annual filing obligations (Section 137, Section 92) or repayment obligations. ENABLES: Avoiding this disqualification is essential for a director to continue their career and accept appointments in other companies."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "164_UE_1",
+          "trigger": "Director convicted of an offence",
+          "category": "Director Disqualification",
+          "urgency_level": "critical",
+          "trigger_phrase": "he has been convicted by a court of any offence",
+          "linked_activity_id": "164_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "164_UE_2",
+          "trigger": "Company fails to file annual returns or financials for 3 years",
+          "category": "Director Disqualification",
+          "urgency_level": "critical",
+          "trigger_phrase": "has not filed financial statements or annual returns for any continuous period of three financial years",
+          "linked_activity_id": "164_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "164_UE_3",
+          "trigger": "Company defaults on deposits, debentures, or dividends for 1 year",
+          "category": "Director Disqualification",
+          "urgency_level": "critical",
+          "trigger_phrase": "has failed to repay the deposits accepted by it or pay interest thereon or to redeem any debentures on the due date or pay interest due thereon or pay any dividend declared and such failure to pay or redeem continues for one year or more",
+          "linked_activity_id": "164_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "165",
+      "compliance_activities": [
+        {
+          "activity_id": "165_CA_1",
+          "activity_title": "Director — Adhere to maximum number of directorships — Ongoing",
+          "action_type": "shall hold office as a director, including any alternate directorship, in more than twenty companies at the same time",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "No person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the maximum number of public companies in which a person can be appointed as a director shall not exceed ten."
+          ],
+          "obligation_text": "No person, after the commencement of this Act, shall hold office as a director, including any alternate directorship, in more than twenty companies at the same time:",
+          "plain_language_summary": "A person is prohibited from holding a directorship (including alternate directorships) in more than 20 companies simultaneously. Within this limit, a person cannot be a director in more than 10 public companies. Accepting an appointment in breach of this rule leads to a daily penalty.",
+          "specific_actions": [
+            "1. Maintain a personal list of all current directorships.",
+            "2. Before accepting a new directorship, verify that it will not exceed the 20-company overall limit.",
+            "3. If the new appointment is in a public company, verify it will not exceed the 10-public company sub-limit.",
+            "4. Decline any appointment that would breach these limits."
+          ],
+          "dependency_explanation": "REQUIRES: Standalone obligation for any individual acting as a director. ENABLES: Compliance with this section is necessary to avoid penalties for the individual director."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "165_PEN_1",
+          "related_activity_id": "165_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 5000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "fine for every day after the first during which the contravention continues",
+          "cross_batch": false,
+          "penalty_text": "If a person accepts an appointment as a director in contravention of sub-section (1), he shall be punishable with fine which shall not be less than five thousand rupees but which may extend to twentyfive thousand rupees for every day after the first during which the contravention continues.",
+          "penalty_summary": "A director accepting an appointment beyond the legal limit is liable for a fine between ₹5,000 and ₹25,000 for each day the violation continues after the first day."
+        }
+      ]
+    },
+    {
+      "section_no": "168",
+      "compliance_activities": [
+        {
+          "activity_id": "168_CA_1",
+          "activity_title": "Director — Submit written notice of resignation to company — Upon resignation",
+          "action_type": "may resign from his office by giving a notice in writing to the company",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "A director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "resignation from office",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "168_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A director may resign from his office by giving a notice in writing to the company and the Board shall on receipt of such notice take note of the same and the company shall intimate the Registrar in such manner, within such time and in such form as may be prescribed and shall also place the fact of such resignation in the report of directors laid in the immediately following general meeting by the company:",
+          "plain_language_summary": "A director wishing to resign must provide a written notice to the company. This action triggers obligations for the company's Board to take note of the resignation and report it to the Registrar and to the members in the next general meeting.",
+          "specific_actions": [
+            "1. Draft a formal resignation notice in writing.",
+            "2. Deliver the notice to the company's registered office or as per its articles.",
+            "3. Retain proof of delivery of the notice."
+          ],
+          "dependency_explanation": "REQUIRES: This is the initiating step for a director's resignation. ENABLES: Triggers the Board's duty to note the resignation (168_CA_2), the company's duty to inform the Registrar, and the director's own duty to file with the Registrar (168_CA_3)."
+        },
+        {
+          "activity_id": "168_CA_2",
+          "activity_title": "Board — Acknowledge and note director's resignation — Upon receipt of notice",
+          "action_type": "shall on receipt of such notice take note of the same",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the Board",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "receipt of resignation notice",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "168_CA_1"
+          ],
+          "enables": [
+            "168_CA_4"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "the Board shall on receipt of such notice take note of the same",
+          "plain_language_summary": "Upon receiving a director's written resignation notice, the Board of Directors is required to formally acknowledge and record it. This is an internal procedural step that precedes informing the Registrar and shareholders.",
+          "specific_actions": [
+            "1. Table the director's resignation notice at the next Board meeting.",
+            "2. Pass a resolution to take note of the resignation.",
+            "3. Record the resignation and its effective date in the minutes of the Board meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The director must have first submitted a written resignation notice (168_CA_1). ENABLES: This formal acknowledgement is a prerequisite for the company to then intimate the Registrar (168_CA_4) and report it in the Directors' Report."
+        },
+        {
+          "activity_id": "168_CA_3",
+          "activity_title": "Director — File copy of resignation with Registrar — Within 30 days of resignation",
+          "action_type": "shall also forward a copy of his resignation along with detailed reasons for the resignation to the Registrar within thirty days of resignation in such manner as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "a director",
+          "deadline_text": "within thirty days of resignation",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "resignation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "168_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that a director shall also forward a copy of his resignation along with detailed reasons for the resignation to the Registrar within thirty days of resignation in such manner as may be prescribed.",
+          "plain_language_summary": "In addition to notifying the company, a resigning director must also file a copy of their resignation, including detailed reasons, directly with the Registrar of Companies. This must be done within 30 days of the resignation.",
+          "specific_actions": [
+            "1. Determine the effective date of resignation.",
+            "2. Prepare a copy of the resignation letter and a document detailing the reasons for resigning.",
+            "3. File the prescribed form (Form DIR-11) with the Registrar via the MCA portal within the 30-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: The director must have initiated their resignation by giving notice to the company (168_CA_1). ENABLES: This filing officially informs the regulator of the director's exit from their perspective."
+        },
+        {
+          "activity_id": "168_CA_4",
+          "activity_title": "Company — Intimate Registrar of director's resignation — As prescribed",
+          "action_type": "shall intimate the Registrar in such manner, within such time and in such form as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within such time and in such form as may be prescribed",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of resignation notice",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "168_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "the company shall intimate the Registrar in such manner, within such time and in such form as may be prescribed",
+          "plain_language_summary": "After the Board takes note of a director's resignation, the company must formally notify the Registrar of Companies. This is typically done by filing Form DIR-12 within 30 days of the resignation's effective date.",
+          "specific_actions": [
+            "1. Obtain a copy of the board resolution noting the resignation.",
+            "2. Fill out the prescribed form (Form DIR-12) for cessation of a director.",
+            "3. File the form with the Registrar within the prescribed timeline (typically 30 days)."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have formally noted the resignation (168_CA_2). ENABLES: This filing updates the company's official records at the Registrar of Companies."
+        },
+        {
+          "activity_id": "168_CA_5",
+          "activity_title": "Company — Report director's resignation in Directors' Report — Next general meeting",
+          "action_type": "shall also place the fact of such resignation in the report of directors laid in the immediately following general meeting by the company",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "in the immediately following general meeting",
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "general meeting",
+          "authority": "members",
+          "form_reference": null,
+          "events": "director resignation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "168_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "shall also place the fact of such resignation in the report of directors laid in the immediately following general meeting by the company",
+          "plain_language_summary": "The company must include information about any director's resignation that occurred during the year in the Directors' Report. This report is then presented to the shareholders at the next general meeting.",
+          "specific_actions": [
+            "1. Track all director resignations that occurred during the financial year.",
+            "2. When preparing the annual Directors' Report, add a section detailing these resignations.",
+            "3. Ensure the final report is approved by the Board and presented at the Annual General Meeting."
+          ],
+          "dependency_explanation": "REQUIRES: A director must have resigned (168_CA_1). ENABLES: Informs shareholders of changes in the company's board composition."
+        },
+        {
+          "activity_id": "168_CA_6",
+          "activity_title": "Promoter/Central Govt — Appoint directors if all resign — Immediately",
+          "action_type": "shall appoint the required number of directors who shall hold office till the directors are appointed by the company in general meeting.",
+          "compliance_type": "event_based",
+          "obligated_party": "promoter",
+          "applicable_to": "the promoter or, in his absence, the Central Government",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where all the directors of a company resign from their offices, or vacate their offices under section 167",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where all the directors of a company resign from their offices, or vacate their offices under section 167, the promoter or, in his absence, the Central Government shall appoint the required number of directors who shall hold office till the directors are appointed by the company in general meeting.",
+          "plain_language_summary": "If a situation arises where all directors of a company resign or vacate their office, the promoter has the duty to appoint new directors. If the promoter is absent, this responsibility falls to the Central Government. These new directors will serve until the company can appoint permanent directors in a general meeting.",
+          "specific_actions": [
+            "1. Monitor the status of the board to identify if all directors have resigned.",
+            "2. If all have resigned, the promoter must immediately identify and appoint the minimum required number of directors.",
+            "3. If the promoter is unavailable, the company must approach the Central Government to make the appointments.",
+            "4. The newly appointed directors must then take steps to convene a general meeting to appoint new directors."
+          ],
+          "dependency_explanation": "REQUIRES: A critical event where the company is left without any directors. ENABLES: Ensures the company has a functioning board to manage its affairs and fulfill its legal obligations until shareholders can appoint new directors."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "168_UE_1",
+          "trigger": "Director resigns from office",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "A director may resign from his office by giving a notice in writing to the company",
+          "linked_activity_id": "168_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "168_UE_2",
+          "trigger": "All directors resign or vacate office",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where all the directors of a company resign from their offices, or vacate their offices under section 167",
+          "linked_activity_id": "168_CA_6",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "171",
+      "compliance_activities": [
+        {
+          "activity_id": "171_CA_1",
+          "activity_title": "Company — Provide inspection of Directors' Register — During business hours",
+          "action_type": "shall be open for inspection during business hours",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The register kept under sub-section (1) of section 170",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "request by members",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "170_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "shall be open for inspection during business hours and the members shall have a right to take extracts therefrom and copies thereof, on a request by the members, be provided to them free of cost within thirty days; and",
+          "plain_language_summary": "The company must keep the register of its directors and key managerial personnel (maintained under Sec 170) open for inspection by members during business hours. Members have the right to inspect it and take extracts.",
+          "specific_actions": [
+            "1. Ensure the register of directors (from Sec 170) is physically available at the registered office.",
+            "2. Define and communicate the 'business hours' for inspection.",
+            "3. Upon a member's request, provide access to the register for inspection and allow them to take extracts."
+          ],
+          "dependency_explanation": "REQUIRES: The company must first prepare and maintain the register of directors as required by Section 170 (170_CA_1). ENABLES: This provides transparency to members regarding the company's management."
+        },
+        {
+          "activity_id": "171_CA_2",
+          "activity_title": "Company — Provide copies of Directors' Register to members — Within 30 days of request",
+          "action_type": "be provided to them free of cost within thirty days",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The register kept under sub-section (1) of section 170",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "members",
+          "form_reference": null,
+          "events": "request by the members",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "170_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "copies thereof, on a request by the members, be provided to them free of cost within thirty days",
+          "plain_language_summary": "If a member requests a copy of the register of directors, the company must provide it to them free of charge within 30 days of receiving the request. Refusal or delay can lead to an order from the Registrar.",
+          "specific_actions": [
+            "1. Log the date of receipt of a member's request for a copy of the register.",
+            "2. Prepare a copy of the complete and updated register.",
+            "3. Dispatch the copy to the member within the 30-day deadline and maintain proof of dispatch."
+          ],
+          "dependency_explanation": "REQUIRES: The company must maintain the register of directors (170_CA_1) and a member must request a copy. ENABLES: Fulfills a member's statutory right to information."
+        },
+        {
+          "activity_id": "171_CA_3",
+          "activity_title": "Company — Keep Directors' Register open at AGM — During AGM",
+          "action_type": "shall also be kept open for inspection at every annual general meeting of the company and shall be made accessible to any person attending the meeting.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The register kept under sub-section (1) of section 170",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "annual general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "at every annual general meeting of the company",
+          "event_type": "scheduled",
+          "depends_on": [
+            "170_CA_1",
+            "96_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "shall also be kept open for inspection at every annual general meeting of the company and shall be made accessible to any person attending the meeting.",
+          "plain_language_summary": "The company is required to have its register of directors and KMP available for inspection at every Annual General Meeting (AGM). Any person attending the meeting must be given access to it.",
+          "specific_actions": [
+            "1. Before the AGM, ensure the register of directors is updated.",
+            "2. Bring a physical or accessible digital copy of the register to the AGM venue.",
+            "3. Make it known to attendees that the register is available for inspection."
+          ],
+          "dependency_explanation": "REQUIRES: The company must maintain the register (170_CA_1) and hold an AGM (96_CA_1). ENABLES: Provides transparency to all AGM attendees, not just members."
+        },
+        {
+          "activity_id": "171_CA_4",
+          "activity_title": "Registrar — Order inspection and supply of copies — Upon application",
+          "action_type": "shall on an application made to him order immediate inspection and supply of copies required thereunder.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the Registrar",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "If any inspection as provided in clause (a) of sub-section (1) is refused, or if any copy required under that clause is not sent within thirty days from the date of receipt of such request",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "171_CA_1",
+            "171_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "If any inspection as provided in clause (a) of sub-section (1) is refused, or if any copy required under that clause is not sent within thirty days from the date of receipt of such request, the Registrar shall on an application made to him order immediate inspection and supply of copies required thereunder.",
+          "plain_language_summary": "If a company refuses to allow inspection of the directors' register or fails to provide a copy within 30 days of a request, the Registrar, upon receiving an application, must order the company to provide immediate inspection and supply the required copies.",
+          "specific_actions": [
+            "1. Receive an application from an aggrieved member.",
+            "2. Verify the company's failure to comply with the inspection or copy request.",
+            "3. Issue an order directing the company to immediately provide inspection and/or copies."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have defaulted on its obligations under 171_CA_1 or 171_CA_2. ENABLES: Provides a remedy for members whose right to information has been denied by the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "171_SE_1",
+          "event_name": "Annual General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Annual General Meeting",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "at every annual general meeting of the company",
+          "linked_activity_id": "171_CA_3"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "171_UE_1",
+          "trigger": "Member requests inspection or copy of Directors' Register",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "on a request by the members",
+          "linked_activity_id": "171_CA_1",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "246",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

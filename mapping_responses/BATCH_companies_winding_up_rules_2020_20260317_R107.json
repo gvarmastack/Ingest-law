@@ -1,0 +1,57 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R107",
+  "rule_no": "107",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate activity 469_CA_1 is an obligation for the Central Government to lay rules before Parliament, not a private party obligation. Rule 107 imposes an obligation on a 'creditor', which is a private party.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_8",
+    "activity_title": "Creditor — Deduct Trade Discounts from Debt — When proving debt in winding up",
+    "action_type": "shall deduct therefrom all trade discounts, if any",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A creditor proving his debt",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Proving a debt during the winding up of a company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up proceeding must be active and the creditor must be in the process of proving their debt. ENABLES: Correct calculation of the debt amount for claims in the liquidation process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "A creditor proving his debt shall deduct therefrom all trade discounts, if any.",
+    "plain_language_summary": "When a creditor submits a claim for a debt owed by a company that is being wound up, they must deduct any applicable trade discounts from the total amount claimed.",
+    "specific_actions": [
+      "1. Identify the total debt amount to be claimed from the company in winding up.",
+      "2. Review all transactions related to the debt to identify any applicable trade discounts.",
+      "3. Calculate the total value of all trade discounts.",
+      "4. Subtract the total trade discounts from the total debt amount to arrive at the net provable debt.",
+      "5. Use this net amount when formally proving the debt in the winding up proceedings."
+    ],
+    "source": "rules",
+    "source_rule": "107",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a creditor submits a claim for a debt owed by a company that is being wound up, they must deduct any applicable trade discounts from the total amount claimed."
+}

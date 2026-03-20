@@ -1,0 +1,65 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R30",
+  "rule_no": "30",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_19",
+    "activity_title": "Company — Indicate reasons for shortages or surplus from physical verification in cost records — Ongoing",
+    "action_type": "shall be indicated in the records",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "All companies required to maintain cost records.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Physical verification of stock reveals a shortage or surplus.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be conducting physical verification of its stock. ENABLES: This ensures accurate cost records, which are subject to cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Reasons for shortages or surplus arising out of such verifications and the method followed for adjusting the same in the cost of the goods or services shall be indicated in the records.",
+    "plain_language_summary": "When a company performs a physical check of its stock (like raw materials, finished goods, etc.) and finds a difference (shortage or surplus), it must record the reasons for this difference and how it was adjusted in the cost accounts.",
+    "specific_actions": [
+      "1. Conduct physical verification of all items held in stock.",
+      "2. Identify any shortages or surpluses compared to book records.",
+      "3. Determine the reasons for each identified shortage or surplus.",
+      "4. Decide on the method for adjusting the financial impact in the cost of goods or services.",
+      "5. Indicate the reasons for the variance and the adjustment method in the cost records."
+    ],
+    "source": "rules",
+    "source_rule": "30",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a company performs a physical check of its stock (like raw materials, finished goods, etc.) and finds a difference (shortage or surplus), it must record the reasons for this difference and how it was adjusted in the cost accounts."
+}

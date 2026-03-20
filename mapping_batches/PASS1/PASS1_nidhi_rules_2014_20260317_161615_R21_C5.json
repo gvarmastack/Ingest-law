@@ -1,0 +1,224 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R21_chunk5of37",
+  "rule_no": "21",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 5,
+  "total_chunks": 37,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "21",
+    "rule_title": "Filing of half yearly return",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(None) Every company covered under rule\n2 shall file half yearly return with the Registrar in Form NDH-3 along\nwith such fee as provided in Companies (Registration Offices and Fees)\nRules, 2014 within thirty days from the conclusion of each half year\nduly certified by a company secretary in practice or chartered\naccountant in practice or cost accountant in practice.",
+    "compliance_signals": [
+      "2 shall file half yearly return with the Registrar in Form NDH-3 along"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the conclusion of each half year\nduly certified by a company secretary in p"
+      }
+    ],
+    "form_references": [
+      "NDH-3"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "40_CA_1",
+      "action_type": "shall, before making such offer, make an application to one or more recognised stock exchange or exchanges and obtain permission for the securities to be dealt with in such stock exchange or exchanges.",
+      "obligated_party": "company",
+      "applicable_to": "Every company making public offer",
+      "compliance_type": "event_based",
+      "deadline_text": "before making such offer",
+      "form_reference": null,
+      "obligation_text": "Every company making public offer shall, before making such offer, make an application to one or more recognised stock exchange or exchanges and obtain permission for the securities to be dealt with i"
+    },
+    {
+      "activity_id": "40_CA_2",
+      "action_type": "shall also state the name or names of the stock exchange in which the securities shall be dealt with.",
+      "obligated_party": "company",
+      "applicable_to": "a prospectus states that an application under sub-section (1) has been made",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where a prospectus states that an application under sub-section (1) has been made, such prospectus shall also state the name or names of the stock exchange in which the securities shall be dealt with."
+    },
+    {
+      "activity_id": "40_CA_3",
+      "action_type": "shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than for adjustment against allotment of securities where the securities have been permitted to be dealt with in the stock exchange or stock exchanges specified in the prospectus; or for the repayment of monies within the time specified by the Securities and Exchange Board, received from applicants in pursuance of the prospectus, where the company is for any other reason unable to allot securities.",
+      "obligated_party": "company",
+      "applicable_to": "All monies received on application from the public for subscription to the securities",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "All monies received on application from the public for subscription to the securities shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than—"
+    },
+    {
+      "activity_id": "41_CA_1",
+      "action_type": "issue depository receipts in any foreign country in such manner, and subject to such conditions, as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company may, after passing a special resolution in its general meeting, issue depository receipts in any foreign country in such manner, and subject to such conditions, as may be prescribed."
+    },
+    {
+      "activity_id": "42_CA_1",
+      "action_type": "shall be paid through cheque or demand draft or other banking channels but not by cash",
+      "obligated_party": "other",
+      "applicable_to": "All monies payable towards subscription of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "All monies payable towards subscription of securities under this section shall be paid through cheque or demand draft or other banking channels but not by cash."
+    },
+    {
+      "activity_id": "42_CA_2",
+      "action_type": "shall allot its securities within sixty days from the date of receipt of the application money for such securities",
+      "obligated_party": "company",
+      "applicable_to": "A company making an offer or invitation under this section",
+      "compliance_type": "event_based",
+      "deadline_text": "within sixty days",
+      "form_reference": null,
+      "obligation_text": "A company making an offer or invitation under this section shall allot its securities within sixty days from the date of receipt of the application money for such securities and if the company is not "
+    },
+    {
+      "activity_id": "42_CA_3",
+      "action_type": "shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment against allotment of securities; or (b) for the repayment of monies where the company is unable to allot securities.",
+      "obligated_party": "company",
+      "applicable_to": "monies received on application under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that monies received on application under this section shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment ag"
+    },
+    {
+      "activity_id": "42_CA_4",
+      "action_type": "shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter",
+      "obligated_party": "company",
+      "applicable_to": "complete information about such offer",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "and complete information about such offer shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter."
+    },
+    {
+      "activity_id": "42_CA_5",
+      "action_type": "shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "a company makes any allotment of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Whenever a company makes any allotment of securities under this section, it shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all "
+    },
+    {
+      "activity_id": "42_CA_6",
+      "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty."
+    },
+    {
+      "activity_id": "45_CA_1",
+      "action_type": "shall be distinguished by its distinctive number",
+      "obligated_party": "company",
+      "applicable_to": "Every share in a company having a share capital",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every share in a company having a share capital shall be distinguished by its distinctive number:"
+    },
+    {
+      "activity_id": "48_CA_1",
+      "action_type": "shall, within thirty days of the date of the order of the Tribunal, file a copy thereof with the Registrar.",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of the date of the order of the Tribunal",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The company shall, within thirty days of the date of the order of the Tribunal, file a copy thereof with the Registrar."
+    },
+    {
+      "activity_id": "49_CA_1",
+      "action_type": "shall be made on a uniform basis on all shares falling under that class.",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where any calls for further share capital are made on the shares of a class, such calls shall be made on a uniform basis on all shares falling under that class."
+    },
+    {
+      "activity_id": "52_CA_1",
+      "action_type": "shall be transferred to a ―securities premium account‖",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where a company issues shares at a premium, whether for cash or otherwise, a sum equal to the aggregate amount of the premium received on those shares shall be transferred to a ―securities premium acc"
+    },
+    {
+      "activity_id": "53_CA_1",
+      "action_type": "shall not issue shares at a discount.",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Except as provided in section 54, a company shall not issue shares at a discount."
+    },
+    {
+      "activity_id": "55_CA_1",
+      "action_type": "shall, after the commencement of this Act, issue any preference shares which are irredeemable",
+      "obligated_party": "company",
+      "applicable_to": "No company limited by shares",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company limited by shares shall, after the commencement of this Act, issue any preference shares which are irredeemable."
+    },
+    {
+      "activity_id": "55_CA_2",
+      "action_type": "shall, out of such profits, be transferred, a sum equal to the nominal amount of the shares to be redeemed, to a reserve, to be called the Capital Redemption Reserve Account",
+      "obligated_party": "company",
+      "applicable_to": "where such shares are proposed to be redeemed out of the profits of the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "where such shares are proposed to be redeemed out of the profits of the company, there shall, out of such profits, be transferred, a sum equal to the nominal amount of the shares to be redeemed, to a "
+    }
+  ]
+}

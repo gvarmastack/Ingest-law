@@ -1,0 +1,332 @@
+```json
+{
+  "batch_id": "BATCH_072",
+  "batch_no": 72,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "342",
+      "compliance_activities": [
+        {
+          "activity_id": "342_CA_1",
+          "activity_title": "Company Liquidator — Report offence to Registrar — Forthwith during voluntary winding up",
+          "action_type": "shall forthwith report the matter to the Registrar and shall furnish to him such information and give to him such access to and facilities for inspecting and taking copies of any books and papers, being information or books and papers in the possession or under the control of the Company Liquidator and relating to the matter in question, as the Registrar may require",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "he",
+          "deadline_text": "forthwith",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "If it appears to the Company Liquidator in the course of a voluntary winding up that any person,who is or has been an officer, or any member, of the company has been guilty of any offence in relation to the company under this Act",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "If it appears to the Company Liquidator in the course of a voluntary winding up that any person,who is or has been an officer, or any member, of the company has been guilty of any offence in relation to the company under this Act, he shall forthwith report the matter to the Registrar and shall furnish to him such information and give to him such access to and facilities for inspecting and taking copies of any books and papers, being information or books and papers in the possession or under the control of the Company Liquidator and relating to the matter in question, as the Registrar may require.",
+          "plain_language_summary": "During a voluntary winding up, if the Company Liquidator believes an officer or member has committed an offence related to the company, the liquidator must immediately report it to the Registrar. They must also provide the Registrar with all necessary information, books, and papers related to the matter.",
+          "specific_actions": [
+            "1. Identify a potential offence committed by an officer or member during the voluntary winding up process.",
+            "2. Immediately prepare a report detailing the suspected offence.",
+            "3. Submit the report to the Registrar without delay.",
+            "4. Provide the Registrar with access to all relevant books, papers, and information under the liquidator's control."
+          ],
+          "dependency_explanation": "REQUIRES: The Company Liquidator must form an opinion that an offence has been committed by an officer or member. ENABLES: This report may trigger a further inquiry or prosecution by the Central Government."
+        },
+        {
+          "activity_id": "342_CA_2",
+          "activity_title": "Liquidator/Officer/Agent — Assist in prosecution — When prosecution is instituted",
+          "action_type": "shall be the duty of the liquidator and of every person, who is or has been an officer and agent of the company to give all assistance in connection with the prosecution which he is reasonably able to give",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the liquidator and of every person, who is or has been an officer and agent of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "When any prosecution is instituted under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "When any prosecution is instituted under this section, it shall be the duty of the liquidator and of every person, who is or has been an officer and agent of the company to give all assistance in connection with the prosecution which he is reasonably able to give.",
+          "plain_language_summary": "If a prosecution is initiated under this section, it is the duty of the liquidator, as well as all current and former officers and agents (including bankers, legal advisors, and auditors), to provide all reasonable assistance for the prosecution. Failure to assist results in a significant fine.",
+          "specific_actions": [
+            "1. Be aware that a prosecution has been instituted under this section.",
+            "2. Cooperate fully with the prosecuting authorities.",
+            "3. Provide any information, documents, or testimony reasonably requested for the prosecution.",
+            "4. Understand that failure to assist is a punishable offence."
+          ],
+          "dependency_explanation": "REQUIRES: A prosecution must be instituted under this section. ENABLES: Facilitates the legal process against delinquent officers or members."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "342_UE_1",
+          "trigger": "Discovery of offence by liquidator in voluntary winding up",
+          "category": "Fraud Discovery",
+          "urgency_level": "high",
+          "trigger_phrase": "If it appears to the Company Liquidator in the course of a voluntary winding up that any person,who is or has been an officer, or any member, of the company has been guilty of any offence in relation to the company under this Act",
+          "linked_activity_id": "342_CA_1",
+          "response_window": "forthwith"
+        },
+        {
+          "event_id": "342_UE_2",
+          "trigger": "Institution of prosecution against delinquent officers/members",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "When any prosecution is instituted under this section",
+          "linked_activity_id": "342_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "342_PEN_1",
+          "related_activity_id": "342_CA_2",
+          "defaulting_party": "other",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a person fails or neglects to give assistance required by sub-section (5), he shall be liable to pay fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "A person who fails to provide required assistance for a prosecution is liable for a fine between ₹25,000 and ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "346",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "347",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "347_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": 50000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If any person acts in contravention of any rule framed or an order made under sub-section (3), he shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to fifty thousand rupees, or with both.",
+          "penalty_summary": "Anyone contravening rules about the preservation of a wound-up company's books faces imprisonment up to 6 months, a fine up to ₹50,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "348",
+      "compliance_activities": [
+        {
+          "activity_id": "348_CA_1",
+          "activity_title": "Company Liquidator — File annual statement of pending liquidation — Annually if winding up exceeds one year",
+          "action_type": "shall, unless he is exempted from so doing either wholly or in part by the Central Government, within two months of the expiry of such year and thereafter until the winding up is concluded, at intervals of not more than one year or at such shorter intervals, if any, as may be prescribed, file a statement in such form containing such particulars as may be prescribed, duly audited, by a person qualified to act as auditor of the company, with respect to the proceedings in, and position of, the liquidation",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": "within two months of the expiry of such year",
+          "deadline_days": 60,
+          "frequency": "yearly",
+          "schedule_anchor": "expiry of one year from commencement of winding up",
+          "authority": "Tribunal, Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "If the winding up of a company is not concluded within one year after its commencement",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "348_CA_2",
+            "348_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that no such audit as is referred to in this sub-section shall be necessary where the provisions of section 294 apply."
+          ],
+          "obligation_text": "If the winding up of a company is not concluded within one year after its commencement, the Company Liquidator shall, unless he is exempted from so doing either wholly or in part by the Central Government, within two months of the expiry of such year and thereafter until the winding up is concluded, at intervals of not more than one year or at such shorter intervals, if any, as may be prescribed, file a statement in such form containing such particulars as may be prescribed, duly audited, by a person qualified to act as auditor of the company, with respect to the proceedings in, and position of, the liquidation,—",
+          "plain_language_summary": "If a company's winding up takes longer than one year, the Company Liquidator must file an audited statement on the liquidation's status. This must be done within two months after the first year ends, and then annually thereafter, with the Tribunal (for Tribunal winding up) or the Registrar (for voluntary winding up), unless exempted by the Central Government.",
+          "specific_actions": [
+            "1. Track the commencement date of the winding up.",
+            "2. If not concluded within one year, prepare a statement of liquidation proceedings and position.",
+            "3. Get the statement duly audited by a qualified auditor (unless exempt under Sec 294).",
+            "4. File the audited statement with the Tribunal or Registrar within two months of the year's expiry.",
+            "5. Repeat this filing annually until the winding up is concluded."
+          ],
+          "dependency_explanation": "REQUIRES: The winding up process must have been ongoing for at least one year. ENABLES: This filing triggers the obligation to simultaneously file a copy with the Registrar (348_CA_2) and, for Government companies, with the relevant government (348_CA_3)."
+        },
+        {
+          "activity_id": "348_CA_2",
+          "activity_title": "Company Liquidator — File copy of statement with Registrar — Simultaneously with Tribunal filing",
+          "action_type": "a copy shall simultaneously be filed with the Registrar and shall be kept by him along with the other records of the company",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": "simultaneously",
+          "deadline_days": 0,
+          "frequency": "yearly",
+          "schedule_anchor": "Filing of statement with Tribunal",
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "When the statement is filed with the Tribunal under clause (a) of sub-section (1)",
+          "event_type": "scheduled",
+          "depends_on": [
+            "348_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "When the statement is filed with the Tribunal under clause (a) of sub-section (1), a copy shall simultaneously be filed with the Registrar and shall be kept by him along with the other records of the company.",
+          "plain_language_summary": "When the Company Liquidator files the annual statement of pending liquidation with the Tribunal, a copy of that same statement must be filed with the Registrar at the same time. The Registrar will then keep this copy with the company's records.",
+          "specific_actions": [
+            "1. Prepare the copy of the statement being filed with the Tribunal.",
+            "2. File the copy with the Registrar concurrently with the Tribunal filing.",
+            "3. Ensure the filing is acknowledged by the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: The annual statement of pending liquidation must be filed with the Tribunal (348_CA_1). ENABLES: Ensures the Registrar's records are kept up-to-date during a prolonged liquidation."
+        },
+        {
+          "activity_id": "348_CA_3",
+          "activity_title": "Company Liquidator — Forward liquidation statement to Government — For Government companies",
+          "action_type": "shall forward a copy thereof—",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Filing of statement of pending liquidation",
+          "authority": "Central Government, State Government",
+          "form_reference": null,
+          "events": "Where a statement referred to in sub-section (1) relates to a Government company in liquidation",
+          "event_type": "scheduled",
+          "depends_on": [
+            "348_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where a statement referred to in sub-section (1) relates to a Government company in liquidation, the Company Liquidator shall forward a copy thereof—",
+          "plain_language_summary": "If the company being liquidated is a Government company, the Company Liquidator must send a copy of the annual liquidation status statement to the Central Government and/or State Government, depending on which government is a member of the company.",
+          "specific_actions": [
+            "1. Identify if the company in liquidation is a Government company.",
+            "2. Determine which government(s) (Central, State, or both) are members.",
+            "3. Forward a copy of the annual liquidation statement (filed under 348_CA_1) to the appropriate government(s)."
+          ],
+          "dependency_explanation": "REQUIRES: The annual statement of pending liquidation must be prepared and filed (348_CA_1). ENABLES: Informs the government stakeholders of the progress of the liquidation."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "348_SE_1",
+          "event_name": "Winding up not concluded within one year",
+          "category": "Winding Up",
+          "calendar_anchor": "one year after commencement of winding up",
+          "recurrence_rule": "Annually, within 2 months of the anniversary, until concluded",
+          "trigger_phrase": "If the winding up of a company is not concluded within one year after its commencement",
+          "linked_activity_id": "348_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "348_PEN_1",
+          "related_activity_id": "348_CA_1",
+          "defaulting_party": "liquidator",
+          "fine_min_inr": null,
+          "fine_max_inr": 5000,
+          "per_day_fine_inr": 5000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a Company Liquidator contravenes the provisions of this section, the Company Liquidator shall be punishable with fine which may extend to five thousand rupees for every day during which the failure continues.",
+          "penalty_summary": "A Company Liquidator who fails to file the required liquidation statements is punishable with a fine of up to ₹5,000 for every day the default continues."
+        },
+        {
+          "penalty_id": "348_PEN_2",
+          "related_activity_id": "348_CA_1",
+          "defaulting_party": "liquidator",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a Company Liquidator makes wilful default in causing the statement referred to in sub-section (1) audited by a person who is not qualified to act as an auditor of the company, the Company Liquidator shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to one lakh rupees, or with both.",
+          "penalty_summary": "A Company Liquidator who wilfully gets the liquidation statement audited by an unqualified person faces imprisonment up to 6 months, a fine up to ₹1,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "367",
+      "compliance_activities": [
+        {
+          "activity_id": "367_CA_1",
+          "activity_title": "Registrar — Certify incorporation of existing company — Upon compliance and fee payment",
+          "action_type": "shall certify under his hand that the company applying for registration is incorporated as a company under this Act, and in the case of a limited company that it is limited and thereupon the company shall be so incorporated",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "the Registrar",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "On compliance with the requirements of this Chapter with respect to registration, and on payment of such fees, if any, as are payable under section 403",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "On compliance with the requirements of this Chapter with respect to registration, and on payment of such fees, if any, as are payable under section 403, the Registrar shall certify under his hand that the company applying for registration is incorporated as a company under this Act, and in the case of a limited company that it is limited and thereupon the company shall be so incorporated.",
+          "plain_language_summary": "Once an existing company has met all registration requirements under this Chapter and paid the necessary fees, the Registrar must issue a certificate of incorporation. This certificate confirms the company is now incorporated under the Companies Act, 2013.",
+          "specific_actions": [
+            "1. Verify that the applying company has complied with all registration requirements of the Chapter.",
+            "2. Confirm that all applicable fees under section 403 have been paid.",
+            "3. Issue a signed certificate of incorporation.",
+            "4. Ensure the certificate specifies if the company is a limited company."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have completed all registration formalities and paid all fees. ENABLES: The company becomes officially incorporated under the Companies Act, 2013."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "367_UE_1",
+          "trigger": "Compliance with registration requirements for existing company",
+          "category": "Incorporation",
+          "urgency_level": "critical",
+          "trigger_phrase": "On compliance with the requirements of this Chapter with respect to registration, and on payment of such fees, if any, as are payable under section 403",
+          "linked_activity_id": "367_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

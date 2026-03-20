@@ -1,0 +1,394 @@
+{
+  "batch_id": "BATCH_044_A",
+  "batch_no": "44.1",
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "196",
+      "compliance_activities": [
+        {
+          "activity_id": "196_CA_1",
+          "activity_title": "Company — Prohibition on Simultaneous MD and Manager — Ongoing",
+          "action_type": "shall appoint or employ at the same time a managing director and a manager.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No company\nshall appoint or employ at the same time a managing director and a manager.",
+          "plain_language_summary": "A company is prohibited from appointing or employing both a managing director and a manager at the same time. This is a continuous obligation to ensure there is no overlap in these two specific roles.",
+          "specific_actions": [
+            "1. Review the company's key managerial personnel structure.",
+            "2. Ensure that if a Managing Director is appointed, no individual is designated as a 'Manager'.",
+            "3. Ensure that if a Manager is appointed, no individual is designated as a 'Managing Director'.",
+            "4. Document the distinct roles in Board resolutions and appointment letters."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "196_CA_2",
+          "activity_title": "Company — Appoint MD/WTD/Manager for Maximum 5-Year Term — Per Appointment",
+          "action_type": "shall appoint or re-appoint any person as its managing director, whole-time director\nor manager for a term exceeding five years at a time:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment or re-appointment any person as its managing director, whole-time director\nor manager",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that no re-appointment shall be made earlier than one year before the expiry of his term."
+          ],
+          "obligation_text": "No company shall appoint or re-appoint any person as its managing director, whole-time director\nor manager for a term exceeding five years at a time:",
+          "plain_language_summary": "A company cannot appoint or re-appoint a managing director, whole-time director, or manager for a term longer than five years at once. Additionally, any re-appointment cannot be made more than one year before the current term expires.",
+          "specific_actions": [
+            "1. When drafting an appointment or re-appointment contract for an MD, WTD, or Manager, set the term to a maximum of five years.",
+            "2. For re-appointments, verify that the re-appointment is being made within the final year of the current term.",
+            "3. Ensure the term of appointment is clearly stated in the Board and General Meeting resolutions."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "196_CA_3",
+          "activity_title": "Company — Do Not Appoint Disqualified Persons as MD/WTD/Manager — Ongoing",
+          "action_type": "shall appoint or continue the employment of any person as managing director,\nwhole-time director or manager who —",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment or continuation of employment of any person as managing director, whole-time director or manager",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that appointment of a person who has attained the age of seventy years may be made by\npassing a special resolution in which case the explanatory statement annexed to the notice for such\nmotion shall indicate the justification for appointing such person;"
+          ],
+          "obligation_text": "No company shall appoint or continue the employment of any person as managing director,\nwhole-time director or manager who — (a) is below the age of twenty-one years or has attained the age of seventy years: (b) is an undischarged insolvent or has at any time been adjudged as an insolvent; (c) has at any time suspended payment to his creditors or makes, or has at any time made, a\ncomposition with them; or (d) has at any time been convicted by a court of an offence and sentenced for a period of more\nthan six months.",
+          "plain_language_summary": "A company is prohibited from appointing or continuing the employment of a person as MD, WTD, or Manager if they are under 21, an undischarged insolvent, have suspended payments to creditors, or have been convicted of an offense with a sentence over six months. An exception exists for individuals over 70, who can be appointed via a special resolution.",
+          "specific_actions": [
+            "1. Before appointing an MD, WTD, or Manager, obtain a declaration confirming they are not disqualified under any of the specified conditions.",
+            "2. Verify the appointee's age. If over 70, ensure a special resolution is passed.",
+            "3. Conduct due diligence to check for insolvency or criminal conviction records.",
+            "4. For appointments of persons over 70, include a detailed justification in the explanatory statement to the general meeting notice."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "196_CA_4",
+          "activity_title": "Board — Approve MD/WTD/Manager Appointment and Remuneration — At Board Meeting",
+          "action_type": "shall be appointed and the terms and conditions of such appointment and remuneration\npayable be approved by the Board of Directors at a meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "a managing director, whole-time director\nor manager",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": "appointment of a managing director, whole-time director or manager",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "196_CA_5"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of section 197 and Schedule V, a managing director, whole-time director\nor manager shall be appointed and the terms and conditions of such appointment and remuneration\npayable be approved by the Board of Directors at a meeting which shall be subject to approval by a\nresolution at the next general meeting of the company and by the Central Government in case such\nappointment is at variance to the conditions specified in that Schedule:",
+          "plain_language_summary": "The appointment of an MD, WTD, or Manager, along with their terms, conditions, and remuneration, must first be approved by the Board of Directors at a formal meeting. This Board approval is a prerequisite for seeking subsequent approval from the company's members at a general meeting.",
+          "specific_actions": [
+            "1. Convene a Board meeting to consider the appointment.",
+            "2. Present the proposed terms, conditions, and remuneration package to the Board.",
+            "3. Pass a Board resolution approving the appointment and its terms.",
+            "4. Ensure the notice for the meeting includes all required details about the appointment and any director interests."
+          ],
+          "dependency_explanation": "REQUIRES: Compliance with remuneration limits under Section 197 and Schedule V. ENABLES: The appointment can then be put to the general meeting for member approval (196_CA_5)."
+        },
+        {
+          "activity_id": "196_CA_5",
+          "activity_title": "Company — Obtain Shareholder Approval for MD/WTD/Manager Appointment — At Next General Meeting",
+          "action_type": "shall be subject to approval by a resolution at the next general meeting of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a managing director, whole-time director\nor manager",
+          "deadline_text": "at the next general meeting",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "General Meeting",
+          "form_reference": null,
+          "events": "appointment of a managing director, whole-time director or manager",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of section 197 and Schedule V, a managing director, whole-time director\nor manager shall be appointed and the terms and conditions of such appointment and remuneration\npayable be approved by the Board of Directors at a meeting which shall be subject to approval by a\nresolution at the next general meeting of the company and by the Central Government in case such\nappointment is at variance to the conditions specified in that Schedule:",
+          "plain_language_summary": "After the Board approves the appointment of an MD, WTD, or Manager, the company must get it approved by the shareholders via a resolution at the next general meeting. If the appointment terms differ from Schedule V, Central Government approval is also needed.",
+          "specific_actions": [
+            "1. After Board approval, add a resolution for the appointment to the agenda of the next general meeting.",
+            "2. Ensure the meeting notice includes the full terms, conditions, and remuneration details.",
+            "3. Conduct the vote and pass the required resolution at the general meeting.",
+            "4. If appointment terms vary from Schedule V, apply for Central Government approval."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have first approved the appointment at a meeting (196_CA_4). ENABLES: Finalizes the validity of the appointment."
+        },
+        {
+          "activity_id": "196_CA_6",
+          "activity_title": "Company — File Return of MD/WTD/Manager Appointment with Registrar — Within 60 days of appointment",
+          "action_type": "shall be filed within sixty days of such\nappointment with the Registrar.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a return in the prescribed form",
+          "deadline_text": "within sixty days of such\nappointment",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "such\nappointment",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that a return in the prescribed form shall be filed within sixty days of such\nappointment with the Registrar.",
+          "plain_language_summary": "A company must file a return in the prescribed form with the Registrar of Companies within 60 days of appointing an MD, WTD, or Manager. This filing formally notifies the authorities of the appointment.",
+          "specific_actions": [
+            "1. Note the effective date of the appointment.",
+            "2. Prepare the prescribed return form (e.g., Form MR-1) with details of the appointment.",
+            "3. File the form with the Registrar via the MCA portal within the 60-day deadline.",
+            "4. Retain the filing acknowledgement for company records."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment must have been made (196_CA_4). ENABLES: Completes the statutory reporting for the appointment."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "196_UE_1",
+          "trigger": "Appointment of MD, WTD, or Manager",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "appointment of a managing director, whole-time director or manager",
+          "linked_activity_id": "196_CA_4",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "198",
+      "compliance_activities": [
+        {
+          "activity_id": "198_CA_1",
+          "activity_title": "Company — Calculate Net Profits for Managerial Remuneration — Annually",
+          "action_type": "shall be given for the sums specified in sub-section (2), and credit shall not be given for\nthose specified in sub-section (3); and the sums specified in sub-section (4) shall be deducted, and those specified in sub-section (5)\nshall not be deducted.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "In computing the net profits of a company in any financial year for\nthe purpose of section 197,—",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "In computing the net profits of a company in any financial year for\nthe purpose of section 197",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that where the amount for which any fixed asset is sold exceeds the written-down value\nthereof, credit shall be given for so much of the excess as is not higher than the difference between\nthe original cost of that fixed asset and its written-down value;"
+          ],
+          "obligation_text": "In computing the net profits of a company in any financial year for\nthe purpose of section 197,— (a) credit shall be given for the sums specified in sub-section (2), and credit shall not be given for\nthose specified in sub-section (3); and (b) the sums specified in sub-section (4) shall be deducted, and those specified in sub-section (5)\nshall not be deducted.",
+          "plain_language_summary": "When calculating the net profits of a company for any financial year to determine managerial remuneration under Section 197, the company must follow specific accounting rules. It must give credit for certain sums (like government subsidies), not give credit for others (like profit on sale of forfeited shares), and deduct or not deduct specific expenses as laid out in subsections (4) and (5).",
+          "specific_actions": [
+            "1. Identify all government bounties and subsidies received and give credit for them in the net profit calculation.",
+            "2. Exclude profits from share premiums, sale of forfeited shares, and capital profits from the calculation.",
+            "3. Deduct all specified working charges, director remuneration, taxes, interest, and other expenses listed in subsection (4).",
+            "4. Do not deduct income tax or voluntary compensation payments as specified in subsection (5).",
+            "5. Finalize the net profit figure strictly according to these inclusions and exclusions to ensure compliance with Section 197 remuneration limits."
+          ],
+          "dependency_explanation": "REQUIRES: This calculation is performed for the purpose of applying the managerial remuneration limits set out in Section 197. ENABLES: Correct determination of the maximum permissible managerial remuneration for a financial year."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "198_SE_1",
+          "event_name": "Computation of Net Profits for Managerial Remuneration",
+          "category": "Financial Year Close",
+          "calendar_anchor": "financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "In computing the net profits of a company in any financial year for\nthe purpose of section 197",
+          "linked_activity_id": "198_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "204",
+      "compliance_activities": [
+        {
+          "activity_id": "204_CA_1",
+          "activity_title": "Company — Annex Secretarial Audit Report to Board's Report — Annually",
+          "action_type": "shall annex with its Board‘s report made in terms of\nsub-section (3) of section 134, a secretarial audit report, given by a company secretary in practice, in such\nform as may be prescribed.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every listed company and a company belonging\nto other class of companies as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Board's report preparation",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Board‘s report made in terms of\nsub-section (3) of section 134",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every listed company and a company belonging\nto other class of companies as may be prescribed shall annex with its Board‘s report made in terms of\nsub-section (3) of section 134, a secretarial audit report, given by a company secretary in practice, in such\nform as may be prescribed.",
+          "plain_language_summary": "Every listed company and other prescribed classes of companies must attach a secretarial audit report to their annual Board's report. This audit must be conducted by a practicing Company Secretary and submitted in the prescribed format (Form MR-3).",
+          "specific_actions": [
+            "1. Appoint a Company Secretary in Practice to conduct the secretarial audit for the financial year.",
+            "2. Provide all necessary assistance and records to the auditor (as per 204_CA_2).",
+            "3. Obtain the signed secretarial audit report from the Company Secretary in Practice.",
+            "4. Attach the secretarial audit report as an annexure to the final Board's Report prepared under Section 134."
+          ],
+          "dependency_explanation": "REQUIRES: The Board's Report must be prepared under Section 134 (134_CA_1). ENABLES: Fulfills a key component of the annual reporting requirements for larger companies."
+        },
+        {
+          "activity_id": "204_CA_2",
+          "activity_title": "Company — Provide Assistance to Secretarial Auditor — During Audit",
+          "action_type": "to give all assistance and facilities to the company secretary in\npractice, for auditing the secretarial and related records of the company.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "company secretary in practice",
+          "form_reference": null,
+          "events": "auditing the secretarial and related records of the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "204_CA_1"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "It shall be the duty of the company to give all assistance and facilities to the company secretary in\npractice, for auditing the secretarial and related records of the company.",
+          "plain_language_summary": "It is the company's duty to provide the practicing Company Secretary with all necessary help, facilities, and access to records required to conduct the secretarial audit effectively.",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the secretarial auditor.",
+            "2. Provide timely access to statutory registers, minute books, filings, and other requested documents.",
+            "3. Make relevant officers and directors available for explanations and clarifications.",
+            "4. Ensure a cooperative environment for the audit to be completed."
+          ],
+          "dependency_explanation": "REQUIRES: A secretarial auditor must have been appointed. ENABLES: The completion of the secretarial audit report (204_CA_1)."
+        },
+        {
+          "activity_id": "204_CA_3",
+          "activity_title": "Board — Explain Qualifications in Secretarial Audit Report — In Board's Report",
+          "action_type": "shall\nexplain in full any qualification or observation or other remarks made by the company secretary in\npractice in his report under sub-section (1).",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Board of Directors, in their report made in terms of sub-section (3) of section 134,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Board's report preparation",
+          "authority": null,
+          "form_reference": null,
+          "events": "report made in terms of sub-section (3) of section 134",
+          "event_type": "scheduled",
+          "depends_on": [
+            "204_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board of Directors, in their report made in terms of sub-section (3) of section 134, shall\nexplain in full any qualification or observation or other remarks made by the company secretary in\npractice in his report under sub-section (1).",
+          "plain_language_summary": "If the secretarial audit report contains any qualifications, negative observations, or other remarks, the Board of Directors must provide a full explanation for them within the Board's Report.",
+          "specific_actions": [
+            "1. Review the secretarial audit report for any qualifications, observations, or adverse remarks.",
+            "2. Discuss the remarks at a Board meeting and formulate a response.",
+            "3. Draft a detailed explanation for each remark.",
+            "4. Incorporate these explanations into the final Board's Report before it is signed."
+          ],
+          "dependency_explanation": "REQUIRES: The secretarial audit report must be complete (204_CA_1) and the Board's Report must be in preparation (134_CA_1). ENABLES: Provides transparency to shareholders regarding any compliance issues identified by the secretarial auditor."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "204_SE_1",
+          "event_name": "Preparation of Board's Report",
+          "category": "Board Meeting",
+          "calendar_anchor": "Annual Board's Report preparation",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "Board‘s report made in terms of\nsub-section (3) of section 134",
+          "linked_activity_id": "204_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "204_PEN_1",
+          "related_activity_id": "204_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company or any officer of the company or the company secretary in practice, contravenes the\nprovisions of this section, the company, every officer of the company or the company secretary in\npractice, who is in default, shall be punishable with fine which shall not be less than one lakh rupees but\nwhich may extend to five lakh rupees.",
+          "penalty_summary": "The company, any defaulting officer, or the practicing company secretary shall be fined a minimum of ₹1,00,000, which may extend to ₹5,00,000 for non-compliance."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

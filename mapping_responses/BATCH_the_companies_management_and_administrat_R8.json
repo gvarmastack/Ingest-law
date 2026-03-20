@@ -1,0 +1,71 @@
+{
+  "batch_id": "the_companies_management_and_administrat_R8",
+  "rule_no": "8",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 8 creates a new obligation for a Company Secretary or other authorised person to authenticate register entries. This is a distinct procedural step not covered by any of the candidate activities, which relate to maintaining registers (88_CA_1), making declarations (89_CA_*), or filing returns (92_CA_*). The rule specifies *how* the maintained register must be validated, which is a new compliance action.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_88_(AR_4",
+    "activity_title": "Company Secretary — Authenticate Entries in Registers — After entries are made",
+    "action_type": "shall be authenticated by the company secretary of the company or by any other person authorised by the Board for the purpose",
+    "compliance_type": "event_based",
+    "obligated_party": "company_secretary",
+    "applicable_to": "The company secretary of the company or any other person authorised by the Board for the purpose.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "When entries are made in the registers maintained under section 88.",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Entries made in the register of members, register of debenture-holders, or other security holders, including the foreign register.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "88"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A register must be maintained under Section 88 and entries made within it. The Board must pass a resolution to authorize a person if it is not the Company Secretary. ENABLES: This authentication ensures the legal validity of the register entries, which is a prerequisite for inspections, corporate actions, and evidence in legal proceedings.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "The entries in the registers maintained under section 88 and index included therein shall be authenticated by the company secretary of the company or by any other person authorised by the Board for the purpose, and the date of the board resolution authorising the same shall be mentioned.",
+    "plain_language_summary": "The Company Secretary, or another person authorized by the Board, must authenticate all entries made in the company's statutory registers (like the register of members) maintained under Section 88. This includes signing each entry in the foreign register. The date of the Board resolution authorizing this must also be recorded.",
+    "specific_actions": [
+      "1. For domestic registers, authenticate the entries by the Company Secretary or a Board-authorised person.",
+      "2. Record the date of the Board resolution that authorised the person performing the authentication.",
+      "3. For foreign registers, authenticate each entry by appending a signature by the Company Secretary or a Board-authorised person."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "88",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Company Secretary, or another person authorized by the Board, must authenticate all entries made in the company's statutory registers (like the register of members) maintained under Section 88. This includes signing each entry in the foreign register. The date of the Board resolution authorizing this must also be recorded."
+}

@@ -1,0 +1,1236 @@
+{
+  "BATCH_ID": "RULE_BATCH_085",
+  "BATCH_NO": 85,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Auditor’s Report) Order, 2015",
+  "doc_stem": "the-companies-auditors-report-order-2015-caro-2015-wef-01-04-2014-20260317-161221",
+  "authorising_sections": [
+    "143",
+    "3"
+  ],
+  "rule_count": 4,
+  "rules": [
+    {
+      "rule_no": "1",
+      "rule_title": "Short title, application and commencement",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "This order may\nbe called the Companies (Auditor’s Report) Order, 2015."
+        },
+        {
+          "subsection_no": "2",
+          "text": "It shall apply to every company including a foreign company as\ndefined in clause (42) of section 2 of the Companies Act, 2013 (18 of\n2013) [hereinafter referred to as the Companies Act], except –",
+          "clauses": [
+            {
+              "clause_no": "i",
+              "text": "a banking company as defined in clause (c) of section 5 of the\nBanking Regulation Act, 1949 (10 of 1949);"
+            },
+            {
+              "clause_no": "ii",
+              "text": "an insurance company as defined under the Insurance\nAct,1938 (4 of 1938);",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "a company licensed to operate under section 8 of the\nCompanies Act;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "a One Person Company as defined under clause (62) of section\n2 of the Companies Act and a small company as defined under\nclause (85) of section 2 of the Companies Act; and"
+            },
+            {
+              "clause_no": "v",
+              "text": "a private limited company with a paid up capital and reserves\n\nnot more than rupees fifty lakh and which does not have loan\noutstanding exceeding rupees twenty five lakh from any bank or\nfinancial institution and does not have a turnover exceeding\nrupees five crore at any point of time during the financial year."
+            }
+          ]
+        },
+        {
+          "subsection_no": "3",
+          "text": "It shall come into force on the date of its publication in the Official\nGazette."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "2",
+          "5",
+          "8"
+        ],
+        "fee_schedule": [
+          {
+            "amount_text": "fifty lakh and which does not have loan\noutstanding exceeding rupees twenty five lakh from any bank or\nfinancial institution and does not have a turnover exceeding\nrupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          }
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "skip"
+    },
+    {
+      "rule_no": "2",
+      "rule_title": "Auditor’s report to contain matters specified in paragraphs 3 and 4",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Every report made by the auditor under section 143 of the\nCompanies Act, on the accounts of every company examined by him to\nwhich this Order applies for the financial year commencing on or after\n1st April, 2014, shall contain the matters specified in paragraphs 3 and\n4."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "143"
+        ],
+        "compliance_signals": [
+          "1st April, 2014, shall contain the matters specified in paragraphs 3 and"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "143_CA_1",
+          "activity_title": "Auditor — Right of access to company records — At all times",
+          "obligation_text": "Every auditor of a company\nshall have a right of access at all times to the books of account and vouchers of the company, whether\nkept at the registered office of the company or at any other place and",
+          "plain_language_summary": "The auditor of a company has a legal right to access the company's books, accounts, and vouchers at any time, regardless of where they are kept. The a",
+          "specific_actions": [
+            "1. Identify all locations where the company's books of account and vouchers are maintained.",
+            "2. Request access to these records as needed during the audit process.",
+            "3. Formally request in writing any information or explanations required from company officers for the audit."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_2",
+          "activity_title": "Auditor — Prepare and submit Audit Report to members — Annually",
+          "obligation_text": "The auditor shall make a report to the members of the company on the accounts examined by him\nand on every financial statements which are required by or under this Act to be laid before the company\nin",
+          "plain_language_summary": "The auditor must prepare a report for the company's members on the financial statements that will be presented at the Annual General Meeting. This rep",
+          "specific_actions": [
+            "1. Examine the company's financial statements and underlying accounts.",
+            "2. Form an opinion on whether the statements provide a 'true and fair' view.",
+            "3. Draft the audit report including all matters specified in Section 143(3)."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "128_CA_1"
+          ],
+          "enables": [
+            "134_CA_1",
+            "136_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_3",
+          "activity_title": "Auditor — State specific matters in Audit Report — Annually",
+          "obligation_text": "The auditor‘s report shall also state—",
+          "plain_language_summary": "The auditor's report must explicitly state findings on a specific list of matters. This includes whether all necessary information was obtained, prope",
+          "specific_actions": [
+            "1. Verify if all requested information and explanations were received for the audit.",
+            "2. Assess if the company has maintained proper books of account as required by law.",
+            "3. Check for any director disqualifications under Section 164(2)."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "143_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_4",
+          "activity_title": "Auditor — State reasons for negative or qualified report — As required",
+          "obligation_text": "Where any of the matters required to be included in the audit report under this section is answered\nin the negative or with a qualification, the report shall state the reasons therefor.",
+          "plain_language_summary": "If the auditor gives a negative opinion or includes a qualification on any matter in the audit report, the report must clearly state the detailed reas",
+          "specific_actions": [
+            "1. Identify any matter in the audit report that requires a negative answer or a qualification.",
+            "2. Draft a clear and comprehensive explanation for the reason behind the qualification or negative remark.",
+            "3. Include this explanation directly within the audit report."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "per_meeting",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "143_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_5",
+          "activity_title": "Government Co. Auditor — Submit report to C&AG — Annually",
+          "obligation_text": "In the case of a Government company, the Comptroller and Auditor-General of India shall appoint\nthe auditor under sub-section (5) or sub-section (7) of section 139 and direct such auditor the manner i",
+          "plain_language_summary": "The auditor of a Government company, who is appointed by the Comptroller and Auditor-General of India (C&AG), must submit a copy of their completed au",
+          "specific_actions": [
+            "1. Complete the audit of the Government company as per C&AG directions.",
+            "2. Prepare the final audit report, incorporating details of C&AG's directions and actions taken.",
+            "3. Submit a copy of this complete audit report to the office of the C&AG."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "139_CA_5",
+            "143_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": true
+        },
+        {
+          "activity_id": "143_CA_6",
+          "activity_title": "Government Co. — Circulate C&AG comments to members — Annually",
+          "obligation_text": "Provided that any comments given by the Comptroller and Auditor-General of India upon, or\nsupplement to, the audit report shall be sent by the company to every person entitled to copies of\naudited fin",
+          "plain_language_summary": "If the Comptroller and Auditor-General of India (C&AG) provides any comments on or additions to the audit report of a Government company, the company ",
+          "specific_actions": [
+            "1. Receive comments or a supplementary report from the C&AG.",
+            "2. Circulate these C&AG comments to every member entitled to receive the financial statements.",
+            "3. Ensure the C&AG's comments are placed before the members at the AGM."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "136_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_7",
+          "activity_title": "Branch Auditor — Prepare and send report to Company Auditor — Annually",
+          "obligation_text": "Provided that the branch auditor shall prepare a report on the accounts of the branch examined by him\nand send it to the auditor of the company who shall deal with it in his report in such manner as h",
+          "plain_language_summary": "If a company has a branch office audited by a separate branch auditor, that auditor must prepare their own report on the branch's accounts. This branc",
+          "specific_actions": [
+            "1. Conduct the audit of the branch office accounts.",
+            "2. Prepare a formal audit report based on the examination of the branch accounts.",
+            "3. Send the completed branch audit report to the statutory auditor of the company."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "143_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_8",
+          "activity_title": "Auditor — Comply with Auditing Standards — Ongoing",
+          "obligation_text": "Every auditor shall comply with the auditing standards.",
+          "plain_language_summary": "Every auditor, in the performance of their duties, must adhere to the Auditing Standards prescribed by the Central Government or specified by the Inst",
+          "specific_actions": [
+            "1. Stay updated on the latest Auditing Standards issued by ICAI and notified by the Central Government.",
+            "2. Plan and conduct all audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit work papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_9",
+          "activity_title": "Auditor — Report fraud to Central Government — Immediately",
+          "obligation_text": "[(12) Notwithstanding anything contained in this section, if an auditor of a company, in the course of\nthe performance of his duties as auditor, has reason to believe that an offence involving fraud i",
+          "plain_language_summary": "If an auditor, during their audit, finds reason to believe that a fraud has been committed against the company by its own officers or employees, they ",
+          "specific_actions": [
+            "1. Identify a potential offence of fraud committed by officers or employees.",
+            "2. Gather sufficient basis for the 'reason to believe' a fraud has occurred.",
+            "3. Immediately report the matter to the Central Government in the prescribed form and manner (Form ADT-4)."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "212_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "143",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "143"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "3",
+      "rule_title": "Matters to be included in the auditor’s report",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The auditor’s\nreport on the account of a company to which this Order applies shall\ninclude a statement on the following matters, namely:—",
+          "clauses": [
+            {
+              "clause_no": "i",
+              "text": "(a) whether the company is maintaining proper records showing\nfull particulars, including quantitative details and situation of fixed\nassets;"
+            },
+            {
+              "clause_no": "b",
+              "text": "whether these fixed assets have been physically verified by the\nmanagement at reasonable intervals;\nwhether any material discrepancies were noticed on such verification\nand if so, whether the same have been properly dealt with in the\nbooks of account;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "(a) whether physical verification of inventory has been conducted\nat reasonable intervals by the management;"
+            },
+            {
+              "clause_no": "b",
+              "text": "are the procedures of physical verification of inventory followed\nby the management reasonable and adequate in relation to the size of\nthe company and the nature of its business. If not, the inadequacies in\n\nsuch procedures should be reported;"
+            },
+            {
+              "clause_no": "c",
+              "text": "whether the company is maintaining proper records of inventory\nand whether any material discrepancies were noticed on physical\nverification and if so, whether the same have been properly dealt with\nin the books of account;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "whether the company has granted any loans, secured or\nunsecured to companies, firms or other parties covered in the register\nmaintained under section 189 of the Companies Act. If so, (a) whether\nreceipt of the principal amount and interest are also regular; and"
+                }
+              ]
+            },
+            {
+              "clause_no": "b",
+              "text": "if overdue amount is more than rupees one lakh, whether\nreasonable steps have been taken by the company for recovery of the\nprincipal and interest;"
+            },
+            {
+              "clause_no": "iv",
+              "text": "is there an adequate internal control system commensurate with\nthe size of the company and the nature of its business, for the\npurchase of inventory and fixed assets and for the sale of goods and\nservices. Whether there is a continuing failure to correct major\nweaknesses in internal control system."
+            },
+            {
+              "clause_no": "v",
+              "text": "in case the company has accepted deposits, whether the directives\nissued by the Reserve Bank of India and the provisions of sections 73\nto 76 or any other relevant provisions of the Companies Act and the\nrules framed thereunder, where applicable, have been complied with?\nIf not, the nature of contraventions should be stated; If an order has\nbeen passed by Company Law Board or National Company Law\nTribunal or Reserve Bank of India or any court or any other tribunal,\nwhether the same has been complied with or not?"
+            },
+            {
+              "clause_no": "vi",
+              "text": "where maintenance of cost records has been specified by the\nCentral Government under sub-section (1) of section 148 of the\nCompanies Act, whether such accounts and records have been made\nand maintained;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "(a) is the company regular in depositing undisputed statutory\ndues including provident fund, employees’ state insurance, incometax, sales-tax, wealth tax, service tax, duty of customs, duty of excise,\nvalue added tax, cess and any other statutory dues with the\nappropriate authorities and if not, the extent of the arrears of\noutstanding statutory dues as at the last day of the financial year\nconcerned for a period of more than six months from the date they\nbecame payable, shall be indicated by the auditor."
+                }
+              ]
+            },
+            {
+              "clause_no": "b",
+              "text": "in case dues of income tax or sales tax or wealth tax or service tax\nor duty of customs or duty of excise or value added tax or cess have\nnot been deposited on account of any dispute, then the amounts\ninvolved and the forum where dispute is pending shall be mentioned.\n(A mere representation to the concerned Department shall not\nconstitute a dispute)."
+            },
+            {
+              "clause_no": "c",
+              "text": "whether the amount required to be transferred to investor\neducation and protection fund in accordance with the relevant\nprovisions of the Companies Act, 1956 (1 of 1956) and rules made\nthereunder has been transferred to such fund within time.",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "viii",
+                  "text": "whether in case of a company which has been registered for a\nperiod not less than five years, its accumulated losses at the end of the\nfinancial year are not less than fifty per cent of its net worth and\nwhether it has incurred cash losses in such financial year and in the\nimmediately preceding financial year;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ix",
+              "text": "whether the company has defaulted in repayment of dues to a\nfinancial institution or bank or debenture holders? If yes, the period\nand amount of default to be reported;"
+            },
+            {
+              "clause_no": "x",
+              "text": "whether the company has given any guarantee for loans taken by\nothers from bank or financial institutions, the terms and conditions\nwhereof are prejudicial to the interest of the company;"
+            },
+            {
+              "clause_no": "xi",
+              "text": "whether term loans were applied for the purpose for which the\nloans were obtained;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "xii",
+                  "text": "whether any fraud on or by the company has been noticed or\nreported during the year; If yes, the nature and the amount involved is\nto be indicated."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "189",
+          "73",
+          "76",
+          "148"
+        ],
+        "compliance_signals": [
+          "report on the account of a company to which this Order applies shall",
+          "became payable, shall be indicated by the auditor.",
+          "involved and the forum where dispute is pending shall be mentioned.",
+          "(A mere representation to the concerned Department shall not"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "189_CA_1",
+          "activity_title": "Company — Maintain Register of contracts with interested directors — Ongoing",
+          "obligation_text": "Every company shall keep one or more registers giving separately the particulars of all contracts or arrangements to which sub-section (2) of section 184 or section 188 applies, in such manner and con",
+          "plain_language_summary": "Every company must maintain a formal register to record the details of any contracts or arrangements where a director has a personal interest (as defi",
+          "specific_actions": [
+            "1. Procure or create a register in the prescribed format for recording director's interests and related party transactions.",
+            "2. Whenever the company enters into a contract covered by Sec 184(2) or Sec 188, enter the prescribed particulars into this register.",
+            "3. Ensure the register is kept at the company's registered office."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "189_CA_2"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "189",
+          "_broken": false
+        },
+        {
+          "activity_id": "189_CA_2",
+          "activity_title": "Company — Place Register of contracts before Board for signing — Per meeting",
+          "obligation_text": "Every company shall keep one or more registers giving separately the particulars of all contracts or arrangements to which sub-section (2) of section 184 or section 188 applies, in such manner and con",
+          "plain_language_summary": "After any new entry is made in the register of interested-director contracts, the register must be presented at the very next Board meeting. All direc",
+          "specific_actions": [
+            "1. After updating the register with a new contract, add 'Signing of Register under Sec 189' to the agenda of the next Board meeting.",
+            "2. Physically place the updated register on the table at the Board meeting.",
+            "3. Ensure all directors who attended the meeting sign the register before the meeting concludes."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "per_meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "189_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "189",
+          "_broken": false
+        },
+        {
+          "activity_id": "189_CA_3",
+          "activity_title": "Director/KMP — Disclose interest in other associations — Within 30 days of appointment/relinquishment",
+          "obligation_text": "Every director or key managerial personnel shall, within a period of thirty days of his appointment, or relinquishment of his office, as the case may be, disclose to the company the particulars specif",
+          "plain_language_summary": "Every director and Key Managerial Personnel (KMP) must inform the company of their interests in other firms, companies, or associations. This disclosu",
+          "specific_actions": [
+            "1. Upon appointment as a Director or KMP, identify all personal interests or concerns in other entities as per Section 184(1).",
+            "2. Prepare a formal disclosure notice containing these particulars.",
+            "3. Submit this disclosure to the company within 30 days of the appointment date."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "189",
+          "_broken": false
+        },
+        {
+          "activity_id": "189_CA_4",
+          "activity_title": "Company — Keep Register of contracts open for member inspection — Ongoing",
+          "obligation_text": "The register referred to in sub-section (1) shall be kept at the registered office of the company and it shall be open for inspection at such office during business hours and extracts may be taken the",
+          "plain_language_summary": "The company must make the register of interested-director contracts available for inspection by any member at its registered office during business ho",
+          "specific_actions": [
+            "1. Ensure the register is physically present at the registered office.",
+            "2. Allow any member who requests inspection to view the register during business hours.",
+            "3. Upon receiving a request for a copy from a member, provide the copy in the prescribed manner and time, after collecting any prescribed fees."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "189_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "189",
+          "_broken": false
+        },
+        {
+          "activity_id": "189_CA_5",
+          "activity_title": "Company — Produce Register of contracts at AGM — Yearly",
+          "obligation_text": "The register to be kept under this section shall also be produced at the commencement of every annual general meeting of the company and shall remain open and accessible during the continuance of the ",
+          "plain_language_summary": "The company is required to produce its register of interested-director contracts at the start of every Annual General Meeting (AGM). The register must",
+          "specific_actions": [
+            "1. Ensure the register of contracts is brought to the venue of the Annual General Meeting.",
+            "2. At the commencement of the AGM, announce that the register is available for inspection.",
+            "3. Keep the register accessible to attendees throughout the meeting."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "189_CA_1",
+            "96_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "189",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the com",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets cha",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "181_CA_1",
+        "78_CA_1",
+        "179_CA_1",
+        "190_CA_1",
+        "190_CA_2",
+        "183_CA_1",
+        "83_CA_1",
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "189",
+        "73",
+        "76",
+        "148"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "4",
+      "rule_title": "Reasons to be stated for unfavourable or qualified answers",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Where, in the auditor’s report, the answer to any of the questions\nreferred to in paragraph 3 is unfavourable or qualified, the auditor’s\nreport shall also state the reasons for such unfavourable or qualified\nanswer, as the case may be."
+        },
+        {
+          "subsection_no": "2",
+          "text": "Where the auditor is unable to express any opinion in answer to a\nparticular question, his report shall indicate such fact together with\nthe reasons why it is not possible for him to give an answer to such\nquestion.\n[F. No. 17/45/2015-CL-V]\nAMARDEEP SINGH BHATIA, Jt. Secy.\nNotifications & Circulars\nBare Acts\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\n\nSubscribe Now\nCorporate Plan\nDashboard/OnePage\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\nWeekly Bulletins\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\nFacebook\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\n\nSubscribe Daily Email Newsletter"
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "report shall also state the reasons for such unfavourable or qualified",
+          "particular question, his report shall indicate such fact together with"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "143_CA_1",
+          "activity_title": "Auditor — Right of access to company records — At all times",
+          "obligation_text": "Every auditor of a company\nshall have a right of access at all times to the books of account and vouchers of the company, whether\nkept at the registered office of the company or at any other place and",
+          "plain_language_summary": "The auditor of a company has a legal right to access the company's books, accounts, and vouchers at any time, regardless of where they are kept. The a",
+          "specific_actions": [
+            "1. Identify all locations where the company's books of account and vouchers are maintained.",
+            "2. Request access to these records as needed during the audit process.",
+            "3. Formally request in writing any information or explanations required from company officers for the audit."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_2",
+          "activity_title": "Auditor — Prepare and submit Audit Report to members — Annually",
+          "obligation_text": "The auditor shall make a report to the members of the company on the accounts examined by him\nand on every financial statements which are required by or under this Act to be laid before the company\nin",
+          "plain_language_summary": "The auditor must prepare a report for the company's members on the financial statements that will be presented at the Annual General Meeting. This rep",
+          "specific_actions": [
+            "1. Examine the company's financial statements and underlying accounts.",
+            "2. Form an opinion on whether the statements provide a 'true and fair' view.",
+            "3. Draft the audit report including all matters specified in Section 143(3)."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "128_CA_1"
+          ],
+          "enables": [
+            "134_CA_1",
+            "136_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_3",
+          "activity_title": "Auditor — State specific matters in Audit Report — Annually",
+          "obligation_text": "The auditor‘s report shall also state—",
+          "plain_language_summary": "The auditor's report must explicitly state findings on a specific list of matters. This includes whether all necessary information was obtained, prope",
+          "specific_actions": [
+            "1. Verify if all requested information and explanations were received for the audit.",
+            "2. Assess if the company has maintained proper books of account as required by law.",
+            "3. Check for any director disqualifications under Section 164(2)."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "143_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_4",
+          "activity_title": "Auditor — State reasons for negative or qualified report — As required",
+          "obligation_text": "Where any of the matters required to be included in the audit report under this section is answered\nin the negative or with a qualification, the report shall state the reasons therefor.",
+          "plain_language_summary": "If the auditor gives a negative opinion or includes a qualification on any matter in the audit report, the report must clearly state the detailed reas",
+          "specific_actions": [
+            "1. Identify any matter in the audit report that requires a negative answer or a qualification.",
+            "2. Draft a clear and comprehensive explanation for the reason behind the qualification or negative remark.",
+            "3. Include this explanation directly within the audit report."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "per_meeting",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "143_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_5",
+          "activity_title": "Government Co. Auditor — Submit report to C&AG — Annually",
+          "obligation_text": "In the case of a Government company, the Comptroller and Auditor-General of India shall appoint\nthe auditor under sub-section (5) or sub-section (7) of section 139 and direct such auditor the manner i",
+          "plain_language_summary": "The auditor of a Government company, who is appointed by the Comptroller and Auditor-General of India (C&AG), must submit a copy of their completed au",
+          "specific_actions": [
+            "1. Complete the audit of the Government company as per C&AG directions.",
+            "2. Prepare the final audit report, incorporating details of C&AG's directions and actions taken.",
+            "3. Submit a copy of this complete audit report to the office of the C&AG."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "139_CA_5",
+            "143_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": true
+        },
+        {
+          "activity_id": "143_CA_6",
+          "activity_title": "Government Co. — Circulate C&AG comments to members — Annually",
+          "obligation_text": "Provided that any comments given by the Comptroller and Auditor-General of India upon, or\nsupplement to, the audit report shall be sent by the company to every person entitled to copies of\naudited fin",
+          "plain_language_summary": "If the Comptroller and Auditor-General of India (C&AG) provides any comments on or additions to the audit report of a Government company, the company ",
+          "specific_actions": [
+            "1. Receive comments or a supplementary report from the C&AG.",
+            "2. Circulate these C&AG comments to every member entitled to receive the financial statements.",
+            "3. Ensure the C&AG's comments are placed before the members at the AGM."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "136_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_7",
+          "activity_title": "Branch Auditor — Prepare and send report to Company Auditor — Annually",
+          "obligation_text": "Provided that the branch auditor shall prepare a report on the accounts of the branch examined by him\nand send it to the auditor of the company who shall deal with it in his report in such manner as h",
+          "plain_language_summary": "If a company has a branch office audited by a separate branch auditor, that auditor must prepare their own report on the branch's accounts. This branc",
+          "specific_actions": [
+            "1. Conduct the audit of the branch office accounts.",
+            "2. Prepare a formal audit report based on the examination of the branch accounts.",
+            "3. Send the completed branch audit report to the statutory auditor of the company."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "143_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_8",
+          "activity_title": "Auditor — Comply with Auditing Standards — Ongoing",
+          "obligation_text": "Every auditor shall comply with the auditing standards.",
+          "plain_language_summary": "Every auditor, in the performance of their duties, must adhere to the Auditing Standards prescribed by the Central Government or specified by the Inst",
+          "specific_actions": [
+            "1. Stay updated on the latest Auditing Standards issued by ICAI and notified by the Central Government.",
+            "2. Plan and conduct all audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit work papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "143_CA_9",
+          "activity_title": "Auditor — Report fraud to Central Government — Immediately",
+          "obligation_text": "[(12) Notwithstanding anything contained in this section, if an auditor of a company, in the course of\nthe performance of his duties as auditor, has reason to believe that an offence involving fraud i",
+          "plain_language_summary": "If an auditor, during their audit, finds reason to believe that a fraud has been committed against the company by its own officers or employees, they ",
+          "specific_actions": [
+            "1. Identify a potential offence of fraud committed by officers or employees.",
+            "2. Gather sufficient basis for the 'reason to believe' a fraud has occurred.",
+            "3. Immediately report the matter to the Central Government in the prescribed form and manner (Form ADT-4)."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "212_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "143",
+          "_broken": false
+        },
+        {
+          "activity_id": "3_CA_1",
+          "activity_title": "OPC Subscriber — Indicate Nominee in Memorandum — At incorporation",
+          "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death",
+          "plain_language_summary": "When forming a One Person Company (OPC), the memorandum must name a nominee who will become the member if the original subscriber dies or becomes unab",
+          "specific_actions": [
+            "1. Identify a person to act as the nominee for the OPC.",
+            "2. Obtain the nominee's prior written consent in the prescribed form.",
+            "3. Clearly state the name of this nominee in the company's memorandum of association."
+          ],
+          "obligated_party": "promoter",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "3_CA_2"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "3",
+          "_broken": false
+        },
+        {
+          "activity_id": "3_CA_2",
+          "activity_title": "OPC Subscriber — File Nominee's Consent with Registrar — At incorporation",
+          "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death",
+          "plain_language_summary": "The written consent obtained from the nominee of a One Person Company must be filed with the Registrar of Companies. This filing must happen at the sa",
+          "specific_actions": [
+            "1. Collect the signed written consent from the nominated person.",
+            "2. Prepare the complete set of incorporation documents, including the memorandum and articles.",
+            "3. Submit the nominee's consent form to the Registrar as part of the incorporation filing package."
+          ],
+          "obligated_party": "promoter",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [
+            "3_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "3",
+          "_broken": false
+        },
+        {
+          "activity_id": "3_CA_3",
+          "activity_title": "OPC Member — Intimate Nominee Change to Company — As prescribed",
+          "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum",
+          "plain_language_summary": "It is the duty of the member of a One Person Company to inform the company if they change the name of their nominee. This intimation must be done with",
+          "specific_actions": [
+            "1. Decide to change the existing nominee.",
+            "2. Follow the prescribed procedure to give notice to the company about this change.",
+            "3. Ensure the company receives this intimation to trigger its own filing obligation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "3_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "3",
+          "_broken": false
+        },
+        {
+          "activity_id": "3_CA_4",
+          "activity_title": "OPC Company — Intimate Nominee Change to Registrar — As prescribed",
+          "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum",
+          "plain_language_summary": "After a One Person Company is notified by its member about a change in the nominee's name, the company itself must then inform the Registrar of this c",
+          "specific_actions": [
+            "1. Receive intimation of nominee change from the OPC member.",
+            "2. Prepare the necessary filing in the prescribed form.",
+            "3. File the notice of change with the Registrar of Companies within the prescribed timeline."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "3_CA_3"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "3",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "4_CA_1",
+        "4_CA_2",
+        "4_CA_3",
+        "4_CA_4"
+      ],
+      "_sections_used": [
+        "143",
+        "3"
+      ],
+      "_pool_source": "doc_refs"
+    }
+  ]
+}

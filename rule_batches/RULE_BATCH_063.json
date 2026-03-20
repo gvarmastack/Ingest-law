@@ -1,0 +1,212 @@
+{
+  "BATCH_ID": "RULE_BATCH_063",
+  "BATCH_NO": 63,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The National Company Law Tribunal Rules, 2016",
+  "doc_stem": "nclt-rules-2016-20260317-161727",
+  "authorising_sections": [
+    "469"
+  ],
+  "rule_count": 4,
+  "rules": [
+    {
+      "rule_no": "163",
+      "rule_title": "Register of Appeals, Petitions, etc",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "A Register in Form\nNCLT-18 shall be maintained in regard to appeals, petitions, etc.,\nagainst the orders of the Tribunal to the National Company Law\nAppellate Tribunal and necessary entries therein be promptly made by\nthe judicial branch."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The register shall be placed for scrutiny by the President in the first\nweek of every month."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "NCLT-18"
+        ],
+        "compliance_signals": [
+          "NCLT-18 shall be maintained in regard to appeals, petitions, etc.,",
+          "(2) The register shall be placed for scrutiny by the President in the first"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "164",
+      "rule_title": "Placing of National Company Law Appellate Tribunal orders before Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Whenever an interim or final order passed by the\nNational Company Law Appellate Tribunal in an appeal or other\nproceeding preferred against a decision of the Tribunal is received, the\nsame shall forthwith be placed before the President and Members for\ninformation and kept in the relevant case file and immediate attention\n\nof the Registrar shall be drawn to the directions requiring compliance."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "same shall forthwith be placed before the President and Members for",
+          "of the Registrar shall be drawn to the directions requiring compliance."
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "165",
+      "rule_title": "Registrar to ensure compliance of National Company Law Appellate Tribunal orders",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "27 Sec 245 Class action suits 5,000/-\n\n28 [**]\n29 Section 421 Appeals to NCLAT 5,000/-\n30 Application under any other provisions specifically not mentioned 1,000/-\nherein above\n31 Fee for obtaining certified true copy of final order passed to parties 5/- per\nother than the concerned parties under Rule 50 page.\n[F. No. 1/30/2013/CL-V(i)]\nAMARDEEP SINGH BHATIA, Jt. Secy.\nAccess complete Bare Act here. To research Section and sub-section\nwise judgments, visit here.\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\nSubscribe Now\nCorporate Plan\n\nDashboard/OnePage\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\nWeekly Bulletins\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\nFacebook\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\nSubscribe Daily Email Newsletter\nReferences:"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "421",
+          "5"
+        ],
+        "compliance_signals": [
+          "It shall be the duty of the Registrar to"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "421_CA_1",
+          "activity_title": "Aggrieved Person — File Appeal to Appellate Tribunal — Within 45 days of Tribunal order",
+          "obligation_text": "Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order of the Tribunal is made available to the person aggrieved and shall be i",
+          "plain_language_summary": "Any person who is unhappy with an order from the National Company Law Tribunal (NCLT) must file an appeal with the National Company Law Appellate Trib",
+          "specific_actions": [
+            "1. Obtain a copy of the order from the Tribunal.",
+            "2. Note the date the order copy is made available, as the 45-day deadline starts from this date.",
+            "3. Prepare the appeal in the prescribed form and gather the necessary fees."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "421",
+          "_broken": false
+        },
+        {
+          "activity_id": "5_CA_1",
+          "activity_title": "Company — Include regulations for management in Articles of Association — At incorporation",
+          "obligation_text": "The articles of a company shall contain the regulations for management of the company.",
+          "plain_language_summary": "A company's Articles of Association must include the rules and regulations for its internal management. This is a foundational requirement at the time",
+          "specific_actions": [
+            "1. Draft the Articles of Association (AoA) for the company.",
+            "2. Ensure the AoA includes all necessary regulations for the company's management.",
+            "3. Ensure the AoA is in the format specified in Schedule I (Tables F, G, H, I, J) as applicable."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "5",
+          "_broken": false
+        },
+        {
+          "activity_id": "5_CA_2",
+          "activity_title": "Company — Give notice of entrenchment provisions to Registrar — On formation or amendment",
+          "obligation_text": "Where the articles contain provisions for entrenchment, whether made on formation or by amendment, the company shall give notice to the Registrar of such provisions in such form and manner as may be p",
+          "plain_language_summary": "If a company includes 'entrenchment' provisions in its Articles of Association, which make certain articles harder to change than a special resolution",
+          "specific_actions": [
+            "1. Identify if the company's Articles contain entrenchment provisions.",
+            "2. If yes, prepare a notice to the Registrar in the prescribed form.",
+            "3. File the notice with the Registrar."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "5",
+          "_broken": false
+        },
+        {
+          "activity_id": "5_CA_3",
+          "activity_title": "Company — Ensure Articles are in prescribed format from Schedule I — At incorporation",
+          "obligation_text": "The articles of a company shall be in respective forms specified in Tables, F, G, H, I and J in Schedule I as may be applicable to such company.",
+          "plain_language_summary": "A company's Articles of Association must follow the specific format laid out in the tables (F, G, H, I, or J) of Schedule I of the Companies Act. The ",
+          "specific_actions": [
+            "1. Determine the type of company being formed (e.g., limited by shares, limited by guarantee).",
+            "2. Select the corresponding model articles table (F, G, H, I, or J) from Schedule I.",
+            "3. Draft the company's Articles of Association based on the selected model form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "5",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "10_CA_1",
+        "17_CA_1",
+        "15_CA_1",
+        "430_CA_1",
+        "7_CA_1",
+        "7_CA_2",
+        "7_CA_3"
+      ],
+      "_sections_used": [
+        "421",
+        "5"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "1",
+      "rule_title": "Last amendment 03",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "02.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016 for heading “Definitions, forms and etc.“.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016, the words “interlocutory application“.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016, the for the words “or a chartered accountant or a\ncost accountant or a company secretary“.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016.[↩][↩][↩][↩][↩][↩][↩][↩][↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016, for the words “in the form prescribed“.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016, for the words “or by any other advocate or\nauthorised representative whether engaged in the case or not or\nif the advocate or authorised representative engaged in the case\nauthenticates such certificate or prepared by a translator\napproved for the purpose by the Registrar on payment of such\ncharges as he may order“.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016, the sub-rule “(3) The decision of the Tribunal on the\npetition shall be final.“.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016, the sub-rule “(6) the decision of the Tribunal on any\nsuch petition shall be final.”.[↩]\n\nNotification No. G.S.R.29(E) dated 15th January, 2019, w.e.f.\n15.01.2019, for the words “Central Government”.[↩]\n\nNotification No. G.S.R.29(E) dated 15th January, 2019, w.e.f.\n15.01.2019, for the words “Central Government”.[↩]\n\nNotification No. G.S.R. 80(E) dated 3rd February, 2020, w.e.f.\n03.02.2020.[↩][↩]\n\nNotification No. G.S.R. 351(E) dated 08th May, 2019, w.e.f.\n08.05.2019.[↩]\n\nNotification No. G.S.R. 840(E) dated 5th July, 2017, w.e.f.\n05.07.2017.[↩]\n\nNotification No. G.S.R. 1159(E) dated 20th December, 2016, w.e.f.\n20.12.2016 for the words “deposition”.[↩]\n\nNotification No. G.S.R. 351(E) dated 08th May, 2019, w.e.f.\n08.05.2019, the S. No. 28:\n“Sec. 441 Application for compounding of certain\noffences. 1,000/-“.[↩]"
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PRESCR"
+        ],
+        "compliance_signals": [
+          "petition shall be final.“.[↩]",
+          "such petition shall be final.”.[↩]"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    }
+  ]
+}

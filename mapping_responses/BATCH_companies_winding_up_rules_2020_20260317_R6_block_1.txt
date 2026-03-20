@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R6",
+  "rule_no": "6",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activity 469_CA_1 relates to the Central Government's obligation to lay rules before Parliament, which is not a private party obligation. Rule 6 imposes a new obligation on the petitioner to furnish a copy of the winding-up petition to a contributory.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Petitioner — Furnish Copy of Winding-Up Petition to Contributory — Upon request",
+    "action_type": "shall be entitled to be furnished by the petitioner or by his authorised representative with a copy of the petition",
+    "compliance_type": "event_based",
+    "obligated_party": "promoter",
+    "applicable_to": "Every contributory of the company",
+    "deadline_text": "within twenty four hours of his requiring the same",
+    "deadline_days": 1,
+    "frequency": "event_based",
+    "schedule_anchor": "Upon request from a contributory",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "physical"
+    },
+    "events": "A contributory requests a copy of the winding-up petition.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding-up petition must have been filed. A contributory must make a request. ENABLES: Allows the contributory to review the grounds for the winding-up petition.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every contributory of the company shall be entitled to be furnished by the petitioner or by his authorised representative with a copy of the petition within twenty four hours of his requiring the same on payment of five rupees per page.",
+    "plain_language_summary": "If a contributory of a company undergoing winding up requests a copy of the petition, the petitioner must provide it within 24 hours. The petitioner can charge a fee of five rupees per page for the copy.",
+    "specific_actions": [
+      "1. Receive a request from a contributory for a copy of the winding-up petition.",
+      "2. Prepare a copy of the filed petition.",
+      "3. Collect a payment of five rupees per page from the contributory.",
+      "4. Furnish the copy of the petition to the contributory or their authorised representative within 24 hours of the request."
+    ],
+    "source": "rules",
+    "source_rule": "6",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

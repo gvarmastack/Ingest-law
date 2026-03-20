@@ -1,0 +1,217 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13_chunk10of45",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 10,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Deposits",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) The fixed deposits shall be accepted for a minimum\nperiod of six months and a maximum period of sixty months.\n(2) Recurring deposits shall be accepted for a minimum period of\ntwelve months and a maximum period of sixty months.\n(3) In case of recurring deposits relating to mortgage loans, the\nmaximum period of recurring deposits shall correspond to the\nrepayment period of such loans granted by Nidhi.\n(4) The maximum balance in a savings deposit account at any given\ntime qualifying for interest shall not exceed one lakh rupees at any\npoint of time and the rate of interest shall not exceed two per cent\nabove the rate of interest payable on savings bank account by\nnationalised banks.\n(5) A Nidhi may offer interest on fixed and recurring deposits at a rate\nnot exceeding the maximum rate of interest prescribed by the Reserve\nBank of India which the Non-Banking Financial Companies can pay on\ntheir public deposits.\n(6) A fixed deposit account or a recurring deposit account shall be\nforeclosed by the depositor subject to the following conditions,\nnamely:—\n  (a) a Nidhi shall not repay any deposit within a period of three\nmonths from the date of its acceptance;\n  (b) where at the request of the depositor, a Nidhi repays any\n\ndeposit after a period of three months, the depositor shall not be\nentitled to any interest up to six months from the date of deposit;\n  (c) where at the request of the depositor, a Nidhi makes\nrepayment of a deposit before the expiry of the period for which\nsu",
+    "compliance_signals": [
+      "(1) The fixed deposits shall be accepted for a minimum",
+      "(2) Recurring deposits shall be accepted for a minimum period of",
+      "maximum period of recurring deposits shall correspond to the",
+      "time qualifying for interest shall not exceed one lakh rupees at any",
+      "point of time and the rate of interest shall not exceed two per cent",
+      "(6) A fixed deposit account or a recurring deposit account shall be",
+      "(a) a Nidhi shall not repay any deposit within a period of three",
+      "deposit after a period of three months, the depositor shall not be",
+      "by Nidhi on such deposit shall be reduced by two per cent from"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within a period of three\nmonths",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of its acceptance;"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "76_CA_1",
+      "action_type": "shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing the public the rating given to the company at the time of invitation of deposits from the public which ensures adequate safety and the rating shall be obtained for every year during the tenure of deposits:",
+      "obligated_party": "company",
+      "applicable_to": "such a company",
+      "compliance_type": "periodic",
+      "deadline_text": "for every year during the tenure of deposits",
+      "form_reference": null,
+      "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing"
+    },
+    {
+      "activity_id": "76_CA_2",
+      "action_type": "shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of deposits accepted in favour of the deposit holders in accordance with such rules as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "every company accepting secured deposits from the public",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of such acceptance",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos"
+    },
+    {
+      "activity_id": "77_CA_1",
+      "action_type": "to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such manner as may be prescribed, with the Registrar within thirty days of its creation",
+      "obligated_party": "company",
+      "applicable_to": "every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India,",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of its creation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "It shall be the duty of every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India, "
+    },
+    {
+      "activity_id": "78_CA_1",
+      "action_type": "may apply to the Registrar for registration of the charge along with the instrument created for the charge, within such time and in such form and manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "the person in whose favour the charge is created",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company fails to register the charge within the period specified in section 77, without prejudice to its liability in respect of any offence under this Chapter, the person in whose favour the "
+    },
+    {
+      "activity_id": "81_CA_1",
+      "action_type": "shall, in respect of every company, keep a register containing particulars of the charges registered under this Chapter in such form and in such manner as may be prescribed.",
+      "obligated_party": "other",
+      "applicable_to": "The Registrar",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Registrar shall, in respect of every company, keep a register containing particulars of the charges registered under this Chapter in such form and in such manner as may be prescribed."
+    },
+    {
+      "activity_id": "82_CA_1",
+      "action_type": "shall give intimation to the Registrar in the prescribed form, of the payment or satisfaction in full of any charge registered under this Chapter within a period of thirty days from the date of such payment or satisfaction",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall give intimation to the Registrar in the prescribed form, of the payment or satisfaction in full of any charge registered under this Chapter within a period of thirty days from the date"
+    },
+    {
+      "activity_id": "83_CA_1",
+      "action_type": "shall inform the affected parties within thirty days of making the entry in the register of charges kept under sub-section (1) of section 81.",
+      "obligated_party": "other",
+      "applicable_to": "The Registrar",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of making the entry",
+      "form_reference": null,
+      "obligation_text": "The Registrar shall inform the affected parties within thirty days of making the entry in the register of charges kept under sub-section (1) of section 81."
+    },
+    {
+      "activity_id": "84_CA_1",
+      "action_type": "shall, within a period of thirty days from the date of the passing of the order or of the making of the appointment, give notice of such appointment to the company and the Registrar along with a copy of the order or instrument",
+      "obligated_party": "other",
+      "applicable_to": "any person obtains an order for the appointment of a receiver of, or of a person to manage, the property, subject to a charge, of a company or if any person appoints such receiver or person under any power contained in any instrument",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "If any person obtains an order for the appointment of a receiver of, or of a person to manage, the property, subject to a charge, of a company or if any person appoints such receiver or person under a"
+    },
+    {
+      "activity_id": "84_CA_2",
+      "action_type": "shall, on ceasing to hold such appointment, give to the company and the Registrar a notice to that effect",
+      "obligated_party": "other",
+      "applicable_to": "Any person appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Any person appointed under sub-section (1) shall, on ceasing to hold such appointment, give to the company and the Registrar a notice to that effect and the Registrar shall register such notice."
+    },
+    {
+      "activity_id": "85_CA_1",
+      "action_type": "shall keep at its registered office a register of charges in such form and in such manner as may be prescribed, which shall include therein all charges and floating charges affecting any property or assets of the company or any of its undertakings, indicating in each case such particulars as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall keep at its registered office a register of charges in such form and in such manner as may be prescribed, which shall include therein all charges and floating charges affecting any"
+    },
+    {
+      "activity_id": "85_CA_2",
+      "action_type": "shall be open for inspection during business hours—",
+      "obligated_party": "company",
+      "applicable_to": "The register of charges and instrument of charges, kept under sub-section (1)",
+      "compliance_type": "periodic",
+      "deadline_text": "during business hours",
+      "form_reference": null,
+      "obligation_text": "The register of charges and instrument of charges, kept under sub-section (1) shall be open for inspection during business hours—"
+    },
+    {
+      "activity_id": "88_CA_1",
+      "action_type": "shall keep and maintain the following registers in such form and in such manner as may be prescribed, namely:— (a) register of members indicating separately for each class of equity and preference shares held by each member residing in or outside India; (b) register of debenture-holders; and (c) register of any other security holders.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall keep and maintain the following registers in such form and in such manner as may be prescribed, namely:—"
+    },
+    {
+      "activity_id": "89_CA_1",
+      "action_type": "shall make a declaration within such time and in such form as may be prescribed to the company specifying the name and other particulars of the person who holds the beneficial interest in such shares.",
+      "obligated_party": "other",
+      "applicable_to": "person is entered in the register of members of a company as the holder of shares in that company but who does not hold the beneficial interest in such shares",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where the name of a person is entered in the register of members of a company as the holder of shares in that company but who does not hold the beneficial interest in such shares, such person shall ma"
+    },
+    {
+      "activity_id": "89_CA_2",
+      "action_type": "shall make a declaration to the company specifying the nature of his interest, particulars of the person in whose name the shares stand registered in the books of the company and such other particulars as may be prescribed.",
+      "obligated_party": "other",
+      "applicable_to": "Every person who holds or acquires a beneficial interest in share of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every person who holds or acquires a beneficial interest in share of a company shall make a declaration to the company specifying the nature of his interest, particulars of the person in whose name th"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "batch_id": "the_companies_appointment_and_remunerati_R8",
+  "rule_no": "8",
+  "document": "supersession of the Companies (Central Government’s) General Rules",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "203_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 8 specifies the exact classes of companies that must appoint whole-time key managerial personnel, directly operationalizing the requirement in Section 203(1). Candidate activity 203_CA_1 is the obligation for prescribed classes of companies to have whole-time KMP. Rule 8 defines these prescribed classes as 'Every listed company and every other public company having a paidup share capital of ten crore rupees or more' and 'Every private company which has a paid up share capital of ten crore rupees or more' (for a company secretary). This is a direct and specific match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Every listed company, every other public company with a paid-up share capital of ten crore rupees or more, and every private company with a paid-up share capital of ten crore rupees or more (for whole-time company secretary).",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "196_CA_1",
+    "196_CA_2",
+    "196_CA_3",
+    "196_CA_4",
+    "196_CA_5",
+    "196_CA_6",
+    "197_CA_1",
+    "197_CA_2",
+    "197_CA_3",
+    "197_CA_4",
+    "198_CA_1",
+    "200_CA_1",
+    "203_CA_2",
+    "203_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

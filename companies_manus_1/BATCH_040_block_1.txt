@@ -1,0 +1,455 @@
+```json
+{
+  "batch_id": "BATCH_040",
+  "batch_no": 40,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "182",
+      "compliance_activities": [
+        {
+          "activity_id": "182_CA_1",
+          "activity_title": "Board - Pass Resolution for Political Contributions - Before making contribution",
+          "action_type": "pass a resolution authorising the making of such contribution is passed at a meeting of the Board of Directors",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "making of such contribution",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the amount referred to in sub-section (1) or, as the case may be, the aggregate of the amount which may be so contributed by the company in any financial year shall not exceed seven and a half per cent. of its average net profits during the three immediately preceding financial years:"
+          ],
+          "obligation_text": "no such contribution shall be made by a company unless a resolution authorising the making of such contribution is passed at a meeting of the Board of Directors and such resolution shall, subject to the other provisions of this section, be deemed to be justification in law for the making and the acceptance of the contribution authorised by it.",
+          "plain_language_summary": "Before a company makes any political contribution, it must pass a resolution at a Board of Directors meeting authorizing it. This resolution is a legal requirement for the contribution. The total contribution in a financial year cannot exceed 7.5% of the company's average net profits of the last three years.",
+          "specific_actions": [
+            "1. Calculate the maximum permissible contribution amount (7.5% of average net profits of the preceding three financial years).",
+            "2. Convene a meeting of the Board of Directors.",
+            "3. Present the proposal for the political contribution to the Board.",
+            "4. Pass a resolution authorizing the specific contribution.",
+            "5. Ensure the contribution is not made until the resolution is passed."
+          ],
+          "dependency_explanation": "REQUIRES: This action is a prerequisite for making any political contribution. ENABLES: Legally justifies the making of the political contribution by the company."
+        },
+        {
+          "activity_id": "182_CA_2",
+          "activity_title": "Company - Disclose Political Contributions in P&L Account - Annually",
+          "action_type": "shall disclose in its profit and loss account any amount or amounts contributed by it to any political party during the financial year to which that account relates, giving particulars of the total amount contributed and the name of the party to which such amount has been contributed",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "close of financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "during the financial year",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall disclose in its profit and loss account any amount or amounts contributed by it to any political party during the financial year to which that account relates, giving particulars of the total amount contributed and the name of the party to which such amount has been contributed.",
+          "plain_language_summary": "Every company is required to disclose the details of any political contributions made during a financial year in its profit and loss account. This disclosure must include the total amount contributed and the name of the political party that received the contribution. [23]",
+          "specific_actions": [
+            "1. Track all political contributions made during the financial year.",
+            "2. Compile a list of contributions, detailing the total amount and the recipient political party for each.",
+            "3. Ensure this information is included as a disclosure in the annual profit and loss account.",
+            "4. Verify the disclosure is made before the financial statements are approved and adopted."
+          ],
+          "dependency_explanation": "REQUIRES: This disclosure is part of preparing the annual financial statements (Profit & Loss Account), which is covered under Section 134. ENABLES: Ensures transparency and compliance with statutory disclosure norms."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "182_SE_1",
+          "event_name": "Preparation of Annual Profit and Loss Account",
+          "category": "Financial Year Close",
+          "calendar_anchor": "close of financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "during the financial year to which that account relates",
+          "linked_activity_id": "182_CA_2"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "182_UE_1",
+          "trigger": "Decision to make a political contribution",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "making of such contribution",
+          "linked_activity_id": "182_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "182_PEN_1",
+          "related_activity_id": "182_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "fine which may extend to five times the amount so contributed",
+          "cross_batch": false,
+          "penalty_text": "If a company makes any contribution in contravention of the provisions of this section, the company shall be punishable with fine which may extend to five times the amount so contributed and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months and with fine which may extend to five times the amount so contributed.",
+          "penalty_summary": "The company can be fined up to 5 times the contributed amount, and the officer in default can face imprisonment up to 6 months and a fine up to 5 times the contributed amount."
+        },
+        {
+          "penalty_id": "182_PEN_2",
+          "related_activity_id": "182_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "fine which may extend to five times the amount so contributed",
+          "cross_batch": false,
+          "penalty_text": "If a company makes any contribution in contravention of the provisions of this section, the company shall be punishable with fine which may extend to five times the amount so contributed and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months and with fine which may extend to five times the amount so contributed.",
+          "penalty_summary": "The officer in default can face imprisonment up to 6 months and a fine up to 5 times the amount contributed for contravention."
+        }
+      ]
+    },
+    {
+      "section_no": "184",
+      "compliance_activities": [
+        {
+          "activity_id": "184_CA_1",
+          "activity_title": "Director - General Disclosure of Interest (Form MBP-1) - Annually and on change",
+          "action_type": "shall at the first meeting of the Board in which he participates as a director and thereafter at the first meeting of the Board in every financial year or whenever there is any change in the disclosures already made, then at the first Board meeting held after such change, disclose his concern or interest in any company or companies or bodies corporate, firms, or other association of individuals which shall include the shareholding, in such manner as may be prescribed",
+          "compliance_type": "periodic",
+          "obligated_party": "director",
+          "applicable_to": "Every director",
+          "deadline_text": "at the first meeting of the Board",
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "First Board meeting of the financial year",
+          "authority": null,
+          "form_reference": {
+            "form_no": "MBP-1",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "first meeting of the Board in every financial year or whenever there is any change in the disclosures already made",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "184_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every director shall at the first meeting of the Board in which he participates as a director and thereafter at the first meeting of the Board in every financial year or whenever there is any change in the disclosures already made, then at the first Board meeting held after such change, disclose his concern or interest in any company or companies or bodies corporate, firms, or other association of individuals which shall include the shareholding, in such manner as may be prescribed.",
+          "plain_language_summary": "Every director must disclose their interests in other companies, firms, or other entities. This disclosure must be made at their first board meeting, at the first board meeting of every financial year, and at the first meeting after any change in their interests. [18, 19, 24]",
+          "specific_actions": [
+            "1. Prepare a written notice (Form MBP-1) detailing all interests in other entities, including shareholding.",
+            "2. Submit this notice at the first Board meeting attended as a director.",
+            "3. Annually, submit an updated notice at the first Board meeting of the financial year.",
+            "4. If any interest changes, submit a new notice at the very next Board meeting."
+          ],
+          "dependency_explanation": "REQUIRES: Director's participation in a Board meeting. ENABLES: Fulfills the general disclosure requirement, which is a prerequisite for participating in specific contract discussions."
+        },
+        {
+          "activity_id": "184_CA_2",
+          "activity_title": "Director - Disclose Interest in Specific Contract/Arrangement - At the Board Meeting",
+          "action_type": "shall disclose the nature of his concern or interest at the meeting of the Board in which the contract or arrangement is discussed and shall not participate in such meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "Every director of a company who is in any way, whether directly or indirectly, concerned or interested in a contract or arrangement or proposed contract or arrangement",
+          "deadline_text": "at the meeting of the Board in which the contract or arrangement is discussed",
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "meeting of the Board in which the contract or arrangement is discussed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that where any director who is not so concerned or interested at the time of entering into such contract or arrangement, he shall, if he becomes concerned or interested after the contract or arrangement is entered into, disclose his concern or interest forthwith when he becomes concerned or interested or at the first meeting of the Board held after he becomes so concerned or interested."
+          ],
+          "obligation_text": "shall disclose the nature of his concern or interest at the meeting of the Board in which the contract or arrangement is discussed and shall not participate in such meeting:",
+          "plain_language_summary": "Any director who has a direct or indirect interest in a proposed or existing contract with the company must disclose their interest at the board meeting where the contract is discussed. After disclosing their interest, the director is prohibited from participating in that part of the meeting. [18, 19]",
+          "specific_actions": [
+            "1. Identify any personal interest in a contract or arrangement being discussed by the Board.",
+            "2. Verbally declare the nature and extent of the interest to the Board at the start of the discussion.",
+            "3. Recuse oneself from the meeting for the duration of the discussion and voting on the matter.",
+            "4. Ensure the minutes of the meeting record the disclosure and non-participation."
+          ],
+          "dependency_explanation": "REQUIRES: A contract or arrangement involving the director's interest is being discussed at a Board meeting. ENABLES: Allows the Board to make an unbiased decision on the contract. Failure to disclose makes the contract voidable by the company."
+        },
+        {
+          "activity_id": "184_CA_3",
+          "activity_title": "Director - Disclose Interest Acquired After Contract - Forthwith",
+          "action_type": "shall, if he becomes concerned or interested after the contract or arrangement is entered into, disclose his concern or interest forthwith when he becomes concerned or interested or at the first meeting of the Board held after he becomes so concerned or interested",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "any director who is not so concerned or interested at the time of entering into such contract or arrangement",
+          "deadline_text": "forthwith when he becomes concerned or interested or at the first meeting of the Board held after he becomes so concerned or interested",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "he becomes concerned or interested after the contract or arrangement is entered into",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that where any director who is not so concerned or interested at the time of entering into such contract or arrangement, he shall, if he becomes concerned or interested after the contract or arrangement is entered into, disclose his concern or interest forthwith when he becomes concerned or interested or at the first meeting of the Board held after he becomes so concerned or interested.",
+          "plain_language_summary": "If a director develops an interest in a contract after it has already been executed, they must disclose this new interest immediately or at the next board meeting. [18, 19]",
+          "specific_actions": [
+            "1. Recognize the development of a new interest in an existing company contract.",
+            "2. Immediately notify the Board of this new interest in writing.",
+            "3. Formally declare the interest at the very next Board meeting.",
+            "4. Ensure the disclosure is recorded in the minutes of the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: A director acquires an interest in a pre-existing contract. ENABLES: Maintains transparency and allows the board to re-evaluate the arrangement if necessary."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_6",
+          "chain_name": "Director Appointment",
+          "step_no": 3,
+          "activity_id": "184_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "184_SE_1",
+          "event_name": "First Board Meeting of Financial Year",
+          "category": "Board Meeting",
+          "calendar_anchor": "Beginning of financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "at the first meeting of the Board in every financial year",
+          "linked_activity_id": "184_CA_1"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "184_UE_1",
+          "trigger": "Director's first board meeting participation",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "at the first meeting of the Board in which he participates as a director",
+          "linked_activity_id": "184_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "184_UE_2",
+          "trigger": "Change in director's disclosed interests",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "whenever there is any change in the disclosures already made",
+          "linked_activity_id": "184_CA_1",
+          "response_window": "at the first Board meeting held after such change"
+        },
+        {
+          "event_id": "184_UE_3",
+          "trigger": "Discussion of a contract in which a director is interested",
+          "category": "Board Meeting",
+          "urgency_level": "critical",
+          "trigger_phrase": "at the meeting of the Board in which the contract or arrangement is discussed",
+          "linked_activity_id": "184_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "184_UE_4",
+          "trigger": "Director becomes interested in an existing contract",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "if he becomes concerned or interested after the contract or arrangement is entered into",
+          "linked_activity_id": "184_CA_3",
+          "response_window": "forthwith"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "184_PEN_1",
+          "related_activity_id": "184_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a director of the company contravenes the provisions of sub-section (1) or subsection (2), such director shall be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than fifty thousand rupees but which may extend to one lakh rupees, or with both.",
+          "penalty_summary": "A director who fails to disclose interests can be imprisoned for up to 1 year, fined between ₹50,000 and ₹1,00,000, or both."
+        },
+        {
+          "penalty_id": "184_PEN_2",
+          "related_activity_id": "184_CA_2",
+          "defaulting_party": "director",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a director of the company contravenes the provisions of sub-section (1) or subsection (2), such director shall be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than fifty thousand rupees but which may extend to one lakh rupees, or with both.",
+          "penalty_summary": "A director who fails to disclose interests in a contract can be imprisoned for up to 1 year, fined between ₹50,000 and ₹1,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "192",
+      "compliance_activities": [
+        {
+          "activity_id": "192_CA_1",
+          "activity_title": "Company - Obtain Shareholder Approval for Non-Cash Transactions with Directors - Prior to arrangement",
+          "action_type": "accorded by a resolution of the company in general meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "company",
+          "deadline_text": "prior approval",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "enter into an arrangement by which a director...acquires or is to acquire assets for consideration other than cash",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "192_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No company shall enter into an arrangement by which— (a) a director of the company or its holding, subsidiary or associate company or a person connected with him acquires or is to acquire assets for consideration other than cash, from the company; or (b) the company acquires or is to acquire assets for consideration other than cash, from such director or person so connected, unless prior approval for such arrangement is accorded by a resolution of the company in general meeting and if the director or connected person is a director of its holding company, approval under this sub-section shall also be required to be obtained by passing a resolution in general meeting of the holding company.",
+          "plain_language_summary": "A company cannot enter into a non-cash transaction with a director (or their connections) to acquire or sell assets without first getting approval from shareholders in a general meeting. If the director is also a director of the holding company, that holding company's shareholders must also approve the transaction. [7, 8]",
+          "specific_actions": [
+            "1. Identify a proposed non-cash transaction with a director or connected person.",
+            "2. Obtain a valuation report for the assets from a registered valuer.",
+            "3. Issue a notice for a general meeting to shareholders, including all details of the arrangement and the asset valuation.",
+            "4. Hold the general meeting and pass a resolution to approve the arrangement.",
+            "5. If applicable, repeat the approval process at the holding company level."
+          ],
+          "dependency_explanation": "REQUIRES: The notice for the general meeting must include a valuation report from a registered valuer (192_CA_2). ENABLES: Legally permits the company to proceed with the non-cash transaction with the director."
+        },
+        {
+          "activity_id": "192_CA_2",
+          "activity_title": "Company - Include Asset Valuation in GM Notice for Non-Cash Transaction - Before General Meeting",
+          "action_type": "shall include the particulars of the arrangement along with the value of the assets involved in such arrangement duly calculated by a registered valuer",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The notice for approval of the resolution by the company or holding company in general meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "registered valuer",
+          "form_reference": null,
+          "events": "approval of the resolution by the company or holding company in general meeting under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "192_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The notice for approval of the resolution by the company or holding company in general meeting under sub-section (1) shall include the particulars of the arrangement along with the value of the assets involved in such arrangement duly calculated by a registered valuer.",
+          "plain_language_summary": "When calling a general meeting to approve a non-cash transaction with a director, the meeting notice sent to shareholders must contain the full details of the deal and the value of the assets as determined by a registered valuer. [2, 5, 7, 8]",
+          "specific_actions": [
+            "1. Appoint a registered valuer to calculate the value of the assets in the transaction.",
+            "2. Obtain the formal valuation report from the registered valuer.",
+            "3. Draft the notice for the general meeting.",
+            "4. Ensure the notice explicitly includes all particulars of the arrangement and the asset value from the valuer's report."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to seek shareholder approval for a non-cash transaction with a director. ENABLES: Provides shareholders with the necessary information to vote on the resolution (192_CA_1)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "192_UE_1",
+          "trigger": "Proposed non-cash transaction with a director",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "enter into an arrangement by which— (a) a director of the company...acquires or is to acquire assets for consideration other than cash",
+          "linked_activity_id": "192_CA_1",
+          "response_window": "prior approval"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "199",
+      "compliance_activities": [
+        {
+          "activity_id": "199_CA_1",
+          "activity_title": "Company - Recover Excess Remuneration After Financial Restatement - After restatement",
+          "action_type": "shall recover from any past or present managing director or wholetime director or manager or Chief Executive Officer (by whatever name called) who, during the period for which the financial statements are required to be re-stated, received the remuneration (including stock option) in excess of what would have been payable to him as per restatement of financial statements",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company is required to restate its financial statements due to fraud or non-compliance",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "where a company is required to restate its financial statements due to fraud or non-compliance",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "where a company is required to restate its financial statements due to fraud or non-compliance with any requirement under this Act and the rules made thereunder, the company shall recover from any past or present managing director or wholetime director or manager or Chief Executive Officer (by whatever name called) who, during the period for which the financial statements are required to be re-stated, received the remuneration (including stock option) in excess of what would have been payable to him as per restatement of financial statements.",
+          "plain_language_summary": "If a company has to restate its financial statements because of fraud or non-compliance, it must recover any excess remuneration paid to its top executives (like MD, CEO, etc.) during the period of the misstatement. The amount to be recovered is the difference between what was paid and what should have been paid according to the corrected financial statements. [1, 3, 4, 6, 10]",
+          "specific_actions": [
+            "1. Identify that financial statements must be restated due to fraud or non-compliance.",
+            "2. Once restated, calculate the correct remuneration that should have been paid to key executives for the affected period.",
+            "3. Determine the excess amount (including stock options) paid to each executive.",
+            "4. Initiate legal proceedings or other measures to recover the excess remuneration from the past or present executives.",
+            "5. Account for the recovered amount in the company's books."
+          ],
+          "dependency_explanation": "REQUIRES: The company's financial statements are restated due to fraud or non-compliance. ENABLES: Recoups funds that were improperly paid out, holding management accountable for financial misstatements."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "199_UE_1",
+          "trigger": "Restatement of financial statements due to fraud or non-compliance",
+          "category": "Fraud Discovery",
+          "urgency_level": "high",
+          "trigger_phrase": "where a company is required to restate its financial statements due to fraud or non-compliance",
+          "linked_activity_id": "199_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "308",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

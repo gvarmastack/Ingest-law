@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R168",
+  "rule_no": "168",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_37",
+    "activity_title": "Company Liquidator — Obtain Sanction of Tribunal — Before declaring dividend or return of capital",
+    "action_type": "shall be declared by the Company Liquidator",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Declaration of dividend to creditors or return of capital to contributories",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must have determined the amount of dividend or return of capital to be distributed. ENABLES: Obtaining Tribunal sanction allows the Company Liquidator to proceed with the declaration and payment of dividends to creditors or return of capital to contributories.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "No dividend to creditors or return of capital to contributories shall be declared by the Company Liquidator without the sanction of the Tribunal.",
+    "plain_language_summary": "Before a Company Liquidator can declare any dividend payments to creditors or return capital to contributories during a winding-up process, they must first obtain formal approval (sanction) from the Tribunal.",
+    "specific_actions": [
+      "1. Determine the amount of dividend to be declared to creditors or capital to be returned to contributories.",
+      "2. Prepare an application to the Tribunal seeking sanction for the declaration.",
+      "3. File the application with the Tribunal.",
+      "4. Obtain the order of sanction from the Tribunal before proceeding with the declaration."
+    ],
+    "source": "rules",
+    "source_rule": "168",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before a Company Liquidator can declare any dividend payments to creditors or return capital to contributories during a winding-up process, they must first obtain formal approval (sanction) from the Tribunal."
+}

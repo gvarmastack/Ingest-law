@@ -1,0 +1,48 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R25",
+  "rule_no": "25",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "281_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 25(1) explicitly states that the report to be submitted by the Company Liquidator under sub-section (1) of section 281 shall be in Form WIN 16. This directly operationalises the activity 281_CA_1, which is the obligation for the liquidator to submit a report to the Tribunal. The rule specifies the 'how' (the form) for the 'what' (the report) defined in the Act.",
+      "enrichment": {
+        "form_no": "Form WIN 16",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the report in Form WIN 16 with necessary variations.",
+          "2. Submit the report to the Tribunal.",
+          "3. If required, attend on the Company Liquidator to answer questions, provide information, and offer assistance."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 281"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "281_CA_2",
+    "281_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

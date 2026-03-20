@@ -1,0 +1,50 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_mediation_and_conciliation_R26",
+  "rule_no": "26",
+  "document": "The Companies (Mediation and Conciliation) Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "26",
+    "rule_title": "Fixing date for recording settlement and passing order",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Mediation and Conciliation) Rules, 2016",
+    "authorising_sections": [
+      "442",
+      "469"
+    ],
+    "rule_text_summary": "(1) The Central Government or the Tribunal or the Appellate Tribunal as\nthe case may be, shall fix a date of hearing normally within fourteen\ndays from the date of receipt of the report of the mediator or\nconciliator under rule 25 and on such date of hearing, if the Central\nGovernment or the Tribunal or the Appellate Tribunal, as the case may\nbe, is satisfied that the parties have settled their dispute, it shall pass\nan order in accordance with terms thereof.\n(2) If the settlement disposes of only certain issues arising in the\nproceeding, on the basis of which any order is passed as stated in subrule (1), the Central Government or the Tribunal or the Appellate\nTribunal, as the case may be, shall proceed further to decide the\nremaining issues.",
+    "compliance_signals": [
+      "the case may be, shall fix a date of hearing normally within fourteen",
+      "be, is satisfied that the parties have settled their dispute, it shall pass",
+      "Tribunal, as the case may be, shall proceed further to decide the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within fourteen\ndays",
+        "amount": "fourteen",
+        "unit": "day",
+        "basis": "from the date of receipt of the report of the mediator or\nconciliator under rule"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

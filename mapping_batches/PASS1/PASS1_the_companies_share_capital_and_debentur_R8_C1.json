@@ -1,0 +1,175 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R8_chunk1of4",
+  "rule_no": "8",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 1,
+  "total_chunks": 4,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "8",
+    "rule_title": "Issue of sweat equity shares",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) A company other than a listed company, which is not required to\ncomply with the Securities and Exchange Board of India Regulations\non sweat equity, shall not issue sweat equity shares to its directors or\nemployees at a discount or for consideration other than cash, for their\n\nproviding knowhow or making available rights in the nature of\nintellectual property rights or value additions, by whatever name\ncalled, unless the issue is authorised by a special resolution passed by\nthe company in general meeting.\nExplanation.- For the purposes of this rule-\n  (i) the expressions ‘‘Employee’’ means-\n  (a) a permanent employee of the company who has been working\nin India or outside India, [**]; or\n  (b) a director of the company, whether a whole time director or\nnot; or\n  (c) an employee or a director as defined in sub-clauses (a) or (b)\nabove of a subsidiary, in India or outside India, or of a holding\ncompany of the company;\n  (ii) the expression ‘Value additions’ means actual or anticipated\neconomic benefits derived or to be derived by the company from an\nexpert or a professional for providing know-how or making available\nrights in the nature of intellectual property rights, by such person to\nwhom sweat equity is being issued for which the consideration is not\npaid or included in the normal remuneration payable under the\ncontract of employment, in the case of an employee.\n(2) The explanatory statement to be annexed to the notice of the\ngeneral meeting pursuant to section 102 shall",
+    "compliance_signals": [
+      "on sweat equity, shall not issue sweat equity shares to its directors or",
+      "general meeting pursuant to section 102 shall contain the following",
+      "(l) a statement to the effect that the company shall conform to the",
+      "shall be valid for making the allotment within a period of not more",
+      "(4) The company shall not issue sweat equity shares for more than",
+      "Provided that the issuance of sweat equity shares in the Company shall",
+      "(5) The sweat equity shares issued to directors or employees shall be",
+      "the period of expiry of lock in shall be stamped in bold or mentioned",
+      "(6) The sweat equity shares to be issued shall be valued at a price",
+      "value additions for which sweat equity shares are to be issued, shall be",
+      "carried out by a registered valuer, who shall provide a proper report",
+      "obtained under clause (6) and clause (7) shall be sent to the",
+      "registered valuer, such non-cash consideration shall be treated in the",
+      "depreciable or amortizable asset, it shall be carried to the balance",
+      "(b) where clause (a) is not applicable, it shall be expensed as",
+      "(10) The amount of sweat equity shares issued shall be treated as part",
+      "period, the accounting value of sweat equity shares shall be treated as",
+      "value of the asset, as determined by the valuation report, shall be",
+      "shall be treated as a form of compensation to the employee or the",
+      "that the Accounting value shall be the fair value of the sweat equity",
+      "(13) The Board of Directors shall, inter alia, disclose in the Directors’",
+      "(14) (a) The company shall maintain a Register of Sweat Equity Shares",
+      "in Form No. SH.3 and shall forthwith enter therein the particulars of",
+      "(b) The Register of Sweat Equity Shares shall be maintained at the",
+      "(c) The entries in the register shall be authenticated by the Company"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within a period of not more\nthan twelve months",
+        "amount": "a period of not more\nthan twelve",
+        "unit": "month",
+        "basis": "from the date of passing of the special resolution."
+      }
+    ],
+    "form_references": [
+      "TO",
+      "OF",
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the issuance of sweat equity shares in the Company shall not exceed twenty five percent, of the paid up equity capital of the Company at any time. [Provided further that a startup company, as defined in notification number [G.S.R. 127(E), dated the 19th February, 2019 issued by the Department for Promotion of Industry and Internal Trade], Ministry of Commerce and Industry, Government of India, may issue sweat equity shares not exceeding fifty per cent of its paid up capital upto [ten years] from the date of its incorporation or registration.] (5) The sweat equity shares issued to directors or employees shall be locked in/non transferable for a period of three years from the date of allotment and the fact that the share certificates are under lock-in and the period of expiry of lock in shall be stamped in bold or mentioned in any other prominent manner on the share certificate. (6) The sweat equity shares to be issued shall be valued at a price determined by a registered valuer as the fair price giving justification for such valuation. (7) The valuation of intellectual property rights or of know how or value additions for which sweat equity shares are to be issued, shall be carried out by a registered valuer, who shall provide a proper report addressed to the Board of directors with justification for such valuation. (8) A copy of gist along with critical elements of the valuation report"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "56_CA_1",
+      "action_type": "shall not register a transfer of securities of the company... unless a proper instrument of transfer... has been delivered to the company... within a period of sixty days from the date of execution",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of sixty days from the date of execution",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall not register a transfer of securities of the company, or the interest of a member in the company in the case of a company having no share capital, other than the transfer between perso"
+    },
+    {
+      "activity_id": "56_CA_2",
+      "action_type": "gives the notice of the application, in such manner as may be prescribed, to the transferee and the transferee gives no objection to the transfer within two weeks from the receipt of notice",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within two weeks from the receipt of notice",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where an application is made by the transferor alone and relates to partly paid shares, the transfer shall not be registered, unless the company gives the notice of the application, in such manner as "
+    },
+    {
+      "activity_id": "56_CA_3",
+      "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of incorporation, in the case of subscribers to the memorandum",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of two months from the date of incorporation",
+      "form_reference": null,
+      "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— with"
+    },
+    {
+      "activity_id": "56_CA_4",
+      "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of allotment, in the case of any allotment of any of its shares; within a period of one month from the date of receipt by the company of the instrument of transfer under sub-section (1) or, as the case may be, of the intimation of transmission under subsection (2), in the case of a transfer or transmission of securities;",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of two months from the date of allotment... within a period of one month from the date of receipt by the company of the instrument of transfer",
+      "form_reference": null,
+      "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— with"
+    },
+    {
+      "activity_id": "56_CA_5",
+      "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of six months from the date of allotment in the case of any allotment of debenture:",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of six months from the date of allotment",
+      "form_reference": null,
+      "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— with"
+    },
+    {
+      "activity_id": "56_CA_6",
+      "action_type": "shall intimate the details of allotment of securities to depository immediately on allotment of such securities",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "immediately on allotment",
+      "form_reference": null,
+      "obligation_text": "Provided that where the securities are dealt with in a depository, the company shall intimate the details of allotment of securities to depository immediately on allotment of such securities."
+    },
+    {
+      "activity_id": "42_CA_1",
+      "action_type": "shall be paid through cheque or demand draft or other banking channels but not by cash",
+      "obligated_party": "other",
+      "applicable_to": "All monies payable towards subscription of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "All monies payable towards subscription of securities under this section shall be paid through cheque or demand draft or other banking channels but not by cash."
+    },
+    {
+      "activity_id": "42_CA_2",
+      "action_type": "shall allot its securities within sixty days from the date of receipt of the application money for such securities",
+      "obligated_party": "company",
+      "applicable_to": "A company making an offer or invitation under this section",
+      "compliance_type": "event_based",
+      "deadline_text": "within sixty days",
+      "form_reference": null,
+      "obligation_text": "A company making an offer or invitation under this section shall allot its securities within sixty days from the date of receipt of the application money for such securities and if the company is not "
+    },
+    {
+      "activity_id": "42_CA_3",
+      "action_type": "shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment against allotment of securities; or (b) for the repayment of monies where the company is unable to allot securities.",
+      "obligated_party": "company",
+      "applicable_to": "monies received on application under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that monies received on application under this section shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment ag"
+    }
+  ]
+}

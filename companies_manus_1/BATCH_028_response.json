@@ -1,0 +1,355 @@
+{
+  "batch_id": "BATCH_028",
+  "batch_no": 28,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "132",
+      "compliance_activities": [
+        {
+          "activity_id": "132_CA_1",
+          "activity_title": "NFRA Chairperson/Member — Declare No Conflict of Interest — On appointment",
+          "action_type": "shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his or their appointment",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "the chairperson and members",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "in respect of his or their appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that the chairperson and members shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his or their appointment:",
+          "plain_language_summary": "The chairperson and members of the National Financial Reporting Authority (NFRA) must submit a declaration to the Central Government upon their appointment. This declaration, in the prescribed form, confirms they have no conflict of interest or lack of independence regarding their role.",
+          "specific_actions": [
+            "1. Upon appointment as chairperson or member of NFRA, identify any potential conflicts of interest.",
+            "2. Obtain the prescribed declaration form.",
+            "3. Complete and sign the declaration confirming no conflict of interest or lack of independence.",
+            "4. Submit the declaration to the Central Government."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as a chairperson or member of the NFRA. ENABLES: Legitimizes the appointment and allows the individual to serve in their capacity. This is a standalone obligation identified in this section."
+        },
+        {
+          "activity_id": "132_CA_2",
+          "activity_title": "NFRA Full-Time Chairperson/Member — Not associate with audit firms — During and 2 years after appointment",
+          "action_type": "shall not be associated with any audit firm (including related consultancy firms) during the course of their appointment and two years after ceasing to hold such appointment",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the chairperson and members, who are in full-time employment with National Financial Reporting Authority",
+          "deadline_text": "during the course of their appointment and two years after ceasing to hold such appointment",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided also that the chairperson and members, who are in full-time employment with National Financial Reporting Authority shall not be associated with any audit firm (including related consultancy firms) during the course of their appointment and two years after ceasing to hold such appointment.",
+          "plain_language_summary": "Full-time chairpersons and members of the NFRA are prohibited from being associated with any audit or related consultancy firm. This restriction applies for their entire term of appointment and continues for two years after they leave the position.",
+          "specific_actions": [
+            "1. Upon appointment, sever all associations with any audit or related consultancy firms.",
+            "2. Maintain this separation throughout the entire tenure of the appointment.",
+            "3. Continue to avoid any association with such firms for a period of two years after the appointment ends."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment in a full-time capacity as chairperson or member of NFRA. ENABLES: Ensures independence and prevents conflicts of interest during and after service. This is a standalone obligation identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "132_UE_1",
+          "trigger": "Appointment of NFRA Chairperson/Member",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "in respect of his or their appointment",
+          "linked_activity_id": "132_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "132_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": 100000,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "debarring the member...for a minimum period of six months or for such higher period not exceeding ten years",
+          "cross_batch": true,
+          "penalty_text": "where professional or other misconduct is proved, have the power to make order for— (A) imposing penalty of— (I) not less than one lakh rupees, but which may extend to five times of the fees received, in case of individuals;",
+          "penalty_summary": "For professional misconduct, an individual can be penalized with a minimum fine of ₹1,00,000, extending up to five times the fees received, and may be debarred from practice for at least six months up to ten years."
+        },
+        {
+          "penalty_id": "132_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": 1000000,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "debarring the...firm from...practice...for a minimum period of six months or for such higher period not exceeding ten years",
+          "cross_batch": true,
+          "penalty_text": "where professional or other misconduct is proved, have the power to make order for— (A) imposing penalty of— (II) not less than ten lakh rupees, but which may extend to ten times of the fees received, in case of firms;",
+          "penalty_summary": "For professional misconduct, a firm can be penalized with a minimum fine of ₹10,00,000, extending up to ten times the fees received, and may be debarred from practice for at least six months up to ten years."
+        }
+      ]
+    },
+    {
+      "section_no": "146",
+      "compliance_activities": [
+        {
+          "activity_id": "146_CA_1",
+          "activity_title": "Company — Forward GM notices and communications to Auditor — Before every General Meeting",
+          "action_type": "shall be forwarded to the auditor of the company",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "All notices of, and other communications relating to, any general meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "general meeting",
+          "authority": "auditor of the company",
+          "form_reference": null,
+          "events": "any general meeting",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "146_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "All notices of, and other communications relating to, any general meeting shall be forwarded to the auditor of the company, and the auditor shall, unless otherwise exempted by the company, attend either by himself or through his authorised representative, who shall also be qualified to be an auditor, any general meeting and shall have right to be heard at such meeting on any part of the business which concerns him as the auditor.",
+          "plain_language_summary": "The company is required to send all notices and communications for any general meeting to its auditor. This ensures the auditor is informed and can fulfill their duty to attend the meeting.",
+          "specific_actions": [
+            "1. When issuing notice for any general meeting, identify the company's statutory auditor.",
+            "2. Ensure the auditor's contact details are correct.",
+            "3. Forward the complete notice and all related communications to the auditor at the same time they are sent to members."
+          ],
+          "dependency_explanation": "REQUIRES: A general meeting has been called. ENABLES: The auditor's attendance at the general meeting (146_CA_2)."
+        },
+        {
+          "activity_id": "146_CA_2",
+          "activity_title": "Auditor — Attend General Meeting — At every General Meeting",
+          "action_type": "shall, unless otherwise exempted by the company, attend either by himself or through his authorised representative, who shall also be qualified to be an auditor, any general meeting and shall have right to be heard at such meeting on any part of the business which concerns him as the auditor",
+          "compliance_type": "periodic",
+          "obligated_party": "auditor",
+          "applicable_to": "the auditor",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "any general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "146_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "the auditor shall, unless otherwise exempted by the company, attend either by himself or through his authorised representative, who shall also be qualified to be an auditor, any general meeting and shall have right to be heard at such meeting on any part of the business which concerns him as the auditor.",
+          "plain_language_summary": "The company's auditor must attend every general meeting, either personally or through an authorized representative who is also a qualified auditor. The auditor has the right to speak at the meeting on any matter that concerns them as the auditor. The company may exempt the auditor from this requirement.",
+          "specific_actions": [
+            "1. Upon receiving notice of a general meeting, calendar the date and time.",
+            "2. Determine if the auditor will attend personally or send a qualified authorized representative.",
+            "3. Attend the meeting and be prepared to address any business concerning the audit.",
+            "4. If unable to attend, seek an exemption from the company in advance."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have forwarded the notice of the general meeting to the auditor (146_CA_1). ENABLES: Allows the auditor to exercise their right to be heard at the meeting."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "146_SE_1",
+          "event_name": "General Meeting Called",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Date of General Meeting",
+          "recurrence_rule": "As per each general meeting convened.",
+          "trigger_phrase": "any general meeting",
+          "linked_activity_id": "146_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "150",
+      "compliance_activities": [
+        {
+          "activity_id": "150_CA_1",
+          "activity_title": "Company — Exercise due diligence when selecting Independent Director from databank — Before appointment",
+          "action_type": "shall lie with the company making such appointment",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director",
+          "deadline_text": "before selecting a person",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "selecting a person from the data bank",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "150_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director shall lie with the company making such appointment.",
+          "plain_language_summary": "When a company selects a candidate for an independent director position from the official databank, the responsibility to perform due diligence on that person rests solely with the company. This must be done before the selection is finalized.",
+          "specific_actions": [
+            "1. Identify a potential candidate from the independent director databank.",
+            "2. Conduct a thorough background check on the candidate's qualifications, experience, and independence.",
+            "3. Verify that the candidate meets all eligibility criteria under Section 149.",
+            "4. Document the due diligence process and findings for the Board's consideration."
+          ],
+          "dependency_explanation": "REQUIRES: The company intends to appoint an independent director from the databank. ENABLES: The formal appointment process, including approval at a general meeting (150_CA_2)."
+        },
+        {
+          "activity_id": "150_CA_2",
+          "activity_title": "Company — Approve Independent Director appointment in General Meeting — At General Meeting",
+          "action_type": "shall be approved by the company in general meeting as provided in sub-section (2) of section 152",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The appointment of independent director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "The appointment of independent director",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "150_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The appointment of independent director shall be approved by the company in general meeting as provided in sub-section (2) of section 152 and the explanatory statement annexed to the notice of the general meeting called to consider the said appointment shall indicate the justification for choosing the appointee for appointment as independent director.",
+          "plain_language_summary": "The appointment of an independent director must be approved by the company's shareholders in a general meeting. The notice for this meeting must include an explanatory statement justifying the choice of the appointee.",
+          "specific_actions": [
+            "1. After the Board selects a candidate, call a general meeting of shareholders.",
+            "2. Prepare a notice for the general meeting, including a resolution for the director's appointment.",
+            "3. Draft an explanatory statement justifying the board's choice of candidate and annex it to the notice.",
+            "4. Hold the general meeting and seek shareholder approval for the appointment."
+          ],
+          "dependency_explanation": "REQUIRES: The company has exercised due diligence and selected a candidate for independent directorship (150_CA_1). The process is also linked to the general director appointment procedure in Section 152. ENABLES: Finalizes the appointment of the independent director."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "150_UE_1",
+          "trigger": "Selection of Independent Director from databank",
+          "category": "Director Change",
+          "urgency_level": "medium",
+          "trigger_phrase": "selecting a person from the data bank",
+          "linked_activity_id": "150_CA_1",
+          "response_window": "before selecting a person"
+        },
+        {
+          "event_id": "150_UE_2",
+          "trigger": "Appointment of Independent Director",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "The appointment of independent director",
+          "linked_activity_id": "150_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "151",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "153",
+      "compliance_activities": [
+        {
+          "activity_id": "153_CA_1",
+          "activity_title": "Individual — Apply for Director Identification Number (DIN) — Before appointment as director",
+          "action_type": "shall make an application for allotment of Director Identification Number to the Central Government in such form and manner and along with such fees as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "Every individual intending to be appointed as director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "intending to be appointed as director of a company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "152_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every individual intending to be appointed as director of a company shall make an application for allotment of Director Identification Number to the Central Government in such form and manner and along with such fees as may be prescribed.",
+          "plain_language_summary": "Any person who wants to become a director of a company must first apply to the Central Government to get a Director Identification Number (DIN). The application must be made in the prescribed form and manner, along with the required fees.",
+          "specific_actions": [
+            "1. Obtain the prescribed application form for DIN allotment.",
+            "2. Fill out the application with all required personal details and documentation.",
+            "3. Pay the prescribed application fees.",
+            "4. Submit the completed application to the Central Government through the designated portal."
+          ],
+          "dependency_explanation": "REQUIRES: An individual's intention to be appointed as a director. ENABLES: This is the first step in becoming a director. The allotted DIN is required for the appointment process under Section 152 (152_CA_1)."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_6",
+          "chain_name": "Director Appointment",
+          "step_no": 1,
+          "activity_id": "153_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "153_UE_1",
+          "trigger": "Intention to be appointed as a director",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "intending to be appointed as director of a company",
+          "linked_activity_id": "153_CA_1",
+          "response_window": null
+        }
+      ],
+      "scheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

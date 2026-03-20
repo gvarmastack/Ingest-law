@@ -1,0 +1,71 @@
+```json
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R8",
+  "rule_no": "8",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "The provided candidate activities relate to One Person Companies (Sec 3), private placements (Sec 42), and transfer/transmission of securities (Sec 56). Rule 8 governs the issue of sweat equity shares under Section 54, which is a distinct compliance action not represented in the candidate list. Therefore, this rule creates a new activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Register of Sweat Equity Shares — Upon issue of sweat equity shares",
+    "action_type": "shall maintain a Register of Sweat Equity Shares in Form No. SH.3 and shall forthwith enter therein the particulars of Sweat Equity Shares issued under section 54",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company issuing sweat equity shares under section 54",
+    "deadline_text": "forthwith",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Issue of sweat equity shares",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. SH.3",
+      "filing_mode": null
+    },
+    "events": "Issue of sweat equity shares",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "54"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with the conditions for issuing sweat equity shares under Section 54. ENABLES: Proper record-keeping of all sweat equity share issuances.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The company shall maintain a Register of Sweat Equity Shares in Form No. SH.3 and shall forthwith enter therein the particulars of Sweat Equity Shares issued under section 54.",
+    "plain_language_summary": "Following the issuance of sweat equity shares, the company must immediately record the details of the issue in a specific register, Form SH.3. This register must be kept at the company's registered office and its entries authenticated by the Company Secretary or another authorized person.",
+    "specific_actions": [
+      "1. Procure or create a register in the format of Form No. SH.3.",
+      "2. Forthwith enter the particulars of the sweat equity shares issued under section 54.",
+      "3. Ensure the register is maintained at the registered office of the company or such other place as the Board may decide.",
+      "4. Ensure the entries in the register are authenticated by the Company Secretary of the company or by any other person authorized by the Board for the purpose."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "54",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

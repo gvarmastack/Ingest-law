@@ -1,0 +1,65 @@
+```json
+{
+  "batch_id": "the_companies_meetings_of_board_and_its__R14",
+  "rule_no": "14",
+  "document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "173_CA_1",
+    "173_CA_2",
+    "173_CA_3",
+    "173_CA_4",
+    "191_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for a company to maintain a register (Form MBP3) of beneficial investments not held in its own name. None of the candidate activities relate to maintaining a register of investments. The candidates are about board meeting frequency (173), director compensation on transfer of property (191), and laying rules before Parliament (469).",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Register of Investments Not Held in Own Name — Ongoing",
+    "action_type": "shall, from the date of its registration, maintain a register in Form MBP3 and enter therein, chronologically, the particulars of investments in shares or other securities beneficially held by the company but which are not held in its own name",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every company",
+    "deadline_text": "from the date of its registration",
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": "date of registration",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form MBP3",
+      "filing_mode": null
+    },
+    "events": "Company holds investments beneficially in the name of another person.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be registered. This register is required from the date of registration. ENABLES: This register provides a record for internal governance, audit, and potential regulatory inspection regarding the company's beneficial holdings.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every company shall, from the date of its registration, maintain a register in Form MBP3 and enter therein, chronologically, the particulars of investments in shares or other securities beneficially held by the company but which are not held in its own name and the company shall also record the reasons for not holding the investments in its own name and the relationship or contract under which the investment is held in the name of any other person.",
+    "plain_language_summary": "Every company must keep a register in Form MBP3 from its registration date. This register tracks all investments the company beneficially owns but that are held in someone else's name. The company must also record the reasons for this arrangement and the nature of the relationship with the person holding the investment.",
+    "specific_actions": [
+      "1. Procure or create a register in the format of Form MBP3.",
+      "2. For any investment beneficially held by the company but not in its own name, make a chronological entry with all required particulars.",
+      "3. Record the specific reasons why the investment is not held in the company's own name.",
+      "4. Record the relationship or contract with the person in whose name the investment is held.",
+      "5. Record whether the investment is held by a third party for the time being.",
+      "6. Maintain the register at the company's registered office.",
+      "7. Ensure the register is preserved permanently.",
+      "8. Keep the register in the custody of the Company Secretary or a director/officer authorized by the Board.",
+      "9. Ensure entries are authenticated by the Company Secretary or another person authorized by the Board."
+    ],
+    "source": "rules",
+    "source_rule": "14",
+    "source_document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

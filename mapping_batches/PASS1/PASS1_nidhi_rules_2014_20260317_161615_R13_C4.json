@@ -1,0 +1,196 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13_chunk4of45",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 4,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Deposits",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) The fixed deposits shall be accepted for a minimum\nperiod of six months and a maximum period of sixty months.\n(2) Recurring deposits shall be accepted for a minimum period of\ntwelve months and a maximum period of sixty months.\n(3) In case of recurring deposits relating to mortgage loans, the\nmaximum period of recurring deposits shall correspond to the\nrepayment period of such loans granted by Nidhi.\n(4) The maximum balance in a savings deposit account at any given\ntime qualifying for interest shall not exceed one lakh rupees at any\npoint of time and the rate of interest shall not exceed two per cent\nabove the rate of interest payable on savings bank account by\nnationalised banks.\n(5) A Nidhi may offer interest on fixed and recurring deposits at a rate\nnot exceeding the maximum rate of interest prescribed by the Reserve\nBank of India which the Non-Banking Financial Companies can pay on\ntheir public deposits.\n(6) A fixed deposit account or a recurring deposit account shall be\nforeclosed by the depositor subject to the following conditions,\nnamely:—\n  (a) a Nidhi shall not repay any deposit within a period of three\nmonths from the date of its acceptance;\n  (b) where at the request of the depositor, a Nidhi repays any\n\ndeposit after a period of three months, the depositor shall not be\nentitled to any interest up to six months from the date of deposit;\n  (c) where at the request of the depositor, a Nidhi makes\nrepayment of a deposit before the expiry of the period for which\nsu",
+    "compliance_signals": [
+      "(1) The fixed deposits shall be accepted for a minimum",
+      "(2) Recurring deposits shall be accepted for a minimum period of",
+      "maximum period of recurring deposits shall correspond to the",
+      "time qualifying for interest shall not exceed one lakh rupees at any",
+      "point of time and the rate of interest shall not exceed two per cent",
+      "(6) A fixed deposit account or a recurring deposit account shall be",
+      "(a) a Nidhi shall not repay any deposit within a period of three",
+      "deposit after a period of three months, the depositor shall not be",
+      "by Nidhi on such deposit shall be reduced by two per cent from"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within a period of three\nmonths",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of its acceptance;"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "19_CA_1",
+      "action_type": "shall,\neither by itself or through its nominees, hold any shares in its holding company",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company shall,\neither by itself or through its nominees, hold any shares in its holding company and no holding company\nshall allot or transfer its shares to any of its subsidiary companies and any "
+    },
+    {
+      "activity_id": "19_CA_2",
+      "action_type": "shall allot or transfer its shares to any of its subsidiary companies",
+      "obligated_party": "company",
+      "applicable_to": "no holding company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "no holding company\nshall allot or transfer its shares to any of its subsidiary companies and any such allotment or transfer of\nshares of a company to its subsidiary company shall be void:"
+    },
+    {
+      "activity_id": "20_CA_1",
+      "action_type": "shall pay such fees as may be determined by the company in its annual general meeting.",
+      "obligated_party": "other",
+      "applicable_to": "a member",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that a member may request for delivery of any document through a particular mode, for which he shall pay such fees as may be determined by the company in its annual general meeting."
+    },
+    {
+      "activity_id": "25_CA_1",
+      "action_type": "shall be sufficient if the document referred to in sub-section (1) is signed on behalf of the company or firm by two directors of the company or by not less than one-half of the partners in the firm, as the case may be.",
+      "obligated_party": "other",
+      "applicable_to": "a person making an offer to which this section relates is a company or a firm",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where a person making an offer to which this section relates is a company or a firm, it shall be sufficient if the document referred to in sub-section (1) is signed on behalf of the company or firm by"
+    },
+    {
+      "activity_id": "26_CA_1",
+      "action_type": "shall be dated and signed and shall— (a) state the following information... (b) set out the following reports... (c) make a declaration... (d) state such other matters and set out such other reports, as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the formation of a public company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the for"
+    },
+    {
+      "activity_id": "26_CA_2",
+      "action_type": "shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registration, a copy thereof signed by every person who is named therein as a director or proposed director of the company or by his duly authorised attorney.",
+      "obligated_party": "company",
+      "applicable_to": "a company or in relation to an intended company",
+      "compliance_type": "one_time",
+      "deadline_text": "on or before the date of its publication",
+      "form_reference": null,
+      "obligation_text": "No prospectus shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registra"
+    },
+    {
+      "activity_id": "26_CA_3",
+      "action_type": "shall be included in the prospectus.",
+      "obligated_party": "company",
+      "applicable_to": "A prospectus issued under sub-section (1)",
+      "compliance_type": "one_time",
+      "deadline_text": "before the delivery of a copy of the prospectus to the Registrar for registration",
+      "form_reference": null,
+      "obligation_text": "A prospectus issued under sub-section (1) shall not include a statement purporting to be made by an expert unless the expert is a person who is not, and has not been, engaged or interested in the form"
+    },
+    {
+      "activity_id": "26_CA_4",
+      "action_type": "shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify any documents required by this section to be attached to the copy so delivered or refer to statements included in the prospectus which specify these documents.",
+      "obligated_party": "company",
+      "applicable_to": "Every prospectus issued under sub-section (1)",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every prospectus issued under sub-section (1) shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify an"
+    },
+    {
+      "activity_id": "27_CA_1",
+      "action_type": "shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an authority given by the company in general meeting by way of special resolution",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an "
+    },
+    {
+      "activity_id": "27_CA_2",
+      "action_type": "shall also be published in the newspapers (one in English and one in vernacular language) in the city where the registered office of the company is situated indicating clearly the justification for such variation",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the details, as may be prescribed, of the notice in respect of such resolution to shareholders, shall also be published in the newspapers (one in English and one in vernacular language) "
+    },
+    {
+      "activity_id": "27_CA_3",
+      "action_type": "shall not use any amount raised by it through prospectus for buying, trading or otherwise dealing in equity shares of any other listed company",
+      "obligated_party": "company",
+      "applicable_to": "such company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that such company shall not use any amount raised by it through prospectus for buying, trading or otherwise dealing in equity shares of any other listed company."
+    },
+    {
+      "activity_id": "27_CA_4",
+      "action_type": "shall be given an exit offer by promoters or controlling shareholders at such exit price, and in such manner and conditions as may be specified by the Securities and Exchange Board by making regulations in this behalf.",
+      "obligated_party": "promoter",
+      "applicable_to": "promoters or controlling shareholders",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The dissenting shareholders being those shareholders who have not agreed to the proposal to vary the terms of contracts or objects referred to in the prospectus, shall be given an exit offer by promot"
+    },
+    {
+      "activity_id": "28_CA_1",
+      "action_type": "shall collectively authorise the company, whose shares are offered for sale to the public, to take all actions in respect of offer of sale for and on their behalf and they shall reimburse the company all expenses incurred by it on this matter.",
+      "obligated_party": "other",
+      "applicable_to": "The members, whether individuals or bodies corporate or both, whose shares are proposed to be offered to the public,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The members, whether individuals or bodies corporate or both, whose shares are proposed to be offered to the public, shall collectively authorise the company, whose shares are offered for sale to the "
+    },
+    {
+      "activity_id": "29_CA_1",
+      "action_type": "shall issue the securities only in dematerialised form by complying with the provisions of the Depositories Act, 1996 (22 of 1996) and the regulations made thereunder.",
+      "obligated_party": "company",
+      "applicable_to": "every company making public offer; and such other class or classes of public companies as may be prescribed,",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "every company making public offer; and such other class or classes of public companies as may be prescribed, shall issue the securities only in dematerialised form by complying with the provisions of "
+    }
+  ]
+}

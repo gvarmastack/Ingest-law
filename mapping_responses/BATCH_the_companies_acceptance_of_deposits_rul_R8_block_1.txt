@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R8",
+  "rule_no": "8",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule imposes obligations on the 'trustee for depositors', which is a distinct party not covered by any of the candidate activities. The candidates primarily obligate the 'company'. Therefore, this rule creates a new, distinct compliance activity for the trustee.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Trustee for Depositors — Fulfill Duties to Protect Depositors — Ongoing",
+    "action_type": "shall be the duty of every trustee for depositors to- (a) ensure that the assets of the company on which charge is created together with the amount of deposit insurance are sufficient... (b) satisfy himself that the circular or advertisement inviting deposits does not contain any information which is inconsistent... (c) ensure that the company does not commit any breach of covenants... (d) take such reasonable steps as may be necessary to procure a remedy for any breach... (e) take steps to call a meeting of the holders of depositors... (f) supervise the implementation of the conditions regarding creation of security... (g) do such acts as are necessary in the event the security becomes enforceable; (h) carry out such acts as are necessary for the protection of the interest of depositors and to resolve their grievances.",
+    "compliance_type": "ongoing",
+    "obligated_party": "other",
+    "applicable_to": "every trustee for depositors",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Appointment as a trustee for depositors for a company that has accepted secured deposits.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "73",
+      "76"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A company must have accepted deposits from members or the public, and a trustee must have been appointed. Specifically, this role is activated when a company creates a charge on its assets for secured deposits. ENABLES: This ensures ongoing protection for depositors and provides a mechanism for grievance redressal and enforcement of security.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "It shall be the duty of every trustee for depositors to-\n    (a) ensure that the assets of the company on which charge is created together with the amount of deposit insurance are sufficient to cover the repayment of the principal amount of secured deposits outstanding and interest accrued thereon;\n    (b) satisfy himself that the circular or advertisement inviting deposits does not contain any information which is inconsistent with the terms of the deposit scheme or with the trust deed and is in compliance with the rules and provisions of the Act;\n    (c) ensure that the company does not commit any breach of covenants and provisions of the trust deed;\n    (d) take such reasonable steps as may be necessary to procure a remedy for any breach of covenants of the trust deed or the terms of invitation of deposits;\n    (e) take steps to call a meeting of the holders of depositors as and when such meeting is required to be held;\n    (f) supervise the implementation of the conditions regarding creation of security for deposits and the terms of deposit insurance;\n    (g) do such acts as are necessary in the event the security becomes enforceable;\n    (h) carry out such acts as are necessary for the protection of the interest of depositors and to resolve their grievances.",
+    "plain_language_summary": "A trustee for depositors has an ongoing duty to protect their interests. This includes ensuring the company's assets sufficiently cover the secured deposits, verifying that deposit advertisements are accurate, monitoring the company for breaches, calling depositor meetings when needed, and taking action if the security needs to be enforced.",
+    "specific_actions": [
+      "1. Verify that the company's charged assets plus deposit insurance are sufficient to repay the principal and interest on all outstanding secured deposits.",
+      "2. Review any circular or advertisement for inviting deposits to ensure it is consistent with the trust deed and complies with the Companies Act and its rules.",
+      "3. Monitor the company to ensure it does not breach the covenants of the trust deed.",
+      "4. Take necessary steps to remedy any breach of the trust deed or terms of deposit invitation.",
+      "5. Call meetings of depositors whenever required.",
+      "6. Supervise the company's creation of security for deposits and the terms of deposit insurance.",
+      "7. Take necessary actions if the security for the deposits becomes enforceable.",
+      "8. Perform all necessary acts to protect depositor interests and resolve their grievances."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_section": "73, 76",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

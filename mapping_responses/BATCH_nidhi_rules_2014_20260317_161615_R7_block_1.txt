@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R7",
+  "rule_no": "7",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Nidhi Company — Issue and Allot Equity Shares to Deposit Holders — Upon receiving deposits",
+    "action_type": "shall issue fully paid up equity shares and allot shares to deposit holders",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every Nidhi Company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "allotment of shares to a new deposit holder",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A person becomes a deposit holder in the Nidhi company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_2"
+    ],
+    "depends_on_act_sections": [
+      "406"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The entity must be a Nidhi company. The rule provides exemptions for certain companies mentioned in Rule 2. ENABLES: Compliance ensures that deposit holders also have an ownership stake in the Nidhi, which is a core principle of its operation.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that this requirement shall not apply to a company referred to in sub-rules (a) and (b) of rule 2.",
+      "Provided that a savings account holder and a recurring deposit account holder shall hold at least one equity share of rupees ten."
+    ],
+    "obligation_text": "Every Nidhi shall issue [fully paid up] equity shares of the nominal value of not less than ten rupees each. Every Nidhi shall allot to each deposit holder at least a minimum of ten equity shares or shares equivalent to one hundred rupees.",
+    "plain_language_summary": "A Nidhi company must issue fully paid-up equity shares with a face value of at least Rs. 10 each. It must allot a minimum of 10 equity shares (or shares worth Rs. 100) to every deposit holder. However, savings and recurring deposit holders only need to hold one share of Rs. 10. No service charge can be levied for issuing these shares.",
+    "specific_actions": [
+      "1. Ensure all equity shares issued have a nominal value of at least ten rupees and are fully paid up.",
+      "2. When a person becomes a deposit holder, allot them at least ten equity shares or shares equivalent to one hundred rupees.",
+      "3. For savings account holders and recurring deposit account holders, ensure they are allotted at least one equity share of ten rupees.",
+      "4. Do not levy any service charge for the issuance of shares.",
+      "5. Verify if the company falls under the exemptions mentioned in sub-rules (a) and (b) of rule 2."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

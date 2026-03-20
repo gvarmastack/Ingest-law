@@ -1,0 +1,67 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R21",
+  "rule_no": "21",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Records for By-Products and Joint Products — Ongoing",
+    "action_type": "shall maintain proper records for by-products and joint products",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Any company required to maintain cost records under the Act.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Production of by-products or joint products.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to cost records maintenance under Section 148. ENABLES: This detailed record-keeping is a prerequisite for the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "a) Proper records shall be maintained for each item of by-product, if any, produced showing the receipt, issues and balances, both in quantity and value. The basis adopted for valuation of by-product for giving credit to the respective process shall be equitable and consistent and should be indicated in cost records. Records showing the expenses incurred on further processing, if any, and actual sales realisation of byproduct shall be maintained. The proper records shall be maintained in respect of credits or recoveries from the disposal of by-products.\nb) The cost up to the point of separation of products or services shall be apportioned to joint products or services on reasonable and equitable basis and shall be applied consistently. The basis on which such joint costs are apportioned to different products or services arising from the process shall be indicated in the cost records. Proper records shall be maintained in respect of credits or recoveries from the disposal of joint products or services.",
+    "plain_language_summary": "Companies must keep detailed records for any by-products and joint products. For by-products, this includes quantity, value, valuation basis, further processing costs, and sales revenue. For joint products, the method for apportioning costs up to the separation point must be reasonable, consistent, and documented in the cost records.",
+    "specific_actions": [
+      "1. For each by-product, maintain records of receipts, issues, and balances in both quantity and value.",
+      "2. Document the basis for valuing by-products and ensure it is equitable and consistent.",
+      "3. Maintain records of any expenses for further processing of by-products.",
+      "4. Maintain records of sales realization and recoveries from by-product disposal.",
+      "5. For joint products, determine a reasonable and equitable basis for apportioning joint costs up to the point of separation.",
+      "6. Consistently apply the chosen apportionment basis.",
+      "7. Indicate the apportionment basis in the cost records.",
+      "8. Maintain records of any credits or recoveries from the disposal of joint products."
+    ],
+    "source": "rules",
+    "source_rule": "21",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

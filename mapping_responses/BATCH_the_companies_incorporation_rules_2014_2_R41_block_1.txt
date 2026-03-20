@@ -1,0 +1,76 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R41",
+  "rule_no": "41",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3"
+  ],
+  "no_match_reason": "Rule 41 creates a new, specific obligation for a company to file an application with the Regional Director for converting from a public to a private company. This obligation is triggered by a special resolution under Section 14. None of the provided candidate activities from sections 2, 3, 4, 5, or 7 relate to this specific action of applying for conversion. Therefore, this rule creates a new activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Application for Conversion of Public Company into Private Company — Within 60 days of special resolution",
+    "action_type": "shall, within sixty days from the date of passing of special resolution, be filed with Regional Director in e-Form No. RD-1",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A public company seeking conversion into a private company",
+    "deadline_text": "within sixty days from the date of passing of special resolution",
+    "deadline_days": 60,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of passing of special resolution",
+    "authority": "Regional Director",
+    "form_reference": {
+      "form_no": "e-Form No. RD-1",
+      "filing_mode": "electronic"
+    },
+    "events": "Passing of a special resolution under Section 14 to convert a public company into a private company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "14"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A special resolution must be passed under Section 14 to authorize the conversion. ENABLES: Approval from the Regional Director allows the company to proceed with filing the altered articles with the Registrar and completing the conversion.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that the conversion shall not be allowed if any inquiry, inspection or investigation has been initiated against the company or any prosecution is pending against the company under the Act.",
+      "On completion of such inquiry, inspection or investigation as a consequence of which no prosecution is envisaged or no prosecution is pending, conversion shall be allowed."
+    ],
+    "obligation_text": "An application under the second proviso to sub-section (1) of section 14 for the conversion of a public company into a private company, shall, within sixty days from the date of passing of special resolution, be filed with Regional Director in e-Form No. RD-1 along with the fee as provided in the Companies (Registration Offices and Fees) Rules, 2014 and shall be accompanied by the following documents, namely:- (a) [e-Memorandum of Association and e-Articles of Association], with proposed alterations including the alterations pursuant to sub-section (68) of section 2; (b) a copy of the minutes of the general meeting at which the special resolution authorising such alteration was passed together with details of votes cast in favour and or against with names of dissenters; (c)",
+    "plain_language_summary": "To convert from a public to a private company, a company must file an application (e-Form RD-1) with the Regional Director within 60 days of passing a special resolution. The application must include the altered MoA and AoA, minutes of the general meeting, a list of creditors and debenture holders, and be advertised in newspapers.",
+    "specific_actions": [
+      "1. Pass a special resolution under Section 14 to approve the conversion of the public company into a private company.",
+      "2. Within 60 days of the special resolution, prepare an application in e-Form No. RD-1.",
+      "3. Attach the required documents: e-Memorandum and e-Articles with proposed alterations, a copy of the general meeting minutes, and a list of creditors and debenture holders.",
+      "4. At least 21 days before filing the application, advertise it in Form No. INC.25A in a vernacular newspaper and an English newspaper.",
+      "5. File the completed e-Form No. RD-1 with the Regional Director, along with the prescribed fee.",
+      "6. After receiving the order from the Regional Director, file Form No. INC-28 with the Registrar within 15 days."
+    ],
+    "source": "rules",
+    "source_rule": "41",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "14",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

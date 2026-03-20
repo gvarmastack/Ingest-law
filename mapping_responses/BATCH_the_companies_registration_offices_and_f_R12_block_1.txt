@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "the_companies_registration_offices_and_f_R12",
+  "rule_no": "12",
+  "document": "The Companies (Registration Offices and Fees) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Information for Officer in Default Definition — As required",
+    "action_type": "shall be filed in Form No. GNL.3 along with fee as applicable",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any company filing information to sub-clause (60) of section 2 of the Act",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. GNL.3",
+      "filing_mode": "electronic"
+    },
+    "events": "Filing information related to the definition of 'officer who is in default'",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "2"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A situation necessitating the filing of information under Section 2(60). ENABLES: Establishes a record with the Registrar regarding who is considered an 'officer in default' for the company.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "For the purpose of filing information to sub-clause (60) of section 2 of the Act, such information shall be filed in Form No. GNL.3 along with fee as applicable.",
+    "plain_language_summary": "To provide information related to the definition of an 'officer who is in default' under Section 2(60) of the Act, the company must file Form GNL.3 and pay the applicable fees as specified in the rules.",
+    "specific_actions": [
+      "1. Identify the need to file information under Section 2(60) of the Act.",
+      "2. Prepare the required information for Form No. GNL.3.",
+      "3. Complete and file Form No. GNL.3 electronically.",
+      "4. Pay the applicable fee as mentioned in the Table annexed to these rules."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Companies (Registration Offices and Fees) Rules, 2014",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

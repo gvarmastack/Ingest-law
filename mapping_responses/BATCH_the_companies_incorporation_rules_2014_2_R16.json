@@ -1,0 +1,66 @@
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R16",
+  "rule_no": "16",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "7_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 16 specifies the exact 'particulars of every subscriber' that 'shall be filed with the Registrar' at the time of incorporation. This directly operationalises the general requirement in Section 7(1) (represented by candidate 7_CA_1) which states that documents and information 'shall be filed with the Registrar' for registration. Rule 16 provides the 'what' for the action described in 7_CA_1.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "at the time of incorporation",
+        "deadline_basis": "at the time of incorporation",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "Recent Photograph of subscriber",
+          "Proof of identity (PAN Card)",
+          "Proof of address (Bank statement, Electricity bill, Telephone or Mobile bill)",
+          "Proof of nationality (if subscriber is a foreign national)"
+        ],
+        "procedure_steps": [
+          "1. Collate the required particulars for each subscriber to the memorandum, including name, parent's name, nationality, date and place of birth, educational qualification, occupation, PAN, addresses, email, and phone number.",
+          "2. For each subscriber, obtain a recent photograph to be affixed and scanned with the Memorandum of Association (MOA) and Articles of Association (AOA).",
+          "3. Obtain proof of address, such as a Bank statement, Electricity bill, Telephone or Mobile bill, ensuring it is not more than two months old.",
+          "4. If a subscriber is a foreign national, obtain proof of nationality.",
+          "5. If a subscriber is already a director or promoter of another company, gather the name and Corporate Identity Number of that company.",
+          "6. If the subscriber is a body corporate, obtain its Corporate Identity Number and other specified particulars.",
+          "7. File all collected particulars and documents with the Registrar as part of the incorporation filing process."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that Bank statement Electricity bill, Telephone or Mobile bill shall not be more than two months old"
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

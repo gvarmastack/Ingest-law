@@ -1,0 +1,103 @@
+{
+  "batch_id": "nclt_procedure_for_reduction_of_share_ca_R4",
+  "rule_no": "4",
+  "document": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+  "sections_searched": [
+    "66",
+    "469"
+  ],
+  "total_candidates": 4,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Representation by Central Government, Registrar etc",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+    "authorising_sections": [
+      "469",
+      "66"
+    ],
+    "full_text": "(2) of section 66, the same shall be sent to the Tribunal within a period\nof three months from the date of receipt of notice and copy of such\nrepresentation shall simultaneously be sent to the company and in\ncase no representation has been received within the said period by the\nTribunal it shall be presumed that they have no objection to the\nreduction.",
+    "compliance_signals": [
+      "(2) of section 66, the same shall be sent to the Tribunal within a period",
+      "representation shall simultaneously be sent to the company and in",
+      "Tribunal it shall be presumed that they have no objection to the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within a period\nof three months",
+        "amount": "a period\nof three",
+        "unit": "month",
+        "basis": "from the date of receipt of notice and copy of such\nrepresentation shall simulta"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "66_CA_1",
+      "action_type": "reduce the share capital in any manner",
+      "obligated_party": "company",
+      "applicable_to": "a company limited by shares or limited by guarantee and having a share capital",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share capital in any manner and in particular, may—",
+      "depends_on": [],
+      "enables": [
+        "66_CA_2"
+      ]
+    },
+    {
+      "activity_id": "66_CA_2",
+      "action_type": "shall be published by the company in such manner as the Tribunal may direct.",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+      "depends_on": [],
+      "enables": [
+        "66_CA_3"
+      ]
+    },
+    {
+      "activity_id": "66_CA_3",
+      "action_type": "shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal...to the Registrar within thirty days of the receipt of the copy of the order",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of the receipt of the copy of the order",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of shares into which it is to be divided; (c) the amount o",
+      "depends_on": [
+        "66_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1049
+}

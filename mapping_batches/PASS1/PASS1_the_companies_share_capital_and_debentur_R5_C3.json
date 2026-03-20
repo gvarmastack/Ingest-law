@@ -1,0 +1,170 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R5_chunk3of3",
+  "rule_no": "5",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Certificate of shares (where shares are not in demat form)",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) Where a company issues any share capital, no certificate of any\nshare or shares held in the company shall be issued, except-\n  (a) in pursuance of a resolution passed by the Board; and\n  (b) on surrender to the company of the letter of allotment or\nfractional coupons of requisite value, save in cases of issues\nagainst letters of acceptance or of renunciation, or in cases of\nissue of bonus shares:\nProvided that if the letter of allotment is lost or destroyed, the\nBoard may impose such reasonable terms, if any, as to seek\nsupporting evidence and indemnity and the payment of out-ofpocket expenses incurred by the company in investigating\nevidence, as it may think fit.\n(2) Every certificate of share or shares shall be in Form No. SH.1 or as\nnear thereto as possible and shall specify the name(s) of the person(s)\nin whose favor the certificate is issued, the shares to which it relates\nand the amount paid-up thereon.\n[(3) Every certificate shall specify the shares to which it relates and\nthe amount paid-up thereon and shall be signed by two directors or by\na director and the company secretary, wherever the company has\nappointed company secretary:\nProvided that in case the company has a common seal it shall be\naffixed in the presence of persons required to sign the certificate.\nExplanation. – For the purposes of this sub-rule, it is hereby clarified\n\nthat,-\n  (a) in case of an One Person Company, it shall be sufficient if the\ncertificate is signed by a director and the company sec",
+    "compliance_signals": [
+      "share or shares held in the company shall be issued, except-",
+      "(2) Every certificate of share or shares shall be in Form No. SH.1 or as",
+      "near thereto as possible and shall specify the name(s) of the person(s)",
+      "[(3) Every certificate shall specify the shares to which it relates and",
+      "the amount paid-up thereon and shall be signed by two directors or by",
+      "Provided that in case the company has a common seal it shall be",
+      "(a) in case of an One Person Company, it shall be sufficient if the",
+      "the [director or company secretary] shall be personally",
+      "sub-rule (1) shall be entered in the Register of Members maintained in"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that if the letter of allotment is lost or destroyed, the Board may impose such reasonable terms, if any, as to seek supporting evidence and indemnity and the payment of out-ofpocket expenses incurred by the company in investigating evidence, as it may think fit. (2) Every certificate of share or shares shall be in Form No. SH.1 or as near thereto as possible and shall specify the name(s) of the person(s) in whose favor the certificate is issued, the shares to which it relates and the amount paid-up thereon. [(3) Every certificate shall specify the shares to which it relates and the amount paid-up thereon and shall be signed by two directors or by a director and the company secretary, wherever the company has appointed company secretary:",
+      "Provided that in case the company has a common seal it shall be affixed in the presence of persons required to sign the certificate. Explanation. – For the purposes of this sub-rule, it is hereby clarified",
+      "provided that the [director or company secretary] shall be personally responsible for permitting the affixation of his signature thus and the safe custody of any machine, equipment or other material used for the purpose.] (4) The particulars of every share certificate issued in accordance with sub-rule (1) shall be entered in the Register of Members maintained in accordance with the provisions of section 88 along with the name(s) of person(s) to whom it has been issued, indicating the date of issue."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "68_CA_3",
+      "action_type": "it shall, before making such buy-back, file with the Registrar and the Securities and Exchange Board, a declaration of solvency signed by at least two directors of the company, one of whom shall be the managing director, if any, in such form as may be prescribed and verified by an affidavit",
+      "obligated_party": "company",
+      "applicable_to": "Where a company proposes to buy-back its own shares or other specified securities under this section",
+      "compliance_type": "one_time",
+      "deadline_text": "before making such buy-back",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company proposes to buy-back its own shares or other specified securities under this section in pursuance of a special resolution under clause (b) of sub-section (2) or a resolution under item"
+    },
+    {
+      "activity_id": "68_CA_4",
+      "action_type": "it shall extinguish and physically destroy the shares or securities so bought back within seven days of the last date of completion of buy-back.",
+      "obligated_party": "company",
+      "applicable_to": "Where a company buys back its own shares or other specified securities",
+      "compliance_type": "one_time",
+      "deadline_text": "within seven days of the last date of completion of buy-back",
+      "form_reference": null,
+      "obligation_text": "Where a company buys back its own shares or other specified securities, it shall extinguish and physically destroy the shares or securities so bought back within seven days of the last date of complet"
+    },
+    {
+      "activity_id": "68_CA_5",
+      "action_type": "it shall maintain a register of the shares or securities so bought, the consideration paid for the shares or securities bought back, the date of cancellation of shares or securities, the date of extinguishing and physically destroying the shares or securities and such other particulars as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Where a company buys back its shares or other specified securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company buys back its shares or other specified securities under this section, it shall maintain a register of the shares or securities so bought, the consideration paid for the shares or secu"
+    },
+    {
+      "activity_id": "68_CA_6",
+      "action_type": "shall, after the completion of the buy-back under this section, file with the Registrar and the Securities and Exchange Board a return containing such particulars relating to the buy-back within thirty days of such completion, as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of such completion",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall, after the completion of the buy-back under this section, file with the Registrar and the Securities and Exchange Board a return containing such particulars relating to the buy-back wi"
+    },
+    {
+      "activity_id": "71_CA_1",
+      "action_type": "shall be approved by a special resolution passed at a general meeting",
+      "obligated_party": "company",
+      "applicable_to": "the issue of debentures with an option to convert such debentures into shares, wholly or partly,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the issue of debentures with an option to convert such debentures into shares, wholly or partly, shall be approved by a special resolution passed at a general meeting."
+    },
+    {
+      "activity_id": "71_CA_2",
+      "action_type": "shall issue any debentures carrying any voting rights",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company shall issue any debentures carrying any voting rights."
+    },
+    {
+      "activity_id": "71_CA_3",
+      "action_type": "shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where debentures are issued by a company under this section, the company shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend and the"
+    },
+    {
+      "activity_id": "71_CA_4",
+      "action_type": "shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": "before such issue or offer",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No company shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such is"
+    },
+    {
+      "activity_id": "71_CA_5",
+      "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A debenture trustee",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed."
+    },
+    {
+      "activity_id": "71_CA_6",
+      "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": "in accordance with the terms and conditions of their issue",
+      "form_reference": null,
+      "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue."
+    }
+  ]
+}

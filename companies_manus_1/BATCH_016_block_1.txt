@@ -1,0 +1,446 @@
+```json
+{
+  "batch_id": "BATCH_016",
+  "batch_no": 16,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "71",
+      "compliance_activities": [
+        {
+          "activity_id": "71_CA_1",
+          "activity_title": "Company - Obtain Special Resolution for Convertible Debentures - Before Issue",
+          "action_type": "shall be approved by a special resolution passed at a general meeting",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the issue of debentures with an option to convert such debentures into shares, wholly or partly,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "General Meeting",
+          "form_reference": null,
+          "events": "issue of debentures with an option to convert such debentures into shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that the issue of debentures with an option to convert such debentures into shares, wholly or partly, shall be approved by a special resolution passed at a general meeting.",
+          "plain_language_summary": "A company must obtain approval from its shareholders via a special resolution in a general meeting before it can issue debentures that can be converted into shares. This is a mandatory pre-condition for issuing convertible debentures.",
+          "specific_actions": [
+            "1. Convene a general meeting of shareholders.",
+            "2. Propose a special resolution to approve the issue of convertible debentures.",
+            "3. Ensure the special resolution is passed by the required majority.",
+            "4. Proceed with the issue of debentures only after the resolution is passed."
+          ],
+          "dependency_explanation": "REQUIRES: Decision by the company to issue convertible debentures. ENABLES: The legal authority to issue debentures with a conversion option."
+        },
+        {
+          "activity_id": "71_CA_2",
+          "activity_title": "Company - Prohibition on Issuing Debentures with Voting Rights - Ongoing",
+          "action_type": "shall issue any debentures carrying any voting rights",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No company shall issue any debentures carrying any voting rights.",
+          "plain_language_summary": "Companies are strictly prohibited from issuing any type of debenture that grants voting rights to the debenture holder. This is a continuous obligation.",
+          "specific_actions": [
+            "1. Ensure that the terms of any debenture issue explicitly exclude voting rights.",
+            "2. Verify that the debenture trust deed and related contracts do not contain provisions for voting rights.",
+            "3. Refrain from offering or issuing any instrument labeled as a debenture that has voting rights attached."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "71_CA_3",
+          "activity_title": "Company - Create Debenture Redemption Reserve (DRR) - Upon Debenture Issue",
+          "action_type": "shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where debentures are issued by a company under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where debentures are issued by a company under this section, the company shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend and the amount credited to such account shall not be utilised by the company except for the redemption of debentures.",
+          "plain_language_summary": "When a company issues debentures, it must create a 'Debenture Redemption Reserve' account. This account must be funded from profits that are available for paying dividends. The money in this reserve can only be used for redeeming the debentures.",
+          "specific_actions": [
+            "1. After issuing debentures, identify profits available for dividend distribution.",
+            "2. Create a specific reserve account named 'Debenture Redemption Reserve' in the books of account.",
+            "3. Transfer an adequate amount from profits to this reserve account.",
+            "4. Ensure funds from this reserve are used exclusively for paying back the principal of the debentures."
+          ],
+          "dependency_explanation": "REQUIRES: The company has issued debentures. ENABLES: Accumulation of funds for the eventual redemption of debentures."
+        },
+        {
+          "activity_id": "71_CA_4",
+          "activity_title": "Company - Appoint Debenture Trustee(s) - Before Public Offer of Debentures",
+          "action_type": "shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": "before such issue or offer",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No company shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees and the conditions governing the appointment of such trustees shall be such as may be prescribed.",
+          "plain_language_summary": "A company is prohibited from making a large-scale debenture offer (to the public or more than 500 members) unless it first appoints one or more debenture trustees. This appointment must happen before the offer is made.",
+          "specific_actions": [
+            "1. Identify and select a qualified debenture trustee.",
+            "2. Execute a debenture trust deed and formally appoint the trustee(s).",
+            "3. Ensure the appointment is complete before issuing any prospectus or offer letter for the debentures.",
+            "4. Comply with the prescribed conditions for the appointment of trustees."
+          ],
+          "dependency_explanation": "REQUIRES: A plan to issue debentures to the public or to more than 500 members. ENABLES: The legal ability to proceed with the public offer of debentures."
+        },
+        {
+          "activity_id": "71_CA_5",
+          "activity_title": "Debenture Trustee - Protect Debenture-Holder Interests - Ongoing",
+          "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "A debenture trustee",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "71_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed.",
+          "plain_language_summary": "The appointed debenture trustee has a duty to actively protect the interests of the debenture-holders. This includes taking necessary actions and addressing any complaints or issues raised by them, following the prescribed rules.",
+          "specific_actions": [
+            "1. Monitor the company's compliance with the terms of the debenture issue and trust deed.",
+            "2. Act on behalf of debenture-holders in case of any default by the company.",
+            "3. Establish a process for receiving and resolving grievances from debenture-holders.",
+            "4. Call for meetings of debenture-holders when required."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment of the debenture trustee (71_CA_4). ENABLES: The protection and enforcement of debenture-holders' rights."
+        },
+        {
+          "activity_id": "71_CA_6",
+          "activity_title": "Company - Pay Interest and Redeem Debentures - As per Terms of Issue",
+          "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "in accordance with the terms and conditions of their issue",
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": "terms and conditions of issue",
+          "authority": null,
+          "form_reference": null,
+          "events": "interest payment due date or redemption date",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue.",
+          "plain_language_summary": "A company is legally bound to pay interest on its debentures and to repay the principal amount (redeem them) exactly as specified in the terms and conditions set at the time of their issue. Failure to do so allows debenture-holders to approach the Tribunal.",
+          "specific_actions": [
+            "1. Track all interest payment due dates as per the debenture agreement.",
+            "2. Ensure timely payment of interest to all debenture-holders.",
+            "3. Track the maturity/redemption date of the debentures.",
+            "4. Arrange for funds and repay the principal amount to debenture-holders on the due date."
+          ],
+          "dependency_explanation": "REQUIRES: The company has outstanding debentures. ENABLES: Fulfillment of the company's primary financial obligation to its debenture-holders."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "71_SE_1",
+          "event_name": "Debenture Interest or Redemption Due",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "Due dates specified in the terms of debenture issue",
+          "recurrence_rule": "As per the schedule defined in the debenture issue terms",
+          "trigger_phrase": "in accordance with the terms and conditions of their issue",
+          "linked_activity_id": "71_CA_6"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "71_UE_1",
+          "trigger": "Issue of convertible debentures",
+          "category": "Share Allotment",
+          "urgency_level": "critical",
+          "trigger_phrase": "issue of debentures with an option to convert such debentures into shares",
+          "linked_activity_id": "71_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "71_UE_2",
+          "trigger": "Public offer of debentures",
+          "category": "Regulatory Filing",
+          "urgency_level": "critical",
+          "trigger_phrase": "issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures",
+          "linked_activity_id": "71_CA_4",
+          "response_window": "before such issue or offer"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "71_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 200000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If any default is made in complying with the order of the Tribunal under this section, every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years or with fine which shall not be less than two lakh rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "An officer in default who fails to comply with a Tribunal order under this section faces imprisonment up to 3 years, or a fine between ₹2,00,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "74",
+      "compliance_activities": [
+        {
+          "activity_id": "74_CA_1",
+          "activity_title": "Company - File Statement of Unpaid Pre-Act Deposits - Within 3 months",
+          "action_type": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remaining unpaid on such amount with the interest payable thereon along with the arrangements made for such repayment, notwithstanding anything contained in any other law for the time being in force or under the terms and conditions subject to which the deposit was accepted or any scheme framed under any law; and",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within a period of three months from such commencement or from the date on which such payments, are due",
+          "deadline_days": 90,
+          "frequency": "one_time",
+          "schedule_anchor": "commencement of this Act or due date of payment",
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "any deposit accepted by a company before the commencement of this Act, the amount of such deposit or part thereof or any interest due thereon remains unpaid on such commencement or becomes due at any time thereafter",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remaining unpaid on such amount with the interest payable thereon along with the arrangements made for such repayment, notwithstanding anything contained in any other law for the time being in force or under the terms and conditions subject to which the deposit was accepted or any scheme framed under any law; and",
+          "plain_language_summary": "If a company has unpaid deposits (including interest) that were accepted before the Companies Act, 2013 started, it must file a statement with the Registrar. This statement must detail all unpaid amounts and the plan for repayment, and must be filed within three months of the Act's commencement or the payment due date.",
+          "specific_actions": [
+            "1. Identify all deposits accepted before the commencement of the Companies Act, 2013.",
+            "2. Determine the outstanding principal and interest amounts as of the commencement date or due date.",
+            "3. Prepare a formal statement detailing these unpaid amounts and the arrangements made for their repayment.",
+            "4. File this statement with the Registrar within the specified three-month period."
+          ],
+          "dependency_explanation": "REQUIRES: Existence of unpaid deposits accepted prior to the 2013 Act. ENABLES: Compliance with transitional provisions for old deposits."
+        },
+        {
+          "activity_id": "74_CA_2",
+          "activity_title": "Company - Repay Pre-Act Deposits - Within 1 year",
+          "action_type": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within one year from such commencement or from the date on which such payments are due, whichever is earlier",
+          "deadline_days": 365,
+          "frequency": "one_time",
+          "schedule_anchor": "commencement of this Act or due date of payment",
+          "authority": null,
+          "form_reference": null,
+          "events": "any deposit accepted by a company before the commencement of this Act, the amount of such deposit or part thereof or any interest due thereon remains unpaid on such commencement or becomes due at any time thereafter",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier.",
+          "plain_language_summary": "A company with outstanding deposits accepted before the 2013 Act must repay them. The repayment must be completed within one year from the Act's commencement or the original due date of the payment, whichever comes first. Failure to repay carries severe penalties.",
+          "specific_actions": [
+            "1. Identify all outstanding pre-Act deposits and their due dates.",
+            "2. Arrange for sufficient funds to make the repayments.",
+            "3. Repay the full amount of principal and any due interest to the deposit holders.",
+            "4. Complete all repayments within one year of the Act's start or the payment due date, whichever is earlier."
+          ],
+          "dependency_explanation": "REQUIRES: Existence of unpaid deposits accepted prior to the 2013 Act. ENABLES: Final settlement of liabilities under the previous legal regime."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "74_UE_1",
+          "trigger": "Unpaid pre-Act deposits exist at commencement",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "any deposit accepted by a company before the commencement of this Act, the amount of such deposit or part thereof or any interest due thereon remains unpaid on such commencement or becomes due at any time thereafter",
+          "linked_activity_id": "74_CA_1",
+          "response_window": "within a period of three months from such commencement or from the date on which such payments, are due"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "74_PEN_1",
+          "related_activity_id": "74_CA_2",
+          "defaulting_party": "company",
+          "fine_min_inr": 10000000,
+          "fine_max_inr": 100000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to repay the deposit or part thereof or any interest thereon within the time specified in sub-section (1) or such further time as may be allowed by the Tribunal under sub-section (2), the company shall, in addition to the payment of the amount of deposit or part thereof and the interest due, be punishable with fine which shall not be less than one crore rupees but which may extend to ten crore rupees",
+          "penalty_summary": "If the company fails to repay the deposit on time, it will be fined a minimum of ₹1,00,00,000, which can extend to ₹10,00,00,000."
+        },
+        {
+          "penalty_id": "74_PEN_2",
+          "related_activity_id": "74_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 2500000,
+          "fine_max_inr": 20000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 84,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "and every officer of the company who is in default shall be punishable with imprisonment which may extend to seven years or with fine which shall not be less than twenty-five lakh rupees but which may extend to two crore rupees, or with both.",
+          "penalty_summary": "Every officer in default for failure to repay deposits faces imprisonment up to 7 years, or a fine between ₹25,00,000 and ₹2,00,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "77",
+      "compliance_activities": [
+        {
+          "activity_id": "77_CA_1",
+          "activity_title": "Company - Register Charge with Registrar - Within 30 days of creation",
+          "action_type": "to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such manner as may be prescribed, with the Registrar within thirty days of its creation",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India,",
+          "deadline_text": "within thirty days of its creation",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "creation of charge",
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "creating a charge within or outside India, on its property or assets or any of its undertakings",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that the Registrar may, on an application by the company, allow such registration to be made within a period of three hundred days of such creation on payment of such additional fees as may be prescribed:",
+            "Provided further that if registration is not made within a period of three hundred days of such creation, the company shall seek extension of time in accordance with section 87:"
+          ],
+          "obligation_text": "It shall be the duty of every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India, to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such manner as may be prescribed, with the Registrar within thirty days of its creation:",
+          "plain_language_summary": "Every company has a duty to register any charge it creates on its assets or property with the Registrar of Companies. This registration must be done within 30 days of creating the charge. Failure to register can make the charge void against a liquidator or other creditors.",
+          "specific_actions": [
+            "1. Upon creation of a charge (e.g., mortgage, pledge), prepare the charge instrument.",
+            "2. Get the particulars of the charge signed by both the company and the charge-holder.",
+            "3. File the prescribed form with the Registrar, along with the charge instrument and required fees.",
+            "4. Ensure filing is completed within 30 days of the charge's creation to avoid additional fees or complications."
+          ],
+          "dependency_explanation": "REQUIRES: The creation of a charge on the company's property or assets. ENABLES: The charge to be legally recognized and enforceable against a liquidator and other creditors in case of insolvency."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_3",
+          "chain_name": "Charge Lifecycle",
+          "step_no": 1,
+          "activity_id": "77_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "77_UE_1",
+          "trigger": "Creation of a charge on company assets",
+          "category": "Charge Creation",
+          "urgency_level": "critical",
+          "trigger_phrase": "creating a charge within or outside India, on its property or assets or any of its undertakings",
+          "linked_activity_id": "77_CA_1",
+          "response_window": "within thirty days of its creation"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "86",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "86_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 1000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If any company contravenes any provision of this Chapter, the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to ten lakh rupees",
+          "penalty_summary": "If a company violates any provision of Chapter VI (Registration of Charges), it will be fined a minimum of ₹1,00,000, which can extend to ₹10,00,000."
+        },
+        {
+          "penalty_id": "86_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twentyfive thousand rupees but which may extend to one lakh rupees, or with both.",
+          "penalty_summary": "Every officer in default for violating Chapter VI (Registration of Charges) faces imprisonment up to 6 months, or a fine between ₹25,000 and ₹1,00,000, or both."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}
+```

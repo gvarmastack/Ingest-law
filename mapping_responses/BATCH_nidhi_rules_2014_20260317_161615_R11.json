@@ -1,0 +1,61 @@
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R11",
+  "rule_no": "11",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": "No candidate activities were provided for matching.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_406_ND3_2",
+    "activity_title": "Nidhi Company — Adhere to Deposit to Net Owned Funds Ratio — Ongoing",
+    "action_type": "shall not accept deposits exceeding twenty times of its Net Owned Funds (NOF)",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Nidhi companies",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Accepting deposits from members",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_2"
+    ],
+    "depends_on_act_sections": [
+      "406"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be a Nidhi as defined under the rules. The calculation of Net Owned Funds (NOF) is a prerequisite. ENABLES: Adherence to this ratio allows the Nidhi company to legally continue accepting deposits.",
+    "urgency_level": "high",
+    "exceptions": [
+      "In the case of companies covered under clauses (a) and (b) of rule 2 and existing on or before 26th July, 2001 and which have accepted deposits in excess of the aforesaid limits, the same shall be restored to the prescribed limit by increasing the Net Owned Funds position or alternatively by reducing the deposit according to the table given in sub-rule (2)."
+    ],
+    "obligation_text": "A Nidhi shall not accept deposits exceeding twenty times of its Net Owned Funds (NOF) as per its last audited financial statements.",
+    "plain_language_summary": "A Nidhi company must ensure that the total deposits it accepts do not exceed 20 times its Net Owned Funds (NOF) as shown in its latest audited financial statements. This is a continuous obligation. Companies existing before July 26, 2001, with excess deposits were given a specific timeline to comply.",
+    "specific_actions": [
+      "1. Calculate the company's Net Owned Funds (NOF) based on the last audited financial statements.",
+      "2. Calculate the maximum permissible deposit limit by multiplying the NOF by 20.",
+      "3. Continuously monitor the total value of accepted deposits.",
+      "4. Ensure the total deposits do not exceed the calculated maximum limit at any time.",
+      "5. Refrain from accepting any new deposits that would breach the 1:20 ratio."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A Nidhi company must ensure that the total deposits it accepts do not exceed 20 times its Net Owned Funds (NOF) as shown in its latest audited financial statements. This is a continuous obligation. Companies existing before July 26, 2001, with excess deposits were given a specific timeline to comply."
+}

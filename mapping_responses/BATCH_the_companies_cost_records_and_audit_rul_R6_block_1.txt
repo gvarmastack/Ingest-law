@@ -1,0 +1,63 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R6",
+  "rule_no": "6",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Records for Fixed Assets and Depreciation — Ongoing",
+    "action_type": "shall maintain proper and adequate records for assets used for production of goods or rendering of services",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under Rule 3",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing for companies required to maintain cost records.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Company must be subject to cost records maintenance. ENABLES: Proper calculation of cost of production/services and preparation of cost statements.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper and adequate records shall be maintained for assets used for production of goods or rendering of services under reference in respect of which depreciation or amortisation has to be provided for.",
+    "plain_language_summary": "A company must keep detailed records for its fixed assets used in production or services. These records must detail the asset group, acquisition cost, installation charges, acquisition date, and depreciation rate. The rule also specifies how to treat depreciation, impairment loss, and spare parts in cost calculations.",
+    "specific_actions": [
+      "1. Maintain records for assets used in production or services for which depreciation is provided.",
+      "2. Ensure records indicate the grouping of assets under each good or service, cost of acquisition (including installation), date of acquisition, and rate of depreciation.",
+      "3. Measure depreciation and amortization as per Schedule II of the Companies Act, 2013 and applicable accounting standards.",
+      "4. Exclude impairment loss on assets from the cost of production/service.",
+      "5. Recognize and depreciate spare parts, stand-by equipment, and servicing equipment as property, plant, and equipment if they meet the definition; otherwise, classify them as inventory.",
+      "6. Trace depreciation to the cost object where feasible, or assign it based on 'Cause and Effect' or 'Benefits received' principles."
+    ],
+    "source": "rules",
+    "source_rule": "6",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

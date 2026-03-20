@@ -1,0 +1,68 @@
+```json
+{
+  "batch_id": "the_companies_restriction_on_number_of_l_R2",
+  "rule_no": "2",
+  "document": "The Companies (Restriction on Number of Layers) Rules, 2017",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "45_CA_1",
+    "186_CA_1",
+    "186_CA_2",
+    "186_CA_3",
+    "186_CA_4",
+    "186_CA_5",
+    "186_CA_6",
+    "186_CA_7",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new, ongoing obligation for companies to not have more than two layers of subsidiaries, which is distinct from the candidate activities. Candidate 186_CA_1 is about investment companies, whereas this rule applies more broadly. The other candidates are unrelated to corporate layering.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Adhere to Maximum of Two Subsidiary Layers — Ongoing",
+    "action_type": "shall have more than two layers of subsidiaries",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "All companies other than those specified in sub-rule (2)",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": null,
+    "events": "Acquisition of subsidiaries or corporate restructuring",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with the definition of 'subsidiary' and 'wholly owned subsidiary' under the Companies Act. ENABLES: Lawful acquisition of new companies within the permitted layer structure.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that the provisions of this sub-rule shall not affect a company from acquiring a company incorporated outside India with subsidiaries beyond two layers as per the laws of such country:",
+      "Provided further that for computing the number of layers under this rule, one layer which consists of one or more wholly owned subsidiary or subsidiaries shall not be taken into account.",
+      "The provisions of this rule shall not apply to the following classes of companies, namely:— (a) a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949); (b) a non-banking financial company as defined in clause (f) of Section 45-I of the RBI Act, 1934 which is registered with the Reserve Bank of India and considered as systemically important non-banking financial company; (c) an insurance company being a company which carries on the business of insurance in accordance with provisions of the Insurance Act, 1938 and Insurance Regulatory and Development Authority Act, 1999; and (d) a Government company referred to in clause (45) of section 2 of the Act."
+    ],
+    "obligation_text": "On and from the date of commencement of these rules, no company, other than a company belonging to a class specified in sub-rule (2), shall have more than two layers of subsidiaries:",
+    "plain_language_summary": "A company must not have more than two layers of subsidiaries. This rule does not apply to banking companies, specified NBFCs, insurance companies, and government companies. When counting layers, one layer of wholly-owned subsidiaries is not taken into account. A company can also acquire a foreign company that has more than two layers of subsidiaries if permitted by that country's laws.",
+    "specific_actions": [
+      "1. Continuously monitor the corporate structure to ensure it does not exceed two layers of subsidiaries.",
+      "2. Before any acquisition or restructuring, assess the impact on the number of subsidiary layers.",
+      "3. Exclude any layer consisting entirely of wholly-owned subsidiaries when calculating the total number of layers.",
+      "4. Verify if the company falls under the exempted categories (banking, NBFC, insurance, government company) before applying the restriction."
+    ],
+    "source": "rules",
+    "source_rule": "2",
+    "source_document": "The Companies (Restriction on Number of Layers) Rules, 2017",
+    "authorising_section": "186",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

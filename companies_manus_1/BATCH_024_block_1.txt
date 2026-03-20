@@ -1,0 +1,473 @@
+```json
+{
+  "batch_id": "BATCH_024",
+  "batch_no": 24,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "123",
+      "compliance_activities": [
+        {
+          "activity_id": "123_CA_1",
+          "activity_title": "Company — Set off past losses before declaring dividend — Before dividend declaration",
+          "action_type": "shall declare dividend unless carried over previous losses and depreciation not provided in previous year or years are set off against profit of the company for the current year.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "no company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "declaration of dividend",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "no company shall declare dividend unless carried over previous losses and depreciation not provided in previous year or years are set off against profit of the company for the current year.",
+          "plain_language_summary": "A company is prohibited from declaring a dividend for the current year until all its past losses and any unprovided depreciation from previous years have been fully set off against the current year's profits. This ensures that dividends are paid out of true profits, not just current year earnings while past losses remain on the books.",
+          "specific_actions": [
+            "1. Before considering dividend declaration, calculate the total of all carried-over losses from previous financial years.",
+            "2. Calculate any depreciation that was not provided for in previous years.",
+            "3. Ensure the current year's profit is sufficient to cover both these amounts.",
+            "4. Set off the past losses and unprovided depreciation against the current year's profit before determining the amount available for dividend distribution."
+          ],
+          "dependency_explanation": "REQUIRES: Calculation of current year profits and compilation of all past losses and unprovided depreciation. ENABLES: The legal ability to declare a dividend for the current financial year."
+        },
+        {
+          "activity_id": "123_CA_2",
+          "activity_title": "Company — Deposit dividend amount in separate bank account — Within 5 days of declaration",
+          "action_type": "shall be deposited in a scheduled bank in a separate account within five days from the date of declaration of such dividend.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The amount of the dividend, including interim dividend,",
+          "deadline_text": "within five days from the date of declaration of such dividend",
+          "deadline_days": 5,
+          "frequency": "one_time",
+          "schedule_anchor": "date of declaration of such dividend",
+          "authority": null,
+          "form_reference": null,
+          "events": "declaration of such dividend",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "127_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The amount of the dividend, including interim dividend, shall be deposited in a scheduled bank in a separate account within five days from the date of declaration of such dividend.",
+          "plain_language_summary": "Once a company declares a dividend (including any interim dividend), it must deposit the total dividend amount into a separate, dedicated account in a scheduled bank. This deposit must be made within five days from the date the dividend was declared. This action segregates the dividend funds to ensure they are available for payment to shareholders.",
+          "specific_actions": [
+            "1. Note the exact date of the dividend declaration.",
+            "2. Calculate the total amount of dividend payable to all shareholders.",
+            "3. Open a new, separate bank account with a scheduled bank specifically for this dividend payment.",
+            "4. Transfer the total dividend amount into this separate account within five days of the declaration date."
+          ],
+          "dependency_explanation": "REQUIRES: A valid declaration of dividend by the Board of Directors or members. ENABLES: The subsequent payment of dividends to shareholders within 30 days, as required by Section 127."
+        },
+        {
+          "activity_id": "123_CA_3",
+          "activity_title": "Company — Prohibition on declaring dividend if deposits defaulted — Ongoing",
+          "action_type": "shall not, so long as such failure continues, declare any dividend on its equity shares.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company which fails to comply with the provisions of sections 73 and 74",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "fails to comply with the provisions of sections 73 and 74",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company which fails to comply with the provisions of sections 73 and 74 shall not, so long as such failure continues, declare any dividend on its equity shares.",
+          "plain_language_summary": "A company that has failed to comply with the rules regarding acceptance and repayment of public deposits (under Sections 73 and 74) is strictly prohibited from declaring any dividend on its equity shares. This ban remains in effect for as long as the default in deposit repayment continues.",
+          "specific_actions": [
+            "1. Before proposing any equity dividend, verify the company's compliance status with Sections 73 and 74.",
+            "2. If any default in repayment of deposits or interest exists, confirm that no dividend is declared on equity shares.",
+            "3. Ensure the default is rectified before any future equity dividend is considered.",
+            "4. Document the compliance check in the board meeting minutes where dividend is discussed."
+          ],
+          "dependency_explanation": "REQUIRES: A failure by the company to comply with deposit-related provisions of Sections 73 and 74. ENABLES: This is a restrictive clause, not an enabling one; it blocks the company's ability to declare dividends."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "123_UE_1",
+          "trigger": "Declaration of dividend",
+          "category": "Board Meeting",
+          "urgency_level": "high",
+          "trigger_phrase": "declaration of such dividend",
+          "linked_activity_id": "123_CA_2",
+          "response_window": "within five days from the date of declaration of such dividend"
+        },
+        {
+          "event_id": "123_UE_2",
+          "trigger": "Failure to comply with deposit rules (Sec 73 & 74)",
+          "category": "Regulatory Filing",
+          "urgency_level": "critical",
+          "trigger_phrase": "fails to comply with the provisions of sections 73 and 74",
+          "linked_activity_id": "123_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "124",
+      "compliance_activities": [
+        {
+          "activity_id": "124_CA_1",
+          "activity_title": "Company — Transfer unpaid dividend to Unpaid Dividend Account — Within 37 days of declaration",
+          "action_type": "shall, within seven days from the date of expiry of the said period of thirty days, transfer the total amount of dividend which remains unpaid or unclaimed to a special account to be opened by the company in that behalf in any scheduled bank to be called the Unpaid Dividend Account.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within seven days from the date of expiry of the said period of thirty days",
+          "deadline_days": 37,
+          "frequency": "one_time",
+          "schedule_anchor": "date of the declaration",
+          "authority": null,
+          "form_reference": null,
+          "events": "dividend has been declared by a company but has not been paid or claimed within thirty days from the date of the declaration",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "123_CA_2"
+          ],
+          "enables": [
+            "124_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the company shall, within seven days from the date of expiry of the said period of thirty days, transfer the total amount of dividend which remains unpaid or unclaimed to a special account to be opened by the company in that behalf in any scheduled bank to be called the Unpaid Dividend Account.",
+          "plain_language_summary": "If a declared dividend is not paid or claimed by a shareholder within 30 days of declaration, the company must act. Within the next 7 days, the company must transfer the total unclaimed dividend amount to a special bank account called the 'Unpaid Dividend Account'. This creates a central pool for shareholders to claim their money later.",
+          "specific_actions": [
+            "1. After 30 days from the dividend declaration date, identify all dividend payments that remain unpaid or unclaimed.",
+            "2. Calculate the total amount of this unclaimed dividend.",
+            "3. Open a new, special account in a scheduled bank named 'Unpaid Dividend Account'.",
+            "4. Transfer the total unclaimed amount to this new account within 7 days (i.e., between day 31 and day 37 from declaration)."
+          ],
+          "dependency_explanation": "REQUIRES: A dividend must have been declared and the 30-day period for payment/claim must have expired. ENABLES: The preparation and publication of the statement of unpaid dividend holders (124_CA_2)."
+        },
+        {
+          "activity_id": "124_CA_2",
+          "activity_title": "Company — Prepare and publish statement of unpaid dividend — Within 90 days of transfer to UDA",
+          "action_type": "shall, within a period of ninety days of making any transfer of an amount under subsection (1) to the Unpaid Dividend Account, prepare a statement containing the names, their last known addresses and the unpaid dividend to be paid to each person and place it on the website of the company, if any, and also on any other website approved by the Central Government for this purpose, in such form, manner and other particulars as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "within a period of ninety days of making any transfer of an amount under sub-section (1) to the Unpaid Dividend Account",
+          "deadline_days": 90,
+          "frequency": "one_time",
+          "schedule_anchor": "making any transfer of an amount under sub-section (1) to the Unpaid Dividend Account",
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "making any transfer of an amount under sub-section (1) to the Unpaid Dividend Account",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "124_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The company shall, within a period of ninety days of making any transfer of an amount under subsection (1) to the Unpaid Dividend Account, prepare a statement containing the names, their last known addresses and the unpaid dividend to be paid to each person and place it on the website of the company, if any, and also on any other website approved by the Central Government for this purpose, in such form, manner and other particulars as may be prescribed.",
+          "plain_language_summary": "Within 90 days of transferring money to the Unpaid Dividend Account, the company must prepare a public statement. This statement must list the names, last known addresses, and the amount of unpaid dividend for each respective shareholder. The company must then publish this statement on its own website and on any other government-approved website.",
+          "specific_actions": [
+            "1. Track the date of transfer to the Unpaid Dividend Account (UDA).",
+            "2. Compile a list of all shareholders whose dividend was transferred, including their names, last known addresses, and the unpaid amount for each.",
+            "3. Prepare this information in the prescribed format.",
+            "4. Within 90 days of the UDA transfer, upload this statement to the company's official website.",
+            "5. Also upload the statement to any other portal specified by the Central Government."
+          ],
+          "dependency_explanation": "REQUIRES: The transfer of unclaimed dividend amounts to the Unpaid Dividend Account (124_CA_1). ENABLES: Informs shareholders about their unclaimed dividends and how to claim them."
+        },
+        {
+          "activity_id": "124_CA_3",
+          "activity_title": "Company — Pay interest on default in transferring to UDA — From date of default",
+          "action_type": "shall pay, from the date of such default, interest on so much of the amount as has not been transferred to the said account, at the rate of twelve per cent. per annum and the interest accruing on such amount shall ensure to the benefit of the members of the company in proportion to the amount remaining unpaid to them.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "it",
+          "deadline_text": "from the date of such default",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "default is made in transferring the total amount referred to in sub-section (1) or any part thereof to the Unpaid Dividend Account",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "124_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "If any default is made in transferring the total amount referred to in sub-section (1) or any part thereof to the Unpaid Dividend Account of the company, it shall pay, from the date of such default, interest on so much of the amount as has not been transferred to the said account, at the rate of twelve per cent. per annum and the interest accruing on such amount shall ensure to the benefit of the members of the company in proportion to the amount remaining unpaid to them.",
+          "plain_language_summary": "If a company fails to transfer the unclaimed dividend to the Unpaid Dividend Account (UDA) within the specified time, it must pay interest. This interest is calculated at 12% per year on the amount that was not transferred, starting from the date of the default. The interest paid benefits the shareholders to whom the original dividend was due.",
+          "specific_actions": [
+            "1. Identify if the transfer to the UDA was made within 37 days of dividend declaration.",
+            "2. If delayed, calculate the number of days of default.",
+            "3. Calculate interest at 12% per annum on the delayed amount for the period of default.",
+            "4. Ensure this accrued interest is paid to the respective members along with their original dividend."
+          ],
+          "dependency_explanation": "REQUIRES: A failure to perform activity 124_CA_1 (transferring funds to the UDA) on time. ENABLES: Provides a financial remedy to shareholders for the company's delay."
+        },
+        {
+          "activity_id": "124_CA_4",
+          "activity_title": "Company — Transfer 7-year-old unclaimed dividend and interest to IEPF — After 7 years",
+          "action_type": "shall be transferred by the company along with interest accrued, if any, thereon to the Fund established under subsection (1) of section 125 and the company shall send a statement in the prescribed form of the details of such transfer to the authority which administers the said Fund and that authority shall issue a receipt to the company as evidence of such transfer.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Any money transferred to the Unpaid Dividend Account of a company in pursuance of this section which remains unpaid or unclaimed for a period of seven years from the date of such transfer",
+          "deadline_text": "a period of seven years from the date of such transfer",
+          "deadline_days": 2555,
+          "frequency": "yearly",
+          "schedule_anchor": "date of such transfer",
+          "authority": "authority which administers the said Fund",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "remains unpaid or unclaimed for a period of seven years from the date of such transfer",
+          "event_type": "scheduled",
+          "depends_on": [
+            "124_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Any money transferred to the Unpaid Dividend Account of a company in pursuance of this section which remains unpaid or unclaimed for a period of seven years from the date of such transfer shall be transferred by the company along with interest accrued, if any, thereon to the Fund established under subsection (1) of section 125 and the company shall send a statement in the prescribed form of the details of such transfer to the authority which administers the said Fund and that authority shall issue a receipt to the company as evidence of such transfer.",
+          "plain_language_summary": "If money in the Unpaid Dividend Account remains unclaimed for seven years from the date it was transferred, the company must transfer it again. This time, the money, along with any interest it has earned, must be transferred to the government's Investor Education and Protection Fund (IEPF). The company must also send a detailed statement of this transfer to the IEPF authority and get a receipt.",
+          "specific_actions": [
+            "1. Annually review the Unpaid Dividend Account to identify any amounts that have remained unclaimed for seven years.",
+            "2. Calculate the total amount to be transferred, including any accrued interest.",
+            "3. Transfer the identified amount to the Investor Education and Protection Fund (IEPF).",
+            "4. Prepare a statement in the prescribed form (e.g., IEPF-1) with details of the transfer.",
+            "5. File the statement with the IEPF authority and obtain a receipt as proof of transfer."
+          ],
+          "dependency_explanation": "REQUIRES: Money must have been in the Unpaid Dividend Account (from activity 124_CA_1) for a continuous period of seven years. ENABLES: Fulfills the company's long-term obligation for unclaimed funds and moves them to a central government-managed fund."
+        },
+        {
+          "activity_id": "124_CA_5",
+          "activity_title": "Company — Transfer shares related to 7-year unpaid dividend to IEPF — After 7 years",
+          "action_type": "shall be transferred by the company in the name of Investor Education and Protection Fund along with a statement containing such details as may be prescribed:",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "All shares in respect of which [dividend has not been paid or claimed for seven consecutive years or more",
+          "deadline_text": "seven consecutive years or more",
+          "deadline_days": 2555,
+          "frequency": "yearly",
+          "schedule_anchor": "end of financial year",
+          "authority": "Investor Education and Protection Fund",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "dividend has not been paid or claimed for seven consecutive years or more",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that any claimant of shares transferred above shall be entitled to claim the transfer of shares from Investor Education and Protection Fund in accordance with such procedure and on submission of such documents as may be prescribed."
+          ],
+          "obligation_text": "All shares in respect of which [dividend has not been paid or claimed for seven consecutive years or more shall be] transferred by the company in the name of Investor Education and Protection Fund along with a statement containing such details as may be prescribed:",
+          "plain_language_summary": "If the dividend on any shares has not been paid or claimed for seven consecutive years, the company must transfer the shares themselves (not just the dividend money) to the Investor Education and Protection Fund (IEPF). The company must also provide a statement with prescribed details about the transfer. Shareholders can later claim these shares back from the IEPF by following the prescribed procedure.",
+          "specific_actions": [
+            "1. Annually identify shareholders for whom dividend has remained unpaid for seven consecutive years.",
+            "2. Send individual notices to the concerned shareholders regarding the proposed transfer of shares to IEPF.",
+            "3. Publish a newspaper advertisement about the proposed transfer.",
+            "4. After the notice period, transfer the identified shares to the IEPF's demat account.",
+            "5. File a statement in the prescribed form (e.g., IEPF-4) with details of the shareholders and shares transferred."
+          ],
+          "dependency_explanation": "REQUIRES: A consistent record of a shareholder not claiming dividends for seven straight years. ENABLES: The shareholder's ability to later claim the shares back directly from the IEPF authority."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "124_SE_1",
+          "event_name": "Unclaimed dividend remains for 7 years",
+          "category": "Financial Year Close",
+          "calendar_anchor": "date of transfer to Unpaid Dividend Account",
+          "recurrence_rule": "7 years after transfer to UDA",
+          "trigger_phrase": "remains unpaid or unclaimed for a period of seven years from the date of such transfer",
+          "linked_activity_id": "124_CA_4"
+        },
+        {
+          "event_id": "124_SE_2",
+          "event_name": "Dividend unpaid for 7 consecutive years",
+          "category": "Financial Year Close",
+          "calendar_anchor": "end of financial year",
+          "recurrence_rule": "Annually, for any share where dividend is unpaid for 7 straight years",
+          "trigger_phrase": "dividend has not been paid or claimed for seven consecutive years or more",
+          "linked_activity_id": "124_CA_5"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "124_UE_1",
+          "trigger": "Dividend unclaimed for 30 days",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "dividend has been declared by a company but has not been paid or claimed within thirty days from the date of the declaration",
+          "linked_activity_id": "124_CA_1",
+          "response_window": "within seven days from the date of expiry of the said period of thirty days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "124_PEN_1",
+          "related_activity_id": "124_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 500000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to comply with any of the requirements of this section, the company shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "The company faces a minimum fine of ₹5,00,000, up to ₹25,00,000, for non-compliance. Every officer in default is liable for a fine from ₹1,00,000 to ₹5,00,000."
+        },
+        {
+          "penalty_id": "124_PEN_2",
+          "related_activity_id": "124_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to comply with any of the requirements of this section, the company shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "Every officer in default is liable for a fine from ₹1,00,000 to ₹5,00,000 for the company's failure to comply with this section's requirements."
+        }
+      ]
+    },
+    {
+      "section_no": "127",
+      "compliance_activities": [
+        {
+          "activity_id": "127_CA_1",
+          "activity_title": "Company — Pay declared dividend or post warrant — Within 30 days of declaration",
+          "action_type": "shall be liable to pay simple interest at the rate of eighteen per cent. per annum during the period for which such default continues",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within thirty days from the date of declaration",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "date of declaration",
+          "authority": null,
+          "form_reference": null,
+          "events": "dividend has been declared by a company but has not been paid or the warrant in respect thereof has not been posted within thirty days from the date of declaration",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "123_CA_2"
+          ],
+          "enables": [
+            "124_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "where the dividend could not be paid by reason of the operation of any law;",
+            "where a shareholder has given directions to the company regarding the payment of the dividend and those directions cannot be complied with and the same has been communicated to him;",
+            "where there is a dispute regarding the right to receive the dividend;",
+            "where the dividend has been lawfully adjusted by the company against any sum due to it from the shareholder; or",
+            "where, for any other reason, the failure to pay the dividend or to post the warrant within the period under this section was not due to any default on the part of the company."
+          ],
+          "obligation_text": "the company shall be liable to pay simple interest at the rate of eighteen per cent. per annum during the period for which such default continues",
+          "plain_language_summary": "After declaring a dividend, a company must pay it or post the dividend warrant to every entitled shareholder within 30 days. If the company fails to do so, it becomes liable to pay simple interest at a high rate of 18% per year for the entire period of the delay. This obligation to pay interest is separate from the penalties faced by directors.",
+          "specific_actions": [
+            "1. Confirm the date of dividend declaration to start the 30-day countdown.",
+            "2. Ensure all dividend payments are dispatched or warrants are posted to shareholders before the 30-day deadline.",
+            "3. If a payment is delayed, calculate the period of default for that payment.",
+            "4. Calculate simple interest at 18% per annum on the delayed dividend amount.",
+            "5. Pay the interest to the shareholder along with the delayed dividend."
+          ],
+          "dependency_explanation": "REQUIRES: A dividend must have been declared and the funds deposited in a separate account (123_CA_2). ENABLES: If payment is not made, it triggers the obligation to transfer the unpaid amount to the Unpaid Dividend Account after this 30-day period (124_CA_1)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "127_UE_1",
+          "trigger": "Dividend declared but not paid within 30 days",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "dividend has been declared by a company but has not been paid or the warrant in respect thereof has not been posted within thirty days from the date of declaration",
+          "linked_activity_id": "127_CA_1",
+          "response_window": "within thirty days from the date of declaration"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "127_PEN_1",
+          "related_activity_id": "127_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": 24,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "every director of the company shall, if he is knowingly a party to the default, be punishable with imprisonment which may extend to two years and with fine which shall not be less than one thousand rupees for every day during which such default continues",
+          "penalty_summary": "Any director who is knowingly a party to the default faces imprisonment up to 2 years and a minimum fine of ₹1,000 for every day the default continues."
+        }
+      ]
+    },
+    {
+      "section_no": "145",
+      "compliance_activities": [
+        {
+          "activity_id": "145_CA_1",
+          "activity_title": "Auditor — Sign audit report and other documents — Upon completion of audit",
+          "action_type": "shall sign the auditor‘s report or sign or certify any other document of the company in accordance with the provisions of sub-section (2) of section 141",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "The person appointed as an auditor of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointed as an auditor of the company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "139_CA_1"
+          ],
+          "enables": [
+            "134_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The person appointed as an auditor of the company shall sign the auditor‘s report or sign or certify any other document of the company in accordance with the provisions of sub-section (2) of section 141",
+          "plain_language_summary": "The appointed auditor of a company is required to personally sign the auditor's report. They must also sign or certify any other company documents as required. This signature confirms the auditor's professional responsibility for the contents of the report and must be done according to the specific rules on who is eligible to sign.",
+          "specific_actions": [
+            "1. Complete the audit of the company's financial statements.",
+            "2. Prepare the final auditor's report based on the audit findings.",
+            "3. Ensure the person signing the report is the appointed auditor or a partner authorized to sign on behalf of the audit firm, as per Section 141(2).",
+            "4. Sign and date the auditor's report, making it ready for attachment to the financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: The auditor must have been validly appointed under Section 139. ENABLES: The signed audit report is a mandatory component for the Board to approve and sign the financial statements under Section 134."
+        },
+        {
+          "activity_id": "145_CA_2",
+          "activity_title": "Company — Read adverse audit remarks at AGM — At the Annual General Meeting",
+          "action_type": "shall be read before the company in general meeting and shall be open to inspection by any member of the company.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "

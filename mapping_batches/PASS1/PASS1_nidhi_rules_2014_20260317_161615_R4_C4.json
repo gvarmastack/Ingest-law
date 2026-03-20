@@ -1,0 +1,185 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R4_chunk4of48",
+  "rule_no": "4",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "company",
+  "chunk_no": 4,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Incorporation and incidental matters",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi [**] shall be a\npublic company and shall have a minimum paid up equity share\ncapital of [ten lakh rupees].\n[Provided that every Nidhi existing as on the date of commencement\nof the Nidhi Amendment Rules,2022, shall comply with this\nrequirement within a period of eighteen months from the date of such\ncommencement.]\n(2) On and after the commencement of the Act, no Nidhi shall issue\npreference shares.\n(3) If preference shares had been issued by a Nidhi before the\ncommencement of this Act, such preference shares shall be redeemed\nin accordance with the terms of issue of such shares.\n(4) Except as provided under the proviso to sub-rule (e) to rule 6, no\nNidhi shall have any object in its Memorandum of Association other\nthan the object of cultivating the habit of thrift and savings amongst\nits members, receiving deposits from, and lending to, its members\nonly, for their mutual benefit.\n(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part\nof its name.\n[Provided that a company shall not use the words “Nidhi Limited” in\nits name unless it is declared as such under sub-section (1) of section\n406 of the Act.]",
+    "compliance_signals": [
+      "(1) A Nidhi [**] shall be a",
+      "public company and shall have a minimum paid up equity share",
+      "of the Nidhi Amendment Rules,2022, shall comply with this",
+      "(2) On and after the commencement of the Act, no Nidhi shall issue",
+      "commencement of this Act, such preference shares shall be redeemed",
+      "Nidhi shall have any object in its Memorandum of Association other",
+      "(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part",
+      "[Provided that a company shall not use the words “Nidhi Limited” in"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of eighteen months",
+        "amount": "a period of eighteen",
+        "unit": "month",
+        "basis": "from the date of such\ncommencement.]"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that every Nidhi existing as on the date of commencement of the Nidhi Amendment Rules,2022, shall comply with this requirement within a period of eighteen months from the date of such commencement.] (2) On and after the commencement of the Act, no Nidhi shall issue preference shares. (3) If preference shares had been issued by a Nidhi before the commencement of this Act, such preference shares shall be redeemed in accordance with the terms of issue of such shares. (4) Except as provided under the proviso to sub-rule (e) to rule 6, no Nidhi shall have any object in its Memorandum of Association other than the object of cultivating the habit of thrift and savings amongst its members, receiving deposits from, and lending to, its members only, for their mutual benefit. (5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part of its name. [Provided that a company shall not use the words “Nidhi Limited” in its name unless it is declared as such under sub-section (1) of section 406 of the Act.]"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "17_CA_1",
+      "action_type": "shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents, namely:—",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within seven days of the request",
+      "form_reference": null,
+      "obligation_text": "A company shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents"
+    },
+    {
+      "activity_id": "18_CA_1",
+      "action_type": "may convert itself as a company of other class under this Act by alteration of memorandum and articles of the company in accordance with the provisions of this Chapter",
+      "obligated_party": "company",
+      "applicable_to": "A company of any class registered under this Act",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company of any class registered under this Act may convert itself as a company of other class under this Act by alteration of memorandum and articles of the company in accordance with the provisions"
+    },
+    {
+      "activity_id": "18_CA_2",
+      "action_type": "the Registrar shall on an application made by the company, after satisfying himself that the provisions of this Chapter applicable for registration of companies have been complied with, close the former registration of the company and after registering the documents referred to in sub-section (1), issue a certificate of incorporation in the same manner as its first registration",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where the conversion is required to be done under this section, the Registrar shall on an application made by the company, after satisfying himself that the provisions of this Chapter applicable for r"
+    },
+    {
+      "activity_id": "19_CA_1",
+      "action_type": "shall,\neither by itself or through its nominees, hold any shares in its holding company",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company shall,\neither by itself or through its nominees, hold any shares in its holding company and no holding company\nshall allot or transfer its shares to any of its subsidiary companies and any "
+    },
+    {
+      "activity_id": "19_CA_2",
+      "action_type": "shall allot or transfer its shares to any of its subsidiary companies",
+      "obligated_party": "company",
+      "applicable_to": "no holding company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "no holding company\nshall allot or transfer its shares to any of its subsidiary companies and any such allotment or transfer of\nshares of a company to its subsidiary company shall be void:"
+    },
+    {
+      "activity_id": "20_CA_1",
+      "action_type": "shall pay such fees as may be determined by the company in its annual general meeting.",
+      "obligated_party": "other",
+      "applicable_to": "a member",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that a member may request for delivery of any document through a particular mode, for which he shall pay such fees as may be determined by the company in its annual general meeting."
+    },
+    {
+      "activity_id": "25_CA_1",
+      "action_type": "shall be sufficient if the document referred to in sub-section (1) is signed on behalf of the company or firm by two directors of the company or by not less than one-half of the partners in the firm, as the case may be.",
+      "obligated_party": "other",
+      "applicable_to": "a person making an offer to which this section relates is a company or a firm",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where a person making an offer to which this section relates is a company or a firm, it shall be sufficient if the document referred to in sub-section (1) is signed on behalf of the company or firm by"
+    },
+    {
+      "activity_id": "26_CA_1",
+      "action_type": "shall be dated and signed and shall— (a) state the following information... (b) set out the following reports... (c) make a declaration... (d) state such other matters and set out such other reports, as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the formation of a public company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the for"
+    },
+    {
+      "activity_id": "26_CA_2",
+      "action_type": "shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registration, a copy thereof signed by every person who is named therein as a director or proposed director of the company or by his duly authorised attorney.",
+      "obligated_party": "company",
+      "applicable_to": "a company or in relation to an intended company",
+      "compliance_type": "one_time",
+      "deadline_text": "on or before the date of its publication",
+      "form_reference": null,
+      "obligation_text": "No prospectus shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registra"
+    },
+    {
+      "activity_id": "26_CA_3",
+      "action_type": "shall be included in the prospectus.",
+      "obligated_party": "company",
+      "applicable_to": "A prospectus issued under sub-section (1)",
+      "compliance_type": "one_time",
+      "deadline_text": "before the delivery of a copy of the prospectus to the Registrar for registration",
+      "form_reference": null,
+      "obligation_text": "A prospectus issued under sub-section (1) shall not include a statement purporting to be made by an expert unless the expert is a person who is not, and has not been, engaged or interested in the form"
+    },
+    {
+      "activity_id": "26_CA_4",
+      "action_type": "shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify any documents required by this section to be attached to the copy so delivered or refer to statements included in the prospectus which specify these documents.",
+      "obligated_party": "company",
+      "applicable_to": "Every prospectus issued under sub-section (1)",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every prospectus issued under sub-section (1) shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify an"
+    },
+    {
+      "activity_id": "27_CA_1",
+      "action_type": "shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an authority given by the company in general meeting by way of special resolution",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an "
+    },
+    {
+      "activity_id": "27_CA_2",
+      "action_type": "shall also be published in the newspapers (one in English and one in vernacular language) in the city where the registered office of the company is situated indicating clearly the justification for such variation",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the details, as may be prescribed, of the notice in respect of such resolution to shareholders, shall also be published in the newspapers (one in English and one in vernacular language) "
+    }
+  ]
+}

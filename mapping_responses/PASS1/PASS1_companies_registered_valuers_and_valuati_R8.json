@@ -1,0 +1,32 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R8",
+  "rule_no": "8",
+  "document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "247_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 8 prescribes the standards and procedures for conducting valuation — directly operationalises 247_CA_3 which requires valuation in accordance with prescribed rules. Rule 8(1) mandates compliance with valuation standards notified under rule 18 or internationally accepted standards. Rule 8(3) prescribes detailed reporting requirements. Both share the same obligated party (registered valuer) and subject matter (conducting valuation in prescribed manner)."
+    },
+    {
+      "activity_id": "247_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 8 operationalises the requirement to make an impartial, true and fair valuation by prescribing the standards, procedures, and disclosure requirements that ensure impartiality and fairness. Rule 8(1) requires compliance with valuation standards; Rule 8(2) mandates full disclosure of inputs and other valuers involved; Rule 8(3) requires detailed reporting of background, purpose, methodology, and limitations."
+    },
+    {
+      "activity_id": "247_CA_2",
+      "confidence": "medium",
+      "match_reason": "Rule 8 indirectly supports the due diligence requirement by prescribing specific procedures and disclosures that constitute due diligence in valuation work. Rule 8(2) requires disclosure of inputs and other valuers; Rule 8(3) requires documentation of inspections, investigations, information sources, and procedures adopted — all elements of due diligence."
+    }
+  ],
+  "does_not_apply_to": [
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity_note": null
+}

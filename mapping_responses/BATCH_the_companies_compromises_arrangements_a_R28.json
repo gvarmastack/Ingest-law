@@ -1,0 +1,72 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R28",
+  "rule_no": "28",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for a circular to be accompanied by Form CAA.15 and for the circular to be registered with the Registrar. None of the candidate activities cover the specific action of preparing or registering this circular as per Section 238.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_238_(_1",
+    "activity_title": "Company — Prepare and Register Circular for Scheme of Amalgamation — Before sending to members",
+    "action_type": "shall be accompanied by such information as set out in Form No. CAA. 15 and shall be presented to the Registrar for registration",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company involved in a scheme of amalgamation or merger where a circular with an offer to transfer shares is sent to members.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. CAA. 15",
+      "filing_mode": "electronic"
+    },
+    "events": "Issuing a circular containing an offer of a scheme or contract involving the transfer of shares.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "238"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A scheme of amalgamation or merger under the Act that involves a transfer of shares offer. ENABLES: The valid circulation of the offer to the members of the transferor company.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "(1) For the purposes of clause (a) of sub-section (1) of section 238 of the Act, every circular containing the offer of scheme or contract involving transfer of shares or any class of shares and recommendation to the members of the transferor company by its directors to accept such offer, shall be accompanied by such information as set out in Form No. CAA. 15.\n(2) The circular shall be presented to the Registrar for registration.",
+    "plain_language_summary": "When a company sends a circular to its members with an offer for a scheme involving share transfers, that circular must include specific information detailed in Form CAA.15. Before being sent, this circular must be submitted to the Registrar for registration.",
+    "specific_actions": [
+      "1. Prepare the circular containing the offer of the scheme or contract involving the transfer of shares.",
+      "2. Include the recommendation from the directors to the members of the transferor company to accept the offer.",
+      "3. Ensure the circular is accompanied by all information as required in Form No. CAA. 15.",
+      "4. Present the completed circular to the Registrar for registration."
+    ],
+    "source": "rules",
+    "source_rule": "28",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "238",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a company sends a circular to its members with an offer for a scheme involving share transfers, that circular must include specific information detailed in Form CAA.15. Before being sent, this circular must be submitted to the Registrar for registration."
+}

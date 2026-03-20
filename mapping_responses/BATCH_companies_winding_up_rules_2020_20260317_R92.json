@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R92",
+  "rule_no": "92",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_82",
+    "activity_title": "Company Liquidator — Prepare and File Statement of Receipts and Payments — During winding up",
+    "action_type": "shall be a statement of receipts and payments in Form WIN 39 and shall be prepared in accordance with the instructions contained in the said form and three copies thereof shall be filed, and the account shall be verified by an affidavit of the Company Liquidator in Form WIN 40 and the final account shall be in Form WIN 41.",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form WIN 39, Form WIN 40, Form WIN 41",
+      "filing_mode": null
+    },
+    "events": "Preparation of accounts during winding up process.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Appointment of a Company Liquidator. ENABLES: Submission of verified accounts as part of the winding-up proceedings.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The account shall be a statement of receipts and payments in Form WIN 39 and shall be prepared in accordance with the instructions contained in the said form and three copies thereof shall be filed, and the account shall be verified by an affidavit of the Company Liquidator in Form WIN 40 and the final account shall be in Form WIN 41.",
+    "plain_language_summary": "The Company Liquidator must prepare a statement of receipts and payments using Form WIN 39. This account must be verified by an affidavit in Form WIN 40. The final account must be submitted in Form WIN 41. Three copies of the account need to be filed.",
+    "specific_actions": [
+      "1. Prepare the statement of receipts and payments in Form WIN 39, following all instructions on the form.",
+      "2. Prepare an affidavit to verify the account using Form WIN 40.",
+      "3. Prepare the final account in Form WIN 41.",
+      "4. File three copies of the prepared account."
+    ],
+    "source": "rules",
+    "source_rule": "92",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Company Liquidator must prepare a statement of receipts and payments using Form WIN 39. This account must be verified by an affidavit in Form WIN 40. The final account must be submitted in Form WIN 41. Three copies of the account need to be filed."
+}

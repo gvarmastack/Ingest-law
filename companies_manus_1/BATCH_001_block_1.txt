@@ -1,0 +1,366 @@
+```json
+{
+  "batch_id": "BATCH_001",
+  "batch_no": 1,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "1",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "3",
+      "compliance_activities": [
+        {
+          "activity_id": "3_CA_1",
+          "activity_title": "OPC Subscriber — Indicate Nominee in Memorandum — At incorporation",
+          "action_type": "shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member of the company",
+          "compliance_type": "one_time",
+          "obligated_party": "promoter",
+          "applicable_to": "the memorandum of One Person Company",
+          "deadline_text": "at the time of incorporation",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "incorporation",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "in the event of the subscriber‘s death or his incapacity to contract",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "3_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member of the company and the written consent of such person shall also be filed with the Registrar at the time of incorporation of the One Person Company along with its memorandum and articles:",
+          "plain_language_summary": "When forming a One Person Company (OPC), the memorandum must name a nominee who will become the member if the original subscriber dies or becomes unable to contract. This requires getting the nominee's prior written consent in the prescribed form. This consent must then be filed with the Registrar during the company's incorporation.",
+          "specific_actions": [
+            "1. Identify a person to act as the nominee for the OPC.",
+            "2. Obtain the nominee's prior written consent in the prescribed form.",
+            "3. Clearly state the name of this nominee in the company's memorandum of association.",
+            "4. Ensure the nominee's written consent is filed with the Registrar along with other incorporation documents."
+          ],
+          "dependency_explanation": "REQUIRES: The nominee's prior written consent must be obtained. ENABLES: This action enables the filing of the nominee's consent with the Registrar (3_CA_2) and is a mandatory step for incorporating a One Person Company."
+        },
+        {
+          "activity_id": "3_CA_2",
+          "activity_title": "OPC Subscriber — File Nominee's Consent with Registrar — At incorporation",
+          "action_type": "shall also be filed with the Registrar at the time of incorporation of the One Person Company along with its memorandum and articles",
+          "compliance_type": "one_time",
+          "obligated_party": "promoter",
+          "applicable_to": "the written consent of such person",
+          "deadline_text": "at the time of incorporation",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "incorporation",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "at the time of incorporation",
+          "event_type": "scheduled",
+          "depends_on": [
+            "3_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member of the company and the written consent of such person shall also be filed with the Registrar at the time of incorporation of the One Person Company along with its memorandum and articles:",
+          "plain_language_summary": "The written consent obtained from the nominee of a One Person Company must be filed with the Registrar of Companies. This filing must happen at the same time the company is being incorporated, along with the memorandum and articles of association. This is a critical step for the successful registration of an OPC.",
+          "specific_actions": [
+            "1. Collect the signed written consent from the nominated person.",
+            "2. Prepare the complete set of incorporation documents, including the memorandum and articles.",
+            "3. Submit the nominee's consent form to the Registrar as part of the incorporation filing package."
+          ],
+          "dependency_explanation": "REQUIRES: The nominee must have been named in the memorandum and their written consent obtained (3_CA_1). ENABLES: Completes a mandatory requirement for the incorporation of a One Person Company."
+        },
+        {
+          "activity_id": "3_CA_3",
+          "activity_title": "OPC Member — Intimate Nominee Change to Company — As prescribed",
+          "action_type": "to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the member of One Person Company",
+          "deadline_text": "within such time and in such manner as may be prescribed",
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "change, if any, in the name of the other person nominated by him",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "3_CA_4"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner as may be prescribed, and the company shall intimate the Registrar any such change within such time and in such manner as may be prescribed:",
+          "plain_language_summary": "It is the duty of the member of a One Person Company to inform the company if they change the name of their nominee. This intimation must be done within the time and in the manner prescribed by the rules. This action is the first step in officially recording a change of nominee.",
+          "specific_actions": [
+            "1. Decide to change the existing nominee.",
+            "2. Follow the prescribed procedure to give notice to the company about this change.",
+            "3. Ensure the company receives this intimation to trigger its own filing obligation."
+          ],
+          "dependency_explanation": "REQUIRES: The member must decide to change the nominee. ENABLES: This notice from the member obligates the company to then inform the Registrar of the change (3_CA_4)."
+        },
+        {
+          "activity_id": "3_CA_4",
+          "activity_title": "OPC Company — Intimate Nominee Change to Registrar — As prescribed",
+          "action_type": "shall intimate the Registrar any such change within such time and in such manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within such time and in such manner as may be prescribed",
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "the change, if any, in the name of the other person nominated",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "3_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner as may be prescribed, and the company shall intimate the Registrar any such change within such time and in such manner as may be prescribed:",
+          "plain_language_summary": "After a One Person Company is notified by its member about a change in the nominee's name, the company itself must then inform the Registrar of this change. This filing must be completed within the time and manner specified in the rules, ensuring the official records are updated.",
+          "specific_actions": [
+            "1. Receive intimation of nominee change from the OPC member.",
+            "2. Prepare the necessary filing in the prescribed form.",
+            "3. File the notice of change with the Registrar of Companies within the prescribed timeline."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have received notice from the member about the nominee change (3_CA_3). ENABLES: Officially updates the Registrar's records regarding the company's nominee."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "3_SE_1",
+          "event_name": "Incorporation of One Person Company",
+          "category": "Incorporation",
+          "calendar_anchor": "Date of Incorporation",
+          "recurrence_rule": "One-time at incorporation",
+          "trigger_phrase": "at the time of incorporation",
+          "linked_activity_id": "3_CA_2"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "3_UE_1",
+          "trigger": "Death or incapacity of OPC subscriber",
+          "category": "Death of Holder",
+          "urgency_level": "critical",
+          "trigger_phrase": "in the event of the subscriber‘s death or his incapacity to contract",
+          "linked_activity_id": "3_CA_1",
+          "response_window": "at the time of incorporation"
+        },
+        {
+          "event_id": "3_UE_2",
+          "trigger": "Change of Nominee in OPC",
+          "category": "Director Change",
+          "urgency_level": "medium",
+          "trigger_phrase": "change, if any, in the name of the other person nominated by him",
+          "linked_activity_id": "3_CA_3",
+          "response_window": "within such time and in such manner as may be prescribed"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "4",
+      "compliance_activities": [
+        {
+          "activity_id": "4_CA_1",
+          "activity_title": "Company — State Required Information in Memorandum — At incorporation",
+          "action_type": "shall state— (a) the name of the company... (b) the State in which the registered office... (c) the objects... (d) the liability of members... (e) the amount of share capital... (f) in the case of One Person Company, the name of the person who, in the event of death of the subscriber, shall become the member of the company.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The memorandum of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "incorporation",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that nothing in this clause shall apply to a company registered under section 8;"
+          ],
+          "obligation_text": "The memorandum of a company shall state—",
+          "plain_language_summary": "A company's Memorandum of Association is a foundational document that must state several key details at the time of incorporation. This includes the company's name, the state of its registered office, its objectives, the liability of its members, its share capital structure, and for an OPC, the name of the nominee. This information defines the company's legal identity and scope.",
+          "specific_actions": [
+            "1. Draft the Memorandum of Association.",
+            "2. Ensure it includes the company's full name, registered office state, and business objects.",
+            "3. Clearly define member liability and the authorized share capital.",
+            "4. For an OPC, specify the name of the successor nominee."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "4_CA_2",
+          "activity_title": "Company — Avoid Prohibited Names in Memorandum — At incorporation",
+          "action_type": "shall not— (a) be identical with or resemble too nearly to the name of an existing company... or (b) be such that its use by the company— (i) will constitute an offence... or (ii) is undesirable in the opinion of the Central Government.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The name stated in the memorandum",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The name stated in the memorandum shall not—",
+          "plain_language_summary": "A company is prohibited from using a name in its memorandum that is identical or too similar to an existing company's name. Furthermore, the name cannot be one that would constitute a legal offense or be considered undesirable by the Central Government. This rule ensures unique corporate identities and prevents public deception.",
+          "specific_actions": [
+            "1. Before finalizing a name, search the MCA database for existing company names.",
+            "2. Avoid names that are phonetically or visually similar to established brands or companies.",
+            "3. Do not choose a name that is offensive, illegal, or otherwise prohibited.",
+            "4. Apply for name reservation to confirm availability and compliance."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "4_CA_3",
+          "activity_title": "Company — Avoid Restricted Words in Name without CG Approval — At incorporation",
+          "action_type": "shall not be registered with a name which contains— (a) any word or expression which is likely to give the impression that the company is in any way connected with... Government... or (b) such word or expression, as may be prescribed, unless the previous approval of the Central Government has been obtained",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "use of any such word or expression",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Without prejudice to the provisions of sub-section (2), a company shall not be registered with a name which contains—",
+          "plain_language_summary": "A company cannot be registered with a name that suggests a connection to or patronage from any government body (Central, State, or local) or contains other prescribed words, unless it has first obtained the Central Government's approval. This prevents companies from falsely implying official status or endorsement.",
+          "specific_actions": [
+            "1. Review the proposed company name for any words implying government connection (e.g., 'National', 'Union', 'Rashtrapati').",
+            "2. Check the prescribed list of restricted words and expressions.",
+            "3. If such a word is essential, apply to the Central Government for prior approval before attempting to register the name.",
+            "4. Do not use the name until approval is granted."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "4_CA_4",
+          "activity_title": "Company — Use Prescribed Form for Memorandum — At incorporation",
+          "action_type": "shall be in respective forms specified in Tables A, B, C, D and E in Schedule I as may be applicable to such company.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The memorandum of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "incorporation",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The memorandum of a company shall be in respective forms specified in Tables A, B, C, D and E in Schedule I as may be applicable to such company.",
+          "plain_language_summary": "The Memorandum of Association for any company must be prepared in the specific format prescribed in Schedule I of the Companies Act. The correct format (from Table A, B, C, D, or E) depends on the type of company being formed, such as a company limited by shares or by guarantee. Using the correct template is mandatory for incorporation.",
+          "specific_actions": [
+            "1. Determine the type of company being incorporated (e.g., limited by shares, limited by guarantee).",
+            "2. Locate the corresponding table (A, B, C, D, or E) in Schedule I of the Companies Act, 2013.",
+            "3. Draft the Memorandum of Association strictly following the structure and clauses provided in the applicable table."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "4_UE_1",
+          "trigger": "Use of restricted word in company name",
+          "category": "Regulatory Filing",
+          "urgency_level": "critical",
+          "trigger_phrase": "use of any such word or expression",
+          "linked_activity_id": "4_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "4_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "promoter",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "the reserved name shall be cancelled",
+          "cross_batch": false,
+          "penalty_text": "if the company has not been incorporated, the reserved name shall be cancelled and the person making application under sub-section (4) shall be liable to a penalty which may extend to one lakh rupees;",
+          "penalty_summary": "If a company name is reserved using wrong information, the reservation will be cancelled and the applicant faces a penalty up to ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "6",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "9",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "21",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

@@ -1,0 +1,120 @@
+{
+  "batch_id": "the_national_financial_reporting_authori_R3",
+  "rule_no": "3",
+  "document": "The National Financial Reporting Authority Rules, 2018",
+  "sections_searched": [
+    "1",
+    "2",
+    "132",
+    "139",
+    "469"
+  ],
+  "total_candidates": 4,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Classes of companies and bodies corporate governed by the Authority",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The National Financial Reporting Authority Rules, 2018",
+    "authorising_sections": [
+      "132",
+      "469"
+    ],
+    "full_text": "(1) The Authority shall have power to monitor and\nenforce compliance with accounting standards and auditing\nstandards, oversee the quality of service under sub-section (2) of\nsection 132 or undertake investigation under sub-section (4) of such\nsection of the auditors of the following class of companies and bodies\ncorporate, namely:-\n    (a) companies whose securities are listed on any stock exchange\nin India or outside India;\n    (b) unlisted public companies having paid-up capital of not less\nthan rupees five hundred crores or having annual turnover of not\nless than rupees one thousand crores or having, in aggregate,\noutstanding loans, debentures and deposits of not less than\n\nrupees five hundred crores as on the 31st March of immediately\npreceding financial year;\n    (c) insurance companies, banking companies, companies engaged\nin the generation or supply of electricity, companies governed by\nany special Act for the time being in force or bodies corporate\nincorporated by an Act in accordance with clauses (b), (c), (d), (e)\nand (f) of sub-section (4) of section 1 of the Act;\n[Explanation.- For the purpose of this clause, “banking company”\nincludes ‘corresponding new bank’ as defined in clause (d) of\nsection 2 of the Banking Companies (Acquisition and Transfer of\nUndertakings) Act, 1970 (5 of 1970) and clause (b) of section 2 of\nthe Banking Companies (Acquisition and Transfer of\nUndertakings) Act, 1980 (40 of 1980) and ‘subsidiary bank’ as\ndefined in clause (k) of section 2 of the State Bank of India\n(Subsidiary Bank) Act, 1959 (38 of 1959).]\n    (d) any body corporate or company or person, or any class of\nbodies corporate or companies or persons, on a reference made to\nthe Authority by the Central Government in public interest; and\n    (e) a body corporate incorporated or registered outside India,\nwhich is a subsidiary or associate company of any company or\nbody corporate incorporated or registered in India as referred to\nin clauses (a) to (d), if the income or net",
+    "compliance_signals": [
+      "(1) The Authority shall have power to monitor and",
+      "these rules, shall inform the Authority within thirty days of the",
+      "rule shall, within fifteen days of appointment of an auditor under subsection (1) of section 139, inform the Authority in Form NFRA-1, the",
+      "(1) shall provide details of appointment of its auditor in Form NFRA-1.",
+      "under this rule shall continue to be governed by the Authority for a"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of the\ncommencement of these rules, in Form NFRA-1, the particulars of the\naudit"
+      },
+      {
+        "sub_rule_no": "20",
+        "deadline_text": "within fifteen days",
+        "amount": "fifteen",
+        "unit": "day",
+        "basis": "of appointment of an auditor under subsection (1) of section 139, inform the Aut"
+      }
+    ],
+    "form_references": [
+      "THE",
+      "NFRA-1"
+    ],
+    "fee_schedule": [
+      {
+        "amount_text": "five hundred crores or having annual turnover of not\nless than rupees",
+        "payer": "applicant",
+        "purpose": "application_fee"
+      }
+    ],
+    "provisos": [
+      "Provided that a body corporate governed under clause (e) of sub-rule (1) shall provide details of appointment of its auditor in Form NFRA-1. (4) A company or a body corporate other than a company governed under this rule shall continue to be governed by the Authority for a period of three years after it ceases to be listed or its paid-up capital or turnover or aggregate of loans, debentures and deposits falls below the limit stated therein."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "2_CA_1",
+      "action_type": "shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause",
+      "obligated_party": "company",
+      "applicable_to": "a company or body corporate, existing on the commencement of this Act,",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of two years from such commencement",
+      "deadline_days": 730,
+      "form_reference": null,
+      "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause;",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "132_CA_1",
+      "action_type": "shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his or their appointment",
+      "obligated_party": "other",
+      "applicable_to": "the chairperson and members",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that the chairperson and members shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his or their appointment:",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "132_CA_2",
+      "action_type": "shall not be associated with any audit firm (including related consultancy firms) during the course of their appointment and two years after ceasing to hold such appointment",
+      "obligated_party": "other",
+      "applicable_to": "the chairperson and members, who are in full-time employment with National Financial Reporting Authority",
+      "compliance_type": "event_based",
+      "deadline_text": "during the course of their appointment and two years after ceasing to hold such appointment",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided also that the chairperson and members, who are in full-time employment with National Financial Reporting Authority shall not be associated with any audit firm (including related consultancy firms) during the course of their appointment and t",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1789
+}

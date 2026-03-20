@@ -1,0 +1,59 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R159",
+  "rule_no": "159",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_32",
+    "activity_title": "Company Liquidator — Serve Notice of Hearing for Application — At least 7 days before hearing",
+    "action_type": "shall be served not less than seven days before the date fixed for the hearing",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator making an application under rule 156",
+    "deadline_text": "not less than seven days before the date fixed for the hearing",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "date fixed for the hearing",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 83",
+      "filing_mode": null
+    },
+    "events": "Date is fixed for the hearing of an application under rule 156",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_156"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An application must have been made by the Company Liquidator under Rule 156 and a date fixed for its hearing. ENABLES: This service of notice allows the hearing to proceed and for opposing parties to file their affidavits.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Notice of the date fixed for the hearing of the application referred to in rule 156 shall be in Form WIN 83 and shall be served not less than seven days before the date fixed for the hearing, together with a copy of the application and of the affidavit filed in support thereof...",
+    "plain_language_summary": "The Company Liquidator must serve a notice (in Form WIN 83) for the hearing of an application made under Rule 156. This notice must be served at least 7 days before the hearing date and must include a copy of the application and its supporting affidavit.",
+    "specific_actions": [
+      "1. Prepare the notice of hearing in Form WIN 83.",
+      "2. Gather a copy of the application made under rule 156.",
+      "3. Gather a copy of the affidavit filed in support of the application.",
+      "4. Serve the notice (Form WIN 83), the application copy, and the affidavit copy to the relevant parties.",
+      "5. Ensure service is completed at least 7 days before the scheduled hearing date."
+    ],
+    "source": "rules",
+    "source_rule": "159",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Company Liquidator must serve a notice (in Form WIN 83) for the hearing of an application made under Rule 156. This notice must be served at least 7 days before the hearing date and must include a copy of the application and its supporting affidavit."
+}

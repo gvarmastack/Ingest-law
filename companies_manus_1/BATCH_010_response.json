@@ -1,0 +1,486 @@
+{
+  "batch_id": "BATCH_010",
+  "batch_no": 10,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "48",
+      "compliance_activities": [
+        {
+          "activity_id": "48_CA_1",
+          "activity_title": "Company — Obtain consent for variation of shareholder rights — Before variation",
+          "action_type": "may be varied with the consent in writing of the holders of not less than three-fourths of the issued shares of that class or by means of a special resolution passed at a separate meeting of the holders of the issued shares of that class",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Variation of rights attached to a class of shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that if variation by one class of shareholders affects the rights of any other class of shareholders, the consent of three-fourths of such other class of shareholders shall also be obtained and the provisions of this section shall apply to such variation."
+          ],
+          "obligation_text": "Where a share capital of the company is divided into\ndifferent classes of shares, the rights attached to the shares of any class may be varied with the consent in\nwriting of the holders of not less than three-fourths of the issued shares of that class or by means of a\nspecial resolution passed at a separate meeting of the holders of the issued shares of that class,—",
+          "plain_language_summary": "To vary the rights of a specific class of shareholders, the company must first obtain consent. This can be done either through written consent from holders of at least 75% of that class's issued shares, or by passing a special resolution at a separate meeting of that class of shareholders. This action is only possible if the company's memorandum or articles allow for such variation, or if it's not prohibited by the terms of issue.",
+          "specific_actions": [
+            "1. Verify that the company's memorandum or articles permit the variation of shareholder rights.",
+            "2. Draft the proposal for variation of rights.",
+            "3. Obtain written consent from holders of at least three-fourths of the issued shares of the affected class OR convene a separate meeting for that class and pass a special resolution.",
+            "4. If the variation affects another class of shareholders, repeat the consent/resolution process for that class as well."
+          ],
+          "dependency_explanation": "REQUIRES: The company's articles or memorandum must authorize the variation, or it must not be prohibited by the terms of issue. ENABLES: The legal variation of rights for a class of shares, subject to confirmation by the Tribunal if challenged."
+        },
+        {
+          "activity_id": "48_CA_2",
+          "activity_title": "Company — File Tribunal Order with Registrar — Within 30 days of order date",
+          "action_type": "shall, within thirty days of the date of the order of the Tribunal, file a copy thereof with the Registrar.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "within thirty days of the date of the order of the Tribunal",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "order of the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The company shall, within thirty days of the date of the order of the Tribunal, file a copy thereof with the Registrar.",
+          "plain_language_summary": "If a variation of shareholder rights is challenged and the Tribunal issues an order confirming it, the company must file a copy of that order with the Registrar of Companies. This filing must be completed within 30 days from the date the Tribunal's order was made. Failure to do so results in penalties for the company and its officers.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order regarding the variation of shareholder rights.",
+            "2. Note the date of the order to calculate the 30-day deadline.",
+            "3. Prepare the necessary filing form and attach the Tribunal's order.",
+            "4. File the form and order with the Registrar of Companies within the 30-day period."
+          ],
+          "dependency_explanation": "REQUIRES: The National Company Law Tribunal (NCLT) must have issued an order confirming a variation of shareholder rights after an application was made by dissenting shareholders. ENABLES: Finalizes the process of varying shareholder rights after a legal challenge."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "48_UE_1",
+          "trigger": "Tribunal issues order on variation of rights",
+          "category": "Court Order",
+          "urgency_level": "medium",
+          "trigger_phrase": "the date of the order of the Tribunal",
+          "linked_activity_id": "48_CA_2",
+          "response_window": "within thirty days of the date of the order of the Tribunal"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "48_PEN_1",
+          "related_activity_id": "48_CA_2",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Where any default is made in complying with the provisions of this section, the company shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twentyfive thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "The company faces a fine between ₹25,000 and ₹5,00,000 for non-compliance."
+        },
+        {
+          "penalty_id": "48_PEN_2",
+          "related_activity_id": "48_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "imprisonment for a term which may extend to six months",
+          "cross_batch": false,
+          "penalty_text": "Where any default is made in complying with the provisions of this section, the company shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twentyfive thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "Every officer in default faces imprisonment up to 6 months, a fine between ₹25,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "49",
+      "compliance_activities": [
+        {
+          "activity_id": "49_CA_1",
+          "activity_title": "Company — Make calls on shares on a uniform basis — When making calls",
+          "action_type": "shall be made on a uniform basis on all shares falling under that class.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any calls for further share capital are made on the shares of a class",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where any calls for further share\ncapital are made on the shares of a class, such calls shall be made on a uniform basis on all shares falling\nunder that class.",
+          "plain_language_summary": "When a company decides to call for more capital from shareholders of a particular class, it must do so uniformly. This means the call for payment must apply equally to all shares within that same class, ensuring no shareholder is treated differently.",
+          "specific_actions": [
+            "1. When the Board decides to make a call for capital, identify the class of shares involved.",
+            "2. Ensure the call amount and payment terms are identical for every share within that class.",
+            "3. Issue the call notice to all shareholders of that class on a uniform basis."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be making a call for further share capital on a specific class of shares. ENABLES: Ensures fair and equitable treatment of all shareholders within the same class during capital calls."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "50",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "52",
+      "compliance_activities": [
+        {
+          "activity_id": "52_CA_1",
+          "activity_title": "Company — Transfer share premium to Securities Premium Account — Upon issue of shares at premium",
+          "action_type": "shall be transferred to a ―securities premium account‖",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "issues shares at a premium",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a company issues shares at a\npremium, whether for cash or otherwise, a sum equal to the aggregate amount of the premium received on\nthose shares shall be transferred to a ―securities premium account‖ and the provisions of this Act relating\nto reduction of share capital of a company shall, except as provided in this section, apply as if the\nsecurities premium account were the paid-up share capital of the company.",
+          "plain_language_summary": "When a company issues shares for a price higher than their face value, the extra amount collected (the premium) must be transferred to a separate account called the 'securities premium account'. This account is treated with the same strictness as the company's paid-up share capital, and its use is restricted by law.",
+          "specific_actions": [
+            "1. When issuing shares at a premium, calculate the total premium amount received.",
+            "2. Create a 'securities premium account' in the company's books of account if one does not exist.",
+            "3. Transfer the full aggregate amount of the premium into this account.",
+            "4. Ensure the funds in this account are only used for the specific purposes listed in Section 52(2) and 52(3)."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have issued shares at a premium (for cash or otherwise). ENABLES: The creation of a restricted reserve that can be used for specific corporate actions like issuing bonus shares or writing off certain expenses."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "52_UE_1",
+          "trigger": "Company issues shares at a premium",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "Where a company issues shares at a premium",
+          "linked_activity_id": "52_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "53",
+      "compliance_activities": [
+        {
+          "activity_id": "53_CA_1",
+          "activity_title": "Company — Prohibition on issuing shares at a discount — Ongoing",
+          "action_type": "shall not issue shares at a discount.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Except as provided in section 54"
+          ],
+          "obligation_text": "Except as provided in section 54, a company\nshall not issue shares at a discount.",
+          "plain_language_summary": "A company is strictly prohibited from issuing its shares for a price lower than their face value (at a discount). The only exception to this rule is the issue of sweat equity shares as permitted under Section 54. Any shares issued at a discount in violation of this rule are considered void.",
+          "specific_actions": [
+            "1. Ensure any new issue of shares is priced at or above the nominal (face) value.",
+            "2. Verify that the only exception made is for sweat equity shares issued in compliance with Section 54.",
+            "3. The Board must confirm that the issue price does not constitute a discount before approving any share allotment."
+          ],
+          "dependency_explanation": "REQUIRES: This is a standing prohibition applicable to all share issuances. ENABLES: Protects the company's capital base and ensures shareholders pay at least the nominal value for their shares. The only exception is the issuance of sweat equity shares (Section 54)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "53_PEN_1",
+          "related_activity_id": "53_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Where a company contravenes the provisions of this section, the company shall be punishable\nwith fine which shall not be less than one lakh rupees but which may extend to five lakh rupees and every\nofficer who is in default shall be punishable with imprisonment for a term which may extend to six\nmonths or with fine which shall not be less than one lakh rupees but which may extend to five lakh\nrupees, or with both.",
+          "penalty_summary": "The company faces a fine between ₹1,00,000 and ₹5,00,000 for issuing shares at a discount."
+        },
+        {
+          "penalty_id": "53_PEN_2",
+          "related_activity_id": "53_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "imprisonment for a term which may extend to six months",
+          "cross_batch": false,
+          "penalty_text": "Where a company contravenes the provisions of this section, the company shall be punishable\nwith fine which shall not be less than one lakh rupees but which may extend to five lakh rupees and every\nofficer who is in default shall be punishable with imprisonment for a term which may extend to six\nmonths or with fine which shall not be less than one lakh rupees but which may extend to five lakh\nrupees, or with both.",
+          "penalty_summary": "Every officer in default faces imprisonment up to 6 months, a fine between ₹1,00,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "54",
+      "compliance_activities": [
+        {
+          "activity_id": "54_CA_1",
+          "activity_title": "Company — Authorize sweat equity issue by special resolution — Before issue",
+          "action_type": "the issue is authorised by a special resolution passed by the company;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "issue sweat equity shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "the issue is authorised by a special resolution passed by the company;",
+          "plain_language_summary": "Before a company can issue sweat equity shares (shares issued at a discount or for non-cash consideration to directors or employees), it must obtain approval from its shareholders. This approval must be in the form of a special resolution passed at a general meeting.",
+          "specific_actions": [
+            "1. The Board must approve the proposal to issue sweat equity shares.",
+            "2. A notice for a general meeting must be issued, including the special resolution for authorizing the sweat equity issue.",
+            "3. The special resolution must be passed by the required majority at the general meeting.",
+            "4. File the special resolution with the Registrar of Companies in Form MGT-14."
+          ],
+          "dependency_explanation": "REQUIRES: The company intends to issue sweat equity shares. ENABLES: This is the primary legal authorization required to proceed with the issuance of sweat equity shares."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "57",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "57_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": "imprisonment for a term which shall not be less than one year but which may extend to three years",
+          "cross_batch": false,
+          "penalty_text": "If any person deceitfully personates as an owner\nof any security or interest in a company, or of any share warrant or coupon issued in pursuance of this\nAct, and thereby obtains or attempts to obtain any such security or interest or any such share warrant or\ncoupon, or receives or attempts to receive any money due to any such owner, he shall be punishable with\nimprisonment for a term which shall not be less than one year but which may extend to three years and\nwith fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "Any person impersonating a shareholder faces imprisonment for 1 to 3 years and a fine between ₹1,00,000 and ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "60",
+      "compliance_activities": [
+        {
+          "activity_id": "60_CA_1",
+          "activity_title": "Company — State subscribed and paid-up capital alongside authorized capital — In all publications",
+          "action_type": "shall also contain a statement, in an equally prominent position and in equally conspicuous characters, of the amount of the capital which has been subscribed and the amount paid-up.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any notice, advertisement or other official publication, or any business letter, billhead or letter paper of a company contains a statement of the amount of the authorised capital",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "Where any notice,\nadvertisement or other official publication, or any business letter, billhead or letter paper of a company\ncontains a statement of the amount of the authorised capital of the company, such notice, advertisement or\nother official publication, or such letter, billhead or letter paper shall also contain a statement, in an\nequally prominent position and in equally conspicuous characters, of the amount of the capital which has\nbeen subscribed and the amount paid-up.",
+          "plain_language_summary": "If a company chooses to mention its authorized capital in any official document, notice, advertisement, or letterhead, it must also state its subscribed and paid-up capital. This additional information must be displayed with equal prominence and in equally conspicuous characters to avoid misleading the public about the company's actual capital structure.",
+          "specific_actions": [
+            "1. Review all company letterheads, business papers, notices, and advertisements.",
+            "2. If any document mentions the authorized capital, ensure it also includes the subscribed and paid-up capital figures.",
+            "3. Verify that the subscribed and paid-up capital figures are displayed just as prominently (e.g., same font size and placement) as the authorized capital."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be publishing a document that states its authorized capital. ENABLES: Ensures transparency and prevents stakeholders from being misled by a potentially large authorized capital figure that doesn't reflect the actual capital infused into the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "60_PEN_1",
+          "related_activity_id": "60_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 10000,
+          "fine_max_inr": 10000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the requirements of sub-section (1), the company shall\nbe liable to pay a penalty of ten thousand rupees and every officer of the company who is in default shall\nbe liable to pay a penalty of five thousand rupees, for each default.",
+          "penalty_summary": "The company is liable for a penalty of ₹10,000 for each default."
+        },
+        {
+          "penalty_id": "60_PEN_2",
+          "related_activity_id": "60_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 5000,
+          "fine_max_inr": 5000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the requirements of sub-section (1), the company shall\nbe liable to pay a penalty of ten thousand rupees and every officer of the company who is in default shall\nbe liable to pay a penalty of five thousand rupees, for each default.",
+          "penalty_summary": "Every officer in default is liable for a penalty of ₹5,000 for each default."
+        }
+      ]
+    },
+    {
+      "section_no": "64",
+      "compliance_activities": [
+        {
+          "activity_id": "64_CA_1",
+          "activity_title": "Company — File notice of capital alteration with Registrar — Within 30 days of alteration",
+          "action_type": "shall file a notice in the prescribed form with the Registrar within a period of thirty days of such alteration or increase or redemption, as the case may be, along with an altered memorandum.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within a period of thirty days of such alteration or increase or redemption",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "alteration or increase or redemption",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the company shall file a notice in the prescribed form with the Registrar within a period of thirty days of\nsuch alteration or increase or redemption, as the case may be, along with an altered memorandum.",
+          "plain_language_summary": "Whenever a company alters its share capital (as per Sec 61), has its capital increased by a government order (as per Sec 62), or redeems its preference shares, it must notify the Registrar of Companies. This notification must be filed in the prescribed form within 30 days of the event and must be accompanied by the updated Memorandum of Association.",
+          "specific_actions": [
+            "1. Identify the date of the alteration, increase, or redemption of share capital.",
+            "2. Prepare the notice of alteration in the prescribed form (Form SH-7).",
+            "3. Prepare an altered version of the Memorandum of Association reflecting the change.",
+            "4. File the notice and the altered memorandum with the Registrar within the 30-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have completed one of three specific events: an alteration of share capital under Section 61, an increase in authorized capital due to a government order under Section 62, or the redemption of redeemable preference shares. ENABLES: Officially records the change in the company's capital structure with the Registrar."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "64_UE_1",
+          "trigger": "Alteration of share capital or redemption of preference shares",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "alteration or increase or redemption",
+          "linked_activity_id": "64_CA_1",
+          "response_window": "within a period of thirty days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "64_PEN_1",
+          "related_activity_id": "64_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company and any officer of the company who is in default contravenes the provisions of subsection (1), it or he shall be punishable with fine which may extend to one thousand rupees for each day\nduring which such default continues, or five lakh rupees, whichever is less.",
+          "penalty_summary": "The company faces a fine of ₹1,000 per day of default, capped at a maximum of ₹5,00,000."
+        },
+        {
+          "penalty_id": "64_PEN_2",
+          "related_activity_id": "64_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company and any officer of the company who is in default contravenes the provisions of subsection (1), it or he shall be punishable with fine which may extend to one thousand rupees for each day\nduring which such default continues, or five lakh rupees, whichever is less.",
+          "penalty_summary": "Any officer in default faces a fine of ₹1,000 per day of default, capped at a maximum of ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "80",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

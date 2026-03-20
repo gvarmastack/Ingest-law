@@ -1,0 +1,60 @@
+{
+  "batch_id": "the_companies_meetings_of_board_and_its__R9",
+  "rule_no": "9",
+  "document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "173_CA_1",
+    "173_CA_2",
+    "173_CA_3",
+    "173_CA_4",
+    "191_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 9 creates a new obligation for a director to disclose their interest in Form MBP 1. None of the candidate activities from sections 173, 191, or 469 relate to a director's disclosure of interest. The candidates are about board meeting frequency, notice periods, and payments to directors on transfer of property, which are different subjects.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_173_(BI_2",
+    "activity_title": "Director — Disclose concern or interest in other entities — At the first meeting and upon any change",
+    "action_type": "shall disclose his concern or interest in any company or companies or bodies corporate (including shareholding interest), firms or other association of individuals, by giving a notice in writing in Form MBP 1",
+    "compliance_type": "event_based",
+    "obligated_party": "director",
+    "applicable_to": "Every director",
+    "deadline_text": "at the meeting held immediately after the date of the notice",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "The meeting held immediately after the date of the notice.",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form MBP 1",
+      "filing_mode": "physical"
+    },
+    "events": "Director's appointment or any change in their interests/concerns.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The individual must be a director of the company. ENABLES: This disclosure allows the Board to be aware of potential conflicts of interest for its members.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Every director shall disclose his concern or interest in any company or companies or bodies corporate (including shareholding interest), firms or other association of individuals, by giving a notice in writing in Form MBP 1.",
+    "plain_language_summary": "Every director must provide a written notice in Form MBP 1 to disclose their interests in other companies, firms, or associations. This notice must then be presented at the board meeting held right after the notice is given. The company must keep these notices at its registered office for eight years.",
+    "specific_actions": [
+      "1. Prepare a notice in writing in Form MBP 1 detailing all concerns or interests in other companies, bodies corporate, firms, or associations.",
+      "2. Give the written notice to the company.",
+      "3. Ensure the notice is disclosed at the board meeting held immediately after the date of the notice."
+    ],
+    "source": "rules",
+    "source_rule": "9",
+    "source_document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+    "authorising_section": "173",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Every director must provide a written notice in Form MBP 1 to disclose their interests in other companies, firms, or associations. This notice must then be presented at the board meeting held right after the notice is given. The company must keep these notices at its registered office for eight years."
+}

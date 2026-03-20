@@ -1,0 +1,132 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R4",
+  "rule_no": "4",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "3_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4(1) directly operationalises the requirement in Section 3 for a subscriber of an OPC to nominate a person. 3_CA_1 is the specific activity for this initial nomination. The rule provides the procedural details of obtaining prior written consent.",
+      "enrichment": {
+        "form_no": "Form No. INC-32 (SPICe+)",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "at the time of incorporation of the company",
+        "deadline_basis": "at the time of incorporation",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "e-memorandum",
+          "e-articles",
+          "consent of nominee"
+        ],
+        "procedure_steps": [
+          "1. The subscriber to the memorandum of a One Person Company shall nominate a person.",
+          "2. Obtain prior written consent of such person.",
+          "3. Mention the name of the person nominated in the memorandum of the One Person Company.",
+          "4. Fill the nomination details along with the consent of such nominee in Form No. INC-32 (SPICe+) as a declaration.",
+          "5. File the said Form along with the prescribed fee with the Registrar at the time of incorporation of the company along with its e-memorandum and e-articles."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "One Person Company",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "3_CA_4",
+      "confidence": "high",
+      "match_reason": "Rule 4(4) and 4(5) prescribe the form (INC-4) and deadline (30 days) for the company to intimate the Registrar about a change in nomination, which directly operationalises the activity described in 3_CA_4.",
+      "enrichment": {
+        "form_no": "Form No. INC.4",
+        "filing_mode": "electronic",
+        "deadline_days": 30,
+        "deadline_text": "within thirty days of receipt of the notice of withdrawal of consent",
+        "deadline_basis": "receipt of the notice of withdrawal of consent",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "written consent of such another person so nominated"
+        ],
+        "procedure_steps": [
+          "1. On receipt of an intimation of change of nominee from the member, the company shall file a notice of such change with the Registrar.",
+          "2. The notice shall be filed in Form No. INC.4.",
+          "3. The filing must be done within thirty days of receipt of the intimation of the change.",
+          "4. The filing must be accompanied by the prescribed fee."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "One Person Company",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_2",
+    "3_CA_3",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Member of One Person Company — Nominate a new nominee — Within 15 days of notice of withdrawal",
+    "action_type": "shall nominate another person as nominee",
+    "compliance_type": "event_based",
+    "obligated_party": "other",
+    "applicable_to": "the sole member",
+    "deadline_text": "within fifteen days of the receipt of the notice of withdrawal",
+    "deadline_days": 15,
+    "frequency": "event_based",
+    "schedule_anchor": "receipt of the notice of withdrawal",
+    "authority": "Company",
+    "form_reference": {
+      "form_no": "Form no. INC.4",
+      "filing_mode": "physical"
+    },
+    "events": "The original nominee withdraws their consent.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "3"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The original nominee must have withdrawn their consent. ENABLES: The company can then file Form INC-4 with the Registrar to update the nomination details.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Provided that the sole member shall nominate another person as nominee within fifteen days of the receipt of the notice of withdrawal and shall send an intimation of such nomination in writing to the Company, along with the written consent of such other person so nominated [which shall be filed in form of a declaration in Form no. INC.4].",
+    "plain_language_summary": "If a nominee for a One Person Company withdraws their consent, the sole member must nominate a new person within 15 days. This new nomination, along with the new nominee's written consent, must be sent to the company in writing using Form INC.4.",
+    "specific_actions": [
+      "1. Identify a new individual to act as nominee.",
+      "2. Obtain the written consent of the new nominee.",
+      "3. Prepare a written intimation of the new nomination to the company.",
+      "4. File a declaration in Form no. INC.4.",
+      "5. Send the written intimation and the new nominee's consent (in Form INC.4) to the company within 15 days of receiving the withdrawal notice from the previous nominee."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "3",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

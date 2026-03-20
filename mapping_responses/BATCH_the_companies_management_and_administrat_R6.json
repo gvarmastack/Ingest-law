@@ -1,0 +1,74 @@
+{
+  "batch_id": "the_companies_management_and_administrat_R6",
+  "rule_no": "6",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 6 creates a new obligation for the company to include an index in its registers maintained under Section 88. None of the candidate activities specifically mention the creation or maintenance of an index for the registers. The closest candidate, 88_CA_1, is about the general duty to keep and maintain registers, but it does not cover the specific requirement of creating an index for those registers. Therefore, this rule creates a new, distinct compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_88_(AR_2",
+    "activity_title": "Company — Include an Index of Names in Registers — Ongoing",
+    "action_type": "shall include an index of the names entered in the respective registers",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every company maintaining a register under sub-section (1) of section 88",
+    "deadline_text": "simultaneously with the entry for allotment or transfer of any security",
+    "deadline_days": 0,
+    "frequency": "event_based",
+    "schedule_anchor": "entry for allotment or transfer of any security",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Allotment or transfer of any security",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "88"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A register must be maintained under Section 88. ENABLES: This index allows for entries in the register to be readily found, facilitating inspection and record-keeping.",
+    "urgency_level": "low",
+    "exceptions": [
+      "Provided that the maintenance of index is not necessary in case the number of members is less than fifty."
+    ],
+    "obligation_text": "Every register maintained under sub-section (1) of section 88 shall include an index of the names entered in the respective registers and the index shall, in respect of each folio, contain sufficient indication to enable the entries relating to that folio in the register to be readily found.",
+    "plain_language_summary": "A company must create and maintain an index of names for each register it keeps under Section 88, unless it has fewer than 50 members. This index must be updated at the same time any new allotment or transfer of securities is recorded in the main register.",
+    "specific_actions": [
+      "1. For each register maintained under Section 88, create a corresponding index of the names entered.",
+      "2. Ensure the index provides enough information for each entry to easily locate the corresponding details in the main register.",
+      "3. When making an entry for an allotment or transfer of a security in the register, simultaneously make the necessary entry in the index.",
+      "4. This requirement is not applicable if the company has less than fifty members."
+    ],
+    "source": "rules",
+    "source_rule": "6",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "88",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company must create and maintain an index of names for each register it keeps under Section 88, unless it has fewer than 50 members. This index must be updated at the same time any new allotment or transfer of securities is recorded in the main register."
+}

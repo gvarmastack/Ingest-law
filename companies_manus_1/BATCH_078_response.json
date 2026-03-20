@@ -1,0 +1,152 @@
+{
+  "batch_id": "BATCH_078",
+  "batch_no": 78,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "396",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "398",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "399",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "400",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "402",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "403",
+      "compliance_activities": [
+        {
+          "activity_id": "403_CA_1",
+          "activity_title": "Company — Submit/File/Register Documents with Fee — Within specified time",
+          "action_type": "shall be submitted, filed, registered or recorded within the time specified in the relevant provision on payment of such fee as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Any document, required to be submitted, filed, registered or recorded, or any fact or information required or authorised to be registered under this Act,",
+          "deadline_text": "within the time specified in the relevant provision",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that any document, fact or information may be submitted, filed, registered or recorded, after the time specified in relevant provision for such submission, filing, registering or recording, within a period of two hundred and seventy days from the date by which it should have been submitted, filed, registered or recorded, as the case may be, on payment of such additional fee as may be prescribed:",
+            "Provided further that any such document, fact or information may, without prejudice to any other legal action or liability under the Act, be also submitted, filed, registered or recorded, after the first time specified in first proviso on payment of fee and additional fee specified under this section."
+          ],
+          "obligation_text": "Any document, required to be submitted, filed, registered or recorded, or any fact or information required or authorised to be registered under this Act, shall be submitted, filed, registered or recorded within the time specified in the relevant provision on payment of such fee as may be prescribed:",
+          "plain_language_summary": "All documents, facts, or information required to be filed or registered under the Companies Act must be submitted within the specific timeframe mandated by the relevant section, along with the prescribed fee. The Act allows for delayed filing up to 270 days with an additional fee. Failure to file within this extended period will result in penalties for the company and its defaulting officers.",
+          "specific_actions": [
+            "1. Identify the specific provision requiring a document to be filed or registered.",
+            "2. Determine the deadline for filing as specified in that provision.",
+            "3. Prepare and submit the document along with the prescribed fee before the deadline.",
+            "4. If the deadline is missed, file the document within 270 days by paying the prescribed additional fee.",
+            "5. Note that failing to file within the 270-day grace period will attract penalties as per the Act."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the event or action that triggers the filing requirement under a specific section of the Act. ENABLES: Legal compliance and avoidance of penalties for late filing."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "403_PEN_1",
+          "related_activity_id": "403_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "be liable for the penalty or punishment provided under this Act for such failure or default.",
+          "cross_batch": false,
+          "penalty_text": "Where a company fails or commits any default to submit, file, register or record any document, fact or information under sub-section (1) before the expiry of the period specified in the first proviso to that sub-section with additional fee, the company and the officers of the company who are in default, shall, without prejudice to the liability for payment of fee and additional fee, be liable for the penalty or punishment provided under this Act for such failure or default.",
+          "penalty_summary": "If a company fails to file a document within the extended period of 270 days, the company and its officers in default will be liable for the specific penalty or punishment prescribed elsewhere in the Act for that particular failure, in addition to the filing fees."
+        }
+      ]
+    },
+    {
+      "section_no": "404",
+      "compliance_activities": [
+        {
+          "activity_id": "404_CA_1",
+          "activity_title": "Registrar/Government Officer — Deposit Fees into Public Account — As received",
+          "action_type": "shall be paid into the public account of India in the Reserve Bank of India",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "All fees, charges and other sums received by any Registrar, Additional, Joint, Deputy or Assistant Registrar or any other officer of the Central Government in pursuance of any provision of this Act",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Reserve Bank of India",
+          "form_reference": null,
+          "events": "in pursuance of any provision of this Act",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "All fees, charges and other sums received by any Registrar, Additional, Joint, Deputy or Assistant Registrar or any other officer of the Central Government in pursuance of any provision of this Act shall be paid into the public account of India in the Reserve Bank of India.",
+          "plain_language_summary": "This section mandates that any officer of the Central Government, including Registrars, who receives any fees, charges, or other sums under the Companies Act must deposit these amounts into the public account of India held at the Reserve Bank of India. This is an internal government financial procedure.",
+          "specific_actions": [
+            "1. Receive fees, charges, or other sums as per the provisions of the Companies Act.",
+            "2. Account for all amounts received.",
+            "3. Deposit the collected sums into the public account of India at the Reserve Bank of India."
+          ],
+          "dependency_explanation": "REQUIRES: Receipt of fees or other charges by a government officer under the Act. ENABLES: Proper accounting and crediting of government revenue."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "407",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

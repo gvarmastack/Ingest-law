@@ -1,0 +1,51 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R2",
+  "rule_no": "2",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "148_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 2 specifies HOW a Cost Auditor must report deficiencies and base their conclusions on verified data. This directly operationalises the obligation in 148_CA_2, which states the auditor 'shall comply with the cost auditing standards'. This rule provides some of those standards for reporting. It does not map to the submission of the report (148_CA_4) or the company's duty to assist (148_CA_3).",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. If pointing out any material deficiency or giving a qualified report, indicate the same against the relevant para (i) to (vi) in the prescribed form of the Cost Audit Report, giving details of discrepancies.",
+          "2. Ensure the report, suggestions, observations, and conclusions are based on verified data.",
+          "3. Make reference to the verified data within the report.",
+          "4. Wherever practicable, include the report, suggestions, observations, and conclusions only after the company has been afforded an opportunity to comment on them."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "111_CA_1",
+    "111_CA_2",
+    "148_CA_1",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

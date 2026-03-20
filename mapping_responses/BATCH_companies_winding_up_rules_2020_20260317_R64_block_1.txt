@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R64",
+  "rule_no": "64",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Chairman of the Meeting — Record and Sign Minutes of Proceedings — Within 30 days of the meeting",
+    "action_type": "shall cause minutes of the proceedings at the meeting to be drawn up and fairly entered in the Minute Book within 30 days and the minutes shall be signed by him or by the chairman of the next meeting",
+    "compliance_type": "event_based",
+    "obligated_party": "other",
+    "applicable_to": "The chairman of the meeting",
+    "deadline_text": "within 30 days",
+    "deadline_days": 30,
+    "frequency": null,
+    "schedule_anchor": "date of the meeting",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form WIN 33",
+      "filing_mode": null
+    },
+    "events": "Conclusion of a meeting during winding up proceedings",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting of creditors and/or contributories to have been held. ENABLES: Creates an official record of the meeting's proceedings for future reference and verification.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "(1) The chairman of the meeting shall cause minutes of the proceedings at the meeting to be drawn up and fairly entered in the Minute Book within 30 days and the minutes shall be signed by him or by the chairman of the next meeting.\n(2) A list of creditors and contributories present at every meeting shall be made and kept in Form WIN 33.",
+    "plain_language_summary": "The chairman of any meeting held during winding up must create and sign the minutes within 30 days. A separate list of all creditors and contributories who attended must also be maintained in Form WIN 33.",
+    "specific_actions": [
+      "1. Draw up the minutes of the proceedings of the meeting.",
+      "2. Fairly enter the minutes into the Minute Book within 30 days of the meeting.",
+      "3. Sign the minutes, or ensure they are signed by the chairman of the next meeting.",
+      "4. Create a list of creditors and contributories who were present at the meeting.",
+      "5. Keep the list of attendees in Form WIN 33."
+    ],
+    "source": "rules",
+    "source_rule": "64",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

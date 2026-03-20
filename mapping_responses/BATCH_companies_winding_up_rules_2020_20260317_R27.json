@@ -1,0 +1,44 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R27",
+  "rule_no": "27",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "281_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 27 describes the procedural step that occurs immediately after the Company Liquidator submits the report required by Section 281. It mandates that the report 'shall be placed before the Tribunal' and the Liquidator 'shall personally or by authorised representative attend the consideration'. This directly operationalises the submission of the report outlined in 281_CA_1 by defining what happens to it and the liquidator's subsequent duty.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Place the report made pursuant to section 281 before the Tribunal.",
+          "2. The Company Liquidator shall personally or by authorised representative attend the consideration of the said report.",
+          "3. The Company Liquidator shall give the Tribunal any further information or explanation with reference to the matters contained in the report which the Tribunal may require."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "281_CA_2",
+    "281_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

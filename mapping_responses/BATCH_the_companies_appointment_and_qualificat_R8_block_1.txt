@@ -1,0 +1,62 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R8",
+  "rule_no": "8",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "152_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 8 operationalises two distinct obligations from Section 152(5) (represented by candidate 152_CA_2). The main part of Rule 8 specifies that the director's consent must be in Form DIR-2. The proviso to Rule 8 specifies that the company must file this consent with the Registrar in Form DIR-12 within 30 days. Both actions directly prescribe the 'manner' for the consent and filing obligation established in 152_CA_2, making it the single, most specific match.",
+      "enrichment": {
+        "form_no": "DIR-12",
+        "filing_mode": "electronic",
+        "deadline_days": 30,
+        "deadline_text": "within thirty days of the appointment of a director",
+        "deadline_basis": "of the appointment of a director",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "Consent in Form DIR-2",
+          "Necessary security clearance from the Ministry of Home Affairs, Government of India (in case the person seeking appointment is a national of a country which shares land border with India)"
+        ],
+        "procedure_steps": [
+          "1. Obtain a consent in writing to act as a director in Form DIR-2 from the person appointed, on or before the appointment.",
+          "2. In case the appointee is a national of a country sharing a land border with India, obtain necessary security clearance from the Ministry of Home Affairs.",
+          "3. File the consent with the Registrar in Form DIR-12 within thirty days of the director's appointment.",
+          "4. Attach the security clearance to the consent, if applicable.",
+          "5. Pay the fee as provided in the Companies (Registration Offices and Fees) Rules, 2014."
+        ],
+        "fee_amount": null,
+        "fee_payer": "company",
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

@@ -1,0 +1,57 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R14",
+  "rule_no": "14",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "7_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 14 specifies that the declaration required under Section 7(1)(b) must be in Form INC.8. Candidate activity 7_CA_1 is the primary activity for filing incorporation documents under Section 7(1). This rule operationalizes a specific part of that filing process by prescribing the exact form for the professional's declaration, making it a direct and primary match.",
+      "enrichment": {
+        "form_no": "Form No. INC.8",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the declaration by an advocate, a Chartered Accountant, Cost accountant or Company Secretary in practice in Form No. INC.8."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 7"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_2",
+    "7_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

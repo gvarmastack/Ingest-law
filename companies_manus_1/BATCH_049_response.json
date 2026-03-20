@@ -1,0 +1,200 @@
+{
+  "batch_id": "BATCH_049",
+  "batch_no": 49,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "213",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "213_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "punishable for fraud in the manner as provided in section 447",
+          "cross_batch": true,
+          "penalty_text": "every officer of the company who is in default and the person or persons concerned in the formation of the company or the management of its affairs shall be punishable for fraud in the manner as provided in section 447.",
+          "penalty_summary": "Liable for fraud under Section 447."
+        }
+      ]
+    },
+    {
+      "section_no": "219",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "220",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "221",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "221_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to twenty-five lakh rupees",
+          "penalty_summary": "Company liable to a fine between ₹1,00,000 and ₹25,00,000."
+        },
+        {
+          "penalty_id": "221_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years or with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "Officer in default liable for imprisonment up to 3 years or a fine between ₹50,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "222",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "222_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to twenty-five lakh rupees",
+          "penalty_summary": "Company liable to a fine between ₹1,00,000 and ₹25,00,000."
+        },
+        {
+          "penalty_id": "222_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "Officer in default liable for imprisonment up to 6 months or a fine between ₹25,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "223",
+      "compliance_activities": [
+        {
+          "activity_id": "223_CA_1",
+          "activity_title": "Inspector — Submit Interim and Final Reports to Central Government — As directed and at conclusion of investigation",
+          "action_type": "shall, submit interim reports to that Government, and on the conclusion of the investigation, shall submit a final report to the Central Government.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "An inspector appointed under this Chapter",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "on the conclusion of the investigation",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Nothing in this section shall apply to the report referred to in section 212."
+          ],
+          "obligation_text": "An inspector appointed under this Chapter may, and if so directed by the Central Government shall, submit interim reports to that Government, and on the conclusion of the investigation, shall submit a final report to the Central Government.",
+          "plain_language_summary": "The appointed inspector must submit interim reports if the Central Government directs, and a final report upon concluding the investigation. These reports are submitted to the Central Government.",
+          "specific_actions": [
+            "1. Submit interim reports as directed by the Central Government.",
+            "2. Upon conclusion of the investigation, prepare a final report.",
+            "3. Submit the final report to the Central Government."
+          ],
+          "dependency_explanation": "REQUIRES: An investigation must be initiated and an inspector appointed. ENABLES: Provides the basis for further action by the Central Government under Section 224."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "225",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "351",
+      "compliance_activities": [
+        {
+          "activity_id": "351_CA_1",
+          "activity_title": "Liquidator — Prohibition on using private banking account for company funds — Ongoing",
+          "action_type": "shall deposit any monies received by him in his capacity as such into any private banking account.",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "Neither the Official Liquidator nor the Company Liquidator of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Neither the Official Liquidator nor the Company Liquidator of a company shall deposit any monies received by him in his capacity as such into any private banking account.",
+          "plain_language_summary": "The Official Liquidator or the Company Liquidator is strictly prohibited from depositing any money received in their official capacity into any private banking account. This is a continuous obligation to ensure the integrity of the liquidation funds.",
+          "specific_actions": [
+            "1. Identify all monies received in the capacity of a liquidator.",
+            "2. Ensure that none of these funds are deposited into any personal or private bank account.",
+            "3. Maintain all company funds in a designated, official account as required by law."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

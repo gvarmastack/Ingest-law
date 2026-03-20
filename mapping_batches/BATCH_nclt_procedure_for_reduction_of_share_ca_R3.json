@@ -1,0 +1,124 @@
+{
+  "batch_id": "nclt_procedure_for_reduction_of_share_ca_R3",
+  "rule_no": "3",
+  "document": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+  "sections_searched": [
+    "66",
+    "469"
+  ],
+  "total_candidates": 4,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Issue of notice and directions by the National Company Law Tribunal",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+    "authorising_sections": [
+      "469",
+      "66"
+    ],
+    "full_text": "(1) The Tribunal shall, within fifteen days of submission of\nthe application under rule 2, give notice, or direct that notice be given\nto ─\n    (i) the Central Government, Registrar of Companies, in all cases,\nin Form No. RSC-2;\n    (ii) the Securities and Exchange Board of India, in the case of\nlisted companies in Form No. RSC-2;\n(2) The notice under clause (iii) of sub-rule (1) shall be sent, within\nseven days of the direction given under that sub-rule or such other\nperiod as may be directed by the Tribunal, to each creditor whose\nname is entered in the list of creditors submitted by the company\nabout the presentation of the application and of the said list, stating\nthe amount of the proposed reduction of share capital and the amount\nor estimated value of the debt or the contingent debt or claim or both\nfor which such creditor’s name is entered in the said list, and the time\nwithin which the creditor may send his representations and\nobjections.\n(3) The Tribunal shall along with directions under sub-rule (1) give\ndirections for the notice to be published, in Form No. RSC-4 within\nseven days from the date on which the directions are given, in English\nlanguage in a leading English newspaper and in a leading vernacular\nlanguage newspaper, both having wide circulation in the State in\nwhich the registered office of the company is situated, or such\nnewspapers as may be directed by the Tribunal and for uploading on\nthe website of the company (if any) seeking objections from the\ncreditors and intimating about the date of hearing.\n(4) The notice under sub-rule (3) shall state the amount of the\nproposed reduction of share capital, and the places, where the\naforesaid list of creditors may be inspected, and the time as fixed by\nthe Tribunal within which creditors of the company may send their\nobjections:\nProvided that the objections, if any, shall be filed in the Tribunal\nwithin three months from the date of publication of the notice with a\ncopy served on the company.\n(5) The ",
+    "compliance_signals": [
+      "(1) The Tribunal shall, within fifteen days of submission of",
+      "(2) The notice under clause (iii) of sub-rule (1) shall be sent, within",
+      "(3) The Tribunal shall along with directions under sub-rule (1) give",
+      "(4) The notice under sub-rule (3) shall state the amount of the",
+      "Provided that the objections, if any, shall be filed in the Tribunal",
+      "the publication in the newspaper under this rule shall, as soon as may"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within fifteen days",
+        "amount": "fifteen",
+        "unit": "day",
+        "basis": "of submission of\nthe application under rule 2, give notice, or direct that notic"
+      },
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within\nseven days",
+        "amount": "seven",
+        "unit": "day",
+        "basis": "of the direction given under that sub-rule or such other\nperiod as may be direct"
+      },
+      {
+        "sub_rule_no": "4",
+        "deadline_text": "within three months",
+        "amount": "three",
+        "unit": "month",
+        "basis": "from the date of publication of the notice with a\ncopy served on the company."
+      }
+    ],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the objections, if any, shall be filed in the Tribunal within three months from the date of publication of the notice with a copy served on the company."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "66_CA_1",
+      "action_type": "reduce the share capital in any manner",
+      "obligated_party": "company",
+      "applicable_to": "a company limited by shares or limited by guarantee and having a share capital",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share capital in any manner and in particular, may—",
+      "depends_on": [],
+      "enables": [
+        "66_CA_2"
+      ]
+    },
+    {
+      "activity_id": "66_CA_2",
+      "action_type": "shall be published by the company in such manner as the Tribunal may direct.",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+      "depends_on": [],
+      "enables": [
+        "66_CA_3"
+      ]
+    },
+    {
+      "activity_id": "66_CA_3",
+      "action_type": "shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal...to the Registrar within thirty days of the receipt of the copy of the order",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of the receipt of the copy of the order",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of shares into which it is to be divided; (c) the amount o",
+      "depends_on": [
+        "66_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1656
+}

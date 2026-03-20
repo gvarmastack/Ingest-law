@@ -1,0 +1,54 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R20",
+  "rule_no": "20",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "74_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 20 explicitly states that the statement required under section 74(1)(a) shall be in Form DPT-4. Candidate activity 74_CA_1 is the obligation to file this exact statement. The rule operationalises the candidate activity by specifying the form to be used. This is a direct and primary match.",
+      "enrichment": {
+        "form_no": "Form DPT-4",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the statement of all deposits accepted and sums remaining unpaid in Form DPT-4.",
+          "2. File Form DPT-4 with the Registrar."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "74_CA_2",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

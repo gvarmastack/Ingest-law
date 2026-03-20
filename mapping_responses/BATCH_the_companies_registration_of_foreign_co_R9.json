@@ -1,0 +1,51 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R9",
+  "rule_no": "9",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "380_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 9 specifies the certification and authentication requirements for documents that a foreign company must deliver for registration. This directly operationalises the obligation in Section 380(1)(a), which requires a 'certified copy' of the charter, statutes, etc. to be delivered to the Registrar. Rule 9 defines what 'certified' means in this context, making it the primary and most specific match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. For a company incorporated in a country outside the Commonwealth, the copy of the charter/statutes shall be certified as a true copy by an official of the Government where the original is kept or a Notary (Public) of that country.",
+          "2. The signature or seal of the certifying official or Notary shall be authenticated by a diplomatic or consular officer under the Diplomatic and Consular Officers (Oaths and Fees) Act, 1948.",
+          "3. For a company incorporated in any part of the Commonwealth, the copy of the document shall be certified as a true copy by an official of the Government where the original is kept, a Notary (Public) in that part of the Commonwealth, or an officer of the company on oath.",
+          "4. Any altered document delivered to the Registrar must also be certified in the manner described above."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "380_CA_2",
+    "381_CA_1",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

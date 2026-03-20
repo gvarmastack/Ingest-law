@@ -1,0 +1,196 @@
+The approach of law ingestion is as follows 
+cause the there is no llm which can process such heavy tokens thats why ned to fllow
+this steps and output where completely broken.
+ 
+
+there could be one more layer added for to extract the compliance chains we will ask from the llms (claude legal better option).
+as compliance chain is the only loophole , which cannot be done while compliance extraction proess it need to be done explicitly 
+
+
+
+PDF
+↓
+complete Text Extraction
+↓
+Text Cleaning
+↓
+Hierarchy Parser
+↓
+Structured Law JSON
+↓
+Batch Builder (section wise)
+↓
+Manus AI Extraction
+↓
+Batch Compliance JSON
+↓
+Python Merge (compliance and law json)
+↓
+Compliance Graph Builder
+↓
+Final Compliance JSON 
+
+
+
+new json skeleton is as follows 
+
+
+
+{
+  "law": {
+    "name": "",
+    "year": "",
+    "jurisdiction": "",
+    "description": ""
+  },
+
+  "version": {
+    "version_no": "",
+    "effective_at": "",
+    "document_url": ""
+  },
+
+  "chapters": [
+    {
+      "chapter_no": "",
+      "chapter_title": "",
+
+      "sections": [
+        {
+          "section_no": "",
+          "title": "",
+          "text": "",
+
+          "subsections": [
+            {
+              "subsection_no": "",
+              "text": "",
+
+              "clauses": [
+                {
+                  "clause_no": "",
+                  "text": "",
+
+                  "sub_clauses": [
+                    {
+                      "sub_clause_no": "",
+                      "text": ""
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+
+          "provisos": [
+            {
+              "number": "",
+              "text": ""
+            }
+          ],
+
+          "definitions": [
+            {
+              "term": "",
+              "definition": ""
+            }
+          ],
+
+          "compliance": {
+            "activities": [
+              {
+                "activity_id": "",
+                "title": "",
+                "obligation_text": "",
+
+                "action_type": "",
+                "compliance_type": "",
+                "obligated_party": "",
+                "applicable_to": "",
+
+                "authority": "",
+                "form_reference": "",
+
+                "deadline_text": "",
+                "deadline_days": null,
+                "frequency": "",
+                "schedule_anchor": "",
+
+                "events": "",
+                "event_type": "",
+
+                "urgency_level": "",
+
+                "depends_on": [],
+                "enables": [],
+
+                "exceptions": []
+              }
+            ],
+
+            "chains": [
+              {
+                "chain_id": "",
+                "chain_name": "",
+                "steps": [
+                  {
+                    "step_no": 1,
+                    "activity_id": ""
+                  }
+                ],
+                "cross_batch": false
+              }
+            ],
+
+            "events": {
+              "scheduled_events": [
+                {
+                  "event_id": "",
+                  "title": "",
+                  "description": "",
+                  "frequency": "",
+                  "schedule_anchor": ""
+                }
+              ],
+
+              "unscheduled_events": [
+                {
+                  "event_id": "",
+                  "trigger": "",
+                  "category": "",
+                  "trigger_phrase": "",
+                  "linked_activity_id": "",
+                  "response_window": "",
+                  "urgency_level": ""
+                }
+              ]
+            },
+
+            "penalties": [
+              {
+                "penalty_id": "",
+                "related_activity_id": "",
+                "defaulting_party": "",
+                "fine_min_inr": null,
+                "fine_max_inr": null,
+                "per_day_fine_inr": null,
+                "imprisonment_months": null,
+                "other_consequence": "",
+                "penalty_text": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+
+  "schedules": [
+    {
+      "schedule_number": "",
+      "title": "",
+      "content": {}
+    }
+  ],
+}
+

@@ -1,0 +1,72 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R4",
+  "rule_no": "4",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation to include a specific statement (Form CAA.1) in a scheme of corporate debt restructuring. None of the candidate activities from sections 230, 233, or 235 specifically mention the 'creditor's responsibility statement' or the inclusion of a specific form within the scheme itself. The candidates relate to general disclosures, notices, approvals, and filings, but not this specific content requirement for the scheme document.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_230_(_8",
+    "activity_title": "Company - Include Creditor's Responsibility Statement in Scheme - When proposing a corporate debt restructuring",
+    "action_type": "shall include the creditor’s responsibility statement in Form No. CAA. 1 in the scheme of corporate debt restructuring",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company proposing a scheme of corporate debt restructuring under section 230(2)(c) of the Act.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Proposal of a scheme of corporate debt restructuring",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form No. CAA. 1",
+      "filing_mode": null
+    },
+    "events": "A scheme of corporate debt restructuring is proposed.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "230"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A scheme of corporate debt restructuring must be formulated under Section 230(2)(c). ENABLES: Inclusion of this statement is a prerequisite for the scheme to be considered complete and valid for submission to the Tribunal.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "For the purposes of sub-clause (i) of clause (c) of sub-section (2) of section 230 of the Act, the creditor’s responsibility statement in Form No. CAA. 1 shall be included in the scheme of corporate debt restructuring.",
+    "plain_language_summary": "When a company creates a corporate debt restructuring plan under Section 230, it must include a 'Creditor's Responsibility Statement' using the specific format of Form CAA.1 within that plan.",
+    "specific_actions": [
+      "1. Identify that the proposed scheme is a corporate debt restructuring under Section 230(2)(c).",
+      "2. Obtain the format for the creditor's responsibility statement as prescribed in Form No. CAA. 1.",
+      "3. Prepare the creditor's responsibility statement with all required information.",
+      "4. Incorporate the completed statement directly into the draft scheme of corporate debt restructuring before it is submitted or circulated."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a company creates a corporate debt restructuring plan under Section 230, it must include a 'Creditor's Responsibility Statement' using the specific format of Form CAA.1 within that plan."
+}

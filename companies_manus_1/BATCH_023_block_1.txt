@@ -1,0 +1,502 @@
+```json
+{
+  "batch_id": "BATCH_023",
+  "batch_no": 23,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "117",
+      "compliance_activities": [
+        {
+          "activity_id": "117_CA_1",
+          "activity_title": "Company — File specified resolutions and agreements with Registrar — Within 30 days of passing",
+          "action_type": "shall be filed with the Registrar within thirty days of the passing or making thereof in such manner and with such fees as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "within thirty days of the passing or making thereof",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "passing or making thereof",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A copy of every resolution or any agreement, in respect of matters specified in sub-section (3) together with the explanatory statement under section 102, if any, annexed to the notice calling the meeting in which the resolution is proposed, shall be filed with the Registrar within thirty days of the passing or making thereof in such manner and with such fees as may be prescribed within the time specified under section 403:",
+          "plain_language_summary": "A company must file a copy of every specified resolution and agreement with the Registrar within 30 days of it being passed or made. This filing must be done in the prescribed manner and with the required fees. Failure to file within the specified period, including any extension with additional fees, results in significant penalties for the company and its officers.",
+          "specific_actions": [
+            "1. Identify if a passed resolution or executed agreement falls under the categories listed in Section 117(3).",
+            "2. Prepare a copy of the resolution or agreement, including any explanatory statement under Section 102.",
+            "3. File the documents with the Registrar in the prescribed form (e.g., MGT-14) within 30 days.",
+            "4. Pay the applicable filing fees as prescribed."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution or agreement as specified in subsection (3) must have been passed or made. ENABLES: This filing ensures the public record at the Registrar's office is updated with key company decisions."
+        },
+        {
+          "activity_id": "117_CA_2",
+          "activity_title": "Company — Embed or annex resolutions/agreements altering Articles — In all future copies of AoA",
+          "action_type": "shall be embodied in or annexed to every copy of the articles issued after passing of the resolution or making of the agreement",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "after passing of the resolution or making of the agreement",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "passing of the resolution or making of the agreement",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that the copy of every resolution which has the effect of altering the articles and the copy of every agreement referred to in sub-section (3) shall be embodied in or annexed to every copy of the articles issued after passing of the resolution or making of the agreement.",
+          "plain_language_summary": "If a company passes a resolution or makes an agreement that alters its Articles of Association (AoA), it must include a copy of that resolution or agreement in every copy of the AoA it issues thereafter. This ensures that anyone receiving the AoA has the most current version of the company's internal regulations.",
+          "specific_actions": [
+            "1. After passing a resolution or making an agreement that alters the AoA, identify this obligation.",
+            "2. Update the master copy of the Articles of Association to either embed the text of the resolution/agreement or annex a copy to it.",
+            "3. Ensure that all subsequent copies of the AoA issued to members or any other person include this alteration."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution or agreement that alters the Articles of Association must have been passed or made. ENABLES: Provides transparency and ensures stakeholders have access to the updated constitutional documents of the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "117_UE_1",
+          "trigger": "Passing of a specified resolution or making of a specified agreement",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "passing or making thereof",
+          "linked_activity_id": "117_CA_1",
+          "response_window": "within thirty days of the passing or making thereof"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "117_PEN_1",
+          "related_activity_id": "117_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 500000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to file the resolution or the agreement under sub-section (1) before the expiry of the period specified under section 403 with additional fees, the company shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default, including liquidator of the company, if any, shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "The company faces a fine of not less than ₹5,00,000, up to ₹25,00,000, for failure to file. Every officer in default is liable for a fine of not less than ₹1,00,000, up to ₹5,00,000."
+        },
+        {
+          "penalty_id": "117_PEN_2",
+          "related_activity_id": "117_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to file the resolution or the agreement under sub-section (1) before the expiry of the period specified under section 403 with additional fees, the company shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default, including liquidator of the company, if any, shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "Every officer in default, including any liquidator, is liable for a fine of not less than ₹1,00,000, which may extend to ₹5,00,000, for the company's failure to file."
+        }
+      ]
+    },
+    {
+      "section_no": "119",
+      "compliance_activities": [
+        {
+          "activity_id": "119_CA_1",
+          "activity_title": "Company — Keep minute books at Registered Office — Ongoing",
+          "action_type": "be kept at the registered office of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The books containing the minutes of the proceedings of any general meeting of a company or of a resolution passed by postal ballot",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The books containing the minutes of the proceedings of any general meeting of a company or of a resolution passed by postal ballot, shall— be kept at the registered office of the company;",
+          "plain_language_summary": "The company must keep the minute books of all general meetings and postal ballots at its registered office. This ensures a central and accessible location for these important corporate records. Failure to allow inspection of these books can lead to penalties.",
+          "specific_actions": [
+            "1. Ensure all physical minute books for general meetings and postal ballots are stored at the company's registered office.",
+            "2. If maintained electronically, ensure they are accessible from the registered office.",
+            "3. Establish a procedure to ensure new minute books are immediately stored at the registered office after a meeting."
+          ],
+          "dependency_explanation": "REQUIRES: General meetings must have been held or postal ballots conducted, and minutes prepared. ENABLES: Fulfills the prerequisite for allowing member inspection as required by this section."
+        },
+        {
+          "activity_id": "119_CA_2",
+          "activity_title": "Company — Allow member inspection of minute books — During business hours",
+          "action_type": "be open, during business hours, to the inspection by any member without charge, subject to such reasonable restrictions as the company may, by its articles or in general meeting, impose, so, however, that not less than two hours in each business day are allowed for inspection",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The books containing the minutes of the proceedings of any general meeting of a company or of a resolution passed by postal ballot",
+          "deadline_text": "during business hours",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "inspection by any member",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "119_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The books containing the minutes of the proceedings of any general meeting of a company or of a resolution passed by postal ballot, shall— be open, during business hours, to the inspection by any member without charge, subject to such reasonable restrictions as the company may, by its articles or in general meeting, impose, so, however, that not less than two hours in each business day are allowed for inspection.",
+          "plain_language_summary": "The company must allow any member to inspect the minute books of general meetings and postal ballots free of charge during business hours. The company can set reasonable restrictions, but must allow at least two hours for inspection each business day. Refusing inspection leads to a penalty for the company and its officers.",
+          "specific_actions": [
+            "1. Define the hours for inspection in the company's articles or by a general meeting resolution, ensuring it's at least two hours per business day.",
+            "2. Make the minute books available to any member who wishes to inspect them during these hours.",
+            "3. Do not charge any fee for the inspection itself."
+          ],
+          "dependency_explanation": "REQUIRES: The minute books must be kept at the registered office (119_CA_1). ENABLES: Allows members to exercise their right to information about the company's general meetings."
+        },
+        {
+          "activity_id": "119_CA_3",
+          "activity_title": "Company — Furnish copy of minutes to member on request — Within 7 working days",
+          "action_type": "shall be entitled to be furnished, within seven working days after he has made a request in that behalf to the company, and on payment of such fees as may be prescribed, with a copy of any minutes referred to in sub-section (1)",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Any member",
+          "deadline_text": "within seven working days after he has made a request",
+          "deadline_days": 7,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "request in that behalf to the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Any member shall be entitled to be furnished, within seven working days after he has made a request in that behalf to the company, and on payment of such fees as may be prescribed, with a copy of any minutes referred to in sub-section (1).",
+          "plain_language_summary": "Upon receiving a request from a member, the company must provide a copy of the requested general meeting or postal ballot minutes within seven working days. The company can charge a prescribed fee for this service. Failing to provide the copy on time results in penalties.",
+          "specific_actions": [
+            "1. Acknowledge the member's request for a copy of the minutes.",
+            "2. Collect the prescribed fees from the member.",
+            "3. Prepare and provide the copy of the minutes to the member within seven working days of the request."
+          ],
+          "dependency_explanation": "REQUIRES: A member must make a formal request to the company. ENABLES: Allows members to obtain a personal copy of the company's meeting records for their reference."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "119_UE_1",
+          "trigger": "Member requests inspection of minute books",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "inspection by any member",
+          "linked_activity_id": "119_CA_2",
+          "response_window": "during business hours"
+        },
+        {
+          "event_id": "119_UE_2",
+          "trigger": "Member requests copy of minutes",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "request in that behalf to the company",
+          "linked_activity_id": "119_CA_3",
+          "response_window": "within seven working days after he has made a request"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "119_PEN_1",
+          "related_activity_id": "119_CA_2",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any inspection under sub-section (1) is refused, or if any copy required under sub-section (2) is not furnished within the time specified therein, the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees for each such refusal or default, as the case may be.",
+          "penalty_summary": "The company is liable for a penalty of ₹25,000 for each instance of refusing inspection or failing to provide a copy of minutes."
+        },
+        {
+          "penalty_id": "119_PEN_2",
+          "related_activity_id": "119_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 5000,
+          "fine_max_inr": 5000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any inspection under sub-section (1) is refused, or if any copy required under sub-section (2) is not furnished within the time specified therein, the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees for each such refusal or default, as the case may be.",
+          "penalty_summary": "Every officer in default is liable for a penalty of ₹5,000 for each instance of refusal or default."
+        }
+      ]
+    },
+    {
+      "section_no": "120",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "121",
+      "compliance_activities": [
+        {
+          "activity_id": "121_CA_1",
+          "activity_title": "Listed Public Company — Prepare report on Annual General Meeting — After each AGM",
+          "action_type": "shall prepare in the prescribed manner a report on each annual general meeting including the confirmation to the effect that the meeting was convened, held and conducted as per the provisions of this Act and the rules made thereunder",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every listed public company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "each annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "96_CA_1"
+          ],
+          "enables": [
+            "121_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every listed public company shall prepare in the prescribed manner a report on each annual general meeting including the confirmation to the effect that the meeting was convened, held and conducted as per the provisions of this Act and the rules made thereunder.",
+          "plain_language_summary": "Every listed public company is required to prepare a detailed report on each Annual General Meeting (AGM). This report must be in the prescribed format and confirm that the AGM was conducted in full compliance with the Companies Act and its rules. This activity is a prerequisite for filing the report with the Registrar.",
+          "specific_actions": [
+            "1. After the conclusion of the AGM, gather all relevant details about the meeting's proceedings.",
+            "2. Draft the AGM report in the prescribed format (Form MGT-15).",
+            "3. Include a confirmation that the meeting was properly convened, held, and conducted according to law.",
+            "4. Get the report signed by the Chairman of the meeting or, if unable, by two directors (one of whom must be the MD, if any)."
+          ],
+          "dependency_explanation": "REQUIRES: The Annual General Meeting must have been held (96_CA_1). ENABLES: The prepared report can then be filed with the Registrar (121_CA_2)."
+        },
+        {
+          "activity_id": "121_CA_2",
+          "activity_title": "Listed Public Company — File AGM report with Registrar — Within 30 days of AGM conclusion",
+          "action_type": "shall file with the Registrar a copy of the report referred to in subsection (1) within thirty days of the conclusion of the annual general meeting",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "within thirty days of the conclusion of the annual general meeting",
+          "deadline_days": 30,
+          "frequency": "yearly",
+          "schedule_anchor": "conclusion of the annual general meeting",
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "conclusion of the annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "121_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The company shall file with the Registrar a copy of the report referred to in subsection (1) within thirty days of the conclusion of the annual general meeting with such fees as may be prescribed, or with such additional fees as may be prescribed, within the time as specified, under section 403.",
+          "plain_language_summary": "A listed public company must file its AGM report with the Registrar of Companies within 30 days of the AGM's conclusion. Failure to file this report on time results in significant fines for both the company and its officers in default.",
+          "specific_actions": [
+            "1. Ensure the AGM report (121_CA_1) is prepared and signed.",
+            "2. File a copy of the report with the Registrar using the prescribed e-form (MGT-15).",
+            "3. Complete the filing and pay the required fees within the 30-day deadline.",
+            "4. Retain the filing acknowledgement for company records."
+          ],
+          "dependency_explanation": "REQUIRES: The AGM report must be prepared (121_CA_1). ENABLES: Completes the statutory reporting requirement for the AGM for listed public companies."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 9,
+          "activity_id": "121_CA_2",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "121_SE_1",
+          "event_name": "Conclusion of Annual General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "conclusion of the annual general meeting",
+          "recurrence_rule": "Yearly, within 30 days of AGM conclusion",
+          "trigger_phrase": "conclusion of the annual general meeting",
+          "linked_activity_id": "121_CA_2"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "121_PEN_1",
+          "related_activity_id": "121_CA_2",
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If the company fails to file the report under sub-section (2) before the expiry of the period specified under section 403 with additional fees, the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees and every officer of the company who is in default shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "The company is liable for a fine between ₹1,00,000 and ₹5,00,000 for failing to file the AGM report on time."
+        },
+        {
+          "penalty_id": "121_PEN_2",
+          "related_activity_id": "121_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If the company fails to file the report under sub-section (2) before the expiry of the period specified under section 403 with additional fees, the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees and every officer of the company who is in default shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "Every officer in default is liable for a fine between ₹25,000 and ₹1,00,000 for the company's failure to file the AGM report."
+        }
+      ]
+    },
+    {
+      "section_no": "122",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "126",
+      "compliance_activities": [
+        {
+          "activity_id": "126_CA_1",
+          "activity_title": "Company — Transfer dividend to Unpaid Dividend Account for shares pending transfer — When dividend is declared",
+          "action_type": "transfer the dividend in relation to such shares to the Unpaid Dividend Account referred to in section 124 unless the company is authorised by the registered holder of such shares in writing to pay such dividend to the transferee specified in such instrument of transfer",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "any company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any instrument of transfer of shares has been delivered to any company for registration and the transfer of such shares has not been registered by the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where any instrument of transfer of shares has been delivered to any company for registration and the transfer of such shares has not been registered by the company, it shall, notwithstanding anything contained in any other provision of this Act,— transfer the dividend in relation to such shares to the Unpaid Dividend Account referred to in section 124 unless the company is authorised by the registered holder of such shares in writing to pay such dividend to the transferee specified in such instrument of transfer; and",
+          "plain_language_summary": "If a company receives a share transfer request but hasn't registered it yet, and a dividend is declared, the company must transfer that dividend to the Unpaid Dividend Account. The only exception is if the current registered shareholder has given written permission to pay the dividend to the person named in the transfer document (the transferee).",
+          "specific_actions": [
+            "1. Identify shares for which a transfer instrument has been received but the transfer is not yet registered.",
+            "2. When a dividend is declared, check if the registered holder has provided written authorization to pay the dividend to the transferee.",
+            "3. If no authorization exists, transfer the dividend corresponding to those shares to the Unpaid Dividend Account as per Section 124.",
+            "4. If authorization exists, pay the dividend to the specified transferee."
+          ],
+          "dependency_explanation": "REQUIRES: A share transfer instrument must be pending registration at the time a dividend is declared. ENABLES: Safeguards the dividend amount until the rightful owner of the shares is officially determined and registered."
+        },
+        {
+          "activity_id": "126_CA_2",
+          "activity_title": "Company — Keep rights and bonus shares in abeyance for shares pending transfer — When such offers are made",
+          "action_type": "keep in abeyance in relation to such shares, any offer of rights shares under clause (a) of subsection (1) of section 62 and any issue of fully paid-up bonus shares in pursuance of first proviso to sub-section (5) of section 123",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "any company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any instrument of transfer of shares has been delivered to any company for registration and the transfer of such shares has not been registered by the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where any instrument of transfer of shares has been delivered to any company for registration and the transfer of such shares has not been registered by the company, it shall, notwithstanding anything contained in any other provision of this Act,— keep in abeyance in relation to such shares, any offer of rights shares under clause (a) of subsection (1) of section 62 and any issue of fully paid-up bonus shares in pursuance of first proviso to sub-section (5) of section 123.",
+          "plain_language_summary": "If a share transfer is pending registration, the company must put on hold (keep in abeyance) any offers of rights shares or issues of bonus shares related to those specific shares. This ensures that these corporate actions are credited to the correct shareholder once the transfer is officially registered.",
+          "specific_actions": [
+            "1. Identify shares for which a transfer instrument is pending registration.",
+            "2. If a rights issue or bonus issue is announced, withhold the offer/allotment for these specific shares.",
+            "3. Once the share transfer is registered, make the rights offer or credit the bonus shares to the new registered shareholder."
+          ],
+          "dependency_explanation": "REQUIRES: A share transfer instrument must be pending registration at the time of a rights or bonus issue. ENABLES: Ensures that rights and bonus entitlements are correctly allocated to the shareholder who is officially on record after the transfer is completed."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "126_UE_1",
+          "trigger": "Share transfer instrument delivered but not yet registered",
+          "category": "Share Transfer",
+          "urgency_level": "medium",
+          "trigger_phrase": "any instrument of transfer of shares has been delivered to any company for registration and the transfer of such shares has not been registered by the company",
+          "linked_activity_id": "126_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "133",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "138",
+      "compliance_activities": [
+        {
+          "activity_id": "138_CA_1",
+          "activity_title": "Prescribed Companies — Appoint an internal auditor — As required",
+          "action_type": "shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as may be decided by the Board to conduct internal audit of the functions and activities of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Such class or classes of companies as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Board",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Such class or classes of companies as may be prescribed shall be required to appoint an internal auditor

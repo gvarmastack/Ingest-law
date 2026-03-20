@@ -1,0 +1,335 @@
+{
+  "BATCH_ID": "RULE_BATCH_019",
+  "BATCH_NO": 19,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Winding Up) Rules, 2020",
+  "doc_stem": "companies-winding-up-rules-2020-20260317-161516",
+  "authorising_sections": [
+    "469"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "127",
+      "rule_title": "Representation of creditors and contributories before Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The Tribunal may, if it thinks fit, appoint from time to time\nany one or more of the creditors or contributories to represent before\nthe Tribunal at the expense of the company, all or any class of\ncreditors or contributories upon any question or in relation to any\nproceedings before the Tribunal, and may remove any person so\nappointed, if more than one person is appointed under this rule to\nrepresent one class, and the persons so appointed, shall employ the\nsame authorised representative to represent them, and where they fail\nto agree as to the authorised representative to be employed, the\nTribunal may nominate an authorised representative for them.\nCOLLECTION AND DISTRIBUTION OF ASSETS IN WINDING UP BY\nTRIBUNAL"
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "represent one class, and the persons so appointed, shall employ the"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "128",
+      "rule_title": "Powers of Company Liquidator",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The duties imposed by subsection (1) of section 290 with regard to the collection of the assets of\nthe company and the application of the assets in discharge of the\n\ncompany’s liabilities shall be discharged by the Company Liquidator\nsubject to the control of the Tribunal."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "290"
+        ],
+        "compliance_signals": [
+          "company’s liabilities shall be discharged by the Company Liquidator"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "290_CA_1",
+          "activity_title": "Company Liquidator — Perform Specified Duties — As directed by Tribunal",
+          "obligation_text": "Notwithstanding the provisions of sub-section (1), the Company Liquidator shall perform such other duties as the Tribunal may specify in this behalf.",
+          "plain_language_summary": "In addition to the powers listed in the Act, the Company Liquidator is required to carry out any other specific duties that the Tribunal may assign du",
+          "specific_actions": [
+            "1. Receive specific directions or orders from the Tribunal regarding duties to be performed.",
+            "2. Execute the duties as specified by the Tribunal.",
+            "3. Maintain records of the duties performed as per the Tribunal's directions."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "290",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "294_CA_1",
+        "294_CA_2",
+        "294_CA_3",
+        "294_CA_4",
+        "294_CA_5",
+        "289_CA_1",
+        "292_CA_1",
+        "292_CA_2"
+      ],
+      "_sections_used": [
+        "290"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "129",
+      "rule_title": "Company Liquidator to be in position of receiver",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "For the\ndischarge by the Company Liquidator of the duties imposed by subsection (1) of section 290, the Company Liquidator shall, for the\npurpose of acquiring and retaining possession of the property of the\ncompany, be in the same position as if he were a Receiver of the\nproperty appointed by the Tribunal, and the Tribunal may on his\napplication enforce such acquisition or retention accordingly."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "290"
+        ],
+        "compliance_signals": [
+          "discharge by the Company Liquidator of the duties imposed by subsection (1) of section 290, the Company Liquidator shall, for the"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "290_CA_1",
+          "activity_title": "Company Liquidator — Perform Specified Duties — As directed by Tribunal",
+          "obligation_text": "Notwithstanding the provisions of sub-section (1), the Company Liquidator shall perform such other duties as the Tribunal may specify in this behalf.",
+          "plain_language_summary": "In addition to the powers listed in the Act, the Company Liquidator is required to carry out any other specific duties that the Tribunal may assign du",
+          "specific_actions": [
+            "1. Receive specific directions or orders from the Tribunal regarding duties to be performed.",
+            "2. Execute the duties as specified by the Tribunal.",
+            "3. Maintain records of the duties performed as per the Tribunal's directions."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "290",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "294_CA_1",
+        "294_CA_2",
+        "294_CA_3",
+        "294_CA_4",
+        "294_CA_5",
+        "289_CA_1",
+        "292_CA_1",
+        "292_CA_2"
+      ],
+      "_sections_used": [
+        "290"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "130",
+      "rule_title": "Company’s property to be surrendered to Company Liquidator on requisition",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Any contributory for the time being on\nthe list of contributories, trustee, receiver, banker, agent, officer or\nother employee of a company which is being wound up under order of\nthe Tribunal, shall on notice from the Company Liquidator and within\nsuch time as he shall by notice require, pay, deliver, convey, surrender\nor transfer to or into the hands of the Company Liquidator any money,\nproperty or books and papers in his custody or under his control to\nwhich the company is or appears to be entitled and where the person\nso required fails to comply with the notice, the Company Liquidator\nmay apply to the Tribunal for appropriate orders and the notice shall\nbe in Form WIN 51.\nCALLS IN WINDING UP BY TRIBUNAL"
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "the Tribunal, shall on notice from the Company Liquidator and within",
+          "such time as he shall by notice require, pay, deliver, convey, surrender",
+          "may apply to the Tribunal for appropriate orders and the notice shall"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "131",
+      "rule_title": "Calls by Company Liquidator",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Subject to the provisions of subsections (2) of section 465, the Tribunal may by order grant leave to\nthe Company Liquidator to make calls referred to in section 296."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "465",
+          "296"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "132",
+      "rule_title": "Company Liquidator to realise uncalled capital",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Notwithstanding any charge or encumbrance on the uncalled capital\nof the company, the Company Liquidator shall be entitled to call and\nrealise the uncalled capital of the company and to collect the arrears,\nif any, due on calls made prior to the winding up, but shall hold all\n\nmoneys so realised subject to the rights, if any, of the holder of any\nsuch charge or encumbrance."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "of the company, the Company Liquidator shall be entitled to call and",
+          "if any, due on calls made prior to the winding up, but shall hold all"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "133",
+      "rule_title": "Application for leave to make call",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The Company Liquidator\nshall not make any call without obtaining the leave of the Tribunal for\nthe purpose."
+        },
+        {
+          "subsection_no": "2",
+          "text": "Within seven days of the settlement of the list of contributories, the\nCompany Liquidator may apply to the Tribunal for leave to make a\ncall on the contributories and the application shall state the proposed\namount of such call and shall be in Form WIN 52 which shall be\nsupported by the affidavit of the Company Liquidator which shall be\nin Form WIN 53."
+        }
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "2",
+            "deadline_text": "Within seven days",
+            "amount": "seven",
+            "unit": "day",
+            "basis": "of the settlement of the list of contributories, the\nCompany Liquidator may appl"
+          }
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "shall not make any call without obtaining the leave of the Tribunal for",
+          "call on the contributories and the application shall state the proposed",
+          "amount of such call and shall be in Form WIN 52 which shall be",
+          "supported by the affidavit of the Company Liquidator which shall be"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "134",
+      "rule_title": "Notice of application",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Notice of an application for leave to\nmake a call shall be served on every contributory proposed to be\nincluded in such call, by post under certificate of posting so as to reach\nsuch contributory, in the ordinary course of post not less than seven\nclear days before the date appointed for the hearing thereof, or if the\nTribunal so directs, notice of the application may be given by\nadvertisement in Form WIN 54 , in newspapers as the Tribunal may\ndirect, not less than seven clear days before the date appointed for the\nhearing, without a separate notice to each contributory."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The affidavit of service relating to the dispatch of notice to each\ncontributory, or to the advertisement, as the case may be, shall be filed\nin the Tribunal three days before the date fixed for the hearing."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "make a call shall be served on every contributory proposed to be",
+          "contributory, or to the advertisement, as the case may be, shall be filed"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "135",
+      "rule_title": "Order granting leave to make call and document making call",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The order granting leave to make a call shall be in Form WIN 55, and\nshall contain directions as to the time within which such calls shall be\npaid and when an order has been made granting leave to make a call,\nthe Company Liquidator shall file in Tribunal, document making the\ncall in Form WIN 56 with such variations as circumstances may\nrequire."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "The order granting leave to make a call shall be in Form WIN 55, and",
+          "shall contain directions as to the time within which such calls shall be",
+          "the Company Liquidator shall file in Tribunal, document making the"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "136",
+      "rule_title": "Service of notice of call",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Immediately after filing the document\nmaking the call as referred to in rule 135, the Company Liquidator\nshall serve by registered post or speed post or in electronic mode, a\ncopy of the order granting leave to make the call upon each of the\ncontributories included in such call together with a notice in Form\nWIN 57 specifying the amount or balance due from such contributory\nin respect of such call and the order granting leave to make a call need\nnot be advertised unless the Tribunal otherwise orders for any special\nreason."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "shall serve by registered post or speed post or in electronic mode, a"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R21",
+  "rule_no": "21",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "275_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 21 explicitly prescribes Form WIN 10 for the declaration of conflict of interest required under section 275(6). Candidate activity 275_CA_1 is the obligation for the liquidator to file this declaration. The rule operationalises this specific activity by providing the form number.",
+      "enrichment": {
+        "form_no": "Form WIN 10",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare a declaration regarding conflict of interest or lack of independence in respect of the appointment as Company Liquidator.",
+          "2. Fill out the declaration in Form WIN 10.",
+          "3. File Form WIN 10 with the Tribunal."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 275"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

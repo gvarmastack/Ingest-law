@@ -1,0 +1,42 @@
+{
+  "pass": 1,
+  "batch_id": "companies_winding_up_rules_2020_20260317_R109",
+  "rule_no": "109",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "109",
+    "rule_title": "Periodical payments",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(None) When any rent or other payment falls due\nat the time referred to in rule 108, and the order or resolution to wind\nup is made at any time other than one of those times mentioned in\nrule 108, the persons shall be entitled to the rent or payments for a\nproportionate part thereof up to the date of winding up order or\nresolution accrued due from day to day:\nProvided that where the Company Liquidator remains in occupation of\nthe premises demised to a company which is being wound up, nothing\nin this rule shall prejudice or affect the right of the landlord of such\npremises to claim payment by the company, or the liquidator, of rent\nduring the period of the company’s or liquidator’s occupation.",
+    "compliance_signals": [
+      "rule 108, the persons shall be entitled to the rent or payments for a",
+      "in this rule shall prejudice or affect the right of the landlord of such"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that where the Company Liquidator remains in occupation of the premises demised to a company which is being wound up, nothing in this rule shall prejudice or affect the right of the landlord of such premises to claim payment by the company, or the liquidator, of rent during the period of the company’s or liquidator’s occupation."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "batch_id": "the_companies_accounts_rules_2014_202603_R6",
+  "rule_no": "6",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "129_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 6 specifies HOW the consolidation of financial statements shall be done, stating it must be 'in accordance with the provisions of Schedule III of the Act and the applicable accounting standards'. This directly operationalises the obligation in activity 129_CA_3, which requires a company with subsidiaries to 'prepare a consolidated financial statement... in the same form and manner as that of its own'. The rule defines that 'form and manner'.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Consolidate financial statements in accordance with the provisions of Schedule III of the Act.",
+          "2. Ensure the consolidation complies with the applicable accounting standards."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "In case of a company covered under sub-section (3) of section 129 which is not required to prepare consolidated financial statements under the Accounting Standards, it shall be sufficient if the company complies with provisions on consolidated financial statements provided in Schedule III of the Act.",
+          "Nothing in this rule shall apply in respect of preparation of consolidated financial statements by a company if it meets the following conditions:- (i) it is a wholly-owned subsidiary, or is a partially-owned subsidiary of another company and all its other members, including those not otherwise entitled to vote, having been intimated in writing and for which the proof of delivery of such intimation is available with the company, do not object to the company not presenting consolidated financial statements; (ii) it is a company whose securities are not listed or are not in the process of listing on any stock exchange, whether in India or outside India;",
+          "Nothing contained in this rule shall, subject to any other law or regulation, apply for the financial year commencing from the 1st day of April, 2014 and ending on the 31st March, 2015, in case of a company which does not have a subsidiary or subsidiaries but has one or more associate companies or joint ventures or both, for the consolidation of financial statement in respect of associate companies or joint ventures or both, as the case may be.",
+          "Nothing in this rule shall apply in respect of consolidation of financial statement by a company having subsidiary or subsidiaries incorporated outside India only for the financial year commencing on or after 1st April, 2014."
+        ],
+        "dependencies_revealed": [
+          "section 129"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "128_CA_1",
+    "128_CA_2",
+    "128_CA_3",
+    "128_CA_4",
+    "128_CA_5",
+    "129_CA_1",
+    "129_CA_2",
+    "129_CA_4",
+    "134_CA_1",
+    "134_CA_2",
+    "134_CA_3",
+    "134_CA_4",
+    "134_CA_5",
+    "134_CA_6"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

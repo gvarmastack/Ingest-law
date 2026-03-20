@@ -1,0 +1,75 @@
+{
+  "batch_id": "the_companies_meetings_of_board_and_its__R16",
+  "rule_no": "16",
+  "document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "173_CA_1",
+    "173_CA_2",
+    "173_CA_3",
+    "173_CA_4",
+    "184_CA_1",
+    "184_CA_2",
+    "184_CA_3",
+    "188_CA_1",
+    "188_CA_2",
+    "188_CA_3",
+    "188_CA_4",
+    "191_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_184_(BI_1",
+    "activity_title": "Company — Maintain Register of Contracts or Arrangements in which Directors are Interested — Ongoing",
+    "action_type": "shall maintain one or more registers in Form MBP 4, and shall enter therein the particulars",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": null,
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form MBP 4",
+      "filing_mode": null
+    },
+    "events": "A director has a concern or interest as per Section 184(1), or the company enters into a contract/arrangement under Section 184(2) or Section 188.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "184",
+      "188"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A disclosable interest by a director under Section 184 or a related party transaction under Section 188 must occur. ENABLES: This register allows members to request extracts and serves as a permanent record of director interests.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "The particulars of the company or companies or bodies corporate in which a director himself together with any other director holds two percent or less of the paid-up share capital would not be required to be entered in the register."
+    ],
+    "obligation_text": "Every company shall maintain one or more registers\nin Form MBP 4, and shall enter therein the particulars of—\n    (a) company or companies or bodies corporate, firms or other\nassociation of individuals, in which any director has any concern\nor interest, as mentioned under sub-section (1) of section 184:\n    (b) contracts or arrangements with a body corporate or firm or\nother entity as mentioned under sub-section (2) of section 184, in\nwhich any director is, directly or indirectly, concerned or\ninterested; and\n    (c) contracts or arrangements with a related party with respect to transactions to which section 188 applies.",
+    "plain_language_summary": "Every company must keep a permanent register (Form MBP 4) of contracts and arrangements where its directors have an interest, as defined under Sections 184 and 188. Entries must be made immediately, authenticated, and the register kept at the registered office. Members can request extracts.",
+    "specific_actions": [
+      "1. Procure or create a register in the format of Form MBP 4.",
+      "2. Upon a director disclosing an interest or the company entering a relevant contract, make an entry in the register at once and in chronological order.",
+      "3. Ensure the entry is authenticated by the Company Secretary or another person authorized by the Board.",
+      "4. Keep the register at the company's registered office.",
+      "5. Preserve the register permanently in the custody of the Company Secretary or another authorized person.",
+      "6. If a member requests an extract, provide it within seven days upon payment of the prescribed fee."
+    ],
+    "source": "rules",
+    "source_rule": "16",
+    "source_document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+    "authorising_section": "184",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Every company must keep a permanent register (Form MBP 4) of contracts and arrangements where its directors have an interest, as defined under Sections 184 and 188. Entries must be made immediately, authenticated, and the register kept at the registered office. Members can request extracts."
+}

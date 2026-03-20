@@ -1,0 +1,150 @@
+{
+  "batch_id": "BATCH_092",
+  "batch_no": 92,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "217",
+      "compliance_activities": [
+        {
+          "activity_id": "217_CA_1",
+          "activity_title": "Company Officers & Employees — Preserve and Produce Books and Papers to Inspector — During Investigation",
+          "action_type": "to preserve and to produce to an inspector or any person authorised by him in this behalf all books and papers of, or relating to, the company or, as the case may be, relating to the other body corporate or the person, which are in their custody or power",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Inspector",
+          "form_reference": null,
+          "events": "company which is under investigation in accordance with the provisions contained in this Chapter",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions contained in this Chapter... to preserve and to produce to an inspector or any person authorised by him in this behalf all books and papers of, or relating to, the company or, as the case may be, relating to the other body corporate or the person, which are in their custody or power;",
+          "plain_language_summary": "When a company is under investigation, it is the duty of all its current and former officers, employees, and agents to preserve and produce all company-related books and papers in their possession to the appointed inspector. This is a mandatory requirement triggered by the initiation of an investigation.",
+          "specific_actions": [
+            "1. Identify all books and papers related to the company under investigation that are in your custody or control.",
+            "2. Ensure all such documents are preserved and not destroyed or altered.",
+            "3. Produce the documents to the inspector or their authorized representative upon request.",
+            "4. Acknowledge that this duty applies to both current and former personnel of the company."
+          ],
+          "dependency_explanation": "REQUIRES: An investigation into the company must be initiated under this Chapter. ENABLES: The inspector's ability to conduct the investigation."
+        },
+        {
+          "activity_id": "217_CA_2",
+          "activity_title": "Company Officers & Employees — Provide Assistance to Inspector — During Investigation",
+          "action_type": "otherwise to give to the inspector all assistance in connection with the investigation which they are reasonably able to give",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Inspector",
+          "form_reference": null,
+          "events": "company which is under investigation in accordance with the provisions contained in this Chapter",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions contained in this Chapter... otherwise to give to the inspector all assistance in connection with the investigation which they are reasonably able to give.",
+          "plain_language_summary": "During a company investigation, all current and former officers, employees, and agents are legally bound to provide the inspector with all reasonable assistance for the investigation. This is a general duty to cooperate fully with the investigation process.",
+          "specific_actions": [
+            "1. Respond to the inspector's queries truthfully and completely.",
+            "2. Provide explanations for any documents or transactions as requested.",
+            "3. Cooperate with any examination or request made by the inspector as part of the investigation.",
+            "4. Do not obstruct or hinder the investigation process in any way."
+          ],
+          "dependency_explanation": "REQUIRES: An investigation into the company must be initiated under this Chapter. ENABLES: The successful and efficient completion of the inspector's investigation."
+        },
+        {
+          "activity_id": "217_CA_3",
+          "activity_title": "Director/Officer — Vacate Office on Conviction — Immediately",
+          "action_type": "shall, on and from the date on which he is so convicted, be deemed to have vacated his office as such and on such vacation of office, shall be disqualified from holding an office in any company",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "a director or an officer of the company has been convicted of an offence under this section",
+          "deadline_text": "on and from the date on which he is so convicted",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "convicted of an offence under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "If a director or an officer of the company has been convicted of an offence under this section, the director or the officer shall, on and from the date on which he is so convicted, be deemed to have vacated his office as such and on such vacation of office, shall be disqualified from holding an office in any company.",
+          "plain_language_summary": "If a director or officer is convicted for disobeying an inspector's direction under this section, they must immediately vacate their office on the date of conviction. This conviction also results in an automatic disqualification from holding an office in any company.",
+          "specific_actions": [
+            "1. Upon conviction under this section, immediately cease to act as a director or officer.",
+            "2. Formally record the vacation of office in the company's records.",
+            "3. Acknowledge the resulting disqualification from holding any office in any other company.",
+            "4. The company must update its Register of Directors and KMP and file necessary forms with the RoC regarding the cessation."
+          ],
+          "dependency_explanation": "REQUIRES: A court conviction for an offence under Section 217. ENABLES: Removal of the convicted individual from a position of authority and prevents them from holding similar positions elsewhere."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "217_UE_1",
+          "trigger": "Company investigation initiated",
+          "category": "SFIO Investigation",
+          "urgency_level": "high",
+          "trigger_phrase": "a company which is under investigation in accordance with the provisions contained in this Chapter",
+          "linked_activity_id": "217_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "217_UE_2",
+          "trigger": "Conviction of Director/Officer under Section 217",
+          "category": "Director Disqualification",
+          "urgency_level": "critical",
+          "trigger_phrase": "convicted of an offence under this section",
+          "linked_activity_id": "217_CA_3",
+          "response_window": "on and from the date on which he is so convicted"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "217_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If any director or officer of the company disobeys the direction issued by the Registrar or the inspector under this section, the director or the officer shall be punishable with imprisonment which may extend to one year and with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "A director or officer disobeying an inspector's direction faces imprisonment up to 1 year and a fine between ₹25,000 and ₹1,00,000."
+        },
+        {
+          "penalty_id": "217_PEN_2",
+          "related_activity_id": "217_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": 2000,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "he shall be punishable with imprisonment for a term which may extend to six months and with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees, and also with a further fine which may extend to two thousand rupees for every day after the first during which the failure or refusal continues.",
+          "penalty_summary": "Failure to produce documents, furnish information, appear before the inspector, or sign examination notes is punishable with imprisonment up to 6 months, a fine between ₹25,000 and ₹1,00,000, plus a daily fine up to ₹2,000 for continuing failure."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

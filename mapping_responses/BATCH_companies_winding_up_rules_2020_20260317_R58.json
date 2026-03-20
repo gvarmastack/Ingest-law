@@ -1,0 +1,63 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R58",
+  "rule_no": "58",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "287_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate 287_CA_1 is an obligation on the Company Liquidator to convene a meeting. Rule 58 is an obligation on a Creditor to lodge proof of debt in order to vote at that meeting. These are different obligated parties and different actions. Candidate 469_CA_1 is about laying rules before Parliament and is not a private party obligation. Therefore, Rule 58 creates a new, distinct obligation not present in the candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_60",
+    "activity_title": "Creditor — Lodge Proof of Debt with Company Liquidator — Before voting at a creditors' meeting",
+    "action_type": "shall lodge with the Company Liquidator a proof of the debt which he claims to be due to him from the company",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A person seeking to vote as a creditor at a meeting of creditors",
+    "deadline_text": "not later than the time mentioned for that purpose in the notice convening the meeting",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Notice convening the meeting of creditors",
+    "authority": "Company Liquidator",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Voting at a meeting of creditors held under section 287 or other meetings of creditors.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "287"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting of creditors must be convened by the Company Liquidator under Section 287. The creditor must have a valid debt claim against the company. ENABLES: Lodging the proof of debt allows the creditor to be entitled to vote at the meeting.",
+    "urgency_level": "high",
+    "exceptions": [
+      "this rule and rules 59 to 62 shall not apply to a meeting of creditors held prior to the meeting of creditors under section 287",
+      "this rules shall not apply to any creditors or class of creditors who by virtue of these rules or any directions given thereunder are not required to prove their debts"
+    ],
+    "obligation_text": "In the case of a meeting of creditors held under section 287 or of any adjournment thereof, a person shall not be entitled to vote as a creditor unless he has duly lodged with the Company Liquidator not later than the time mentioned for that purpose in the notice convening the meeting, a proof of the debt which he claims to be due to him from the company and in the case of other meeting of creditors, a person shall not be entitled to vote as a creditor unless he has lodged with the Company Liquidator a proof of the debt which he claims to be due to him from the company and such proof has been admitted wholly or in part before the date on which the meeting is held.",
+    "plain_language_summary": "To vote at a creditors' meeting held under section 287, a creditor must submit proof of their debt to the Company Liquidator by the deadline specified in the meeting notice. For other creditor meetings, the proof must be submitted and admitted before the meeting date.",
+    "specific_actions": [
+      "1. Receive the notice convening the meeting of creditors.",
+      "2. Identify the deadline mentioned in the notice for lodging proof of debt.",
+      "3. Prepare the proof of debt claimed to be due from the company.",
+      "4. Lodge the proof of debt with the Company Liquidator before the specified deadline.",
+      "5. For meetings other than under section 287, ensure the proof is admitted wholly or in part before the meeting date."
+    ],
+    "source": "rules",
+    "source_rule": "58",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "To vote at a creditors' meeting held under section 287, a creditor must submit proof of their debt to the Company Liquidator by the deadline specified in the meeting notice. For other creditor meetings, the proof must be submitted and admitted before the meeting date."
+}

@@ -1,0 +1,328 @@
+```json
+{
+  "batch_id": "BATCH_098",
+  "batch_no": 98,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "V",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_V_CA_1",
+          "activity_title": "Company - Appoint Managerial Person - Adhering to Eligibility Conditions",
+          "action_type": "shall be eligible for appointment as a managing or whole-time director or a manager (hereinafter referred to as managerial person) of a company unless he satisfies the following conditions, namely:—",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "No person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "Appointment of managerial person",
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment as a managing or whole-time director or a manager",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that where the Central Government has given its approval to the appointment of a person convicted or detained under sub-paragraph (a) or sub-paragraph (b), as the case may be, no further approval of the Central Government shall be necessary for the subsequent appointment of that person if he had not been so convicted or detained subsequent to such approval.",
+            "Provided that where he has attained the age of seventy years; and where his appointment is approved by a special resolution passed by the company in general meeting, no further approval of the Central Government shall be necessary for such appointment;"
+          ],
+          "obligation_text": "No person shall be eligible for appointment as a managing or whole-time director or a manager (hereinafter referred to as managerial person) of a company unless he satisfies the following conditions, namely:—",
+          "plain_language_summary": "To appoint a person as a managing director, whole-time director, or manager, the company must ensure the appointee meets specific eligibility criteria. These include not having been imprisoned or fined for certain offenses, being between 21 and 70 years old (unless a special resolution is passed for those over 70), and being a resident of India. This is a pre-condition for a valid appointment.",
+          "specific_actions": [
+            "1. Verify the candidate has not been sentenced to imprisonment or fined over ₹1,000 under the specified Acts.",
+            "2. Confirm the candidate has not been detained under the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974.",
+            "3. Ensure the candidate is between 21 and 70 years of age. If over 70, plan for a special resolution at a general meeting.",
+            "4. Confirm the candidate is a resident of India as defined in the Schedule."
+          ],
+          "dependency_explanation": "REQUIRES: This is a foundational requirement for appointing managerial personnel. ENABLES: A valid appointment under Section 196 and payment of remuneration under Section 197."
+        },
+        {
+          "activity_id": "SCH_V_CA_2",
+          "activity_title": "Non-Resident Appointee - Obtain Employment Visa - Prior to Entering India",
+          "action_type": "shall enter India only after obtaining a proper Employment Visa from the concerned Indian mission abroad",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "a person, being a non-resident in India",
+          "deadline_text": "only after obtaining a proper Employment Visa",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "Appointment of non-resident managerial person",
+          "authority": "Indian mission abroad",
+          "form_reference": null,
+          "events": "a person, being a non-resident in India shall enter India",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that a person, being a non-resident in India shall enter India only after obtaining a proper Employment Visa from the concerned Indian mission abroad.",
+          "plain_language_summary": "If a company appoints a non-resident as a managerial person, that person must obtain a proper Employment Visa from an Indian mission abroad before entering India to take up the role. This is a mandatory prerequisite for the appointee.",
+          "specific_actions": [
+            "1. Identify that the appointee is a non-resident.",
+            "2. Instruct the appointee to apply for an Employment Visa at the relevant Indian mission.",
+            "3. Ensure the appointee furnishes the company profile, employer details, and appointment terms with the visa application.",
+            "4. Confirm the visa has been granted before the appointee travels to India to commence employment."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to appoint a non-resident as a managerial person. ENABLES: The legal entry of the non-resident appointee into India for employment purposes."
+        },
+        {
+          "activity_id": "SCH_V_CA_3",
+          "activity_title": "Company - Provide Explanatory Statement for GM - For Managerial Remuneration",
+          "action_type": "is given to the shareholders containing the following information, namely:—",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a statement along with a notice calling the general meeting referred to in clause (iii)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "General meeting for remuneration approval",
+          "authority": "Shareholders",
+          "form_reference": null,
+          "events": "calling the general meeting referred to in clause (iii)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "SCH_V_CA_6"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "a statement along with a notice calling the general meeting referred to in clause (iii) is given to the shareholders containing the following information, namely:—",
+          "plain_language_summary": "When a company with no or inadequate profits seeks shareholder approval via special resolution to pay managerial remuneration, it must provide a detailed explanatory statement along with the general meeting notice. This statement must include general company information, details about the appointee, and other relevant information like reasons for low profits.",
+          "specific_actions": [
+            "1. Prepare a notice for a general meeting to pass a special resolution for managerial remuneration.",
+            "2. Draft an explanatory statement containing all specified information under 'General Information', 'Information about the appointee', and 'Other information'.",
+            "3. Attach the detailed statement to the notice of the general meeting.",
+            "4. Send the notice and statement to all shareholders."
+          ],
+          "dependency_explanation": "REQUIRES: The need to pass a special resolution for managerial remuneration in a company with inadequate profits (SCH_V_CA_6). ENABLES: Shareholders to make an informed decision on the remuneration proposal."
+        },
+        {
+          "activity_id": "SCH_V_CA_4",
+          "activity_title": "Board - Disclose Remuneration Details in Board's Report - Annually",
+          "action_type": "shall be mentioned in the Board of Director‘s report under the heading ―Corporate Governance‖, if any, attached to the financial statement:—",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The following disclosures",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of Board's Report",
+          "authority": null,
+          "form_reference": null,
+          "events": "Board of Director‘s report",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The following disclosures shall be mentioned in the Board of Director‘s report under the heading ―Corporate Governance‖, if any, attached to the financial statement:—",
+          "plain_language_summary": "The Board of Directors is required to include specific disclosures about director remuneration in the Board's Report. This includes the complete remuneration package for all directors, details of fixed vs. performance-linked pay, service contracts, and stock option details. This disclosure is part of the annual compliance cycle.",
+          "specific_actions": [
+            "1. Compile all elements of the remuneration package for every director.",
+            "2. Detail the fixed and performance-linked components of remuneration and the performance criteria.",
+            "3. Summarize the terms of service contracts, notice periods, and any severance fees.",
+            "4. Include the required disclosures in a dedicated section of the Board's Report, typically under 'Corporate Governance'."
+          ],
+          "dependency_explanation": "REQUIRES: Preparation of the annual Board's Report (linked to Section 134). ENABLES: Transparency for shareholders and compliance with annual reporting requirements."
+        },
+        {
+          "activity_id": "SCH_V_CA_5",
+          "activity_title": "Auditor/CS - Certify No Objection from Creditors - For Excess Remuneration",
+          "action_type": "certifies that all secured creditors and term lenders have stated in writing that they have no objection for the appointment of the managerial person as well as the quantum of remuneration and such certificate is filed along with the return as prescribed under sub-section (4) of section 196.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "the auditor or Company Secretary of the company or where the company has not appointed a Secretary, a Secretary in whole-time practice,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "Payment of excess remuneration in special circumstances",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "payment of remuneration in excess of the amounts provided in Section II",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the auditor or Company Secretary of the company or where the company has not appointed a Secretary, a Secretary in whole-time practice, certifies that all secured creditors and term lenders have stated in writing that they have no objection for the appointment of the managerial person as well as the quantum of remuneration and such certificate is filed along with the return as prescribed under sub-section (4) of section 196.",
+          "plain_language_summary": "When a company pays managerial remuneration above the standard limits in special cases (like for a sick company), it must obtain a certificate from its Auditor or Company Secretary (or a PCS). This certificate confirms that all secured creditors and term lenders have given their written no-objection to the manager's appointment and salary. The certificate must then be filed with the RoC along with the return for the appointment.",
+          "specific_actions": [
+            "1. Obtain written no-objection letters from all secured creditors and term lenders.",
+            "2. Provide these letters to the Auditor or Company Secretary.",
+            "3. Obtain the formal certificate from the Auditor/CS confirming the no-objections.",
+            "4. File this certificate with the Registrar as an attachment to the return filed under Section 196(4)."
+          ],
+          "dependency_explanation": "REQUIRES: A situation where remuneration exceeds limits under Section II, and the company is relying on Section III provisions. ENABLES: The legal payment of higher remuneration and successful filing of the return under Section 196(4)."
+        },
+        {
+          "activity_id": "SCH_V_CA_6",
+          "activity_title": "Company - Pass Special Resolution for Remuneration - For Managerial Person",
+          "action_type": "shall be subject to approval by a resolution of the shareholders in general meeting.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The appointment and remuneration referred to in Part I and Part II of this Schedule",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "Appointment of Managerial Person",
+          "authority": "Shareholders",
+          "form_reference": null,
+          "events": "The appointment and remuneration referred to in Part I and Part II",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "SCH_V_CA_1"
+          ],
+          "enables": [
+            "SCH_V_CA_3"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The appointment and remuneration referred to in Part I and Part II of this Schedule shall be subject to approval by a resolution of the shareholders in general meeting.",
+          "plain_language_summary": "The appointment of any managerial person and the remuneration paid to them under the rules of this Schedule must be approved by the company's shareholders in a general meeting. This is a mandatory approval step to validate the appointment and remuneration package.",
+          "specific_actions": [
+            "1. Finalize the terms of appointment and remuneration for the managerial person.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Place a resolution for the approval of the appointment and remuneration before the shareholders.",
+            "4. Ensure the resolution is passed by the required majority."
+          ],
+          "dependency_explanation": "REQUIRES: The company has identified a candidate for a managerial position and determined their remuneration (SCH_V_CA_1). ENABLES: The legal finalization of the appointment and payment of remuneration."
+        },
+        {
+          "activity_id": "SCH_V_CA_7",
+          "activity_title": "Auditor/CS - Certify Compliance with Schedule V - For RoC Filing",
+          "action_type": "shall certify that the requirement of this Schedule have been complied with and such certificate shall be incorporated in the return filed with the Registrar under subsection (4) of section 196.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The auditor or the Secretary of the company or where the company is not required to appointed a Secretary, a Secretary in whole-time practice",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "Filing of return for managerial appointment",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "return filed with the Registrar under sub-section (4) of section 196",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The auditor or the Secretary of the company or where the company is not required to appointed a Secretary, a Secretary in whole-time practice shall certify that the requirement of this Schedule have been complied with and such certificate shall be incorporated in the return filed with the Registrar under subsection (4) of section 196.",
+          "plain_language_summary": "Before filing the return for a managerial appointment with the Registrar of Companies, the company must obtain a certificate from its Auditor or Company Secretary (or a PCS). This certificate must confirm that all requirements of Schedule V regarding the appointment and remuneration have been met. The certificate must be included with the return filed under Section 196(4).",
+          "specific_actions": [
+            "1. Ensure all conditions of Schedule V (eligibility, approvals, etc.) are met for the appointment.",
+            "2. Request the Auditor or Company Secretary to review the compliance and issue a formal certificate.",
+            "3. Incorporate or attach this certificate to the return being filed with the RoC under Section 196(4).",
+            "4. File the return along with the certificate on the MCA portal."
+          ],
+          "dependency_explanation": "REQUIRES: The completion of all appointment and remuneration formalities under Schedule V and the preparation of the return under Section 196(4). ENABLES: A compliant filing with the Registrar of Companies, validating the managerial appointment."
+        },
+        {
+          "activity_id": "SCH_V_CA_8",
+          "activity_title": "Managerial Person - Draw Remuneration from Two Companies - Within Limits",
+          "action_type": "shall draw remuneration from one or both companies, provided that the total remuneration drawn from the companies does not exceed the higher maximum limit admissible from any one of the companies of which he is a managerial person.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "a managerial person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of sections I to IV, a managerial person shall draw remuneration from one or both companies, provided that the total remuneration drawn from the companies does not exceed the higher maximum limit admissible from any one of the companies of which he is a managerial person.",
+          "plain_language_summary": "A managerial person who works for two companies can draw a salary from both. However, their total combined remuneration from both companies cannot be more than the maximum salary they would be allowed to draw from just one of those companies (whichever one has the higher limit). This is a continuous obligation on the managerial person.",
+          "specific_actions": [
+            "1. Determine the maximum permissible remuneration from Company A based on its effective capital/profits.",
+            "2. Determine the maximum permissible remuneration from Company B based on its effective capital/profits.",
+            "3. Identify the higher of the two limits.",
+            "4. Ensure the total remuneration drawn from both Company A and Company B combined does not exceed this higher limit."
+          ],
+          "dependency_explanation": "REQUIRES: The individual holds a managerial position in two different companies. ENABLES: The legal drawing of remuneration from two sources simultaneously."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "SCH_V_SE_1",
+          "event_name": "Board's Report Preparation",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "End of Financial Year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "Board of Director‘s report",
+          "linked_activity_id": "SCH_V_CA_4"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_V_UE_1",
+          "trigger": "Appointment of Managerial Person",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "appointment as a managing or whole-time director or a manager",
+          "linked_activity_id": "SCH_V_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_V_UE_2",
+          "trigger": "Appointment of Non-Resident Managerial Person",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "a person, being a non-resident in India shall enter India",
+          "linked_activity_id": "SCH_V_CA_2",
+          "response_window": "only after obtaining a proper Employment Visa"
+        },
+        {
+          "event_id": "SCH_V_UE_3",
+          "trigger": "General Meeting for Remuneration Approval",
+          "category": "Board Meeting",
+          "urgency_level": "high",
+          "trigger_phrase": "calling the general meeting referred to in clause (iii)",
+          "linked_activity_id": "SCH_V_CA_3",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_V_UE_4",
+          "trigger": "Payment of Managerial Remuneration Exceeding Limits",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "payment of remuneration in excess of the amounts provided in Section II",
+          "linked_activity_id": "SCH_V_CA_5",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_V_UE_5",
+          "trigger": "Filing of Return for Managerial Appointment",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "return filed with the Registrar under sub-section (4) of section 196",
+          "linked_activity_id": "SCH_V_CA_7",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}
+```

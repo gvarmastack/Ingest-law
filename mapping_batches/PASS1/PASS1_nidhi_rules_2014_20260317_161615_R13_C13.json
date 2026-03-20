@@ -1,0 +1,205 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13_chunk13of45",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 13,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Deposits",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) The fixed deposits shall be accepted for a minimum\nperiod of six months and a maximum period of sixty months.\n(2) Recurring deposits shall be accepted for a minimum period of\ntwelve months and a maximum period of sixty months.\n(3) In case of recurring deposits relating to mortgage loans, the\nmaximum period of recurring deposits shall correspond to the\nrepayment period of such loans granted by Nidhi.\n(4) The maximum balance in a savings deposit account at any given\ntime qualifying for interest shall not exceed one lakh rupees at any\npoint of time and the rate of interest shall not exceed two per cent\nabove the rate of interest payable on savings bank account by\nnationalised banks.\n(5) A Nidhi may offer interest on fixed and recurring deposits at a rate\nnot exceeding the maximum rate of interest prescribed by the Reserve\nBank of India which the Non-Banking Financial Companies can pay on\ntheir public deposits.\n(6) A fixed deposit account or a recurring deposit account shall be\nforeclosed by the depositor subject to the following conditions,\nnamely:—\n  (a) a Nidhi shall not repay any deposit within a period of three\nmonths from the date of its acceptance;\n  (b) where at the request of the depositor, a Nidhi repays any\n\ndeposit after a period of three months, the depositor shall not be\nentitled to any interest up to six months from the date of deposit;\n  (c) where at the request of the depositor, a Nidhi makes\nrepayment of a deposit before the expiry of the period for which\nsu",
+    "compliance_signals": [
+      "(1) The fixed deposits shall be accepted for a minimum",
+      "(2) Recurring deposits shall be accepted for a minimum period of",
+      "maximum period of recurring deposits shall correspond to the",
+      "time qualifying for interest shall not exceed one lakh rupees at any",
+      "point of time and the rate of interest shall not exceed two per cent",
+      "(6) A fixed deposit account or a recurring deposit account shall be",
+      "(a) a Nidhi shall not repay any deposit within a period of three",
+      "deposit after a period of three months, the depositor shall not be",
+      "by Nidhi on such deposit shall be reduced by two per cent from"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within a period of three\nmonths",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of its acceptance;"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "109_CA_2",
+      "action_type": "shall be taken forthwith",
+      "obligated_party": "other",
+      "applicable_to": "A poll demanded for adjournment of the meeting or appointment of Chairman of the meeting",
+      "compliance_type": "event_based",
+      "deadline_text": "forthwith",
+      "form_reference": null,
+      "obligation_text": "A poll demanded for adjournment of the meeting or appointment of Chairman of the meeting shall be taken forthwith."
+    },
+    {
+      "activity_id": "109_CA_3",
+      "action_type": "shall appoint such number of persons, as he deems necessary, to scrutinise the poll process and votes given on the poll and to report thereon to him in the manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "the Chairman of the meeting",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a poll is to be taken, the Chairman of the meeting shall appoint such number of persons, as he deems necessary, to scrutinise the poll process and votes given on the poll and to report thereon t"
+    },
+    {
+      "activity_id": "110_CA_1",
+      "action_type": "shall, in respect of such items of business as the Central Government may, by notification, declare to be transacted only by means of postal ballot",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "shall, in respect of such items of business as the Central Government may, by notification, declare to be transacted only by means of postal ballot; and"
+    },
+    {
+      "activity_id": "111_CA_1",
+      "action_type": "shall, on requisition in writing of such number of members, as required in section 100,— give notice to members of any resolution which may properly be moved and is intended to be moved at a meeting",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "not less than six weeks before the meeting",
+      "form_reference": null,
+      "obligation_text": "A company shall, on requisition in writing of such number of members, as required in section 100,— give notice to members of any resolution which may properly be moved and is intended to be moved at a"
+    },
+    {
+      "activity_id": "111_CA_2",
+      "action_type": "shall, on requisition in writing of such number of members, as required in section 100,— circulate to members any statement with respect to the matters referred to in proposed resolution or business to be dealt with at that meeting.",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "not less than two weeks before the meeting",
+      "form_reference": null,
+      "obligation_text": "A company shall, on requisition in writing of such number of members, as required in section 100,— circulate to members any statement with respect to the matters referred to in proposed resolution or "
+    },
+    {
+      "activity_id": "115_CA_1",
+      "action_type": "notice of the intention to move such resolution shall be given to the company by such number of members holding not less than one per cent. of total voting power or holding shares on which such aggregate sum not exceeding five lakh rupees, as may be prescribed, has been paid-up",
+      "obligated_party": "other",
+      "applicable_to": "such number of members holding not less than one per cent. of total voting power or holding shares on which such aggregate sum not exceeding five lakh rupees, as may be prescribed, has been paid-up",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where, by any provision contained in this Act or in the articles of a company, special notice is required of any resolution, notice of the intention to move such resolution shall be given to the compa"
+    },
+    {
+      "activity_id": "115_CA_2",
+      "action_type": "shall give its members notice of the resolution in such manner as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where, by any provision contained in this Act or in the articles of a company, special notice is required of any resolution, notice of the intention to move such resolution shall be given to the compa"
+    },
+    {
+      "activity_id": "117_CA_1",
+      "action_type": "shall be filed with the Registrar within thirty days of the passing or making thereof in such manner and with such fees as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of the passing or making thereof",
+      "form_reference": {
+        "form_no": "MGT-14",
+        "filing_mode": "electronic"
+      },
+      "obligation_text": "A copy of every resolution or any agreement, in respect of matters specified in sub-section (3) together with the explanatory statement under section 102, if any, annexed to the notice calling the mee"
+    },
+    {
+      "activity_id": "117_CA_2",
+      "action_type": "shall be embodied in or annexed to every copy of the articles issued after passing of the resolution or making of the agreement.",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the copy of every resolution which has the effect of altering the articles and the copy of every agreement referred to in sub-section (3) shall be embodied in or annexed to every copy of"
+    },
+    {
+      "activity_id": "118_CA_1",
+      "action_type": "shall cause minutes of the proceedings of every general meeting of any class of shareholders or creditors, and every resolution passed by postal ballot and every meeting of its Board of Directors or of every committee of the Board, to be prepared and signed in such manner as may be prescribed and kept within thirty days of the conclusion of every such meeting concerned, or passing of resolution by postal ballot in books kept for that purpose with their pages consecutively numbered.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": "within thirty days of the conclusion of every such meeting concerned, or passing of resolution by postal ballot",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall cause minutes of the proceedings of every general meeting of any class of shareholders or creditors, and every resolution passed by postal ballot and every meeting of its Board of "
+    },
+    {
+      "activity_id": "118_CA_2",
+      "action_type": "shall contain a fair and correct summary of the proceedings thereat.",
+      "obligated_party": "company",
+      "applicable_to": "The minutes of each meeting",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The minutes of each meeting shall contain a fair and correct summary of the proceedings thereat."
+    },
+    {
+      "activity_id": "118_CA_3",
+      "action_type": "shall be included in the minutes of the meeting.",
+      "obligated_party": "company",
+      "applicable_to": "All appointments made at any of the meetings aforesaid",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "All appointments made at any of the meetings aforesaid shall be included in the minutes of the meeting."
+    },
+    {
+      "activity_id": "118_CA_4",
+      "action_type": "shall observe secretarial standards with respect to general and Board meetings specified by the Institute of Company Secretaries of India constituted under section 3 of the Company Secretaries Act, 1980 (56 of 1980), and approved as such by the Central Government.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every company shall observe secretarial standards with respect to general and Board meetings specified by the Institute of Company Secretaries of India constituted under section 3 of the Company Secre"
+    },
+    {
+      "activity_id": "119_CA_1",
+      "action_type": "be kept at the registered office of the company",
+      "obligated_party": "company",
+      "applicable_to": "The books containing the minutes of the proceedings of any general meeting of a company or of a resolution passed by postal ballot",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "be kept at the registered office of the company; and"
+    }
+  ]
+}

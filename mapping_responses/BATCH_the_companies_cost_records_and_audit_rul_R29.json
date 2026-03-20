@@ -1,0 +1,67 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R29",
+  "rule_no": "29",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities under Section 148 all relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 29, however, mandates the maintenance of specific statistical records (machine hours, labour hours, capital employed). This is a distinct record-keeping obligation not covered by any of the provided candidate activities, which focus on the audit process itself.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_17",
+    "activity_title": "Company — Maintain Statistical Records for Production and Capital Employed — Ongoing",
+    "action_type": "shall maintain records regarding available machine hours or direct labour hours and capital employed",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing production of goods or rendering of services",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148. ENABLES: This detailed statistical data serves as a basis for the preparation of cost records and facilitates the cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The records regarding available machine hours or direct labour hours in different production departments and actually utilised shall be maintained for production of goods or rendering of services under reference and shortfall suitably analysed. Suitable records for computation of idle time of machines or labour shall also be maintained and analysed. Proper records shall be maintained to enable company to identify the capital employed, net fixed assets and working capital separately for the production of goods or rendering of services under reference and other goods or services to the extent such elements are separately identifiable. Non-identifiable items shall be allocated on a suitable and reasonable basis to different goods or services. Fresh investments on fixed assets for production of goods or rendering of services under reference that have not contributed to the production of goods or rendering of services during the relevant period or year shall be indicated in cost records. The records shall, in addition, show assets added as replacement and those added for increasing existing capacity.",
+    "plain_language_summary": "The company must continuously maintain detailed statistical records. This includes tracking available and utilized machine and labor hours, analyzing any shortfalls or idle time. It also requires maintaining proper records to identify and allocate capital employed, fixed assets, and working capital for specific goods or services, and to note new investments and asset additions.",
+    "specific_actions": [
+      "1. Maintain records of available and utilized machine hours and direct labour hours for each production department.",
+      "2. Analyze any shortfall between available and utilized hours.",
+      "3. Maintain records to compute and analyze idle time for machines and labour.",
+      "4. Maintain records to identify capital employed, net fixed assets, and working capital for each specific good or service.",
+      "5. Allocate non-identifiable capital items on a suitable and reasonable basis.",
+      "6. Indicate in cost records any fresh investments on fixed assets that did not contribute to production during the period.",
+      "7. Show assets added as replacements and those added for increasing capacity in the records."
+    ],
+    "source": "rules",
+    "source_rule": "29",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The company must continuously maintain detailed statistical records. This includes tracking available and utilized machine and labor hours, analyzing any shortfalls or idle time. It also requires maintaining proper records to identify and allocate capital employed, fixed assets, and working capital for specific goods or services, and to note new investments and asset additions."
+}

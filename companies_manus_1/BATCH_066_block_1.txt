@@ -1,0 +1,550 @@
+```json
+{
+  "batch_id": "BATCH_066",
+  "batch_no": 66,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "306",
+      "compliance_activities": [
+        {
+          "activity_id": "306_CA_1",
+          "activity_title": "Company — Convene Creditors' Meeting for Voluntary Winding Up — Same or next day as members' meeting",
+          "action_type": "shall along with the calling of meeting of the company at which the resolution for the voluntary winding up is to be proposed, cause a meeting of its creditors either on the same day or on the next day",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "either on the same day or on the next day",
+          "deadline_days": 1,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "calling of meeting of the company at which the resolution for the voluntary winding up is to be proposed",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "304_CA_1"
+          ],
+          "enables": [
+            "306_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The company shall along with the calling of meeting of the company at which the resolution for the voluntary winding up is to be proposed, cause a meeting of its creditors either on the same day or on the next day and shall cause a notice of such meeting to be sent by registered post to the creditors with the notice of the meeting of the company under section 304.",
+          "plain_language_summary": "When a company proposes a resolution for voluntary winding up, it must also call a meeting of its creditors. This creditors' meeting must be held either on the same day as the members' meeting or the very next day. A notice for this meeting must be sent to the creditors by registered post.",
+          "specific_actions": [
+            "1. Schedule the members' meeting to pass the voluntary winding up resolution.",
+            "2. Schedule a creditors' meeting for the same day or the next day.",
+            "3. Send a notice of the creditors' meeting via registered post to all creditors, along with the notice for the members' meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The decision to call a members' meeting to propose a voluntary winding up resolution (under Section 304). ENABLES: The Board to present the company's financial statement to the creditors at this meeting (306_CA_2)."
+        },
+        {
+          "activity_id": "306_CA_2",
+          "activity_title": "Board of Directors — Present Company Affairs to Creditors' Meeting — At the meeting",
+          "action_type": "cause to be presented a full statement of the position of the affairs of the company together with a list of creditors of the company, if any, copy of declaration under section 305 and the estimated amount of the claims before such meeting",
+          "compliance_type": "one_time",
+          "obligated_party": "board",
+          "applicable_to": "The Board of Directors of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "before such meeting",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "306_CA_1",
+            "305_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board of Directors of the company shall— cause to be presented a full statement of the position of the affairs of the company together with a list of creditors of the company, if any, copy of declaration under section 305 and the estimated amount of the claims before such meeting; and",
+          "plain_language_summary": "At the creditors' meeting for voluntary winding up, the Board of Directors must present a complete picture of the company's financial health. This includes a full statement of affairs, a list of all creditors, a copy of the Declaration of Solvency (from Section 305), and the estimated value of their claims.",
+          "specific_actions": [
+            "1. Prepare a full statement of the company's financial affairs.",
+            "2. Compile a comprehensive list of all company creditors and the estimated amounts owed.",
+            "3. Ensure a copy of the Declaration of Solvency (under Sec 305) is available.",
+            "4. Present all these documents at the creditors' meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The creditors' meeting must be convened (306_CA_1) and the Declaration of Solvency must be made (305_CA_1). ENABLES: Creditors to make an informed decision on the winding-up process."
+        },
+        {
+          "activity_id": "306_CA_3",
+          "activity_title": "Board of Directors — Appoint a Director to Preside at Creditors' Meeting — At the meeting",
+          "action_type": "appoint one of the directors to preside at the meeting.",
+          "compliance_type": "one_time",
+          "obligated_party": "board",
+          "applicable_to": "The Board of Directors of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "at the meeting",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "306_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Board of Directors of the company shall— appoint one of the directors to preside at the meeting.",
+          "plain_language_summary": "The Board of Directors is required to appoint one of its own directors to act as the chairperson for the creditors' meeting held for the voluntary winding up.",
+          "specific_actions": [
+            "1. Identify a director to preside over the creditors' meeting.",
+            "2. Pass a Board resolution to formally appoint the chosen director as chairperson for the meeting.",
+            "3. Ensure the appointed director presides over the proceedings of the creditors' meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The creditors' meeting must be convened (306_CA_1). ENABLES: The orderly conduct of the creditors' meeting."
+        },
+        {
+          "activity_id": "306_CA_4",
+          "activity_title": "Company — File Application with Tribunal for Winding Up — Within 14 days of creditors' resolution",
+          "action_type": "shall within fourteen days thereafter file an application before the Tribunal.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within fourteen days",
+          "deadline_days": 14,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "pass a resolution that it shall be in the interest of all parties if the company is wound up by the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "the company shall within fourteen days thereafter file an application before the Tribunal.",
+          "plain_language_summary": "If the creditors, by resolution, decide that it's better for the company to be wound up by the Tribunal (NCLT) instead of voluntarily, the company must file an application with the Tribunal within 14 days of that resolution.",
+          "specific_actions": [
+            "1. Obtain a copy of the creditors' resolution requesting winding up by the Tribunal.",
+            "2. Prepare the necessary application for winding up to be filed with the Tribunal.",
+            "3. File the application with the appropriate bench of the Tribunal within the 14-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: A specific resolution passed by two-thirds in value of creditors opting for a Tribunal-led winding up. ENABLES: The initiation of winding-up proceedings before the National Company Law Tribunal."
+        },
+        {
+          "activity_id": "306_CA_5",
+          "activity_title": "Company — File Creditors' Meeting Resolution with Registrar — Within 10 days of passing",
+          "action_type": "shall be given by the company to the Registrar within ten days of the passing thereof.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within ten days",
+          "deadline_days": 10,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "passing thereof",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The notice of any resolution passed at a meeting of creditors in pursuance of this section shall be given by the company to the Registrar within ten days of the passing thereof.",
+          "plain_language_summary": "The company must inform the Registrar of Companies (RoC) about any resolution passed at the creditors' meeting. This notice must be filed with the RoC within 10 days of the resolution being passed.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the resolution passed at the creditors' meeting.",
+            "2. Prepare the prescribed form for notifying the Registrar.",
+            "3. File the notice and the resolution with the Registrar of Companies within the 10-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution must be passed at the creditors' meeting held under this section. ENABLES: The Registrar to update the company's public record regarding the winding-up process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "306_UE_1",
+          "trigger": "Creditors resolve to wind up via Tribunal",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "pass a resolution that it shall be in the interest of all parties if the company is wound up by the Tribunal",
+          "linked_activity_id": "306_CA_4",
+          "response_window": "within fourteen days"
+        },
+        {
+          "event_id": "306_UE_2",
+          "trigger": "Resolution passed at creditors' meeting",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "passing thereof",
+          "linked_activity_id": "306_CA_5",
+          "response_window": "within ten days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "306_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 200000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the company shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to two lakh rupees and the director of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than fifty thousand rupees but which may extend to two lakh rupees, or with both.",
+          "penalty_summary": "The company faces a fine between ₹50,000 and ₹2,00,000 for non-compliance. The defaulting director faces imprisonment up to 6 months, a fine between ₹50,000 and ₹2,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "307",
+      "compliance_activities": [
+        {
+          "activity_id": "307_CA_1",
+          "activity_title": "Company — Publish Winding Up Resolution — Within 14 days of passing",
+          "action_type": "shall within fourteen days of the passing of the resolution give notice of the resolution by advertisement in the Official Gazette and also in a newspaper which is in circulation in the district where the registered office or the principal office of the company is situate.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": "within fourteen days",
+          "deadline_days": 14,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "passing of the resolution",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "304_CA_1",
+            "306_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a company has passed a resolution for voluntary winding up and a resolution under sub-section (3) of section 306 is passed, it shall within fourteen days of the passing of the resolution give notice of the resolution by advertisement in the Official Gazette and also in a newspaper which is in circulation in the district where the registered office or the principal office of the company is situate.",
+          "plain_language_summary": "After a company passes a resolution for voluntary winding up, it must publicize this decision. Within 14 days, the company must advertise the notice of the resolution in both the Official Gazette and a local newspaper circulated in the district of its registered or principal office.",
+          "specific_actions": [
+            "1. Identify the date the winding-up resolution was passed.",
+            "2. Draft the advertisement notice for the resolution.",
+            "3. Arrange for publication in the Official Gazette.",
+            "4. Arrange for publication in a newspaper circulating in the relevant district.",
+            "5. Ensure both publications occur within 14 days of the resolution."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have passed a resolution for voluntary winding up (under Sec 304) and the creditors must have passed a resolution under Sec 306(3). ENABLES: Public notification of the company's winding-up status."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "307_UE_1",
+          "trigger": "Passing of voluntary winding up resolution",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "passing of the resolution",
+          "linked_activity_id": "307_CA_1",
+          "response_window": "within fourteen days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "307_PEN_1",
+          "related_activity_id": "307_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 5000,
+          "per_day_fine_inr": 5000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of sub-section (1), the company and every officer of the company who is in default shall be punishable with fine which may extend to five thousand rupees for every day during which such default continues.",
+          "penalty_summary": "The company and any defaulting officer face a daily fine of up to ₹5,000 for each day the failure to publish the resolution continues."
+        }
+      ]
+    },
+    {
+      "section_no": "310",
+      "compliance_activities": [
+        {
+          "activity_id": "310_CA_1",
+          "activity_title": "Company — Appoint Company Liquidator in General Meeting — During voluntary winding up resolution",
+          "action_type": "shall appoint a Company Liquidator from the panel prepared by the Central Government for the purpose of winding up its affairs and distributing the assets of the company and recommend the fee to be paid to the Company Liquidator.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The company in its general meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "where a resolution of voluntary winding up is passed",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "304_CA_1"
+          ],
+          "enables": [
+            "312_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The company in its general meeting, where a resolution of voluntary winding up is passed, shall appoint a Company Liquidator from the panel prepared by the Central Government for the purpose of winding up its affairs and distributing the assets of the company and recommend the fee to be paid to the Company Liquidator.",
+          "plain_language_summary": "At the same general meeting where the resolution for voluntary winding up is passed, the company must appoint a Company Liquidator. This liquidator must be chosen from a panel approved by the Central Government. The company also needs to recommend the liquidator's fee.",
+          "specific_actions": [
+            "1. Identify a suitable professional from the Central Government's panel of liquidators.",
+            "2. Propose a resolution in the general meeting to appoint the selected Company Liquidator.",
+            "3. Propose a resolution to recommend the fee for the appointed liquidator.",
+            "4. Pass the resolutions in the general meeting."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution for voluntary winding up must be passed (under Sec 304). ENABLES: The formal appointment of a liquidator to manage the winding-up process and notification to the Registrar (312_CA_1)."
+        },
+        {
+          "activity_id": "310_CA_2",
+          "activity_title": "Creditors — Appoint Company Liquidator if members' choice is rejected — At creditors' meeting",
+          "action_type": "shall appoint another Company Liquidator.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "creditors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "where such creditors do not approve the appointment of such Company Liquidator",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "310_CA_1"
+          ],
+          "enables": [
+            "312_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that where such creditors do not approve the appointment of such Company Liquidator, creditors shall appoint another Company Liquidator.",
+          "plain_language_summary": "If the company's creditors do not approve the liquidator appointed by the members, the creditors themselves must appoint a different Company Liquidator. This ensures the creditors have confidence in the person managing the company's assets.",
+          "specific_actions": [
+            "1. Hold a vote at the creditors' meeting on the liquidator appointed by the company.",
+            "2. If the appointment is not approved by a majority in value, propose and vote on an alternative Company Liquidator.",
+            "3. Pass a resolution to appoint the creditors' choice of liquidator."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have first appointed a liquidator (310_CA_1) and the creditors must have rejected that appointment. ENABLES: The appointment of a liquidator trusted by the creditors and notification to the Registrar (312_CA_1)."
+        },
+        {
+          "activity_id": "310_CA_3",
+          "activity_title": "Company Liquidator — File Declaration of Independence — Within 7 days of appointment",
+          "action_type": "shall file a declaration in the prescribed form within seven days of the date of appointment disclosing conflict of interest or lack of independence in respect of his appointment, if any, with the company and the creditors and such obligation shall continue throughout the term of his or its appointment.",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "such liquidator",
+          "deadline_text": "within seven days",
+          "deadline_days": 7,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "On appointment as Company Liquidator",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "310_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "On appointment as Company Liquidator, such liquidator shall file a declaration in the prescribed form within seven days of the date of appointment disclosing conflict of interest or lack of independence in respect of his appointment, if any, with the company and the creditors and such obligation shall continue throughout the term of his or its appointment.",
+          "plain_language_summary": "Within seven days of being appointed, the Company Liquidator must file a formal declaration. This declaration must disclose any potential conflict of interest or lack of independence concerning the company or its creditors. This duty to remain independent and disclose conflicts continues for their entire appointment.",
+          "specific_actions": [
+            "1. Assess any personal or professional relationships that could be a conflict of interest.",
+            "2. Prepare the declaration in the prescribed form.",
+            "3. File the declaration within seven days of the appointment date.",
+            "4. Continuously monitor for and disclose any new conflicts that arise during the winding-up process."
+          ],
+          "dependency_explanation": "REQUIRES: The liquidator must have been formally appointed (310_CA_1 or 310_CA_2). ENABLES: Transparency and trust in the liquidator's impartiality."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_7",
+          "chain_name": "Voluntary Winding Up",
+          "step_no": 3,
+          "activity_id": "310_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "310_UE_1",
+          "trigger": "Appointment as Company Liquidator",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "On appointment as Company Liquidator",
+          "linked_activity_id": "310_CA_3",
+          "response_window": "within seven days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "311",
+      "compliance_activities": [
+        {
+          "activity_id": "311_CA_1",
+          "activity_title": "Company/Creditors — Provide Notice for Liquidator Removal — Before removal",
+          "action_type": "he shall be given a notice in writing stating the grounds of removal from his office by the company or the creditors, as the case may be.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company or the creditors, as the case may be",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where a Company Liquidator is sought to be removed under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where a Company Liquidator is sought to be removed under this section, he shall be given a notice in writing stating the grounds of removal from his office by the company or the creditors, as the case may be.",
+          "plain_language_summary": "If the company or its creditors want to remove a Company Liquidator, they must first provide the liquidator with a written notice. This notice must clearly state the reasons (grounds) for the proposed removal.",
+          "specific_actions": [
+            "1. Draft a written notice detailing the specific grounds for seeking the liquidator's removal.",
+            "2. Serve the notice to the Company Liquidator.",
+            "3. Allow the liquidator time to prepare a reply to the allegations."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the company or creditors to seek the removal of the liquidator. ENABLES: The liquidator to respond to the grounds for removal before a final decision is made."
+        },
+        {
+          "activity_id": "311_CA_2",
+          "activity_title": "Company/Creditors — Fill Vacancy in Office of Liquidator — Upon vacancy",
+          "action_type": "fill the vacancy in the manner specified in that section.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company or the creditors, as the case may be",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "If a vacancy occurs by death, resignation, removal or otherwise in the office of any Company Liquidator",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "310_CA_1"
+          ],
+          "enables": [
+            "312_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "If a vacancy occurs by death, resignation, removal or otherwise in the office of any Company Liquidator appointed under section 310, the company or the creditors, as the case may be, fill the vacancy in the manner specified in that section.",
+          "plain_language_summary": "If the position of the Company Liquidator becomes vacant for any reason (such as death, resignation, or removal), the vacancy must be filled. The same party that made the original appointment (either the company or the creditors) is responsible for appointing a new liquidator, following the same procedure as the initial appointment.",
+          "specific_actions": [
+            "1. Formally recognize that a vacancy in the office of the liquidator has occurred.",
+            "2. The original appointing body (company or creditors) must initiate the process to find a replacement.",
+            "3. Appoint a new liquidator following the rules set out in Section 310."
+          ],
+          "dependency_explanation": "REQUIRES: A vacancy in the office of the Company Liquidator. ENABLES: The continuation of the winding-up process under a new liquidator and notification to the Registrar (312_CA_1)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "311_UE_1",
+          "trigger": "Vacancy in the office of Company Liquidator",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "If a vacancy occurs by death, resignation, removal or otherwise in the office of any Company Liquidator",
+          "linked_activity_id": "311_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "312",
+      "compliance_activities": [
+        {
+          "activity_id": "312_CA_1",
+          "activity_title": "Company — Notify Registrar of Liquidator Appointment/Vacancy — Within 10 days",
+          "action_type": "shall give notice to the Registrar of the appointment of a Company Liquidator along with the name and particulars of the Company Liquidator, of every vacancy occurring in the office of Company Liquidator, and of the name of the Company Liquidator appointed to fill every such vacancy within ten days of such appointment or the occurrence of such vacancy.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "within ten days",
+          "deadline_days": 10,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "appointment or the occurrence of such vacancy",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "310_CA_1",
+            "311_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The company shall give notice to the Registrar of the appointment of a Company Liquidator along with the name and particulars of the Company Liquidator, of every vacancy occurring in the office of Company Liquidator, and of the name of the Company Liquidator appointed to fill every such vacancy within ten days of such appointment or the occurrence of such vacancy.",
+          "plain_language_summary": "The company must inform the Registrar of Companies (RoC) about any changes related to the Company Liquidator. This includes the initial appointment, any vacancy that arises, and the appointment of a new liquidator to fill that vacancy. This notice must be filed with the RoC within 10 days of the event.",
+          "specific_actions": [
+            "1. Note the date of the liquidator's appointment or the date a vacancy occurred.",
+            "2. Prepare the prescribed notice form with the liquidator's name and particulars.",
+            "3. File the notice with the Registrar of Companies within the 10-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment of a liquidator (310_CA_1) or the filling of a vacancy (311_CA_2). ENABLES: The public record at the RoC to be updated with the current liquidator's details."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_7",
+          "chain_name": "Voluntary Winding Up",
+          "step_no": 4,
+          "activity_id": "312_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": false
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "312_UE_1",
+          "trigger": "Appointment of liquidator or occurrence of vacancy",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "appointment or the occurrence of such vacancy",
+          "linked_activity_id": "312_CA_1",
+          "response_window": "within ten days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "312_PEN_1",
+          "related_activity_id": "312_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 500,
+          "per_day_fine_inr": 500,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the

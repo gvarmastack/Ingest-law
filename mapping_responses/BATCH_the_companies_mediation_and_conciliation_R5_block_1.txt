@@ -1,0 +1,57 @@
+```json
+{
+  "batch_id": "the_companies_mediation_and_conciliation_R5",
+  "rule_no": "5",
+  "document": "The Companies (Mediation and Conciliation) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate 469_CA_1 is about laying rules before Parliament, which is a government action. Rule 5 creates a new obligation for private parties to file an application (Form MDC-2) to initiate mediation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Apply for Mediation or Conciliation — When a proceeding is pending",
+    "action_type": "shall be in Form MDC-2 and shall be accompanied with a fee of one thousand rupees",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Parties to any proceeding pending before the Central Government or the Tribunal or the Appellate Tribunal",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Central Government or the Tribunal or the Appellate Tribunal",
+    "form_reference": {
+      "form_no": "Form MDC-2",
+      "filing_mode": null
+    },
+    "events": "A proceeding is pending before the Central Government, Tribunal, or Appellate Tribunal and a party wishes to refer it to mediation or conciliation.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "442"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A proceeding must be pending before the Central Government, Tribunal, or Appellate Tribunal. ENABLES: The appointment of a mediator/conciliator from the panel to resolve the dispute.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The application to the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, for referring the matter pertaining to any proceeding pending before it for mediation or conciliation shall be in Form MDC-2 and shall be accompanied with a fee of one thousand rupees.",
+    "plain_language_summary": "A party to a pending legal proceeding before the MCA, NCLT, or NCLAT must file an application in Form MDC-2, along with a fee of Rs 1,000, to request that the matter be referred to mediation or conciliation.",
+    "specific_actions": [
+      "1. Identify a pending proceeding before the Central Government, Tribunal, or Appellate Tribunal suitable for mediation.",
+      "2. Prepare the application in Form MDC-2.",
+      "3. Arrange for the payment of the application fee of one thousand rupees.",
+      "4. Submit the completed Form MDC-2 and the fee to the relevant authority (Central Government, Tribunal, or Appellate Tribunal)."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Companies (Mediation and Conciliation) Rules, 2016",
+    "authorising_section": "442",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

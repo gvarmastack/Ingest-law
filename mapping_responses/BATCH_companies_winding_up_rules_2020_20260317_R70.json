@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R70",
+  "rule_no": "70",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_68",
+    "activity_title": "Company — Send Forms of Proxies with Meeting Notice — Before the meeting",
+    "action_type": "shall be sent to the creditors and contributories with the notice summoning the meeting",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company summoning a meeting of creditors and contributories",
+    "deadline_text": "with the notice summoning the meeting",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "summoning of a meeting of creditors and contributories",
+    "authority": null,
+    "form_reference": {
+      "form_no": "as_prescribed",
+      "filing_mode": null
+    },
+    "events": "Summoning a meeting of creditors and contributories during winding up",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision to summon a meeting of creditors and contributories. ENABLES: Creditors and contributories to appoint proxies for the meeting.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Forms of proxies shall be sent to the creditors and contributories with the notice summoning the meeting and no name shall be inserted or printed in the form before it is sent.",
+    "plain_language_summary": "When a company calls a meeting for its creditors and contributories, it must send blank proxy forms along with the meeting notice. The company is prohibited from pre-filling any names on the proxy forms before sending them.",
+    "specific_actions": [
+      "1. Prepare the notice for summoning a meeting of creditors and contributories.",
+      "2. Obtain the prescribed blank forms for proxies.",
+      "3. Ensure no names are inserted or printed on the proxy forms.",
+      "4. Send the blank proxy forms together with the meeting notice to all creditors and contributories."
+    ],
+    "source": "rules",
+    "source_rule": "70",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a company calls a meeting for its creditors and contributories, it must send blank proxy forms along with the meeting notice. The company is prohibited from pre-filling any names on the proxy forms before sending them."
+}

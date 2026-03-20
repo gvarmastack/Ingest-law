@@ -1,0 +1,72 @@
+{
+  "batch_id": "the_companies_management_and_administrat_R4",
+  "rule_no": "4",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 4 creates a new obligation for maintaining a register for debenture holders and other security holders, which is distinct from the candidate activities. 88_CA_1 specifically refers to the register of members for equity and preference shares, not debentures or other securities. Therefore, this rule establishes a new, separate compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_88_(AR_1",
+    "activity_title": "Company — Maintain Register of Debenture Holders or Other Security Holders — On an ongoing basis",
+    "action_type": "shall maintain a separate register of debenture holders or security holders, as the case may be, for each type of debentures or other securities in Form No. MGT.2",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every company which issues or allots debentures or any other security",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. MGT.2",
+      "filing_mode": null
+    },
+    "events": "Issue or allotment of debentures or any other security",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "88"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have issued or allotted debentures or other securities. This action is mandated by Section 88 of the Act. ENABLES: Maintaining this register is a prerequisite for inspections and exercising rights related to these securities.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every company which issues or allots debentures or any other security shall maintain a separate register of debenture holders or security holders, as the case may be, for each type of debentures or other securities in Form No. MGT.2.",
+    "plain_language_summary": "Any company that issues or allots debentures or other types of securities must keep a separate register for each type of security holder. This register must be maintained in the format of Form MGT.2.",
+    "specific_actions": [
+      "1. Upon issuing or allotting debentures or other securities, create a separate register for that specific type of security.",
+      "2. Format the register according to the specifications of Form No. MGT.2.",
+      "3. Record the details of each debenture holder or security holder in the respective register.",
+      "4. Keep the register updated as long as the securities are outstanding."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "88",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Any company that issues or allots debentures or other types of securities must keep a separate register for each type of security holder. This register must be maintained in the format of Form MGT.2."
+}

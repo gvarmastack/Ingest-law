@@ -1,0 +1,1012 @@
+{
+  "BATCH_ID": "RULE_BATCH_121",
+  "BATCH_NO": 121,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Registration of Foreign Companies) Rules,",
+  "doc_stem": "the-companies-registration-of-foreign-companies-rules-2014-20260317-161551",
+  "authorising_sections": [
+    "380",
+    "381",
+    "385",
+    "386",
+    "389",
+    "390",
+    "469"
+  ],
+  "rule_count": 4,
+  "rules": [
+    {
+      "rule_no": "11",
+      "rule_title": "Documents to be annexed to prospectus",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The following\ndocuments shall be annexed to the prospectus, namely:-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "any consent to the issue of the prospectus required from any\nperson as an expert;"
+            },
+            {
+              "clause_no": "b",
+              "text": "a copy of contracts for appointment of managing director or\nmanager and in case of a contract not reduced into writing, a\nmemorandum giving full particulars thereof;"
+            },
+            {
+              "clause_no": "c",
+              "text": "a copy of any other material contracts, not entered in the\nordinary course of business, but entered within preceding two\nyears;"
+            },
+            {
+              "clause_no": "d",
+              "text": "a copy of underwriting agreement; and"
+            },
+            {
+              "clause_no": "e",
+              "text": "a copy of power of attorney, if prospectus is signed through\nduly authorized agent of directors."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "",
+            "deadline_text": "within preceding two\nyears",
+            "amount": "preceding two",
+            "unit": "year",
+            "basis": ";"
+          }
+        ],
+        "compliance_signals": [
+          "documents shall be annexed to the prospectus, namely:-"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "380_CA_1",
+          "activity_title": "Foreign Company — Register place of business with Registrar — Within 30 days of establishment",
+          "obligation_text": "Every foreign company shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memo",
+          "plain_language_summary": "A foreign company must register its presence in India by delivering a comprehensive set of documents to the Registrar of Companies within 30 days of e",
+          "specific_actions": [
+            "1. Identify the date of establishment of the first place of business in India.",
+            "2. Compile all required documents, including certified copies of charter/articles, director/secretary list, and authorized representative details.",
+            "3. Prepare and sign the declaration regarding non-conviction of directors."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "380",
+          "_broken": false
+        },
+        {
+          "activity_id": "380_CA_2",
+          "activity_title": "Foreign Company — File return of alterations with Registrar — Within 30 days of alteration",
+          "obligation_text": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section, the foreign company shall, within thirty days of such alteration, deliver to the Registrar for re",
+          "plain_language_summary": "If any changes occur in the documents originally filed with the Registrar (such as company address, directors, or articles), the foreign company must ",
+          "specific_actions": [
+            "1. Monitor for any alterations in the documents previously filed under this section.",
+            "2. Upon an alteration, prepare a return detailing the changes in the prescribed form.",
+            "3. File the return with the Registrar within 30 days of the alteration."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "380_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "380",
+          "_broken": false
+        },
+        {
+          "activity_id": "381_CA_1",
+          "activity_title": "Foreign Company — Prepare and file financial documents with Registrar — Every calendar year",
+          "obligation_text": "Every foreign company shall, in every calendar year,— (a) make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached the",
+          "plain_language_summary": "Every foreign company must prepare a balance sheet and profit and loss account each calendar year and file a copy with the Registrar. This is a key an",
+          "specific_actions": [
+            "1. At the end of each calendar year, prepare the balance sheet and profit & loss account as per prescribed format.",
+            "2. If the documents are not in English, prepare a certified English translation.",
+            "3. Deliver a copy of the financial documents to the Registrar of Companies."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "381_CA_2"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "381",
+          "_broken": false
+        },
+        {
+          "activity_id": "381_CA_2",
+          "activity_title": "Foreign Company — File list of business places in India with Registrar — Annually with financial documents",
+          "obligation_text": "Every foreign company shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business esta",
+          "plain_language_summary": "When filing its annual financial documents, a foreign company must also submit a list of all its places of business in India. This list should be in t",
+          "specific_actions": [
+            "1. Prepare a list of all places of business in India as of the balance sheet date.",
+            "2. Use the prescribed form for this list.",
+            "3. Send the list to the Registrar at the same time as the annual financial documents (from 381_CA_1)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "381_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "381",
+          "_broken": false
+        },
+        {
+          "activity_id": "385_CA_1",
+          "activity_title": "Foreign Company — Pay fees for document registration — Upon filing",
+          "obligation_text": "There shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed.",
+          "plain_language_summary": "A foreign company must pay the prescribed fee to the Registrar of Companies whenever it registers any document as required under Chapter XXII of the C",
+          "specific_actions": [
+            "1. Identify the document required to be filed under Chapter XXII (Companies Incorporated Outside India).",
+            "2. Determine the prescribed fee applicable for that specific document registration.",
+            "3. Make the payment to the Registrar at the time of filing the document."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "385",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "344_CA_1",
+        "379_CA_1",
+        "384_CA_1",
+        "384_CA_2",
+        "384_CA_3",
+        "384_CA_4",
+        "384_CA_5",
+        "333_CA_1",
+        "382_CA_1",
+        "382_CA_2",
+        "382_CA_3"
+      ],
+      "_sections_used": [
+        "380",
+        "381",
+        "385",
+        "386",
+        "389",
+        "390"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "12",
+      "rule_title": "Action for improper use or description as foreign company",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "If\nany person or persons trade or carry on business in any manner\nunder any name or title or description as a foreign company\nregistered under the Act or the rules made thereunder, that person or\neach of those persons shall, unless duly registered as foreign company\nunder the Act and rules made thereunder, shall be liable for\ninvestigation under section 210 of the Act and action consequent upon\nthat investigation shall be taken against that person."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "210"
+        ],
+        "compliance_signals": [
+          "each of those persons shall, unless duly registered as foreign company",
+          "that investigation shall be taken against that person."
+        ],
+        "penalties": [
+          "under the Act and rules made thereunder, shall be liable for"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "210_CA_1",
+          "activity_title": "Central Government — Order investigation on court/tribunal order — On receipt of order",
+          "obligation_text": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated, the Central Government shall order an investigation into the af",
+          "plain_language_summary": "If a court or the National Company Law Tribunal (NCLT) passes an order stating that a company's affairs should be investigated, the Central Government",
+          "specific_actions": [
+            "1. Monitor all court and Tribunal proceedings for any orders directing an investigation into the company's affairs.",
+            "2. Upon receipt of such an order, anticipate the Central Government will appoint inspectors.",
+            "3. Prepare to cooperate fully with the government-ordered investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "210",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "202_CA_1",
+        "202_CA_2",
+        "214_CA_1",
+        "203_CA_1",
+        "203_CA_2",
+        "203_CA_3",
+        "203_CA_4",
+        "209_CA_1"
+      ],
+      "_sections_used": [
+        "210"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "13",
+      "rule_title": "Issue of Indian Depository Receipts (IDRs)",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "For the purposes\n\nof section 390, no company incorporated or to be incorporated outside\nIndia, whether the company has or has not established, or may or may\nnot establish, any place of business in India (hereinafter in this rule\ncalled `issuing company’) shall make an issue of Indian Depository\nReceipts (IDRs) unless such company complies with the conditions\nmentioned under this rule, in addition to the Securities and Exchange\nBoard of India (Issue of Capital and Disclosure Requirements)\nRegulations, 2009 and any directions issued by the Reserve Bank of\nIndia.\nExplanation.- For the purposes of this rule, the term “Indian\nDepository Receipt” (hereinafter referred to as IDR’) means any\ninstrument in the form of a depository receipt created by a Domestic\nDepository in India and authorized by a company incorporated\noutside India making an issue of such depository receipts."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The issuing company shall not issue IDRs unless-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "its pre-issue paid-up capital and free reserves are at least US$\n50 million and it has a minimum average market capitalization\n(during the last three years) in its parent country of at least US$\n100 million;"
+            },
+            {
+              "clause_no": "b",
+              "text": "it has been continuously trading on a stock exchange in its\nparent or home country (the country of incorporation of such\ncompany) for at least three immediately preceding years;"
+            },
+            {
+              "clause_no": "c",
+              "text": "it has a track record of distributable profits in terms of section\n123 of the Act, for at least three out of immediately preceding five\nyears;"
+            },
+            {
+              "clause_no": "d",
+              "text": "It fulfills such other eligibility criteria as may be laid down by\nthe Securities and Exchange Board of India from time to time in\nthis behalf."
+            }
+          ]
+        },
+        {
+          "subsection_no": "3",
+          "text": "The issuing company shall follow the following procedure for\nmaking an issue of IDRs:",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "the issuing company shall, where required, obtain the\nnecessary approvals or exemptions fionw the appropriate\nauthorities from the country of its incorporation under the\nrelevant laws relating to issue of capital and IDRs."
+            },
+            {
+              "clause_no": "b",
+              "text": "issuing company shall obtain prior written approval from the\nSecurities and Exchange Board of India on an application made in\nthis behalf for issue of IDRs along with the issue size."
+            },
+            {
+              "clause_no": "c",
+              "text": "an application under clause (b) shall be made to the Securities\nand Exchange Board of India (along with draft prospectus) at least\nninety days prior to the opening date of the IDRs issue, in such\nform , along with such fee and furnishing such information as\nmay be specified by the Securities and Exchange Board of India\nfrom time to time:\nProvided that the issuing company shall also file with the\nSecurities and Exchange Board of India, through a Merchant\nBanker, a due diligence report along with the application under\nclause (b) in the form specified by the Securities and Exchange\nBoard of India."
+            },
+            {
+              "clause_no": "d",
+              "text": "the Securities and Exchange Board of India may, within a\nperiod of thirty days of receipt of an application under clause (c),\ncall for such further information, and explanations, as it may\ndeem necessary, for disposal of such application and shall dispose\nthe application within a period of thirty days of receipt of further\ninformation or explanation:\nProvided that if within a period of sixty days from the date of\nsubmission of application or draft prospectus, the Securities and\nExchange Board of India specifies any changes to be made in the\n\ndraft prospectus, the prospectus shall not be filed with the\nSecurities and Exchange Board of India or Registrar of Companies\nunless such changes have been incorporated therein."
+            },
+            {
+              "clause_no": "e",
+              "text": "the issuing company shall on approval being granted by the\nSecurities and Exchange Board of India to an application under\nclause (b), pay to the Securities and Exchange Board of India an\nissue fee as may be prescribed from time to time by the Securities\nand Exchange Board of India."
+            },
+            {
+              "clause_no": "f",
+              "text": "the issuing company shall file a prospectus, certified by two\nauthorized signatories of the issuing company, one of whom shall\nbe a whole-time director and other the Chief Financial Officer;\nstating the particulars of the resolution of the Board by which it\nwas approved with the Securities and Exchange Board of India\nand Registrar of Companies, New Delhi before such issue:\nProvided that at the time of filing of said prospectus with the\nRegistrar of Companies, New Delhi, a copy of approval granted by\nthe Securities and Exchange Board of India and the statement of\nfees paid by the Issuing Company to the Securities and Exchange\nBoard of India shall also be attached."
+            },
+            {
+              "clause_no": "g",
+              "text": "the prospectus to be filed with the Securities and Exchange\nBoard of India and the Registrar of Companies, New Delhi shall\ncontain the particulars as prescribed in sub-rule (8) and shall be\nsigned by all the whole-time directors of the issuing company, and\nthe Chief Financial Officer."
+            },
+            {
+              "clause_no": "h",
+              "text": "the issuing company shall appoint an overseas custodian bank,\na Domestic Depository and a Merchant Banker for the purpose of\nissue of IDRs."
+            },
+            {
+              "clause_no": "i",
+              "text": "the issuing company may appoint underwriters registered with\nthe Securities and Exchange Board of India to underwrite the\n\nissue of IDRs."
+            },
+            {
+              "clause_no": "j",
+              "text": "the issuing company shall deliver the underlying equity shares\nor cause them to be delivered to an Overseas Custodian Bank and\nthe said bank shall authorize the domestic depository to issue\nIDRs."
+            },
+            {
+              "clause_no": "k",
+              "text": "the issuing company shall obtain in-principle listing\npermission from one or more stock exchanges having nationwide\ntrading terminals in India.\nExplanation– For the purposes of this rule,-"
+            },
+            {
+              "clause_no": "i",
+              "text": "“Domestic Depository” means custodian of securities\nregistered with the Securities and Exchange Board of India\nand authorized by the issuing company to issue IDRs."
+            },
+            {
+              "clause_no": "ii",
+              "text": "“Merchant Banker” means a Merchant Banker as defined\nin sub-regulation (cb) of regulation 2 of the Securities and\nExchange Board (Merchant Bankers) Regulations, 1992.",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "“Overseas Custodian Bank” means a banking company\nwhich is established in a country outside India and which\nacts as custodian for the equity shares of Issuing Company,\nagainst which IDRs are proposed to be issued by having a\ncustodial arrangement or agreement with the Domestic\nDepository or by establishing a place of business in India."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subsection_no": "4",
+          "text": "The Merchant Banker to the issue of IDRs shall deliver for\nregistration the following documents or information to the Securities\nand Exchange Board of India and Registrar of Companies at New\nDelhi, namely:-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "instrument constituting or defining the constitution of the\nissuing company;"
+            },
+            {
+              "clause_no": "b",
+              "text": "the enactments or provisions having the force of law by or\nunder which the incorporation of the Issuing company was\neffected, a copy of such provisions attested by an officer of the\ncompany be annexed;"
+            },
+            {
+              "clause_no": "c",
+              "text": "if the issuing company has established place of business in\nIndia, address of its principal office in India;"
+            },
+            {
+              "clause_no": "d",
+              "text": "if the issuing company does not establish a principal place of\nbusiness in India, an address in India where the said instrument,\nenactments or provision or copies thereof are available for public\ninspection, and if these are not in English, a translation thereof\ncertified by a key managerial personnel of the Issuing company\nshall be kept for public inspection;"
+            },
+            {
+              "clause_no": "e",
+              "text": "a certified copy of the certificate of incorporation of the\nissuing company in the country in which it is incorporated;"
+            },
+            {
+              "clause_no": "f",
+              "text": "the copies of the agreements entered into between the issuing\ncompany, the overseas custodian bank, the Domestic Depository,\nwhich shall inter alia specify the rights to be passed on to the IDR\nholders;"
+            },
+            {
+              "clause_no": "g",
+              "text": "if any document or any portion thereof required to be filed\nwith the Securities and Exchange Board of India or the Registrar\nof Companies is not in English language, a translation of that\ndocument or portion thereof in English, certified by a key\nmanagerial personnel of the company to be correct and attested\nby an authorized officer of the Embassy or Consulate of that\ncountry in India, shall be attached to each copy of the document."
+            }
+          ]
+        },
+        {
+          "subsection_no": "5",
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "No application form for the securities of the issuing company\nshall be issued unless the form is accompanied by a memorandum\ncontaining the salient features of prospectus in the specified form."
+            },
+            {
+              "clause_no": "b",
+              "text": "An application form can be issued without the memorandum as\nspecified in clause (a), if it is issued in connection with an invitation to\nenter into an underwriting agreement with respect to the IDRs."
+            },
+            {
+              "clause_no": "c",
+              "text": "The prospectus %r subscription of IDRs of the Issuing company\nwhich includes a statement purporting to be made by an expert shall\nnot be circulated, issued or distributed in India or abroad unless a\nstatement that the expert has given his written consent to the issue\nthereof and has not withdrawn such consent before the delivery of a\ncopy of the prospectus to the Securities and Exchange Board of India\nand the Registrar of Companies, New Delhi, appears on the prospectus."
+            },
+            {
+              "clause_no": "d",
+              "text": "The provisions of the Act shall apply for all liabilities for misstatements in prospectus or punishment for fraudulently inducing\npersons to invest money in IDRs."
+            },
+            {
+              "clause_no": "e",
+              "text": "The person(s) responsible for issue of the prospectus shall not incur\nany liability by reason of any noncompliance with or contravention of\nany provision of this rule, if-"
+            },
+            {
+              "clause_no": "i",
+              "text": "as regards any matter not disclosed, he proves that he had no\nknowledge thereof; or"
+            },
+            {
+              "clause_no": "ii",
+              "text": "the contravention arose in respect of such matters which in\nthe opinion of the Central Government or the Securities and\nExchange Board of India were not material."
+            }
+          ]
+        },
+        {
+          "subsection_no": "6",
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "A holder of IDRs may transfer the IDRs, may ask the Domestic\nDepository to redeem them or any person may seek reissuance of IDRs\nby conversion of underlying equity shares, subject to the provisions of\nthe Foreign Exchange Management Act, 1999, the Securities and\nExchange Board of India Act, 1992, or the rules, regulations or\nguidelines issued under these Acts, or any other law for the time being\nin force;"
+            },
+            {
+              "clause_no": "b",
+              "text": "In case of redemption, Domestic Depository shall request the\nOverseas Custodian Bank to get the corresponding underlying equity\nshares released in favour of the holder of IDRs for being sold directly\non behalf of holder of IDRs, or being transferred in the books of\nIssuing company in the name of holder of IDRs and a copy of such\nrequest shall be sent to the issuing company for information."
+            },
+            {
+              "clause_no": "c",
+              "text": "A holder of IDRs may, at any time, nominate a person to whom his\nIDRs shall vest in the event of his death and Form FC-5 may be used\nfor this purpose."
+            }
+          ]
+        },
+        {
+          "subsection_no": "7",
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "The repatriation of the proceeds of issue of IDRs shall be subject\nto laws for the time being in force relating to export of foreign\nexchange."
+            },
+            {
+              "clause_no": "b",
+              "text": "The number of underlying equity shares offered in a financial year\nthrough IDR offerings shall not exceed twenty five per cent of the post\nissue number of equity shares of the company."
+            },
+            {
+              "clause_no": "c",
+              "text": "Notwithstanding the denomination of securities of an Issuing\ncompany, the IDRs issued by it shall be denominated in Indian Rupees."
+            },
+            {
+              "clause_no": "d",
+              "text": "The IDRs issued under this Rule shall be listed on the recognized\nStock Exchange(s) in India as specified in clause (k) of sub-rule (3) and\nsuch IDRs may be purchased, possessed and freely transferred by a\nperson resident in India as defined in section 2(v) of the Foreign\nExchange Management Act, 1999, subject to the provisions of the said\nAct:\nProvided that the IDRs issued by an Issuing company may be\npurchased, possessed and transferred by a person other than a person\nresident in India if such Issuing company obtains specific approval\nfrom Reserve Bank of India in this regard or complies with any policy\nor guidelines that may be issued by Reserve Bank of India on the\nsubject matter;"
+            },
+            {
+              "clause_no": "e",
+              "text": "Every issuing company shall comply with such continuous\ndisclosure requirements as may be specified by the Securities and\nExchange Board of India in this regard."
+            },
+            {
+              "clause_no": "f",
+              "text": "On the receipt of dividend or other corporate action on the IDRs as\nspecified in the agreements between the Issuing company and the\nDomestic Depository, the Domestic Depository shall distribute them to\nthe IDR holders in proportion to their holdings of IDRs."
+            }
+          ]
+        },
+        {
+          "subsection_no": "8",
+          "text": "The prospectus or letter of offer shall, inter alia, contain the\nfollowing particulars, namely:-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "General information-"
+            },
+            {
+              "clause_no": "i",
+              "text": "Name and address of the registered office of the company;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "name and address of the Domestic Depository, the Overseas\nCustodian Bank with the address of its office in India, the\nMerchant Banker, the underwriter to the issue and any other\nintermediary which may be appointed in connection with the\nissue of IDRs;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "names and addresses of Stock Exchanges where applications\nare made or proposed to be made for listing of the IDRs;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "the provisions relating to punishment for fictitious\napplications;"
+            },
+            {
+              "clause_no": "v",
+              "text": "statement or declaration for refund of excess subscription;"
+            },
+            {
+              "clause_no": "vi",
+              "text": "declaration about issue of allotment letters or certificates or\nIDRs within the stipulated period;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "date of opening of issue;"
+                },
+                {
+                  "sub_clause_no": "viii",
+                  "text": "date of closing of issue;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ix",
+              "text": "date of earliest closing of the issue;"
+            },
+            {
+              "clause_no": "x",
+              "text": "declaration by the Merchant Banker with regard to adequacy\nof resources of underwriters to discharge their respective\nobligations, in case of being required to do so;"
+            },
+            {
+              "clause_no": "xi",
+              "text": "a statement by the Issuing company that all moneys received\nout of issue of IDRs shall be transferred to a separate domestic\nbank account, name and address of the bank and the nature and\nnumber of the account to which the amount shall be credited;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "xii",
+                  "text": "the details of proposed utilisation of the proceeds of the IDR\nissue."
+                }
+              ]
+            },
+            {
+              "clause_no": "b",
+              "text": "Capital Structure of the Company– The authorized, issued,\nsubscribed and paid-up capital of the issuing company;"
+            },
+            {
+              "clause_no": "c",
+              "text": "Terms of the issue–"
+            },
+            {
+              "clause_no": "i",
+              "text": "rights of the IDR holders against the underlying securities;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "details of availability of prospectus and forms, i.e., date, time,\nplace etc;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "amount and mode of payment seeking issue of IDRs; and"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "any special tax benefits for the Issuing company and holders\nof IDRs in India."
+            },
+            {
+              "clause_no": "d",
+              "text": "Particulars of Issue-"
+            },
+            {
+              "clause_no": "i",
+              "text": "the objects of the issue;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "the cost of the Project, if any; and",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "the means of financing the projects, if any including\ncontribution by promoters."
+                }
+              ]
+            },
+            {
+              "clause_no": "e",
+              "text": "Company, Management and Project-"
+            },
+            {
+              "clause_no": "i",
+              "text": "the main objects, history and present business of the company;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "the Promoters or parent group or owner group and their\nbackground:\nProvided that in case there are no identifiable promoters, the\nnames, addresses and other particulars as may be specified by the\nSecurities and Exchange Board of India of all the persons who\nhold five percent. or more equity share capital of the company\nshall be disclosed;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "the subsidiaries of the company, if any;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "the particulars of the Management or Board (i.e. Name and\ncomplete address(es) of Directors, Manager, Managing Director or\nother principal officers of the company);"
+            },
+            {
+              "clause_no": "v",
+              "text": "the location of the project, if any;"
+            },
+            {
+              "clause_no": "vi",
+              "text": "the details of plant and machinery, infrastructure facilities,\ntechnology etc., where applicable;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "the schedule of implementation of project and progress made\nso far, if applicable;"
+                },
+                {
+                  "sub_clause_no": "viii",
+                  "text": "nature of product(s), consumer(s), industrial users;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ix",
+              "text": "the particulars of legal, financial and other defaults, if any;"
+            },
+            {
+              "clause_no": "x",
+              "text": "the risk factors to the issue as perceived; and"
+            },
+            {
+              "clause_no": "xi",
+              "text": "consent of the Merchant Bankers, Overseas Custodian Bank,\nthe Domestic Depository and all other intermediaries associated\nwith the issue of IDRs.",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "xii",
+                  "text": "the information, as may be specified by the Securities and\nExchange Board of India, in respect of listing, trading record or\nhistory of the Issuing company on all the stock exchanges,\nwhether situated in its parent country or elsewhere."
+                }
+              ]
+            },
+            {
+              "clause_no": "f",
+              "text": "Report-"
+            },
+            {
+              "clause_no": "i",
+              "text": "Where the law of a country, in which the Issuing company is\nincorporated, requires annual statutory audit of the accounts of the\nIssuing company, a report by the statutory auditor of the Issuing\ncompany, in such form as may be specified by the Securities and\nExchange Board of India on –\n(A) the audited financial statements of the Issuing company in\nrespect of three financial years immediately preceding the date of\nprospectus;\n(B) the interim audited financial statements in respect of the\nperiod ending on a date which is less than 180 days prior to the\ndate of opening of the issue, if the gap between the ending date of\nthe latest audited financial statements disclosed under clause (A)\nand the date of the opening of the issue is more than 180 days:\nProvided that if the gap between such date of latest audited\nfinancial statements and the date of opening of issue is 180 days\nor less, the requirement under item (B) shall be deemed to be\ncomplied with, if a statement, as may be specified by the\nSecurities and Exchange Board of India, in respect of material\nchanges in the financial position of Issuing company for such gap\nis disclosed in the Prospectus:\nProvided further that in case of an Issuing company which is a\nforeign bank incorporated outside India and which is regulated\nby a member of the Bank for International Settlements or a\nmember of the International Organization of Securities\n\nCommissions which is a signatory to a Multilateral Memorandum\nof Understanding, the requirement under this paragraph, in\nrespect of period beginning with last date of period for which the\nlatest audited financial statements are made and the date of\nopening of the issue shall be satisfied, if the relevant financial\nstatements are based on limited review report of such statutory\nauditor;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "Where the law of the country, in which the Issuing company is\nincorporated, does not require annual statutory audit of the accounts\nof the Issuing company, a report, in such form as may be specified by\nthe Securities And Exchange Board of India, certified by a Chartered\nAccountant in practice within the terms and meaning of the Chartered\nAccountants Act, 1949 on –\n(A) the financial statements of the Issuing company, in particular\non the profits and losses for each of the three financial years\nimmediately preceding the date of prospectus and upon the assets\nand liabilities of the issuing company; and\n(B) the interim financial statements in respect of the period\nending on a date which is less than one hundred and eighty days\nprior to the date of opening of the issue have to be included in\nreport, if the gap between the ending date of the latest financial\nstatements disclosed under item (A) and the date of the opening of\nthe issue is more than one hundred and eighty days:\nProvided that if the gap between such date of latest audited\nfinancial statements and the date of opening of issue is one\nhundred and eighty days or less, the requirement under item (B)\nshall be deemed to be complied with if a statement, as may be\nspecified by the Securities And Exchange Board of India, in\nrespect of changes in the financial position of issuing company for\nsuch gap is disclosed in the Prospectus.",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "the gap between date of opening of issue and date of reports\nspecified under sub-clauses (i) and (ii) shall not exceed one hundred\nand twenty days;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "If the proceeds of the IDR issue are used for investing in other\nbody(ies) corporate, then following details of such body(ies) corporate\nshall be given-\n(A) the Name and address(es) of the bodies corporate;\n(B) the reports stated in sub-clauses (i) and (ii), as the case may be,\nin respect of such body (ies) corporate also.”"
+            },
+            {
+              "clause_no": "g",
+              "text": "Other Information-"
+            },
+            {
+              "clause_no": "i",
+              "text": "the Minimum subscription for the issue;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "the fees and expenses payable to the intermediaries involved in the\nissue of IDRs;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "the declaration with regard to compliance with the Foreign\nExchange Management Act, 1999."
+                }
+              ]
+            },
+            {
+              "clause_no": "h",
+              "text": "Inspection of DocumentsThe Place at which inspection of the offer documents, the financial\nstatements and auditor’s report thereof shall be allowed during the\nnormal business hours; and"
+            },
+            {
+              "clause_no": "i",
+              "text": "any other information as specified by the Securities and Exchange\nBoard of India or the Income-tax Authorities or the Reserve Bank of\nIndia or other regulatory authorities from time to time.\n[FN 1/23/2013-CL-V]\nRENUKA KUMAR, Jt. Secy.\n\nAccess complete Bare Act here. To research Section and sub-section\nwise judgments, visit here.\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\nSubscribe Now\nCorporate Plan\nDashboard/OnePage\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\nWeekly Bulletins\n\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\nFacebook\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\nSubscribe Daily Email Newsletter\nReferences:"
+            }
+          ]
+        }
+      ],
+      "provisos": [
+        "Provided that the issuing company shall also file with the Securities and Exchange Board of India, through a Merchant Banker, a due diligence report along with the application under clause (b) in the form specified by the Securities and Exchange Board of India. (d) the Securities and Exchange Board of India may, within a period of thirty days of receipt of an application under clause (c), call for such further information, and explanations, as it may deem necessary, for disposal of such application and shall dispose the application within a period of thirty days of receipt of further information or explanation:",
+        "Provided that if within a period of sixty days from the date of submission of application or draft prospectus, the Securities and Exchange Board of India specifies any changes to be made in the",
+        "Provided that at the time of filing of said prospectus with the Registrar of Companies, New Delhi, a copy of approval granted by the Securities and Exchange Board of India and the statement of fees paid by the Issuing Company to the Securities and Exchange Board of India shall also be attached. (g) the prospectus to be filed with the Securities and Exchange Board of India and the Registrar of Companies, New Delhi shall contain the particulars as prescribed in sub-rule (8) and shall be signed by all the whole-time directors of the issuing company, and the Chief Financial Officer. (h) the issuing company shall appoint an overseas custodian bank, a Domestic Depository and a Merchant Banker for the purpose of issue of IDRs. (i) the issuing company may appoint underwriters registered with the Securities and Exchange Board of India to underwrite the",
+        "Provided that the IDRs issued by an Issuing company may be purchased, possessed and transferred by a person other than a person resident in India if such Issuing company obtains specific approval from Reserve Bank of India in this regard or complies with any policy or guidelines that may be issued by Reserve Bank of India on the subject matter;",
+        "Provided that in case there are no identifiable promoters, the names, addresses and other particulars as may be specified by the Securities and Exchange Board of India of all the persons who hold five percent. or more equity share capital of the company shall be disclosed; (iii) the subsidiaries of the company, if any; (iv) the particulars of the Management or Board (i.e. Name and complete address(es) of Directors, Manager, Managing Director or other principal officers of the company); (v) the location of the project, if any; (vi) the details of plant and machinery, infrastructure facilities, technology etc., where applicable; (vii) the schedule of implementation of project and progress made so far, if applicable; (viii) nature of product(s), consumer(s), industrial users; (ix) the particulars of legal, financial and other defaults, if any; (x) the risk factors to the issue as perceived; and (xi) consent of the Merchant Bankers, Overseas Custodian Bank, the Domestic Depository and all other intermediaries associated with the issue of IDRs.",
+        "Provided that if the gap between such date of latest audited financial statements and the date of opening of issue is 180 days or less, the requirement under item (B) shall be deemed to be complied with, if a statement, as may be specified by the Securities and Exchange Board of India, in respect of material changes in the financial position of Issuing company for such gap is disclosed in the Prospectus:",
+        "Provided further that in case of an Issuing company which is a foreign bank incorporated outside India and which is regulated by a member of the Bank for International Settlements or a member of the International Organization of Securities",
+        "Provided that if the gap between such date of latest audited financial statements and the date of opening of issue is one hundred and eighty days or less, the requirement under item (B) shall be deemed to be complied with if a statement, as may be specified by the Securities And Exchange Board of India, in respect of changes in the financial position of issuing company for such gap is disclosed in the Prospectus."
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "390",
+          "123",
+          "2"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "3",
+            "deadline_text": "within a\nperiod of thirty days",
+            "amount": "a\nperiod of thirty",
+            "unit": "day",
+            "basis": "of receipt of an application under clause (c),\ncall for such further information"
+          },
+          {
+            "sub_rule_no": "3",
+            "deadline_text": "within a period of thirty days",
+            "amount": "a period of thirty",
+            "unit": "day",
+            "basis": "of receipt of further\ninformation or explanation:\nProvided that if within a peri"
+          },
+          {
+            "sub_rule_no": "3",
+            "deadline_text": "within a period of sixty days",
+            "amount": "a period of sixty",
+            "unit": "day",
+            "basis": "from the date of\nsubmission of application or draft prospectus, the Securities a"
+          }
+        ],
+        "form_references": [
+          "OF",
+          "SPECIF",
+          "FOR",
+          "IS",
+          "CAN",
+          "FC-5",
+          "AS"
+        ],
+        "compliance_signals": [
+          "called `issuing company’) shall make an issue of Indian Depository",
+          "(2) The issuing company shall not issue IDRs unless-",
+          "(3) The issuing company shall follow the following procedure for",
+          "(a) the issuing company shall, where required, obtain the",
+          "(b) issuing company shall obtain prior written approval from the",
+          "(c) an application under clause (b) shall be made to the Securities",
+          "Provided that the issuing company shall also file with the",
+          "deem necessary, for disposal of such application and shall dispose",
+          "draft prospectus, the prospectus shall not be filed with the",
+          "(e) the issuing company shall on approval being granted by the",
+          "(f) the issuing company shall file a prospectus, certified by two",
+          "authorized signatories of the issuing company, one of whom shall",
+          "Board of India shall also be attached.",
+          "Board of India and the Registrar of Companies, New Delhi shall",
+          "contain the particulars as prescribed in sub-rule (8) and shall be",
+          "(h) the issuing company shall appoint an overseas custodian bank,",
+          "(j) the issuing company shall deliver the underlying equity shares",
+          "the said bank shall authorize the domestic depository to issue",
+          "(k) the issuing company shall obtain in-principle listing",
+          "(4) The Merchant Banker to the issue of IDRs shall deliver for",
+          "shall be kept for public inspection;",
+          "which shall inter alia specify the rights to be passed on to the IDR",
+          "country in India, shall be attached to each copy of the document.",
+          "shall be issued unless the form is accompanied by a memorandum",
+          "which includes a statement purporting to be made by an expert shall",
+          "(d) The provisions of the Act shall apply for all liabilities for misstatements in prospectus or punishment for fraudulently inducing",
+          "(e) The person(s) responsible for issue of the prospectus shall not incur",
+          "(b) In case of redemption, Domestic Depository shall request the",
+          "request shall be sent to the issuing company for information.",
+          "IDRs shall vest in the event of his death and Form FC-5 may be used",
+          "(7) (a) The repatriation of the proceeds of issue of IDRs shall be subject",
+          "through IDR offerings shall not exceed twenty five per cent of the post",
+          "company, the IDRs issued by it shall be denominated in Indian Rupees.",
+          "(d) The IDRs issued under this Rule shall be listed on the recognized",
+          "(e) Every issuing company shall comply with such continuous",
+          "Domestic Depository, the Domestic Depository shall distribute them to",
+          "(8) The prospectus or letter of offer shall, inter alia, contain the",
+          "out of issue of IDRs shall be transferred to a separate domestic",
+          "number of the account to which the amount shall be credited;",
+          "opening of the issue shall be satisfied, if the relevant financial",
+          "specified under sub-clauses (i) and (ii) shall not exceed one hundred",
+          "statements and auditor’s report thereof shall be allowed during the"
+        ],
+        "provisos": [
+          "Provided that the issuing company shall also file with the Securities and Exchange Board of India, through a Merchant Banker, a due diligence report along with the application under clause (b) in the form specified by the Securities and Exchange Board of India. (d) the Securities and Exchange Board of India may, within a period of thirty days of receipt of an application under clause (c), call for such further information, and explanations, as it may deem necessary, for disposal of such application and shall dispose the application within a period of thirty days of receipt of further information or explanation:",
+          "Provided that if within a period of sixty days from the date of submission of application or draft prospectus, the Securities and Exchange Board of India specifies any changes to be made in the",
+          "Provided that at the time of filing of said prospectus with the Registrar of Companies, New Delhi, a copy of approval granted by the Securities and Exchange Board of India and the statement of fees paid by the Issuing Company to the Securities and Exchange Board of India shall also be attached. (g) the prospectus to be filed with the Securities and Exchange Board of India and the Registrar of Companies, New Delhi shall contain the particulars as prescribed in sub-rule (8) and shall be signed by all the whole-time directors of the issuing company, and the Chief Financial Officer. (h) the issuing company shall appoint an overseas custodian bank, a Domestic Depository and a Merchant Banker for the purpose of issue of IDRs. (i) the issuing company may appoint underwriters registered with the Securities and Exchange Board of India to underwrite the",
+          "Provided that the IDRs issued by an Issuing company may be purchased, possessed and transferred by a person other than a person resident in India if such Issuing company obtains specific approval from Reserve Bank of India in this regard or complies with any policy or guidelines that may be issued by Reserve Bank of India on the subject matter;",
+          "Provided that in case there are no identifiable promoters, the names, addresses and other particulars as may be specified by the Securities and Exchange Board of India of all the persons who hold five percent. or more equity share capital of the company shall be disclosed; (iii) the subsidiaries of the company, if any; (iv) the particulars of the Management or Board (i.e. Name and complete address(es) of Directors, Manager, Managing Director or other principal officers of the company); (v) the location of the project, if any; (vi) the details of plant and machinery, infrastructure facilities, technology etc., where applicable; (vii) the schedule of implementation of project and progress made so far, if applicable; (viii) nature of product(s), consumer(s), industrial users; (ix) the particulars of legal, financial and other defaults, if any; (x) the risk factors to the issue as perceived; and (xi) consent of the Merchant Bankers, Overseas Custodian Bank, the Domestic Depository and all other intermediaries associated with the issue of IDRs.",
+          "Provided that if the gap between such date of latest audited financial statements and the date of opening of issue is 180 days or less, the requirement under item (B) shall be deemed to be complied with, if a statement, as may be specified by the Securities and Exchange Board of India, in respect of material changes in the financial position of Issuing company for such gap is disclosed in the Prospectus:",
+          "Provided further that in case of an Issuing company which is a foreign bank incorporated outside India and which is regulated by a member of the Bank for International Settlements or a member of the International Organization of Securities",
+          "Provided that if the gap between such date of latest audited financial statements and the date of opening of issue is one hundred and eighty days or less, the requirement under item (B) shall be deemed to be complied with if a statement, as may be specified by the Securities And Exchange Board of India, in respect of changes in the financial position of issuing company for such gap is disclosed in the Prospectus."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "390",
+        "123",
+        "2"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "1",
+      "rule_title": "Last amended on 12",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "08.[↩]\n\nAmendment Rules, 2021 vide Notification No. G.S.R. 538(E)\ndated 5th August, 2021, w.e.f. 05.08.2021.[↩]\n\nCompanies) Amendment Rules, 2023 vide Notification No. G.S.R.\n36(E) dated 20th January, 2023, w.e.f. 23.01.2023, for the words:\n“(c) father’s name or mother’s name and spouse’s\nname;”.[↩]\n\nCompanies) Amendment Rules, 2024 vide Notification No. G.S.R.\n491(E) dated 12th August, 2024, w.e.f. 09.09.2024, for the word\n“registrar”.[↩]\n\nAmendment Rules, 2024 vide Notification No. G.S.R. 491(E)\ndated 12th August, 2024, w.e.f. 09.09.2024.[↩]"
+        }
+      ],
+      "_candidates": [
+        {
+          "activity_id": "380_CA_1",
+          "activity_title": "Foreign Company — Register place of business with Registrar — Within 30 days of establishment",
+          "obligation_text": "Every foreign company shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memo",
+          "plain_language_summary": "A foreign company must register its presence in India by delivering a comprehensive set of documents to the Registrar of Companies within 30 days of e",
+          "specific_actions": [
+            "1. Identify the date of establishment of the first place of business in India.",
+            "2. Compile all required documents, including certified copies of charter/articles, director/secretary list, and authorized representative details.",
+            "3. Prepare and sign the declaration regarding non-conviction of directors."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "380",
+          "_broken": false
+        },
+        {
+          "activity_id": "380_CA_2",
+          "activity_title": "Foreign Company — File return of alterations with Registrar — Within 30 days of alteration",
+          "obligation_text": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section, the foreign company shall, within thirty days of such alteration, deliver to the Registrar for re",
+          "plain_language_summary": "If any changes occur in the documents originally filed with the Registrar (such as company address, directors, or articles), the foreign company must ",
+          "specific_actions": [
+            "1. Monitor for any alterations in the documents previously filed under this section.",
+            "2. Upon an alteration, prepare a return detailing the changes in the prescribed form.",
+            "3. File the return with the Registrar within 30 days of the alteration."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "380_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "380",
+          "_broken": false
+        },
+        {
+          "activity_id": "381_CA_1",
+          "activity_title": "Foreign Company — Prepare and file financial documents with Registrar — Every calendar year",
+          "obligation_text": "Every foreign company shall, in every calendar year,— (a) make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached the",
+          "plain_language_summary": "Every foreign company must prepare a balance sheet and profit and loss account each calendar year and file a copy with the Registrar. This is a key an",
+          "specific_actions": [
+            "1. At the end of each calendar year, prepare the balance sheet and profit & loss account as per prescribed format.",
+            "2. If the documents are not in English, prepare a certified English translation.",
+            "3. Deliver a copy of the financial documents to the Registrar of Companies."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "381_CA_2"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "381",
+          "_broken": false
+        },
+        {
+          "activity_id": "381_CA_2",
+          "activity_title": "Foreign Company — File list of business places in India with Registrar — Annually with financial documents",
+          "obligation_text": "Every foreign company shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business esta",
+          "plain_language_summary": "When filing its annual financial documents, a foreign company must also submit a list of all its places of business in India. This list should be in t",
+          "specific_actions": [
+            "1. Prepare a list of all places of business in India as of the balance sheet date.",
+            "2. Use the prescribed form for this list.",
+            "3. Send the list to the Registrar at the same time as the annual financial documents (from 381_CA_1)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "381_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "381",
+          "_broken": false
+        },
+        {
+          "activity_id": "385_CA_1",
+          "activity_title": "Foreign Company — Pay fees for document registration — Upon filing",
+          "obligation_text": "There shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed.",
+          "plain_language_summary": "A foreign company must pay the prescribed fee to the Registrar of Companies whenever it registers any document as required under Chapter XXII of the C",
+          "specific_actions": [
+            "1. Identify the document required to be filed under Chapter XXII (Companies Incorporated Outside India).",
+            "2. Determine the prescribed fee applicable for that specific document registration.",
+            "3. Make the payment to the Registrar at the time of filing the document."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "385",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "344_CA_1",
+        "379_CA_1",
+        "384_CA_1",
+        "384_CA_2",
+        "384_CA_3",
+        "384_CA_4",
+        "384_CA_5",
+        "333_CA_1",
+        "382_CA_1",
+        "382_CA_2",
+        "382_CA_3"
+      ],
+      "_sections_used": [
+        "380",
+        "381",
+        "385",
+        "386",
+        "389",
+        "390"
+      ],
+      "_pool_source": "doc_refs"
+    }
+  ]
+}

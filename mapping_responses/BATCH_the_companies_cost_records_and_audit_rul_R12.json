@@ -1,0 +1,66 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R12",
+  "rule_no": "12",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 12 details the methodology for maintaining records of quality control expenses. The primary obligation is to 'maintain adequate records'. None of the candidate activities, which relate to the appointment of a cost auditor, compliance with auditing standards, providing assistance to the auditor, or submitting the audit report, cover the specific action of maintaining cost records for quality control. Therefore, this rule creates a new, distinct compliance obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_3",
+    "activity_title": "Company — Maintain Records of Quality Control Expenses — Ongoing",
+    "action_type": "shall maintain adequate records to indicate the expenses incurred in respect of quality control department or cost centre or service centre for goods or services under reference",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under the Act.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing business operations involving quality control activities.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148. ENABLES: Proper maintenance of these records is a prerequisite for the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Adequate records shall be maintained to indicate the expenses incurred in respect of quality control department or cost centre or service centre for goods or services under reference.",
+    "plain_language_summary": "A company must keep detailed records of all expenses related to its quality control department or activities. If these services are shared across different products, the cost allocation must be fair, reasonable, and consistent. These records are essential for cost audits.",
+    "specific_actions": [
+      "1. Maintain records of all expenses for the quality control department, cost centre, or service centre.",
+      "2. If quality control services are used for multiple goods or services, establish and consistently apply an equitable and reasonable basis for apportioning the costs.",
+      "3. Aggregate the cost of all resources consumed in in-house quality control activities.",
+      "4. For resources procured from outside, record the cost at the invoice or agreed price, including duties and taxes, net of any refundable credits or discounts.",
+      "5. Ensure that finance costs, imputed costs, penalties, and abnormal costs are not included as part of the quality control cost.",
+      "6. Reduce the recorded cost by the amount of any subsidy, grant, or incentive received related to quality control in the financial year it is recognized as income."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company must keep detailed records of all expenses related to its quality control department or activities. If these services are shared across different products, the cost allocation must be fair, reasonable, and consistent. These records are essential for cost audits."
+}

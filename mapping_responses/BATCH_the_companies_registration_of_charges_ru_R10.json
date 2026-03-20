@@ -1,0 +1,61 @@
+{
+  "batch_id": "the_companies_registration_of_charges_ru_R10",
+  "rule_no": "10",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "77_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 10 creates a new obligation for the company to 'keep' and 'maintain' a register of charges (Form CHG.7) at its registered office. Candidate 77_CA_1 is about 'registering' charges with the Registrar, which is a different action (filing). Candidate 469_CA_1 is a government obligation regarding laying rules before Parliament. Therefore, Rule 10 creates a new, distinct compliance activity not present in the candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_77_(CR_1",
+    "activity_title": "Company — Maintain a Register of Charges — Ongoing",
+    "action_type": "shall keep at its registered office a register of charges in Form No. CHG.7",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every company",
+    "deadline_text": "forthwith after the creation, modification or satisfaction of charge, as the case may be",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "creation, modification or satisfaction of a charge",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. CHG.7",
+      "filing_mode": null
+    },
+    "events": "Creation, modification, or satisfaction of a charge on company property, assets, or undertaking.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "77"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A charge must first be created, modified, or satisfied, and registered with the Registrar under Section 77. ENABLES: This register serves as an internal record for inspection and compliance verification.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every company shall keep at its registered office a register of charges in Form No. CHG.7 and enter therein particulars of all the charges registered with the Registrar on any of the property, assets or undertaking of the company and the particulars of any property acquired subject to a charge as well as particulars of any modification of a charge and satisfaction of charge.",
+    "plain_language_summary": "Every company must maintain a permanent register of all its charges in Form CHG.7 at its registered office. Entries for new charges, modifications, or satisfactions must be made immediately and authenticated by a director, company secretary, or other authorized person. The register itself must be kept permanently.",
+    "specific_actions": [
+      "1. Procure or create a register of charges in the format of Form No. CHG.7.",
+      "2. Keep the register at the company's registered office.",
+      "3. Forthwith after the creation, modification, or satisfaction of a charge, enter the particulars into the register.",
+      "4. Ensure the entries are authenticated by a director, the company secretary, or another person authorized by the Board.",
+      "5. Preserve the register of charges permanently.",
+      "6. Preserve the instrument creating or modifying a charge for a period of eight years from the date of satisfaction of the charge."
+    ],
+    "source": "rules",
+    "source_rule": "10",
+    "source_document": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_section": "77",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Every company must maintain a permanent register of all its charges in Form CHG.7 at its registered office. Entries for new charges, modifications, or satisfactions must be made immediately and authenticated by a director, company secretary, or other authorized person. The register itself must be kept permanently."
+}

@@ -1,0 +1,77 @@
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R6",
+  "rule_no": "6",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "Rule 6 creates a new, specific obligation for companies to issue duplicate or renewed share certificates under certain conditions (e.g., lost, defaced, torn). This detailed procedure is not covered by any of the provided candidate activities, which relate to initial incorporation, private placements, or the standard process of delivering certificates after allotment or transfer. The rule establishes a distinct, rules-only compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_56_(CD_1",
+    "activity_title": "Company — Issue Duplicate or Renewed Share Certificate — Upon request from shareholder",
+    "action_type": "shall issue a duplicate share certificate in lieu of a lost or destroyed certificate, or a renewed certificate in lieu of a defaced, mutilated, or torn one",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "All companies",
+    "deadline_text": "within a period of three months (unlisted companies) or within forty-five days (listed companies)",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "from the date of submission of complete documents",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Share certificate is lost, destroyed, defaced, mutilated, torn, or worn out.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "56"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A shareholder must submit complete documentation to the company to prove ownership and the reason for needing a new certificate. ENABLES: This allows the shareholder to have a valid, usable share certificate for future transfers or other corporate actions.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Provided that the company may charge such fee as the Board thinks fit, not exceeding fifty rupees per certificate issued on splitting or consolidation of share certificate(s) or in replacement of share certificate(s) that are defaced, mutilated, torn or old, decrepit or worn out"
+    ],
+    "obligation_text": "The duplicate share certificate shall be not issued in lieu of those that are lost or destroyed, without the prior consent of the Board and without payment of such fees as the Board thinks fit, not exceeding rupees fifty per certificate and on such reasonable terms, such as furnishing supporting evidence and indemnity and the payment of out-of-pocket expenses incurred by the company in investigating the evidence produced.",
+    "plain_language_summary": "If a share certificate is lost, destroyed, or damaged, the company must issue a duplicate or renewed certificate. For unlisted companies, this must be done within three months of receiving complete documents. For listed companies, the deadline is 45 days. The company can charge a fee up to Rs. 50 and require evidence and an indemnity bond. The new certificate must be marked as 'duplicate' or 'renewed', and the issuance must be recorded in a special register.",
+    "specific_actions": [
+      "1. Obtain prior consent of the Board to issue a duplicate share certificate.",
+      "2. Verify the supporting evidence and indemnity furnished by the shareholder.",
+      "3. For unlisted companies, issue the duplicate share certificate within three months from the date of submission of complete documents.",
+      "4. For listed companies, issue the duplicate share certificate within forty-five days from the date of submission of complete documents.",
+      "5. Stamp or print the word 'duplicate' prominently on the face of the share certificate.",
+      "6. Make an entry for the issuance in the Register of Renewed and Duplicate Share Certificates.",
+      "7. Ensure the register is kept at the registered office (or where the Register of Members is kept) and preserved permanently in the custody of the Company Secretary or another authorized person."
+    ],
+    "source": "rules",
+    "source_rule": "6",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "56",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a share certificate is lost, destroyed, or damaged, the company must issue a duplicate or renewed certificate. For unlisted companies, this must be done within three months of receiving complete documents. For listed companies, the deadline is 45 days. The company can charge a fee up to Rs. 50 and require evidence and an indemnity bond. The new certificate must be marked as 'duplicate' or 'renewed', and the issuance must be recorded in a special register."
+}

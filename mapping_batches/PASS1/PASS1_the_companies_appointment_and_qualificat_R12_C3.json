@@ -1,0 +1,105 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_appointment_and_qualificat_R12_chunk3of3",
+  "rule_no": "12",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "pool_source": "authorising_sections",
+  "rule_party": "applicant",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 24,
+  "rule": {
+    "rule_no": "12",
+    "rule_title": "Intimation of changes in particulars specified in DIN application",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+    "authorising_sections": [
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "157",
+      "160",
+      "168",
+      "170",
+      "469"
+    ],
+    "rule_text_summary": "(1) Every individual who has been allotted a Director\nIdentification Number under these rules shall, in the event of any\nchange in his particulars as stated in Form DIR-3, intimate such\nchange(s) to the Central Government within a period of thirty days of\nsuch change(s) in Form DIR-6 in the following manner, namely;-\n[(i) The applicant shall download Form DIR-6 from the portal,\nfill in the relevant changes, verify the Form and attach duly\nscanned copy of the proof of the changed particulars and submit\nelectronically];\n  (ii) the form shall be digitally signed by a chartered accountant in\npractice or a company secretary in practice or a cost accountant\nin practice;\n(2) The Central Government, upon being satisfied, after verification of\nsuch changed particulars from the enclosed proofs, shall incorporate\nthe said changes and inform the applicant by way of a letter by post or\nelectronically or in any other mode confirming the effect of such\nchange in the electronic database maintained by the Ministry.\n(3) The DIN cell of the Ministry shall also intimate the change(s) in the\n\nparticulars of the director submitted to it in Form DIR-6 to the\nconcerned Registrar(s) under whose jurisdiction the registered office\nof the company(s) in which such individual is a director is situated.\n(4) The concerned individual shall also intimate the change(s) in his\nparticulars to the company or companies in which he is a director\nwithin fifteen days of such change.\n[12A. Directors KYC and updation t",
+    "compliance_signals": [
+      "Identification Number under these rules shall, in the event of any",
+      "[(i) The applicant shall download Form DIR-6 from the portal,",
+      "(ii) the form shall be digitally signed by a chartered accountant in",
+      "(iii) the applicant shall submit the Form DIR-6;",
+      "such changed particulars from the enclosed proofs, shall incorporate",
+      "(3) The DIN cell of the Ministry shall also intimate the change(s) in the",
+      "(4) The concerned individual shall also intimate the change(s) in his",
+      "financial year, shall file KYC intimation in Form No. DIR-3 KYC Web to",
+      "(2) Every individual holding a Director Identification Number shall, in",
+      "allotted to its existing directors, shall be marked as “Director of",
+      "ACTIVE non-compliant company”, such director shall take all",
+      "ACTIVE, the DIN of such director shall be marked as “Director of"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "of\nsuch change(s) in Form DIR-6 in the following manner, namely;-\n[(i) The appli"
+      },
+      {
+        "sub_rule_no": "4",
+        "deadline_text": "within fifteen days",
+        "amount": "fifteen",
+        "unit": "day",
+        "basis": "of such change.\n[12A. Directors KYC and updation thereof.— (1) Every individual\n"
+      },
+      {
+        "sub_rule_no": "4",
+        "deadline_text": "within a period\nof thirty days",
+        "amount": "a period\nof thirty",
+        "unit": "day",
+        "basis": "of such change along with fee as provided under the\nCompanies (Registration Offi"
+      }
+    ],
+    "form_references": [
+      "DIR-3",
+      "DIR-6",
+      "AND",
+      "SHALL",
+      "THE",
+      "NO",
+      "ACTIVE"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "170_CA_2",
+      "action_type": "shall be filed with the Registrar within thirty days from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+      "obligated_party": "company",
+      "applicable_to": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel shall be filed with the Registrar within thirty days from the appointment of "
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "batch_id": "the_companies_registration_of_charges_ru_R3",
+  "rule_no": "3",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "sections_searched": [
+    "17",
+    "77",
+    "78",
+    "79",
+    "469"
+  ],
+  "total_candidates": 4,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Registration of creation or modification of charge",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_sections": [
+      "77",
+      "469"
+    ],
+    "full_text": "(1) For\nregistration of charge as provided in sub-section (1) of Section 77,\nSection 78 and Section 79, the particulars of the charge together with a\ncopy of the instrument, if any, creating or modifying the charge in\nForm No. CHG-1 (for other than Debentures) or Form No. CHG-9 (for\ndebentures), as the case may be, duly signed by the company and the\ncharge holder [shall be filed] with the Registrar within a period of\nthirty days of the date of creation or modification of charge along with\nthe fee.\n[(2) If the particulars of a charge are not filed in accordance with subrule (1), such creation or modification shall be filed in Form No. CHG-1\nor Form No. CHG-9 within the period as specified in section 77 on\npayment of additional fee or advalorem fee as prescribed in the\nCompanies (Registration Offices and Fees) Rules, 2014.\n(3) Where the company fails to register the charge in accordance with\nsub-rule (1) and the registration is effected on the application of the\ncharge-holder, such charge-holder shall be entitled to recover from the\ncompany the amount of any fees or additional fees or advalorem fees\npaid by him to the Registrar for the purpose of registration of charge.]\n(4) A copy of every instrument evidencing any creation or\nmodification of charge and required to be filed with the Registrar in\npursuance of Section 77, 78 or 79 shall be verified as follows-\n    (a) where the instrument or deed relates solely to the property\nsituated outside India, the copy shall be verified by a certificate\n\nissued either [under the seal, if any, of the company], or under\nthe hand of any director or company secretary of the company or\nan authorised officer of the charge holder or under the hand of\nsome person other than the company who is interested in the\nmortgage or charge;\n    (b) where the instrument or deed relates, whether wholly or\npartly, to the property situated in India, the copy shall be verified\nby a certificate issued under the hand of any director or company\nsecretary ",
+    "compliance_signals": [
+      "charge holder [shall be filed] with the Registrar within a period of",
+      "[(2) If the particulars of a charge are not filed in accordance with subrule (1), such creation or modification shall be filed in Form No. CHG-1",
+      "charge-holder, such charge-holder shall be entitled to recover from the",
+      "pursuance of Section 77, 78 or 79 shall be verified as follows-",
+      "situated outside India, the copy shall be verified by a certificate",
+      "partly, to the property situated in India, the copy shall be verified",
+      "(2) The application under sub-rule (1) shall be made in Form No.CHG-1",
+      "shall not adversely affect the rights of any other intervening creditors"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of\nthirty days",
+        "amount": "a period of\nthirty",
+        "unit": "day",
+        "basis": "of the date of creation or modification of charge along with\nthe fee.\n[(2) If th"
+      },
+      {
+        "sub_rule_no": "4",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "of the date of creation of the charge\nincluding modification thereto, allow the "
+      }
+    ],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "17_CA_1",
+      "action_type": "shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents, namely:—",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within seven days of the request",
+      "deadline_days": 7,
+      "form_reference": null,
+      "obligation_text": "A company shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents, namely:—",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "77_CA_1",
+      "action_type": "to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such mann",
+      "obligated_party": "company",
+      "applicable_to": "every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether t",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of its creation",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "It shall be the duty of every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India, to register the particulars of the charge signed b",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "78_CA_1",
+      "action_type": "may apply to the Registrar for registration of the charge along with the instrument created for the charge, within such time and in such form and manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "the person in whose favour the charge is created",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time",
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company fails to register the charge within the period specified in section 77, without prejudice to its liability in respect of any offence under this Chapter, the person in whose favour the charge is created may apply to the Registrar for r",
+      "depends_on": [
+        "77_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1734
+}

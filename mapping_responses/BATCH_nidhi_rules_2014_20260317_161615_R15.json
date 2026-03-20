@@ -1,0 +1,58 @@
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R15",
+  "rule_no": "15",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_406_ND3_6",
+    "activity_title": "Company — Adhere to Conditions for Providing Loans to Members — When granting loans",
+    "action_type": "shall provide loans only to its members",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A Nidhi Company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Granting a loan to a member",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The borrower must be a member of the Nidhi. The Nidhi's last audited annual financial statements are required to calculate deposit amounts for loan limits. ENABLES: Compliance with these loan conditions allows the Nidhi to legally provide financial assistance to its members.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that where a Nidhi has not made profits continuously in the three preceding financial years, it shall not make any fresh loans exceeding fifty per cent of the maximum amounts of loans specified in clauses (a), (b), (c) or (d).",
+      "Provided further that a member shall not be eligible for any further loan if he has borrowed any earlier loan from the Nidhi and has defaulted in repayment of such loan."
+    ],
+    "obligation_text": "A Nidhi shall provide loans only to its members.",
+    "plain_language_summary": "A Nidhi company must only provide loans to its members. The rule sets specific limits on loan amounts based on the Nidhi's total deposits, and restricts loans against certain types of securities like gold, property, and fixed deposits, each with its own repayment period conditions. Further restrictions apply if the Nidhi has not been profitable or if the member has defaulted on a previous loan.",
+    "specific_actions": [
+      "1. Verify that the loan applicant is a member of the Nidhi. For joint shareholders, provide the loan to the member whose name appears first in the Register of members.",
+      "2. Determine the maximum loan amount permissible based on the Nidhi's total deposits as per the last audited annual financial statements.",
+      "3. Ensure the loan is secured only against permissible securities: (a) gold, silver, and jewellery (repayment not exceeding one year), (b) immovable property (subject to overall limits and repayment not exceeding seven years), or (c) fixed deposit receipts, government securities, or insurance policies (subject to maturity date conditions).",
+      "4. Verify that the member is not in default on any previous loan from the Nidhi.",
+      "5. If the Nidhi has not made profits continuously in the three preceding financial years, ensure any new loan does not exceed 50% of the otherwise applicable maximum loan amount."
+    ],
+    "source": "rules",
+    "source_rule": "15",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A Nidhi company must only provide loans to its members. The rule sets specific limits on loan amounts based on the Nidhi's total deposits, and restricts loans against certain types of securities like gold, property, and fixed deposits, each with its own repayment period conditions. Further restrictions apply if the Nidhi has not been profitable or if the member has defaulted on a previous loan."
+}

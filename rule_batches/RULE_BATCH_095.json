@@ -1,0 +1,2413 @@
+{
+  "BATCH_ID": "RULE_BATCH_095",
+  "BATCH_NO": 95,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Cost Records and Audit) Rules, 2014",
+  "doc_stem": "the-companies-cost-records-and-audit-rules-2014-20260317-161143",
+  "authorising_sections": [
+    "469",
+    "148"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "7",
+      "rule_title": "Overheads",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Cause and Effect – Cause is the process or operation or activity\nand effect is the incurrence of cost and"
+        },
+        {
+          "subsection_no": "2",
+          "text": "Benefits received – overheads are to be apportioned to the\nvarious cost objects in proportion to the benefits received by\nthem.",
+          "clauses": [
+            {
+              "clause_no": "o",
+              "text": "The variable production overheads shall be absorbed to products\nor services based on actual capacity utilisation."
+            },
+            {
+              "clause_no": "p",
+              "text": "The fixed production overheads shall be absorbed based on the\nnormal capacity.\n[(q) In case of leased assets, if the lease is an operating lease, the\nentire rentals shall be included in the respective overheads. If the\nlease is a financial lease, the finance cost portion shall be segregated\nand treated as part of finance costs.]\n[(r) Selling and Distribution Overheads, the benefits of which are\nexpected to be derived over a long period, shall be amortized on a\nrational basis.]\n\n[(s) Any demurrage or detention charges or penalty levied by the\ntransportation or other authorities in respect of distribution activity\nshall not form part of Selling and Distribution Overheads.]"
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "(a) Proper records shall be maintained for various items of indirect",
+          "reference. These expenses shall be analysed, classified and grouped",
+          "(b) Overheads representing procurement of resources shall be",
+          "(c) Overheads other than those referred to above shall be determined",
+          "(d) Any abnormal cost where it is material and quantifiable shall not",
+          "(e) Finance costs incurred in connection with procured or selfgenerated resources shall not form part of overheads.",
+          "(f) Overheads shall not include imputed cost.",
+          "(g) Overhead variances attributable to normal reasons shall be treated",
+          "reasons shall be excluded from overheads.",
+          "receivable with respect to overheads shall be reduced from cost of the",
+          "authorities or other third parties shall not form part of the overheads.",
+          "quantifiable, shall be deducted from the total overhead to arrive at the",
+          "balance recovery shall be treated as other income.",
+          "measurement of the overheads shall be made only if, it is required by",
+          "economically feasible manner shall be the guiding principle. The cost",
+          "which can be traced directly to a cost object shall be directly assigned.",
+          "[(m) Overheads shall be classified according to functions, viz., works,",
+          "Manufacturing Overheads, shall be the indirect costs involved in the",
+          "overheads shall be the aggregate of cost of resources consumed in",
+          "organisation. Selling and Distribution overheads shall be the aggregate",
+          "(n) Assignment of overheads to the cost objects shall be based on",
+          "(o) The variable production overheads shall be absorbed to products",
+          "(p) The fixed production overheads shall be absorbed based on the",
+          "entire rentals shall be included in the respective overheads. If the",
+          "lease is a financial lease, the finance cost portion shall be segregated",
+          "expected to be derived over a long period, shall be amortized on a",
+          "shall not form part of Selling and Distribution Overheads.]"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "8",
+      "rule_title": "***] 9",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Transportation Cost.-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Proper records shall be maintained for recording the actual cost of\ntransportation showing each element of cost such as freight, cartage,\ntransit insurance and others after adjustment for recovery of\ntransportation cost. Abnormal costs relating to transportation, if any,\nare to be identified and recorded for exclusion of computation of\naverage transportation cost."
+            },
+            {
+              "clause_no": "b",
+              "text": "In case of a manufacturer having his own transport fleet, proper\nrecords shall be maintained to determine the actual operating cost of\nvehicles showing details of various elements of cost such as salaries\nand wages of driver, cleaners and others, cost of fuel, lubricant grease,\namortized cost of tyres and battery, repairs and maintenance,\ndepreciation of the vehicles, distance covered and trips made, goods\nhauled and transported to the depot."
+            },
+            {
+              "clause_no": "c",
+              "text": "In case of hired transport charges incurred for despatch of goods,\ncomplete details shall be recorded as to date of despatch, type of\ntransport used, description of the goods, destination of buyer, name of\nconsignee, challan number, quantity of goods in terms of weight or\nvolume, distance involved, amount paid and other related details."
+            },
+            {
+              "clause_no": "d",
+              "text": "Records shall be maintained separately for inward and outward\ntransportation cost specifying the details particulars of goods\ndespatched, name of supplier or recipient, amount of freight etc."
+            },
+            {
+              "clause_no": "e",
+              "text": "Separate records shall be maintained for identification of\ntransportation cost towards inward movement of material\n\n(procurement) and transportation cost of outward movement of goods\nremoved or sold for both home consumption and export."
+            },
+            {
+              "clause_no": "f",
+              "text": "Records for transportation cost from factory to depot and thereafter\nshall be maintained separately."
+            },
+            {
+              "clause_no": "g",
+              "text": "Records for transportation cost for carrying any material or\nproduct to job-workers place and back shall be maintained separately\nso as include the same in the transaction value of the product."
+            },
+            {
+              "clause_no": "h",
+              "text": "Records for transportation cost for goods involved exclusively for\ntrading activities shall be maintained separately and the same shall\nnot be included for claiming any deduction for calculating assessable\nvalue excisable goods cleared for home consumption."
+            },
+            {
+              "clause_no": "i",
+              "text": "Records of transportation cost directly allocable to a particular\ncategory of products shall be maintained separately so that allocation\ncan be made."
+            },
+            {
+              "clause_no": "j",
+              "text": "For common transportation cost both for own fleet or hired ones,\nproper records for basis of apportionment shall be maintained.\n[(k) Records for transportation costs for exempted goods, taxable\ngoods cleared for export shall be maintained separately.]"
+            },
+            {
+              "clause_no": "l",
+              "text": "Separate records of cost for mode of transportation other than road\nlike ship or air are to be maintained, which shall be included in total\ncost of transportation."
+            },
+            {
+              "clause_no": "m",
+              "text": "Inward transportation costs shall form the part of the cost of\nprocurement of materials which are to be identified for proper\nallocation or apportionment to the materials or products."
+            },
+            {
+              "clause_no": "n",
+              "text": "Outward transportation cost shall form the part of the cost of sale\nand shall be allocated or apportioned to the materials and goods on a\nsuitable basis."
+            },
+            {
+              "clause_no": "o",
+              "text": "The following basis shall be used, in order of priority, for\napportionment of outward transportation cost depending upon the\nnature of products, unit of measurement followed and type of\ntransport used, namely :-\ni) Weight;\nii) Volume of goods;\niii) Tonne-Km;\niv) Unit or Equivalent unit;\nv) Value of goods;\nvi) Per cent. of usage of space."
+            },
+            {
+              "clause_no": "p",
+              "text": "Once a basis of apportionment is adopted, the same shall be\nfollowed consistently."
+            },
+            {
+              "clause_no": "q",
+              "text": "For determining the transportation cost per unit, distance shall be\nfactored in to arrive at weighted average cost."
+            },
+            {
+              "clause_no": "r",
+              "text": "Abnormal and non-recurring cost shall not be a part of\ntransportation cost."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "THE"
+        ],
+        "compliance_signals": [
+          "(a) Proper records shall be maintained for recording the actual cost of",
+          "records shall be maintained to determine the actual operating cost of",
+          "complete details shall be recorded as to date of despatch, type of",
+          "(d) Records shall be maintained separately for inward and outward",
+          "(e) Separate records shall be maintained for identification of",
+          "shall be maintained separately.",
+          "product to job-workers place and back shall be maintained separately",
+          "trading activities shall be maintained separately and the same shall",
+          "category of products shall be maintained separately so that allocation",
+          "proper records for basis of apportionment shall be maintained.",
+          "goods cleared for export shall be maintained separately.]",
+          "like ship or air are to be maintained, which shall be included in total",
+          "(m) Inward transportation costs shall form the part of the cost of",
+          "(n) Outward transportation cost shall form the part of the cost of sale",
+          "and shall be allocated or apportioned to the materials and goods on a",
+          "(o) The following basis shall be used, in order of priority, for",
+          "(p) Once a basis of apportionment is adopted, the same shall be",
+          "(q) For determining the transportation cost per unit, distance shall be",
+          "(r) Abnormal and non-recurring cost shall not be a part of"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "10",
+      "rule_title": "Royalty and Technical Know-how",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Adequate records shall be maintained showing royalty or technical\nknow-how fee including other recurring or non-recurring payments of\nsimilar nature, if any, made for the goods or services under reference\nto collaborators or technology suppliers in terms of agreements\nentered into with them."
+            },
+            {
+              "clause_no": "b",
+              "text": "Royalty and technical know-how fee paid or incurred in lump-sum\nor which are in the nature of ‘one– time’ payment, shall be amortised\non the basis of the estimated output or benefit to be derived from the\n\nrelated asset. Amortisation of the amount of royalty or technical knowhow fee paid for which the benefit is ensued in the current or future\nperiods shall be determined based on the production or service\nvolumes estimated for the period over which the asset is expected to\nbenefit the entity."
+            },
+            {
+              "clause_no": "c",
+              "text": "Amount of the royalty and technical know-how fee shall not\ninclude finance costs and imputed costs."
+            },
+            {
+              "clause_no": "d",
+              "text": "Subsidy or grant or incentive and any such payment received or\nreceivable with respect to amount of royalty and technical know-how\nfee shall be reduced from cost of the cost object in the financial year\nwhen such subsidy or grant or incentive and any such payment is\nrecognised as income."
+            },
+            {
+              "clause_no": "e",
+              "text": "Penalties, damages paid to statutory authorities or other third\nparties shall not form part of the amount of royalty and technical\nknow-how fee."
+            },
+            {
+              "clause_no": "f",
+              "text": "Credits or recoveries relating to the amount royalty and technical\nknow-how fee, material and quantifiable, shall be deducted to arrive\nat the net amount of royalty and technical know-how fee."
+            },
+            {
+              "clause_no": "g",
+              "text": "Any change in the cost accounting principles applied for the\nmeasurement of the amount of royalty and technical know-how fee\nshould be made only if, it is required by law or a change would result\nin a more appropriate preparation or presentation of cost statements\nof an organisation."
+            },
+            {
+              "clause_no": "h",
+              "text": "Royalty and technical know-how fee that is directly traceable to a\ncost object shall be assigned to that cost object. In case such fee is not\ndirectly traceable to a cost object then it shall be assigned on any of\nthe following basis, namely:-\ni) Units produced;\n\nii) Units sold; or\niii) Sales value."
+            },
+            {
+              "clause_no": "i",
+              "text": "The amount of royalty fee paid for mining rights shall form part of\nthe cost of material."
+            },
+            {
+              "clause_no": "j",
+              "text": "The amount of royalty and technical know-how fee shall be\nassigned on the nature or purpose of such fee. The amount of royalty\nand technical know-how fee related to product or process know how\nshall be treated as cost of production; if it is related to trademarks or\nbrands shall be treated as cost of sales."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "(a) Adequate records shall be maintained showing royalty or technical",
+          "or which are in the nature of ‘one– time’ payment, shall be amortised",
+          "periods shall be determined based on the production or service",
+          "(c) Amount of the royalty and technical know-how fee shall not",
+          "fee shall be reduced from cost of the cost object in the financial year",
+          "parties shall not form part of the amount of royalty and technical",
+          "know-how fee, material and quantifiable, shall be deducted to arrive",
+          "cost object shall be assigned to that cost object. In case such fee is not",
+          "directly traceable to a cost object then it shall be assigned on any of",
+          "(i) The amount of royalty fee paid for mining rights shall form part of",
+          "(j) The amount of royalty and technical know-how fee shall be",
+          "shall be treated as cost of production; if it is related to trademarks or",
+          "brands shall be treated as cost of sales."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "11",
+      "rule_title": "Research and Development Expenses",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Research and development costs shall include all the costs that are\ndirectly traceable to research or development activities or that can be\nassigned to research and development activities strictly on the basis of"
+            },
+            {
+              "clause_no": "a",
+              "text": "cause and effect or (b) benefits received. Such costs shall include\nthe following elements, namely:-\ni. The cost of materials and services consumed in research and\ndevelopment activities;\nii. Cost of bought out materials and hired services as per invoice\nor agreed price including duties and taxes directly attributable\nthereto net of trade discounts, rebates, taxes and duties\nrefundable or to be credited;\niii. The salaries, wages and other related costs of personnel\nengaged in research and development activities;\niv. The depreciation of equipment and facilities, and other\ntangible assets, and amortisation of intangible assets to the extent\nthat they are used for research and development activities;\n\nv. Overhead costs, other than general administrative costs, related\nto research and development activities;\nvi. Costs incurred for carrying out research and development\nactivities by other entities and charged to the entity;\nvii. Expenditure incurred in securing copyrights or licences;\nviii. Expenditure incurred for developing computer software;\nix. Costs incurred for the design of tools, jigs, moulds and dies;\nand\nx. Other costs that can be directly attributed to research and\ndevelopment activities and can be identified with specific\nprojects."
+            },
+            {
+              "clause_no": "b",
+              "text": "Subsidy or grant or incentive and any such payment received or\nreceivable with respect to research and development activity shall be\nreduced from cost of the cost object in the financial year when such\nsubsidy or grant or incentive and any such payment is recognised as\nincome."
+            },
+            {
+              "clause_no": "c",
+              "text": "Any abnormal cost where it is material and quantifiable shall not\nform part of the research and development cost."
+            },
+            {
+              "clause_no": "d",
+              "text": "Fines, penalties, damages and similar levies paid to statutory\nauthorities or other third parties shall not form part of the research\nand development cost."
+            },
+            {
+              "clause_no": "e",
+              "text": "Research and development costs shall not include imputed costs."
+            },
+            {
+              "clause_no": "f",
+              "text": "Credits or recoveries relating to research and development cost, if\nmaterial and quantifiable, including from the sale of output produced\nfrom the research and development activity shall be deducted from\nthe research and development cost."
+            },
+            {
+              "clause_no": "g",
+              "text": "Research and development costs attributable to a specific cost\nobject shall be assigned to that cost object directly. Research and\ndevelopment costs that are not attributable to a specific product or\nprocess shall not form part of the product cost."
+            },
+            {
+              "clause_no": "h",
+              "text": "Development cost which results in the creation of an intangible\nasset shall be amortised over its useful life. Assignment of\ndevelopment costs shall be based on the principle of “benefits\nreceived”."
+            },
+            {
+              "clause_no": "i",
+              "text": "Research and development costs incurred for the development and\nimprovement of an existing process or product shall be included in the\ncost of production. In case the research and development activity\nrelated to the improvement of an existing process or product\ncontinues for more than one accounting period, the cost of the same\nshall be accumulated and amortised over the estimated period of use\nof the improved process or estimated period over which the improved\nproduct will be produced by the entity after the commencement of\ncommercial production, as the case may be, if the improved process or\nproduct is distinctly different from the existing process or product and\nthe product is marketed as a new product. The amount allocated to a\nparticular period shall be included in the cost of production of that\nperiod. If the expenditure is only to improve the quality of the existing\nproduct or minor modifications in attributes, the principle shall not be\napplied."
+            },
+            {
+              "clause_no": "j",
+              "text": "Development costs attributable to a saleable service namely;\nproviding technical know-how to outside parties shall be accumulated\nseparately and treated as cost of providing the service."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "receivable with respect to research and development activity shall be",
+          "(c) Any abnormal cost where it is material and quantifiable shall not",
+          "authorities or other third parties shall not form part of the research",
+          "(e) Research and development costs shall not include imputed costs.",
+          "from the research and development activity shall be deducted from",
+          "object shall be assigned to that cost object directly. Research and",
+          "process shall not form part of the product cost.",
+          "asset shall be amortised over its useful life. Assignment of",
+          "development costs shall be based on the principle of “benefits",
+          "improvement of an existing process or product shall be included in the",
+          "shall be accumulated and amortised over the estimated period of use",
+          "particular period shall be included in the cost of production of that",
+          "product or minor modifications in attributes, the principle shall not be",
+          "providing technical know-how to outside parties shall be accumulated"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "12",
+      "rule_title": "Quality Control Expenses",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Adequate records shall be maintained to indicate the expenses\nincurred in respect of quality control department or cost centre or\nservice centre for goods or services under reference. Where these\n\nservices are also utilised for other goods or services of the company,\nthe basis of apportionment to goods or services under reference and to\nother goods or services shall be on equitable and reasonable basis and\napplied consistently."
+            },
+            {
+              "clause_no": "b",
+              "text": "Quality control cost incurred in-house shall be the aggregate of the\ncost of resources consumed in the Quality control activities of the\nentity. The cost of resources procured from outside shall be\ndetermined at invoice or agreed price including duties and taxes, and\nother expenditure directly attributable thereto net of discounts (other\nthan cash discounts), taxes and duties refundable or to be credited by\nthe Tax Authorities. Such cost shall include cost of conformance to\nquality, namely, (a) prevention cost; and (b) appraisal cost."
+            },
+            {
+              "clause_no": "c",
+              "text": "Identification of quality control costs shall be based on traceability\nin an economically feasible manner."
+            },
+            {
+              "clause_no": "d",
+              "text": "Quality control costs other than those referred to above shall be\ndetermined on the basis of amount incurred in connection therewith."
+            },
+            {
+              "clause_no": "e",
+              "text": "Finance costs incurred in connection with the self-generated or\nprocured resources shall not form part of quality control cost."
+            },
+            {
+              "clause_no": "f",
+              "text": "Quality control costs shall not include imputed costs."
+            },
+            {
+              "clause_no": "g",
+              "text": "Subsidy or grant or incentive and any such payment received or\nreceivable with respect to any quality control cost shall be reduced\nfrom cost of the cost object in the financial year when such subsidy or\ngrant or incentive and any such payment is recognised as income."
+            },
+            {
+              "clause_no": "h",
+              "text": "Any abnormal portion of the quality control cost where it is\nmaterial and quantifiable shall not form part of the cost of quality\ncontrol."
+            },
+            {
+              "clause_no": "i",
+              "text": "Penalties, damages paid to statutory authorities or other third\n\nparties shall not form part of the quality control cost."
+            },
+            {
+              "clause_no": "j",
+              "text": "Any change in the cost accounting principles applied for the\nmeasurement of the quality control cost shall be made only if, it is\nrequired by law or a change would result in a more appropriate\npreparation or presentation of cost statements of an organisation."
+            },
+            {
+              "clause_no": "k",
+              "text": "Quality control cost that is directly traceable to the cost object shall\nbe assigned to that cost object. Assignment of quality control cost to\nthe cost objects shall be based on benefits received by them on the\nprinciples, namely:-"
+            },
+            {
+              "clause_no": "i",
+              "text": "Cause and Effect – Cause is the process or operation or activity\nand effect is the incurrence of cost and"
+            },
+            {
+              "clause_no": "ii",
+              "text": "Benefits received – overheads are to be apportioned to the\nvarious cost objects in proportion to the benefits received by\nthem."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "(a) Adequate records shall be maintained to indicate the expenses",
+          "other goods or services shall be on equitable and reasonable basis and",
+          "(b) Quality control cost incurred in-house shall be the aggregate of the",
+          "entity. The cost of resources procured from outside shall be",
+          "(c) Identification of quality control costs shall be based on traceability",
+          "(d) Quality control costs other than those referred to above shall be",
+          "procured resources shall not form part of quality control cost.",
+          "(f) Quality control costs shall not include imputed costs.",
+          "receivable with respect to any quality control cost shall be reduced",
+          "material and quantifiable shall not form part of the cost of quality",
+          "parties shall not form part of the quality control cost.",
+          "measurement of the quality control cost shall be made only if, it is",
+          "(k) Quality control cost that is directly traceable to the cost object shall",
+          "the cost objects shall be based on benefits received by them on the"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "13",
+      "rule_title": "Pollution Control Expenses",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Adequate records shall be maintained to indicate the expenses\nincurred in respect of pollution control. The basis of apportionment to\ngoods or services under reference and to other goods or services shall\nbe on equitable and reasonable basis and applied consistently."
+            },
+            {
+              "clause_no": "b",
+              "text": "Pollution Control costs shall be the aggregate of direct and indirect\ncost relating to Pollution Control activity. Direct cost shall include the\ncost of materials, consumable stores, spares, manpower, equipment\nusage, utilities, resources for testing and certification and other\nidentifiable resources consumed in activities such as waste processing,\ndisposal, remediation and others. Indirect cost shall include the cost of\nresources common to various pollution control activities such as\npollution control registration and such like expenses."
+            },
+            {
+              "clause_no": "c",
+              "text": "Costs of pollution control which are internal to the entity should be\n\naccounted for when incurred. They should be measured at the\nhistorical cost of resources consumed."
+            },
+            {
+              "clause_no": "d",
+              "text": "Future remediation or disposal costs which are expected to be\nincurred with reasonable certainty as part of onerous contract or\nconstructive obligation, legally enforceable shall be estimated and\naccounted based on the quantum of pollution generated in each period\nand the associated cost of remediation or disposal in future."
+            },
+            {
+              "clause_no": "e",
+              "text": "Contingent future remediation or disposal costs e.g. those likely to\narise on account of future legislative changes on pollution control\nshall not be treated as cost until the incidence of such costs become\nreasonably certain and can be measured."
+            },
+            {
+              "clause_no": "f",
+              "text": "External costs of pollution which are generally the costs imposed on\nexternal parties including social costs are difficult to estimate with\nreasonable accuracy and are excluded from general purpose cost\nstatements."
+            },
+            {
+              "clause_no": "g",
+              "text": "Social costs of pollution are measured by economic models of cost\nmeasurement. The cost by way of compensation by the polluting entity\neither under future legislation or under social pressure cannot be\nquantified by traditional models of cost measurement. They are best\nkept out of general purpose cost statements."
+            },
+            {
+              "clause_no": "h",
+              "text": "Cost of in-house pollution control activity shall include cost of\nmaterials, consumable stores, spares, manpower, equipment usage,\nutilities, and other resources used in such activity."
+            },
+            {
+              "clause_no": "i",
+              "text": "Cost of pollution control activity carried out by outside contractors\ninside the entity shall include charges payable to the contractor and\ncost of materials, consumable stores, spares, manpower, equipment\nusage, utilities, and other costs incurred by the entity for such jobs."
+            },
+            {
+              "clause_no": "j",
+              "text": "Cost of pollution control jobs carried out by contractor at its\n\npremises shall be determined at invoice or agreed price including\nduties and taxes, and other expenditure directly attributable thereto\nnet of discounts (other than cash discount), taxes and duties\nrefundable or to be credited. This cost shall also include the cost of\nother resources provided to the contractors."
+            },
+            {
+              "clause_no": "k",
+              "text": "Cost of pollution control jobs carried out by outside contractors\nshall include charges made by the contractor and cost of own\nmaterials, consumable stores, spares, manpower, equipment usage,\nutilities and other costs used in such jobs."
+            },
+            {
+              "clause_no": "l",
+              "text": "Each type of pollution control namely, water, air, soil pollution shall\nbe treated as a distinct activity, if material and identifiable."
+            },
+            {
+              "clause_no": "m",
+              "text": "Finance costs incurred in connection with the pollution control\nactivities shall not form part of pollution control costs."
+            },
+            {
+              "clause_no": "n",
+              "text": "Pollution control costs shall not include imputed costs."
+            },
+            {
+              "clause_no": "o",
+              "text": "Price variances related to pollution control, where standard costs\nare in use, shall be treated as part of pollution control cost. The\nportion of usage variances attributable to normal reasons shall be\ntreated as part of pollution control cost. Usage variances attributable\nto abnormal reasons shall be excluded from pollution control cost."
+            },
+            {
+              "clause_no": "p",
+              "text": "Subsidy or grant or incentive and any such payment received or\nreceivable with respect to pollution control activity shall be reduced\nfrom cost of the cost object in the financial year when such subsidy or\ngrant or incentive and any such payment is recognised as income."
+            },
+            {
+              "clause_no": "q",
+              "text": "Any pollution control cost resulting from abnormal circumstances,\nif material and quantifiable, shall not form part of the pollution\ncontrol cost."
+            },
+            {
+              "clause_no": "r",
+              "text": "Fines, penalties, damages and similar levies paid to statutory\nauthorities or other third parties shall not form part of the pollution\n\ncontrol cost."
+            },
+            {
+              "clause_no": "s",
+              "text": "Credits or recoveries relating to the pollution control activity,\nmaterial and quantifiable, shall be deducted to arrive at the net\npollution control cost."
+            },
+            {
+              "clause_no": "t",
+              "text": "Research and development cost to develop new process, new\nproducts or use of new materials to avoid or mitigate pollution shall\nbe treated as research and development costs and not included under\npollution control costs. Development costs incurred for commercial\ndevelopment of such product, process or material shall be included in\npollution control costs."
+            },
+            {
+              "clause_no": "u",
+              "text": "Any change in the cost accounting principles applied for the\nmeasurement of the pollution control cost should be made only if, it is\nrequired by law or a change would result in a more appropriate\npreparation or presentation of cost statements of an organisation."
+            },
+            {
+              "clause_no": "v",
+              "text": "Pollution control costs shall be traced to a cost object to the extent\neconomically feasible."
+            },
+            {
+              "clause_no": "w",
+              "text": "Direct costs of pollution control such as treatment and disposal of\nwaste shall be assigned directly to the product, where traceable\neconomically."
+            },
+            {
+              "clause_no": "x",
+              "text": "Where these costs are not directly traceable to the product but are\ntraceable to a process which causes pollution, the costs shall be\nassigned to the products passing through the process based on the\nquantity of the pollutant generated by the product."
+            },
+            {
+              "clause_no": "y",
+              "text": "Where the pollution control cost is not directly traceable to cost\nobject, it shall be treated as overhead and assigned based on either of\nthe following two principles; namely:-"
+            },
+            {
+              "clause_no": "i",
+              "text": "Cause and Effect – Cause is the process or operation or activity\nand effect is the incurrence of cost; and"
+            },
+            {
+              "clause_no": "ii",
+              "text": "Benefits received – overheads are to be apportioned to the\nvarious cost objects in proportion to the benefits received by\nthem."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "(a) Adequate records shall be maintained to indicate the expenses",
+          "goods or services under reference and to other goods or services shall",
+          "(b) Pollution Control costs shall be the aggregate of direct and indirect",
+          "constructive obligation, legally enforceable shall be estimated and",
+          "shall not be treated as cost until the incidence of such costs become",
+          "premises shall be determined at invoice or agreed price including",
+          "refundable or to be credited. This cost shall also include the cost of",
+          "(l) Each type of pollution control namely, water, air, soil pollution shall",
+          "activities shall not form part of pollution control costs.",
+          "(n) Pollution control costs shall not include imputed costs.",
+          "are in use, shall be treated as part of pollution control cost. The",
+          "portion of usage variances attributable to normal reasons shall be",
+          "to abnormal reasons shall be excluded from pollution control cost.",
+          "receivable with respect to pollution control activity shall be reduced",
+          "if material and quantifiable, shall not form part of the pollution",
+          "authorities or other third parties shall not form part of the pollution",
+          "material and quantifiable, shall be deducted to arrive at the net",
+          "products or use of new materials to avoid or mitigate pollution shall",
+          "development of such product, process or material shall be included in",
+          "(v) Pollution control costs shall be traced to a cost object to the extent",
+          "waste shall be assigned directly to the product, where traceable",
+          "traceable to a process which causes pollution, the costs shall be",
+          "object, it shall be treated as overhead and assigned based on either of"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "14",
+      "rule_title": "Service Department Expenses",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Proper records shall be maintained in respect of service\ndepartments, that is, cost centres which primarily provides auxiliary\nservices across the enterprise, to indicate expenses incurred in respect\nof each such service cost centre like engineering, work shop,\ndesigning, laboratory, safety, transport,computer cell, welfare and\nother related centres."
+            },
+            {
+              "clause_no": "b",
+              "text": "Each identifiable service cost centre shall be treated as a distinct\ncost object for measurement of the cost of services subject to the\nprinciple of materiality."
+            },
+            {
+              "clause_no": "c",
+              "text": "Cost of service cost centre shall be the aggregate of direct and\nindirect cost attributable to services being rendered by such cost\ncentre."
+            },
+            {
+              "clause_no": "d",
+              "text": "Cost of in-house services shall include cost of materials,\nconsumable stores, spares, manpower, equipment usage, utilities, and\nother resources used in such service."
+            },
+            {
+              "clause_no": "e",
+              "text": "Cost of other resources shall include related overheads."
+            },
+            {
+              "clause_no": "f",
+              "text": "Cost of services rendered by contractors within the facilities of the\nentity shall include charges payable to the contractor and cost of\nmaterials, consumable stores, spares, manpower, equipment usage,\nutilities, and other resources provided to the contractors for such\nservices."
+            },
+            {
+              "clause_no": "g",
+              "text": "Cost of services rendered by contractors at their premises shall be\ndetermined at invoice or agreed price including duties and taxes, and\nother expenditure directly attributable thereto net of discounts (other\n\nthan cash discount), taxes and duties refundable or to be credited. This\ncost shall also include the cost of resources provided to the\ncontractors."
+            },
+            {
+              "clause_no": "h",
+              "text": "Cost of services for the purpose of inter unit transfers shall also\ninclude distribution costs incurred for such transfers."
+            },
+            {
+              "clause_no": "i",
+              "text": "Cost of services for the purpose of inter-company transfers shall\nalso include distribution cost incurred for such transfers and\nadministrative overheads."
+            },
+            {
+              "clause_no": "j",
+              "text": "Cost of services rendered to outside parties shall also include\ndistribution cost incurred for such transfers, administrative overheads\nand marketing overheads."
+            },
+            {
+              "clause_no": "k",
+              "text": "Finance costs incurred in connection with the service cost centre\nshall not form part of the cost of service cost centre."
+            },
+            {
+              "clause_no": "l",
+              "text": "The cost of service cost centre shall not include imputed costs."
+            },
+            {
+              "clause_no": "m",
+              "text": "Where the cost of service cost centre is accounted at standard cost,\nthe price and usage variances related to the services cost centre shall\nbe treated as part of cost of services. Usage variances due to abnormal\nreasons shall be treated as part of abnormal cost."
+            },
+            {
+              "clause_no": "n",
+              "text": "Subsidy or grant or incentive and any such payment received or\nreceivable with respect to any service cost centre shall be reduced\nfrom cost of the cost object in the financial year when such subsidy or\ngrant or incentive and any such payment is recognised as income."
+            },
+            {
+              "clause_no": "o",
+              "text": "The cost of production and distribution of the service shall be\ndetermined based on the normal capacity or actual capacity utilisation\nwhichever is higher and unabsorbed cost, if any, shall be treated as\nabnormal cost. Cost of a Stand-by service shall include the committed\ncosts of maintaining such a facility for the service."
+            },
+            {
+              "clause_no": "p",
+              "text": "Any abnormal cost where it is material and quantifiable shall not\nform part of the cost of the service cost centre."
+            },
+            {
+              "clause_no": "q",
+              "text": "Penalties, damages paid to statutory authorities or other third\nparties shall not form part of the cost of the service cost centre."
+            },
+            {
+              "clause_no": "r",
+              "text": "Credits or recoveries relating to the service cost centre including\ncharges for services rendered to outside parties, material and\nquantifiable, shall be reduced from the total cost of that service cost\ncentre."
+            },
+            {
+              "clause_no": "s",
+              "text": "Any change in the cost accounting principles applied for the\nmeasurement of the cost of service cost centre shall be made, only if it\nis required by law or a change would result in a more appropriate\npreparation or presentation of cost statements of an enterprise."
+            },
+            {
+              "clause_no": "t",
+              "text": "While assigning cost of services, traceability to a cost object in an\neconomically feasible manner shall be the guiding principle."
+            },
+            {
+              "clause_no": "u",
+              "text": "Where the cost of services rendered by a service cost centre is not\ndirectly traceable to a cost object, it shall be assigned on the most\nappropriate basis."
+            },
+            {
+              "clause_no": "v",
+              "text": "The most appropriate basis of distribution of cost of a service cost\ncentre to the cost centres consuming services is to be derived from\nlogical parameters which could be related to the usage of the service\nrendered. The parameter shall be equitable, reasonable and\nconsistent."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "(a) Proper records shall be maintained in respect of service",
+          "(b) Each identifiable service cost centre shall be treated as a distinct",
+          "(c) Cost of service cost centre shall be the aggregate of direct and",
+          "(g) Cost of services rendered by contractors at their premises shall be",
+          "cost shall also include the cost of resources provided to the",
+          "(h) Cost of services for the purpose of inter unit transfers shall also",
+          "(i) Cost of services for the purpose of inter-company transfers shall",
+          "(j) Cost of services rendered to outside parties shall also include",
+          "shall not form part of the cost of service cost centre.",
+          "(l) The cost of service cost centre shall not include imputed costs.",
+          "the price and usage variances related to the services cost centre shall",
+          "reasons shall be treated as part of abnormal cost.",
+          "receivable with respect to any service cost centre shall be reduced",
+          "(o) The cost of production and distribution of the service shall be",
+          "whichever is higher and unabsorbed cost, if any, shall be treated as",
+          "(p) Any abnormal cost where it is material and quantifiable shall not",
+          "parties shall not form part of the cost of the service cost centre.",
+          "quantifiable, shall be reduced from the total cost of that service cost",
+          "measurement of the cost of service cost centre shall be made, only if it",
+          "economically feasible manner shall be the guiding principle.",
+          "directly traceable to a cost object, it shall be assigned on the most",
+          "rendered. The parameter shall be equitable, reasonable and"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "15",
+      "rule_title": "Packing Expenses",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Proper records shall be maintained separately for domestic and\nexport packing showing the quantity and cost of various packing\nmaterials and other expenses incurred on primary or secondary\npacking indicating the basis of valuation."
+            },
+            {
+              "clause_no": "b",
+              "text": "The packing material receipts should be valued at purchase price\nincluding duties and taxes, freight inwards, insurance, and other\nexpenditure directly attributable to procurement (net of trade\ndiscounts, rebates, taxes and duties refundable or to be credited) that\ncan be quantified at the time of acquisition."
+            },
+            {
+              "clause_no": "c",
+              "text": "Finance costs directly incurred in connection with the acquisition\nof packing material shall not form part of packing material cost."
+            },
+            {
+              "clause_no": "d",
+              "text": "Self-manufactured packing materials shall be valued including\ndirect material cost, direct employee cost, direct expenses, job charges,\nfactory overheads including share of administrative overheads\ncomprising factory management and administration and share of\nresearch and development cost incurred for development and\nimprovement of existing process or product."
+            },
+            {
+              "clause_no": "e",
+              "text": "Normal loss or spoilage of packing material prior to receipt in the\nfactory shall be absorbed in the cost of balance materials net of\namounts recoverable from suppliers, insurers, carriers or recoveries\nfrom disposal."
+            },
+            {
+              "clause_no": "f",
+              "text": "The forex component of imported packing material cost shall be\nconverted at the rate on the date of the transaction. Any subsequent\nchange in the exchange rate till payment or otherwise shall not form\npart of the packing material cost."
+            },
+            {
+              "clause_no": "g",
+              "text": "Any demurrage, detention charges or penalty levied by the\ntransport agency or any authority shall not form part of the cost of\npacking materials."
+            },
+            {
+              "clause_no": "h",
+              "text": "Subsidy or grant or incentive and any such payment received or\nreceivable with respect to packing material shall be reduced from cost\nof the cost object in the financial year when such subsidy or grant or\nincentive and any such payment is recognised as income."
+            },
+            {
+              "clause_no": "i",
+              "text": "Issue of packing materials shall be valued using appropriate\nmethod as per the provisions contained in the accounting standard\napplicable for the time being in force."
+            },
+            {
+              "clause_no": "j",
+              "text": "Wherever, packing material costs include transportation costs,\ndetermination of costs of transportation shall be in accordance with\nparagraph number 9 on determination of cost of transportation."
+            },
+            {
+              "clause_no": "k",
+              "text": "Packing material costs shall not include imputed costs."
+            },
+            {
+              "clause_no": "l",
+              "text": "Where packing materials are accounted at standard cost, the price\nvariances related to such materials shall be treated as part of packing\nmaterial cost and the portion of usage variances due to normal\nreasons shall be treated as part of packing material cost. Usage\nvariances due to abnormal reasons shall be treated as part of\nabnormal cost."
+            },
+            {
+              "clause_no": "m",
+              "text": "The normal loss arising from the issue or consumption of packing\nmaterials shall be included in the packing materials cost."
+            },
+            {
+              "clause_no": "n",
+              "text": "Any abnormal cost where it is material and quantifiable shall be\nexcluded from the packing material cost."
+            },
+            {
+              "clause_no": "o",
+              "text": "The credits or recoveries in the nature of normal scrap arising\nfrom packing materials if any, should be deducted from the total cost\nof packing materials to arrive at the net cost of packing materials."
+            },
+            {
+              "clause_no": "p",
+              "text": "Packing material costs shall be directly traced to a cost object to the\nextent it is economically feasible."
+            },
+            {
+              "clause_no": "q",
+              "text": "Where the packing material costs are not directly traceable to the\ncost object, these may be assigned on the basis of quantity consumed\nor similar measures like technical estimates."
+            },
+            {
+              "clause_no": "r",
+              "text": "The packing material cost of reusable packing shall be assigned to\nthe cost object taking into account the number of times or the period\n\nover which it is expected to be reused."
+            },
+            {
+              "clause_no": "s",
+              "text": "Cost of primary packing materials shall form part of the cost of\nproduction."
+            },
+            {
+              "clause_no": "t",
+              "text": "Cost of secondary packing materials shall form part of distribution\noverheads."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "(a) Proper records shall be maintained separately for domestic and",
+          "of packing material shall not form part of packing material cost.",
+          "(d) Self-manufactured packing materials shall be valued including",
+          "factory shall be absorbed in the cost of balance materials net of",
+          "(f) The forex component of imported packing material cost shall be",
+          "change in the exchange rate till payment or otherwise shall not form",
+          "transport agency or any authority shall not form part of the cost of",
+          "receivable with respect to packing material shall be reduced from cost",
+          "(i) Issue of packing materials shall be valued using appropriate",
+          "determination of costs of transportation shall be in accordance with",
+          "(k) Packing material costs shall not include imputed costs.",
+          "variances related to such materials shall be treated as part of packing",
+          "reasons shall be treated as part of packing material cost. Usage",
+          "variances due to abnormal reasons shall be treated as part of",
+          "materials shall be included in the packing materials cost.",
+          "(n) Any abnormal cost where it is material and quantifiable shall be",
+          "(p) Packing material costs shall be directly traced to a cost object to the",
+          "(r) The packing material cost of reusable packing shall be assigned to",
+          "(s) Cost of primary packing materials shall form part of the cost of",
+          "(t) Cost of secondary packing materials shall form part of distribution"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "16",
+      "rule_title": "Finance Costs",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Finance costs are interest and other costs incurred by an entity in\nconnection with the financing arrangements and shall be measured in\naccordance with the accounting standards applicable for the time\nbeing in force."
+            },
+            {
+              "clause_no": "b",
+              "text": "Finance costs incurred shall be identified for\ni) acquisition or construction or production of qualifying assets\nincluding fixed assets; and\nii) Other finance costs for production of goods or operations or\nservices rendered which cannot be classified as qualifying assets."
+            },
+            {
+              "clause_no": "c",
+              "text": "Finance costs directly attributable to the acquisition or\nconstruction or production of a qualifying asset shall be included in\nthe cost of the asset."
+            },
+            {
+              "clause_no": "d",
+              "text": "Finance costs shall not include imputed costs."
+            },
+            {
+              "clause_no": "e",
+              "text": "Subsidy or grant or incentive and any such payment received or\nreceivable with respect to finance costs shall be reduced from cost of\nthe cost object in the financial year when such subsidy or grant or\nincentive and any such payment is recognised as income."
+            },
+            {
+              "clause_no": "f",
+              "text": "Penal interest for delayed payment, fines, penalties, damages and\nsimilar levies paid to statutory authorities or other third parties shall\n\nnot form part of the finance costs. In case the company delays the\npayment of statutory dues beyond the stipulated date, interest paid for\ndelayed payment shall not be treated as penal interest."
+            },
+            {
+              "clause_no": "g",
+              "text": "Interest paid for or received on investment shall not form part of\nthe finance costs for production of goods or operations or services\nrendered;"
+            },
+            {
+              "clause_no": "h",
+              "text": "Assignment of finance costs to the cost objects shall be based on\neither of the following two principles; namely:-"
+            },
+            {
+              "clause_no": "i",
+              "text": "Cause and Effect – Cause is the process or operation or activity\nand effect is the incurrence of cost and"
+            },
+            {
+              "clause_no": "ii",
+              "text": "Benefits received – to be apportioned to the various cost\nobjects in proportion to the benefits received by them."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "connection with the financing arrangements and shall be measured in",
+          "(b) Finance costs incurred shall be identified for",
+          "construction or production of a qualifying asset shall be included in",
+          "(d) Finance costs shall not include imputed costs.",
+          "receivable with respect to finance costs shall be reduced from cost of",
+          "similar levies paid to statutory authorities or other third parties shall",
+          "delayed payment shall not be treated as penal interest.",
+          "(g) Interest paid for or received on investment shall not form part of",
+          "(h) Assignment of finance costs to the cost objects shall be based on"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "17",
+      "rule_title": "Any other item of Cost",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Proper records shall be maintained for any other item of cost being\nindispensable and considered necessary for inclusion in cost records\nfor calculating cost of production of goods or rendering of services,\ncost of sales, margin in total and per unit of the goods or services\nunder reference."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "Proper records shall be maintained for any other item of cost being"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    }
+  ]
+}

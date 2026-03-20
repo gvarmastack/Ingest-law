@@ -1,0 +1,359 @@
+{
+  "batch_id": "BATCH_085",
+  "batch_no": 85,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "457",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "458",
+      "compliance_activities": [
+        {
+          "activity_id": "458_CA_1",
+          "activity_title": "Central Government — Lay delegation notification before Parliament — After issuance",
+          "action_type": "shall, as soon as may be after it is issued, be laid before each House of Parliament.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "A copy of every notification issued under sub-section (1)",
+          "deadline_text": "as soon as may be after it is issued",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "after it is issued",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "A copy of every notification issued under sub-section (1) shall, as soon as may be after it is issued, be laid before each House of Parliament.",
+          "plain_language_summary": "When the Central Government issues a notification to delegate its powers under the Act, a copy of that notification must be presented to both Houses of Parliament shortly after it is issued. This is a procedural requirement to ensure parliamentary oversight.",
+          "specific_actions": [
+            "1. Identify that a notification delegating powers under Section 458(1) has been issued.",
+            "2. Prepare copies of the issued notification.",
+            "3. Arrange for the copies to be formally laid before both the Lok Sabha and the Rajya Sabha."
+          ],
+          "dependency_explanation": "REQUIRES: A notification delegating powers must have been issued by the Central Government. ENABLES: Ensures parliamentary awareness and oversight of delegated powers."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "458_UE_1",
+          "trigger": "Delegation notification issued by Central Government",
+          "category": "Regulatory Filing",
+          "urgency_level": "low",
+          "trigger_phrase": "after it is issued",
+          "linked_activity_id": "458_CA_1",
+          "response_window": "as soon as may be after it is issued"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "459",
+      "compliance_activities": [
+        {
+          "activity_id": "459_CA_1",
+          "activity_title": "Applicant — Pay prescribed fees with application — On making application",
+          "action_type": "shall be accompanied by such fees as may be prescribed:",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "every application which may be, or is required to be, made to the Central Government or the Tribunal under any provision of this Act",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government or the Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "application which may be, or is required to be, made to the Central Government or the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that different fees may be prescribed for applications in respect of different matters or in case of applications by different classes of companies."
+          ],
+          "obligation_text": "Save as otherwise provided in this Act, every application which may be, or is required to be, made to the Central Government or the Tribunal under any provision of this Act— shall be accompanied by such fees as may be prescribed:",
+          "plain_language_summary": "Any application made to the Central Government or the National Company Law Tribunal (NCLT) under the Companies Act must include the payment of the fee prescribed for that specific type of application. The fees can vary depending on the matter and the class of company.",
+          "specific_actions": [
+            "1. Identify the specific provision of the Act under which an application is being made.",
+            "2. Determine the prescribed fee for that application, considering the company's class.",
+            "3. Ensure the application is submitted along with the correct fee payment."
+          ],
+          "dependency_explanation": "REQUIRES: An application to the Central Government or Tribunal is being made. ENABLES: The valid submission and processing of the application."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "459_UE_1",
+          "trigger": "Application made to Central Government or Tribunal",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "application which may be, or is required to be, made to the Central Government or the Tribunal",
+          "linked_activity_id": "459_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "460",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "462",
+      "compliance_activities": [
+        {
+          "activity_id": "462_CA_1",
+          "activity_title": "Central Government — Lay draft exemption notification before Parliament — For 30 days before issuance",
+          "action_type": "shall be laid in draft before each House of Parliament, while it is in session, for a total period of thirty days",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "A copy of every notification proposed to be issued under sub-section (1)",
+          "deadline_text": "for a total period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "notification proposed to be issued under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A copy of every notification proposed to be issued under sub-section (1), shall be laid in draft before each House of Parliament, while it is in session, for a total period of thirty days, and if, both Houses agree in disapproving the issue of notification or both Houses agree in making any modification in the notification, the notification shall not be issued or, as the case may be, shall be issued only in such modified form as may be agreed upon by both the Houses.",
+          "plain_language_summary": "Before the Central Government can issue a notification to exempt certain classes of companies from provisions of the Act, it must first present a draft of that notification to both Houses of Parliament. The draft must remain before Parliament for a total of 30 days while it is in session, allowing for parliamentary review and potential modification or disapproval.",
+          "specific_actions": [
+            "1. Prepare a draft of the proposed exemption notification.",
+            "2. Submit the draft notification to be laid before both the Lok Sabha and the Rajya Sabha.",
+            "3. Track the 30-day session period to ensure the requirement is met before final issuance.",
+            "4. Incorporate any modifications agreed upon by both Houses before issuing the final notification."
+          ],
+          "dependency_explanation": "REQUIRES: The Central Government intends to issue an exemption notification. ENABLES: The legal issuance of the final exemption notification after parliamentary review."
+        },
+        {
+          "activity_id": "462_CA_2",
+          "activity_title": "Central Government — Lay final exemption notification before Parliament — After issuance",
+          "action_type": "shall, as soon as may be after it has been issued, be laid before each House of Parliament.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The copies of every notification issued under this section",
+          "deadline_text": "as soon as may be after it has been issued",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "after it has been issued",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "462_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "The copies of every notification issued under this section shall, as soon as may be after it has been issued, be laid before each House of Parliament.",
+          "plain_language_summary": "After an exemption notification has been formally issued (following the 30-day draft review period), the Central Government must promptly lay copies of the final, issued notification before both Houses of Parliament. This serves as a final confirmation of the action taken.",
+          "specific_actions": [
+            "1. Issue the final exemption notification as per the approved draft.",
+            "2. Prepare copies of the officially published notification.",
+            "3. Arrange for these copies to be laid before both Houses of Parliament without undue delay."
+          ],
+          "dependency_explanation": "REQUIRES: The draft notification must have completed its 30-day parliamentary review and the final notification must have been issued (462_CA_1). ENABLES: Completes the procedural requirements for issuing an exemption notification."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "462_UE_1",
+          "trigger": "Exemption notification proposed for issuance",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "notification proposed to be issued under sub-section (1)",
+          "linked_activity_id": "462_CA_1",
+          "response_window": "for a total period of thirty days"
+        },
+        {
+          "event_id": "462_UE_2",
+          "trigger": "Exemption notification issued",
+          "category": "Regulatory Filing",
+          "urgency_level": "low",
+          "trigger_phrase": "after it has been issued",
+          "linked_activity_id": "462_CA_2",
+          "response_window": "as soon as may be after it has been issued"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "463",
+      "compliance_activities": [
+        {
+          "activity_id": "463_CA_1",
+          "activity_title": "Court — Issue show-cause notice to Registrar before granting relief — Before granting relief",
+          "action_type": "shall grant any relief to any officer under sub-section (1) or sub-section (2) unless it has, by notice served in the manner specified by it, required the Registrar and such other person, if any, as it thinks necessary, to show cause why such relief should not be granted.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No court",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "grant any relief to any officer under sub-section (1) or sub-section (2)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No court shall grant any relief to any officer under sub-section (1) or sub-section (2) unless it has, by notice served in the manner specified by it, required the Registrar and such other person, if any, as it thinks necessary, to show cause why such relief should not be granted.",
+          "plain_language_summary": "Before a court can grant relief to a company officer from liability for negligence or breach of duty, it must first issue a formal notice to the Registrar of Companies (and any other relevant person). This notice requires the Registrar to explain why such relief should not be granted, ensuring regulatory input in the decision.",
+          "specific_actions": [
+            "1. Identify that an officer has applied for relief under Section 463.",
+            "2. Draft a show-cause notice as specified by the court.",
+            "3. Serve the notice to the Registrar of Companies and any other person deemed necessary by the court.",
+            "4. Await the response from the Registrar before proceeding to grant any relief."
+          ],
+          "dependency_explanation": "REQUIRES: An officer has applied to the court for relief from liability. ENABLES: The court to legally grant relief after considering the Registrar's position."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "463_UE_1",
+          "trigger": "Court considers granting relief to an officer",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "grant any relief to any officer under sub-section (1) or sub-section (2)",
+          "linked_activity_id": "463_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "464",
+      "compliance_activities": [
+        {
+          "activity_id": "464_CA_1",
+          "activity_title": "Large Association/Partnership — Register as a company or form under another law — Before formation",
+          "action_type": "shall be formed for the purpose of carrying on any business that has for its object the acquisition of gain by the association or partnership or by the individual members thereof, unless it is registered as a company under this Act or is formed under any other law for the time being in force:",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No association or partnership consisting of more than such number of persons as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that the number of persons which may be prescribed under this sub-section shall not exceed one hundred.",
+            "Nothing in sub-section (1) shall apply to— (a) a Hindu undivided family carrying on any business; or (b) an association or partnership, if it is formed by professionals who are governed by special Acts."
+          ],
+          "obligation_text": "No association or partnership consisting of more than such number of persons as may be prescribed shall be formed for the purpose of carrying on any business that has for its object the acquisition of gain by the association or partnership or by the individual members thereof, unless it is registered as a company under this Act or is formed under any other law for the time being in force:",
+          "plain_language_summary": "An association or partnership with more than the prescribed number of members (not exceeding 100) cannot be formed to conduct a for-profit business. To operate legally, such a large group must either register as a company under the Companies Act or be formed under another specific law. This rule does not apply to Hindu Undivided Families or partnerships of professionals governed by their own special Acts.",
+          "specific_actions": [
+            "1. Determine the number of members in the proposed association or partnership.",
+            "2. Check the currently prescribed maximum number of members allowed for an unregistered partnership.",
+            "3. If the number of members exceeds the prescribed limit, either register the entity as a company or ensure it is formed under another applicable law (like the LLP Act) before commencing business."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "464_PEN_1",
+          "related_activity_id": "464_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "shall also be personally liable for all liabilities incurred in such business.",
+          "cross_batch": false,
+          "penalty_text": "Every member of an association or partnership carrying on business in contravention of subsection (1) shall be punishable with fine which may extend to one lakh rupees and shall also be personally liable for all liabilities incurred in such business.",
+          "penalty_summary": "Each member of an illegal association is liable for a fine up to ₹1,00,000 and also becomes personally liable for all business debts."
+        }
+      ]
+    },
+    {
+      "section_no": "470",
+      "compliance_activities": [
+        {
+          "activity_id": "470_CA_1",
+          "activity_title": "Central Government — Lay 'removal of difficulties' order before Parliament — After making the order",
+          "action_type": "shall, as soon as may be after it is made, be laid before each House of Parliament.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Every order made under this section",
+          "deadline_text": "as soon as may be after it is made",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "after it is made",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "Every order made under this section shall, as soon as may be after it is made, be laid before each House of Parliament.",
+          "plain_language_summary": "If the Central Government issues an order to remove difficulties in implementing the Companies Act, a copy of that order must be presented to both Houses of Parliament shortly after it is made. This ensures parliamentary oversight of such orders.",
+          "specific_actions": [
+            "1. Identify that an order under Section 470 has been made by the Central Government.",
+            "2. Prepare copies of the issued order.",
+            "3. Arrange for the copies to be formally laid before both the Lok Sabha and the Rajya Sabha."
+          ],
+          "dependency_explanation": "REQUIRES: An order to remove difficulties must have been made by the Central Government. ENABLES: Ensures parliamentary awareness of executive orders that affect the Act's implementation."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "470_UE_1",
+          "trigger": "Order to remove difficulties is made",
+          "category": "Regulatory Filing",
+          "urgency_level": "low",
+          "trigger_phrase": "after it is made",
+          "linked_activity_id": "470_CA_1",
+          "response_window": "as soon as may be after it is made"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

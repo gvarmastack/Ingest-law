@@ -1,0 +1,252 @@
+```json
+{
+  "batch_id": "BATCH_045",
+  "batch_no": 45,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "197",
+      "compliance_activities": [
+        {
+          "activity_id": "197_CA_1",
+          "activity_title": "Public Company — Limit total managerial remuneration — Annually",
+          "action_type": "shall not exceed eleven per cent. of the net profits of that company for that financial year computed in the manner laid down in section 198",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a public company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "close of financial year",
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "in respect of any financial year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the company in general meeting may, with the approval of the Central Government, authorise the payment of remuneration exceeding eleven per cent. of the net profits of the company, subject to the provisions of Schedule V:",
+            "Provided further that, except with the approval of the company in general meeting,—"
+          ],
+          "obligation_text": "The total managerial remuneration payable by a public\ncompany, to its directors, including managing director and whole-time director, and its manager in respect\nof any financial year shall not exceed eleven per cent. of the net profits of that company for that financial\nyear computed in the manner laid down in section 198 except that the remuneration of the directors shall\nnot be deducted from the gross profits:",
+          "plain_language_summary": "A public company must ensure that the total managerial remuneration paid to its directors and manager in a financial year does not exceed 11% of the company's net profits for that year. The company can exceed this limit only with the approval of shareholders in a general meeting and the Central Government, subject to Schedule V. This is a standing prohibition that applies annually.",
+          "specific_actions": [
+            "1. Compute the net profits for the financial year as per Section 198.",
+            "2. Calculate 11% of the computed net profits to determine the maximum allowable managerial remuneration.",
+            "3. Ensure the total remuneration paid to all directors and the manager does not exceed this 11% limit.",
+            "4. If exceeding the limit is necessary, obtain shareholder approval in a general meeting and then secure approval from the Central Government."
+          ],
+          "dependency_explanation": "REQUIRES: The company's net profits for the financial year must be computed according to Section 198. ENABLES: This calculation sets the legal limit for all other remuneration decisions within this section."
+        },
+        {
+          "activity_id": "197_CA_2",
+          "activity_title": "Director — Refund excess remuneration — Upon receipt",
+          "action_type": "shall refund such sums to the company and until such sum is refunded, hold it in trust for the company",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "any director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "If any director draws or receives, directly or indirectly, by way of remuneration any such sums in excess of the limit prescribed by this section or without the prior sanction of the Central Government, where it is required",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "197_CA_3"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "If any director draws or receives, directly or indirectly, by way of remuneration any such sums in excess of the limit prescribed by this section or without the prior sanction of the Central Government, where it is required, he shall refund such sums to the company and until such sum is refunded, hold it in trust for the company.",
+          "plain_language_summary": "If a director receives remuneration that exceeds the legal limits set by this section, or without required Central Government approval, they must refund the excess amount to the company. Until the sum is refunded, the director must hold that money in trust for the company.",
+          "specific_actions": [
+            "1. Identify the amount of remuneration received in excess of the prescribed limits.",
+            "2. Immediately refund the entire excess amount to the company's bank account.",
+            "3. Hold the funds in trust for the company until the refund is completed.",
+            "4. Obtain confirmation from the company upon successful refund."
+          ],
+          "dependency_explanation": "REQUIRES: A director must have drawn remuneration in excess of the statutory limits. ENABLES: Triggers the company's obligation under sub-section (10) not to waive this recovery without Central Government permission."
+        },
+        {
+          "activity_id": "197_CA_3",
+          "activity_title": "Company — Do not waive recovery of excess remuneration — Ongoing",
+          "action_type": "shall not waive the recovery of any sum refundable to it under sub-section (9) unless permitted by the Central Government",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "any sum refundable to it under sub-section (9)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "197_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The company shall not waive the recovery of any sum refundable to it under sub-section (9) unless permitted by the Central Government.",
+          "plain_language_summary": "The company is prohibited from forgiving or waiving the recovery of any excess remuneration that a director is liable to refund under sub-section (9). A waiver is only possible if the company obtains permission from the Central Government.",
+          "specific_actions": [
+            "1. Identify that a sum is refundable by a director under sub-section (9).",
+            "2. Pursue recovery of the full amount from the director.",
+            "3. Do not pass any resolution or make any agreement to waive the recovery.",
+            "4. If a waiver is considered essential, file an application and obtain prior permission from the Central Government."
+          ],
+          "dependency_explanation": "REQUIRES: A director must be liable to refund an amount to the company as per 197_CA_2. ENABLES: Ensures the company recovers funds it is legally owed."
+        },
+        {
+          "activity_id": "197_CA_4",
+          "activity_title": "Listed Company — Disclose remuneration ratio in Board's Report — Annually",
+          "action_type": "shall disclose in the Board‘s report, the ratio of the remuneration of each director to the median employee‘s remuneration and such other details as may be prescribed",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every listed company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Board's Report preparation",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every listed company shall disclose in the Board‘s report, the ratio of the remuneration of each director to the median employee‘s remuneration and such other details as may be prescribed.",
+          "plain_language_summary": "Every listed company must include a specific disclosure in its annual Board's Report. This disclosure must show the ratio of each director's pay to the median employee's pay, along with other prescribed details. This is a mandatory part of the annual reporting process.",
+          "specific_actions": [
+            "1. Identify all employees and their remuneration for the financial year.",
+            "2. Calculate the median employee remuneration.",
+            "3. For each director, calculate the ratio of their total remuneration to the median employee remuneration.",
+            "4. Draft the disclosure and include it as a distinct section in the Board's Report."
+          ],
+          "dependency_explanation": "REQUIRES: This disclosure is part of the Board's Report, the preparation of which is mandated by Section 134. ENABLES: Provides transparency to shareholders and the public regarding executive pay."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "197_SE_1",
+          "event_name": "Financial Year End",
+          "category": "Financial Year Close",
+          "calendar_anchor": "close of financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "in respect of any financial year",
+          "linked_activity_id": "197_CA_1"
+        },
+        {
+          "event_id": "197_SE_2",
+          "event_name": "Board's Report Preparation",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "Preparation of Board's Report before AGM",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "disclose in the Board‘s report",
+          "linked_activity_id": "197_CA_4"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "197_UE_1",
+          "trigger": "Director receives remuneration in excess of prescribed limits",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "If any director draws or receives, directly or indirectly, by way of remuneration any such sums in excess of the limit prescribed by this section or without the prior sanction of the Central Government, where it is required",
+          "linked_activity_id": "197_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "197_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any person contravenes the provisions of this section, he shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "Any person contravening this section is liable for a fine of at least ₹1,00,000, which can extend to ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "207",
+      "compliance_activities": [
+        {
+          "activity_id": "207_CA_1",
+          "activity_title": "Director/Officer/Employee — Cooperate with inspection/inquiry — On demand",
+          "action_type": "it shall be the duty of every director, officer or other employee of the company to produce all such documents to the Registrar or inspector and furnish him with such statements, information or explanations in such form as the Registrar or inspector may require and shall render all assistance to the Registrar or inspector in connection with such inspection",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "every director, officer or other employee of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "Where a Registrar or inspector calls for the books of account and other books and papers under section 206",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where a Registrar or inspector calls for the books of\naccount and other books and papers under section 206, it shall be the duty of every director, officer or\nother employee of the company to produce all such documents to the Registrar or inspector and furnish\nhim with such statements, information or explanations in such form as the Registrar or inspector may\nrequire and shall render all assistance to the Registrar or inspector in connection with such inspection.",
+          "plain_language_summary": "When a Registrar or inspector demands documents under Section 206, it is the mandatory duty of every director, officer, and employee to produce those documents. They must also provide any required information or explanations and offer all necessary assistance for the inspection.",
+          "specific_actions": [
+            "1. Receive the notice from the Registrar or inspector calling for documents.",
+            "2. Gather all specified books of account, papers, and other documents.",
+            "3. Produce the documents to the official as requested.",
+            "4. Furnish any statements or explanations in the required format and provide full assistance during the inspection."
+          ],
+          "dependency_explanation": "REQUIRES: An inspection or inquiry must be initiated by the Registrar or an inspector under Section 206. ENABLES: Allows the regulatory authorities to conduct their investigation effectively."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "207_UE_1",
+          "trigger": "Registrar or inspector calls for books of account",
+          "category": "SFIO Investigation",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where a Registrar or inspector calls for the books of account and other books and papers under section 206",
+          "linked_activity_id": "207_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "207_PEN_1",
+          "related_activity_id": "207_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": "the director or the officer shall, on and from the date on which he is so convicted, be deemed to have vacated his office as such and on such vacation of office, shall be disqualified from holding an office in any company.",
+          "cross_batch": false,
+          "penalty_text": "If any director or officer of the company disobeys the direction issued by the Registrar or the inspector under this section, the director or the officer shall be punishable with imprisonment which may extend to one year and with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "A director or officer disobeying an order faces imprisonment up to 1 year and a fine between ₹25,000 and ₹1,00,000. Conviction also results in immediate vacation of office and disqualification from holding any directorship."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}
+```

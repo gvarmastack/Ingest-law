@@ -1,0 +1,168 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_prospectus_and_allotment_o_R11_chunk1of3",
+  "rule_no": "11",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 1,
+  "total_chunks": 3,
+  "total_candidates": 25,
+  "rule": {
+    "rule_no": "11",
+    "rule_title": "Refund of Application Money",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+    "authorising_sections": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "31",
+      "39",
+      "40",
+      "42",
+      "469"
+    ],
+    "rule_text_summary": "(1) If the stated minimum\namount has not been subscribed and the sum payable on application is\nnot received within the period specified therein, then the application\nmoney shall be repaid within a period of fifteen days from the closure\nof the issue and if any such money is not so repaid within such period,\nthe directors of the company who are officers in default shall jointly\nand severally be liable to repay that money with interest at the rate of\nfifteen percent per annum.\n(2) The application money to be refunded shall be credited only to the\nbank account from which the subscription was remitted.",
+    "compliance_signals": [
+      "money shall be repaid within a period of fifteen days from the closure",
+      "the directors of the company who are officers in default shall jointly",
+      "(2) The application money to be refunded shall be credited only to the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of fifteen days",
+        "amount": "a period of fifteen",
+        "unit": "day",
+        "basis": "from the closure\nof the issue and if any such money is not so repaid within such"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "26_CA_1",
+      "action_type": "shall be dated and signed and shall— (a) state the following information... (b) set out the following reports... (c) make a declaration... (d) state such other matters and set out such other reports, as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the formation of a public company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the for"
+    },
+    {
+      "activity_id": "26_CA_2",
+      "action_type": "shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registration, a copy thereof signed by every person who is named therein as a director or proposed director of the company or by his duly authorised attorney.",
+      "obligated_party": "company",
+      "applicable_to": "a company or in relation to an intended company",
+      "compliance_type": "one_time",
+      "deadline_text": "on or before the date of its publication",
+      "form_reference": null,
+      "obligation_text": "No prospectus shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registra"
+    },
+    {
+      "activity_id": "26_CA_3",
+      "action_type": "shall be included in the prospectus.",
+      "obligated_party": "company",
+      "applicable_to": "A prospectus issued under sub-section (1)",
+      "compliance_type": "one_time",
+      "deadline_text": "before the delivery of a copy of the prospectus to the Registrar for registration",
+      "form_reference": null,
+      "obligation_text": "A prospectus issued under sub-section (1) shall not include a statement purporting to be made by an expert unless the expert is a person who is not, and has not been, engaged or interested in the form"
+    },
+    {
+      "activity_id": "26_CA_4",
+      "action_type": "shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify any documents required by this section to be attached to the copy so delivered or refer to statements included in the prospectus which specify these documents.",
+      "obligated_party": "company",
+      "applicable_to": "Every prospectus issued under sub-section (1)",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every prospectus issued under sub-section (1) shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify an"
+    },
+    {
+      "activity_id": "27_CA_1",
+      "action_type": "shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an authority given by the company in general meeting by way of special resolution",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an "
+    },
+    {
+      "activity_id": "27_CA_2",
+      "action_type": "shall also be published in the newspapers (one in English and one in vernacular language) in the city where the registered office of the company is situated indicating clearly the justification for such variation",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the details, as may be prescribed, of the notice in respect of such resolution to shareholders, shall also be published in the newspapers (one in English and one in vernacular language) "
+    },
+    {
+      "activity_id": "27_CA_3",
+      "action_type": "shall not use any amount raised by it through prospectus for buying, trading or otherwise dealing in equity shares of any other listed company",
+      "obligated_party": "company",
+      "applicable_to": "such company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that such company shall not use any amount raised by it through prospectus for buying, trading or otherwise dealing in equity shares of any other listed company."
+    },
+    {
+      "activity_id": "27_CA_4",
+      "action_type": "shall be given an exit offer by promoters or controlling shareholders at such exit price, and in such manner and conditions as may be specified by the Securities and Exchange Board by making regulations in this behalf.",
+      "obligated_party": "promoter",
+      "applicable_to": "promoters or controlling shareholders",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The dissenting shareholders being those shareholders who have not agreed to the proposal to vary the terms of contracts or objects referred to in the prospectus, shall be given an exit offer by promot"
+    },
+    {
+      "activity_id": "28_CA_1",
+      "action_type": "shall collectively authorise the company, whose shares are offered for sale to the public, to take all actions in respect of offer of sale for and on their behalf and they shall reimburse the company all expenses incurred by it on this matter.",
+      "obligated_party": "other",
+      "applicable_to": "The members, whether individuals or bodies corporate or both, whose shares are proposed to be offered to the public,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The members, whether individuals or bodies corporate or both, whose shares are proposed to be offered to the public, shall collectively authorise the company, whose shares are offered for sale to the "
+    },
+    {
+      "activity_id": "29_CA_1",
+      "action_type": "shall issue the securities only in dematerialised form by complying with the provisions of the Depositories Act, 1996 (22 of 1996) and the regulations made thereunder.",
+      "obligated_party": "company",
+      "applicable_to": "every company making public offer; and such other class or classes of public companies as may be prescribed,",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "every company making public offer; and such other class or classes of public companies as may be prescribed, shall issue the securities only in dematerialised form by complying with the provisions of "
+    },
+    {
+      "activity_id": "31_CA_1",
+      "action_type": "shall be required to file an information memorandum containing all material facts relating to new charges created, changes in the financial position of the company as have occurred between the first offer of securities or the previous offer of securities and the succeeding offer of securities and such other changes as may be prescribed, with the Registrar within the prescribed time, prior to the issue of a second or subsequent offer of securities under the shelf prospectus",
+      "obligated_party": "company",
+      "applicable_to": "A company filing a shelf prospectus",
+      "compliance_type": "event_based",
+      "deadline_text": "prior to the issue of a second or subsequent offer of securities",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company filing a shelf prospectus shall be required to file an information memorandum containing all material facts relating to new charges created, changes in the financial position of the company "
+    }
+  ]
+}

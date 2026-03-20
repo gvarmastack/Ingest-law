@@ -1,0 +1,357 @@
+{
+  "batch_id": "BATCH_055",
+  "batch_no": 55,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "242",
+      "compliance_activities": [
+        {
+          "activity_id": "242_CA_1",
+          "activity_title": "Company — File Tribunal Order with Registrar — Within 30 days of order",
+          "action_type": "shall be filed by the company with the Registrar within thirty days of the order of the Tribunal",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within thirty days of the order of the Tribunal",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "order of the Tribunal under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A certified copy of the order of the Tribunal under sub-section (1) shall be filed by the company with the Registrar within thirty days of the order of the Tribunal.",
+          "plain_language_summary": "When the Tribunal issues an order regarding oppression and mismanagement under section 242(1), the company must file a certified copy of that order with the Registrar. This filing must be completed within 30 days from the date of the Tribunal's order.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the order passed by the Tribunal under section 242(1).",
+            "2. Note the date of the order to calculate the 30-day deadline.",
+            "3. Prepare the necessary filing for the Registrar.",
+            "4. File the certified copy with the Registrar within the 30-day period."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have passed an order under sub-section (1) of Section 242. ENABLES: This action ensures the Registrar's records are updated with the Tribunal's directions, making the order a matter of public record."
+        },
+        {
+          "activity_id": "242_CA_2",
+          "activity_title": "Company — Refrain from altering MOA/AOA inconsistent with Tribunal order — Ongoing",
+          "action_type": "shall not have power, except to the extent, if any, permitted in the order, to make, without the leave of the Tribunal, any alteration whatsoever which is inconsistent with the order, either in the memorandum or in the articles",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where an order of the Tribunal under sub-section (1) makes any alteration in the memorandum or articles of a company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where an order of the Tribunal under sub-section (1) makes any alteration in the memorandum or articles of a company, then, notwithstanding any other provision of this Act, the company shall not have power, except to the extent, if any, permitted in the order, to make, without the leave of the Tribunal, any alteration whatsoever which is inconsistent with the order, either in the memorandum or in the articles.",
+          "plain_language_summary": "If a Tribunal order under section 242(1) alters a company's Memorandum or Articles of Association, the company is prohibited from making any further changes to these documents that are inconsistent with the order. This restriction is permanent unless the company obtains specific permission (leave) from the Tribunal.",
+          "specific_actions": [
+            "1. Identify if the Tribunal's order alters the company's MOA or AOA.",
+            "2. Ensure no board or shareholder resolutions are passed to alter the MOA or AOA in a way that contradicts the Tribunal's order.",
+            "3. If an inconsistent alteration is necessary, apply to the Tribunal for leave before proceeding.",
+            "4. Maintain this restriction until the Tribunal's order is no longer in effect or leave is granted."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have issued an order that specifically alters the company's memorandum or articles. ENABLES: This ensures the integrity and enforcement of the Tribunal's ruling on company governance."
+        },
+        {
+          "activity_id": "242_CA_3",
+          "activity_title": "Company — File Tribunal order altering MOA/AOA with Registrar — Within 30 days",
+          "action_type": "shall within thirty days after the making thereof, be filed by the company with the Registrar who shall register the same",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within thirty days after the making thereof",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "every order altering, or giving leave to alter, a company‘s memorandum or articles",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A certified copy of every order altering, or giving leave to alter, a company‘s memorandum or articles, shall within thirty days after the making thereof, be filed by the company with the Registrar who shall register the same.",
+          "plain_language_summary": "If the Tribunal issues an order that either alters the company's Memorandum/Articles or grants permission to alter them, the company must file a certified copy of that order with the Registrar. This filing must be done within 30 days of the order being made.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order that alters or gives leave to alter the MOA/AOA.",
+            "2. Note the date the order was made to track the 30-day deadline.",
+            "3. File the certified copy with the Registrar within the 30-day window.",
+            "4. Ensure the Registrar registers the order."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have made an order altering, or giving leave to alter, the company's MOA or AOA. ENABLES: This action officially records the changes to the company's constitutional documents with the Registrar."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "242_UE_1",
+          "trigger": "Tribunal order on oppression/mismanagement passed",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "order of the Tribunal under sub-section (1)",
+          "linked_activity_id": "242_CA_1",
+          "response_window": "within thirty days of the order of the Tribunal"
+        },
+        {
+          "event_id": "242_UE_2",
+          "trigger": "Tribunal order alters company's MOA or AOA",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "Where an order of the Tribunal under sub-section (1) makes any alteration in the memorandum or articles of a company",
+          "linked_activity_id": "242_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "242_UE_3",
+          "trigger": "Tribunal order alters or gives leave to alter MOA/AOA",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "every order altering, or giving leave to alter, a company‘s memorandum or articles",
+          "linked_activity_id": "242_CA_3",
+          "response_window": "within thirty days after the making thereof"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "242_PEN_1",
+          "related_activity_id": "242_CA_2",
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of sub-section (5), the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees, or with both.",
+          "penalty_summary": "The company faces a fine between ₹1,00,000 and ₹25,00,000 for contravention."
+        },
+        {
+          "penalty_id": "242_PEN_2",
+          "related_activity_id": "242_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "imprisonment for a term which may extend to six months or with fine or with both",
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of sub-section (5), the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees, or with both.",
+          "penalty_summary": "Every officer in default may be imprisoned for up to 6 months, or fined between ₹25,000 and ₹1,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "243",
+      "compliance_activities": [
+        {
+          "activity_id": "243_CA_1",
+          "activity_title": "Terminated Director/Manager — Do not act as director/manager for 5 years — Ongoing",
+          "action_type": "shall, for a period of five years from the date of the order terminating or setting aside the agreement, without the leave of the Tribunal, be appointed, or act, as the managing director or other director or manager of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "no managing director or other director or manager whose agreement is so terminated or set aside",
+          "deadline_text": "for a period of five years from the date of the order",
+          "deadline_days": 1825,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where an order made under section 242 terminates, sets aside or modifies an agreement",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the Tribunal shall not grant leave under this clause unless notice of the intention to apply for leave has been served on the Central Government and that Government has been given a reasonable opportunity of being heard in the matter."
+          ],
+          "obligation_text": "no managing director or other director or manager whose agreement is so terminated or set aside shall, for a period of five years from the date of the order terminating or setting aside the agreement, without the leave of the Tribunal, be appointed, or act, as the managing director or other director or manager of the company:",
+          "plain_language_summary": "A managing director, director, or manager whose contract is terminated by a Tribunal order under Section 242 is barred from being appointed or acting in such a capacity for the company for five years. This ban can only be lifted with the Tribunal's permission, which requires notifying the Central Government.",
+          "specific_actions": [
+            "1. Identify the date of the Tribunal order terminating the managerial agreement.",
+            "2. The terminated individual must not act as a director or manager for the company for 5 years from that date.",
+            "3. If seeking to act as director/manager within the 5-year period, serve notice to the Central Government of the intention to apply for leave.",
+            "4. Apply to the Tribunal for leave to be re-appointed or to act as director/manager."
+          ],
+          "dependency_explanation": "REQUIRES: A Tribunal order under Section 242 must have terminated the agreement of a director or manager. ENABLES: This restriction prevents individuals removed for mismanagement from rejoining the company's leadership for a cooling-off period."
+        },
+        {
+          "activity_id": "243_CA_2",
+          "activity_title": "Applicant for leave — Serve notice on Central Government — Before applying to Tribunal",
+          "action_type": "shall not grant leave under this clause unless notice of the intention to apply for leave has been served on the Central Government and that Government has been given a reasonable opportunity of being heard in the matter",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the Tribunal",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "intention to apply for leave",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that the Tribunal shall not grant leave under this clause unless notice of the intention to apply for leave has been served on the Central Government and that Government has been given a reasonable opportunity of being heard in the matter.",
+          "plain_language_summary": "Before the Tribunal can grant permission (leave) for a terminated director to be re-appointed within the five-year ban, the applicant must first serve a notice to the Central Government. This notice must state the intention to apply for leave, and the government must be given a chance to be heard on the matter.",
+          "specific_actions": [
+            "1. Prepare a notice detailing the intention to apply to the Tribunal for leave.",
+            "2. Serve this notice on the Central Government.",
+            "3. Ensure the Central Government is given a reasonable opportunity to present its views.",
+            "4. Proceed with the application to the Tribunal only after fulfilling this condition."
+          ],
+          "dependency_explanation": "REQUIRES: A director/manager terminated by a Tribunal order wishes to apply for leave to be re-appointed within the 5-year ban period. ENABLES: Fulfills a pre-condition for the Tribunal to consider granting leave for re-appointment."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "243_UE_1",
+          "trigger": "Managerial agreement terminated by Tribunal order",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "Where an order made under section 242 terminates, sets aside or modifies an agreement",
+          "linked_activity_id": "243_CA_1",
+          "response_window": "for a period of five years from the date of the order"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "243_PEN_1",
+          "related_activity_id": "243_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": null,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "imprisonment for a term which may extend to six months or with fine which may extend to five lakh rupees, or with both",
+          "cross_batch": false,
+          "penalty_text": "Any person who knowingly acts as a managing director or other director or manager of a company in contravention of clause (b) of sub-section (1), and every other director of the company who is knowingly a party to such contravention, shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "A person acting as director in contravention, and any other director party to it, faces up to 6 months imprisonment, or a fine up to ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "244",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "249",
+      "compliance_activities": [
+        {
+          "activity_id": "249_CA_1",
+          "activity_title": "Company — Do not apply for name removal if certain events occurred in last 3 months — Ongoing",
+          "action_type": "shall not be made if, at any time in the previous three months, the company— (a) has changed its name or shifted its registered office from one State to another; (b) has made a disposal for value of property or rights held by it...; (c) has engaged in any other activity except...; (d) has made an application to the Tribunal for the sanctioning of a compromise or arrangement...; or (e) is being wound up...",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "An application under sub-section (2) of section 248 on behalf of a company",
+          "deadline_text": "at any time in the previous three months",
+          "deadline_days": 90,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "application under sub-section (2) of section 248",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "An application under sub-section (2) of section 248 on behalf of a company shall not be made if, at any time in the previous three months, the company— (a) has changed its name or shifted its registered office from one State to another; (b) has made a disposal for value of property or rights held by it, immediately before cesser of trade or otherwise carrying on of business, for the purpose of disposal for gain in the normal course of trading or otherwise carrying on of business; (c) has engaged in any other activity except the one which is necessary or expedient for the purpose of making an application under that section, or deciding whether to do so or concluding the affairs of the company, or complying with any statutory requirement; (d) has made an application to the Tribunal for the sanctioning of a compromise or arrangement and the matter has not been finally concluded; or (e) is being wound up under Chapter XX, whether voluntarily or by the Tribunal.",
+          "plain_language_summary": "A company is prohibited from applying to have its name struck off the register (under section 248) if, within the last three months, it has changed its name, moved its registered office to another state, sold property, engaged in business activities, applied for a merger/arrangement, or is being wound up. Filing in violation of this rule is punishable.",
+          "specific_actions": [
+            "1. Before filing an application under section 248, review company activities for the preceding three months.",
+            "2. Confirm that the company has not changed its name or shifted its registered office interstate.",
+            "3. Verify that no significant business activity or disposal of property has occurred.",
+            "4. Ensure no application for a compromise or arrangement is pending and the company is not under winding up.",
+            "5. Do not file the application if any of these conditions are met."
+          ],
+          "dependency_explanation": "REQUIRES: The company must intend to file for removal of its name under Section 248. ENABLES: Adherence to this rule ensures that the application for name removal is legitimate and not an attempt to evade other obligations."
+        },
+        {
+          "activity_id": "249_CA_2",
+          "activity_title": "Company — Withdraw or have rejected an improper application for name removal — Immediately",
+          "action_type": "shall be withdrawn by the company or rejected by the Registrar as soon as conditions under sub-section (1) are brought to his notice",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "An application filed under sub-section (2) of section 248",
+          "deadline_text": "as soon as conditions under sub-section (1) are brought to his notice",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "conditions under sub-section (1) are brought to his notice",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "An application filed under sub-section (2) of section 248 shall be withdrawn by the company or rejected by the Registrar as soon as conditions under sub-section (1) are brought to his notice.",
+          "plain_language_summary": "If a company has already filed an application to have its name removed, and it is discovered that one of the restrictive conditions from sub-section (1) existed, the application must be withdrawn by the company. If the Registrar is notified, the Registrar will reject it.",
+          "specific_actions": [
+            "1. Upon noticing that a filed application violates the conditions of sub-section (1), immediately prepare to withdraw it.",
+            "2. File the necessary documents or communication with the Registrar to formally withdraw the application.",
+            "3. Cooperate with the Registrar if they initiate rejection of the application."
+          ],
+          "dependency_explanation": "REQUIRES: An application for name removal has been filed in violation of the 3-month look-back period restrictions. ENABLES: Corrects the improper filing and prevents the company's name from being struck off under false pretenses."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "249_UE_1",
+          "trigger": "Company intends to apply for name removal",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "application under sub-section (2) of section 248",
+          "linked_activity_id": "249_CA_1",
+          "response_window": "at any time in the previous three months"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "249_PEN_1",
+          "related_activity_id": "249_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company files an application under sub-section (2) of section 248 in violation of sub-section (1), it shall be punishable with fine which may extend to one lakh rupees.",
+          "penalty_summary": "If a company files an application in violation of the restrictions, it can be fined up to ₹1,00,000."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

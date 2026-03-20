@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R9",
+  "rule_no": "9",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "48_CA_1",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4"
+  ],
+  "no_match_reason": "Rule 9 imposes conditions and procedural requirements for the issuance of preference shares. The core obligations, such as passing a special resolution and setting out particulars in the resolution, are new obligations created by this rule and do not directly operationalise any of the provided candidate activities, which relate to other topics like one-person companies, private placements, and transfer of securities.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Set out particulars in resolution for preference share issue — Before issuing preference shares",
+    "action_type": "shall set out in the resolution, particulars in respect of the following matters relating to such shares",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company issuing preference shares",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Issuance of preference shares",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "102",
+      "88"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have authorization in its articles, pass a special resolution, and have no subsisting defaults in redemption or dividend payments. The explanatory statement for the general meeting must comply with Section 102. ENABLES: Compliance with these conditions allows the company to legally issue preference shares.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A company issuing preference shares shall set out in the resolution, particulars in respect of the following matters relating to such shares, namely:-\n    (a) the priority with respect to payment of dividend or repayment of capital vis-a-vis equity shares;\n    (b) the participa",
+    "plain_language_summary": "When a company decides to issue preference shares, the special resolution passed by the shareholders must specify certain details. These details include the priority of these shares for dividend payments and capital repayment compared to equity shares.",
+    "specific_actions": [
+      "1. Verify that the company's articles of association authorize the issuance of preference shares.",
+      "2. Confirm the company has no existing defaults in redeeming preference shares or paying dividends on them.",
+      "3. Convene a general meeting and pass a special resolution to authorize the issue.",
+      "4. Ensure the resolution explicitly states the priority of the preference shares for dividend payments and capital repayment relative to equity shares."
+    ],
+    "source": "rules",
+    "source_rule": "9",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "55",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

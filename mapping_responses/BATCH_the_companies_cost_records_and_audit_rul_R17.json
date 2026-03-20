@@ -1,0 +1,64 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R17",
+  "rule_no": "17",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided candidate activities relate to the appointment of a cost auditor, the audit process, and the submission of the audit report. Rule 17, however, imposes a specific obligation on the company to maintain records for 'any other item of cost', which is a distinct record-keeping requirement not covered by any of the audit-related candidate activities.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_1",
+    "activity_title": "Company — Maintain Records for Other Indispensable Items of Cost — Ongoing",
+    "action_type": "shall maintain proper records for any other item of cost",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing business operations where costs are incurred.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148. ENABLES: Proper maintenance of these records is a prerequisite for the accurate calculation of production costs and for the subsequent cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records shall be maintained for any other item of cost being indispensable and considered necessary for inclusion in cost records for calculating cost of production of goods or rendering of services, cost of sales, margin in total and per unit of the goods or services under reference.",
+    "plain_language_summary": "The company must keep detailed records for any additional costs that are essential for calculating the total cost of producing goods or providing services. This includes tracking costs needed to determine sales cost and profit margins per unit.",
+    "specific_actions": [
+      "1. Identify any indispensable items of cost not covered by other specific cost record rules.",
+      "2. Establish a system to properly record these additional costs.",
+      "3. Ensure these records are sufficient to calculate the cost of production, cost of sales, and margins for goods or services.",
+      "4. Maintain these records on an ongoing basis as part of the company's cost accounting system."
+    ],
+    "source": "rules",
+    "source_rule": "17",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The company must keep detailed records for any additional costs that are essential for calculating the total cost of producing goods or providing services. This includes tracking costs needed to determine sales cost and profit margins per unit."
+}

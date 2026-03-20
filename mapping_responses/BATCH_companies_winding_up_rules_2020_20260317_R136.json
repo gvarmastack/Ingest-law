@@ -1,0 +1,61 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R136",
+  "rule_no": "136",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_22",
+    "activity_title": "Company Liquidator — Serve Notice of Call on Contributories — After filing the call document",
+    "action_type": "shall serve by registered post or speed post or in electronic mode, a copy of the order granting leave to make the call upon each of the contributories included in such call together with a notice in Form WIN 57",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "Immediately after filing the document making the call",
+    "deadline_days": 0,
+    "frequency": "event_based",
+    "schedule_anchor": "Filing of the document making the call",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 57",
+      "filing_mode": "electronic"
+    },
+    "events": "Filing the document making a call on contributories",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_135"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The document making the call must first be filed as referred to in Rule 135. ENABLES: This notice informs contributories of the amount due from them, which is a prerequisite for collection.",
+    "urgency_level": "high",
+    "exceptions": [
+      "The order granting leave to make a call need not be advertised unless the Tribunal otherwise orders for any special reason."
+    ],
+    "obligation_text": "Immediately after filing the document making the call as referred to in rule 135, the Company Liquidator shall serve by registered post or speed post or in electronic mode, a copy of the order granting leave to make the call upon each of the contributories included in such call together with a notice in Form WIN 57 specifying the amount or balance due from such contributory in respect of such call...",
+    "plain_language_summary": "Immediately after filing the document for a call on contributories, the Company Liquidator must serve a notice to each contributory. This notice, in Form WIN 57, includes a copy of the Tribunal's order and specifies the amount due. Service can be by registered post, speed post, or electronic mode.",
+    "specific_actions": [
+      "1. Identify all contributories included in the call.",
+      "2. Prepare a copy of the Tribunal's order granting leave to make the call for each contributory.",
+      "3. Prepare a notice in Form WIN 57 for each contributory, specifying the amount or balance due.",
+      "4. Serve the order and the Form WIN 57 notice to each contributory via registered post, speed post, or electronic mode.",
+      "5. Confirm that service is completed immediately after the call document is filed."
+    ],
+    "source": "rules",
+    "source_rule": "136",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Immediately after filing the document for a call on contributories, the Company Liquidator must serve a notice to each contributory. This notice, in Form WIN 57, includes a copy of the Tribunal's order and specifies the amount due. Service can be by registered post, speed post, or electronic mode."
+}

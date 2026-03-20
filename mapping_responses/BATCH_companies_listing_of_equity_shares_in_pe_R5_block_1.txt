@@ -1,0 +1,66 @@
+```json
+{
+  "batch_id": "companies_listing_of_equity_shares_in_pe_R5",
+  "rule_no": "5",
+  "document": "Companies (Listing of equity shares in permissible jurisdictions) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "137_CA_1",
+    "137_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 5 establishes eligibility criteria for a company intending to list its shares in a permissible jurisdiction. It does not operationalise any of the candidate activities, which relate to the routine periodic filing of annual returns (s92) or financial statements (s137). Instead, it creates a new, ongoing obligation for a company to remain eligible for such a listing.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Eligibility for Listing in Permissible Jurisdictions — Ongoing",
+    "action_type": "shall not be eligible to make an issue of equity shares for the purposes of listing",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "A company intending to list its equity shares in a permissible jurisdiction",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Maintaining a listing or intending to list equity shares in a permissible jurisdiction.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "92",
+      "137"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be compliant with its annual return filing obligations under section 92 and financial statement filing obligations under section 137. ENABLES: Meeting these eligibility criteria is a prerequisite for making an issue of equity shares for listing in a permissible jurisdiction.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that this clause shall not apply if the company had made good the default and a period of two years had lapsed since the date of making good the default"
+    ],
+    "obligation_text": "A company shall not be eligible to make an issue of equity shares for the purposes of listing as per these rules, if- ... (g) has defaulted in filing of an annual return under section 92 or financial statement under section 137 of the Act within the specified period.",
+    "plain_language_summary": "To be eligible for listing shares in a permissible foreign jurisdiction, a company must ensure it has not defaulted on filing its annual return (under Sec 92) or financial statements (under Sec 137). If a default occurred, the company is ineligible until two years have passed since the default was rectified.",
+    "specific_actions": [
+      "1. Before planning a listing in a permissible jurisdiction, verify that there are no pending applications for winding-up or resolution under the Act or IBC.",
+      "2. Confirm that all annual returns under section 92 have been filed within the specified period.",
+      "3. Confirm that all financial statements under section 137 have been filed within the specified period.",
+      "4. If any past default in filing under section 92 or 137 existed, ensure the default was made good and a period of at least two years has passed since the date of rectification."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "Companies (Listing of equity shares in permissible jurisdictions) Rules,",
+    "authorising_section": "23",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

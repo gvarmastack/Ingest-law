@@ -1,0 +1,240 @@
+{
+  "batch_id": "BATCH_052",
+  "batch_no": 52,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "232",
+      "compliance_activities": [
+        {
+          "activity_id": "232_CA_1",
+          "activity_title": "Merging Companies — Circulate Scheme Documents for Tribunal-ordered Meeting — Before the meeting",
+          "action_type": "shall also be required to circulate the following for the meeting so ordered by the Tribunal, namely:— (a) the draft of the proposed terms of the scheme drawn up and adopted by the directors of the merging company; (b) confirmation that a copy of the draft scheme has been filed with the Registrar; (c) a report adopted by the directors of the merging companies explaining effect of compromise on each class of shareholders, key managerial personnel, promoters and non-promoter shareholders laying out in particular the share exchange ratio, specifying any special valuation difficulties; (d) the report of the expert with regard to valuation, if any; (e) a supplementary accounting statement if the last annual accounts of any of the merging company relate to a financial year ending more than six months before the first meeting of the company summoned for the purposes of approving the scheme.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "merging companies or the companies in respect of which a division is proposed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where an order has been made by the Tribunal under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "230_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where an order has been made by the Tribunal under sub-section (1), merging companies or the companies in respect of which a division is proposed, shall also be required to circulate the following for the meeting so ordered by the Tribunal, namely:—",
+          "plain_language_summary": "When the NCLT orders a meeting for a merger or amalgamation, the merging companies must circulate a package of documents to the attendees. This package includes the draft scheme, confirmation of its filing with the RoC, a director's report on the scheme's effects, any expert valuation report, and a supplementary accounting statement if the last accounts are more than six months old. This ensures all stakeholders are fully informed before voting.",
+          "specific_actions": [
+            "1. Await the NCLT order calling for a meeting of members or creditors.",
+            "2. Prepare the draft scheme and file it with the Registrar of Companies.",
+            "3. Compile the required documents: draft scheme, filing confirmation, directors' report, valuation report, and supplementary accounts if needed.",
+            "4. Circulate the complete document package to all persons entitled to attend the NCLT-ordered meeting.",
+            "5. Hold the meeting as directed by the NCLT."
+          ],
+          "dependency_explanation": "REQUIRES: An application must have been made to the NCLT under Section 230, and the NCLT must have ordered a meeting (230_CA_1). ENABLES: This circulation is a mandatory procedural step before the NCLT will sanction the scheme."
+        },
+        {
+          "activity_id": "232_CA_2",
+          "activity_title": "Company — File Auditor's Certificate with Tribunal — Before scheme sanction",
+          "action_type": "shall be sanctioned by the Tribunal unless a certificate by the company‘s auditor has been filed with the Tribunal to the effect that the accounting treatment, if any, proposed in the scheme of compromise or arrangement is in conformity with the accounting standards prescribed under section 133.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "sanction of compromise or arrangement by the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "230_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that no compromise or arrangement shall be sanctioned by the Tribunal unless a certificate by the company‘s auditor has been filed with the Tribunal to the effect that the accounting treatment, if any, proposed in the scheme of compromise or arrangement is in conformity with the accounting standards prescribed under section 133.",
+          "plain_language_summary": "Before the NCLT can approve a merger or amalgamation scheme, the company must file a certificate from its auditor. This certificate must confirm that the accounting treatment proposed in the scheme complies with the accounting standards specified under Section 133. Without this certificate, the NCLT cannot sanction the scheme.",
+          "specific_actions": [
+            "1. Finalize the accounting treatment for the proposed merger/amalgamation scheme.",
+            "2. Request the company's auditor to review the proposed accounting treatment against prescribed accounting standards (Sec 133).",
+            "3. Obtain a formal certificate from the auditor confirming compliance.",
+            "4. File the auditor's certificate with the NCLT as part of the sanctioning proceedings."
+          ],
+          "dependency_explanation": "REQUIRES: A scheme of compromise or arrangement must be pending before the NCLT for sanction (230_CA_1). ENABLES: The filing of this certificate is a mandatory pre-condition for the NCLT to grant its sanction for the scheme."
+        },
+        {
+          "activity_id": "232_CA_3",
+          "activity_title": "Company — File NCLT Sanction Order with Registrar — Within 30 days of receipt",
+          "action_type": "shall cause a certified copy of the order to be filed with the Registrar for registration within thirty days of the receipt of certified copy of the order.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company in relation to which the order is made",
+          "deadline_text": "within thirty days of the receipt of certified copy of the order",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of certified copy of the order",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company in relation to which the order is made shall cause a certified copy of the order to be filed with the Registrar for registration within thirty days of the receipt of certified copy of the order.",
+          "plain_language_summary": "Every company involved in a merger or amalgamation that has been sanctioned by the NCLT must file a certified copy of that sanction order with the Registrar of Companies. This filing must be completed within 30 days from the date the company receives the certified copy of the order. This action officially registers the scheme with the RoC.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the sanction order from the NCLT.",
+            "2. Note the date of receipt, as the 30-day deadline starts from this date.",
+            "3. Prepare the necessary e-form for filing the order with the RoC.",
+            "4. File the certified copy of the order with the Registrar within the 30-day window."
+          ],
+          "dependency_explanation": "REQUIRES: The NCLT must have issued a sanction order for the merger/amalgamation. ENABLES: This filing makes the scheme effective and part of the company's official record at the RoC."
+        },
+        {
+          "activity_id": "232_CA_4",
+          "activity_title": "Company — Define Appointed Date in Scheme — During scheme drafting",
+          "action_type": "shall clearly indicate an appointed date from which it shall be effective and the scheme shall be deemed to be effective from such date and not at a date subsequent to the appointed date.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The scheme under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The scheme under this section shall clearly indicate an appointed date from which it shall be effective and the scheme shall be deemed to be effective from such date and not at a date subsequent to the appointed date.",
+          "plain_language_summary": "The merger or amalgamation scheme itself must specify a clear 'appointed date'. This is the date from which the scheme legally takes effect. The scheme cannot become effective on any date later than this specified appointed date.",
+          "specific_actions": [
+            "1. During the drafting of the merger/amalgamation scheme, determine the desired effective date.",
+            "2. Clearly state this date in the scheme document as the 'appointed date'.",
+            "3. Ensure the scheme text specifies that the scheme is effective from this appointed date."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "232_CA_5",
+          "activity_title": "Company — File Annual Compliance Statement with Registrar — Yearly until scheme completion",
+          "action_type": "shall, until the completion of the scheme, file a statement in such form and within such time as may be prescribed with the Registrar every year duly certified by a chartered accountant or a cost accountant or a company secretary in practice indicating whether the scheme is being complied with in accordance with the orders of the Tribunal or not.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company in relation to which the order is made",
+          "deadline_text": "within such time as may be prescribed",
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "as_prescribed",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "until the completion of the scheme",
+          "event_type": "scheduled",
+          "depends_on": [
+            "232_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every company in relation to which the order is made shall, until the completion of the scheme, file a statement in such form and within such time as may be prescribed with the Registrar every year duly certified by a chartered accountant or a cost accountant or a company secretary in practice indicating whether the scheme is being complied with in accordance with the orders of the Tribunal or not.",
+          "plain_language_summary": "After a merger scheme is sanctioned, every company involved must file an annual statement with the Registrar of Companies. This statement, certified by a practicing professional (CA, CMA, or CS), confirms whether the scheme is being implemented according to the NCLT's orders. This filing is required every year until the scheme is fully completed.",
+          "specific_actions": [
+            "1. Track the implementation status of the sanctioned scheme throughout the year.",
+            "2. Engage a practicing CA, CMA, or CS to review compliance with the NCLT order.",
+            "3. Obtain a certified statement from the professional confirming the compliance status.",
+            "4. File this certified statement with the Registrar annually in the prescribed form and within the prescribed time."
+          ],
+          "dependency_explanation": "REQUIRES: The NCLT order must have been made and filed with the Registrar (232_CA_3). ENABLES: Provides ongoing regulatory oversight of the scheme's implementation."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_8",
+          "chain_name": "Merger/Amalgamation NCLT",
+          "step_no": 2,
+          "activity_id": "232_CA_3",
+          "is_chain_start": false,
+          "is_chain_end": true,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "232_SE_1",
+          "event_name": "Annual Statement on Scheme Compliance",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "as_prescribed",
+          "recurrence_rule": "Every year until the scheme is completed",
+          "trigger_phrase": "until the completion of the scheme, file a statement... every year",
+          "linked_activity_id": "232_CA_5"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "232_UE_1",
+          "trigger": "NCLT orders a meeting for merger/amalgamation",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where an order has been made by the Tribunal under sub-section (1)",
+          "linked_activity_id": "232_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "232_UE_2",
+          "trigger": "Receipt of certified copy of NCLT sanction order",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "receipt of certified copy of the order",
+          "linked_activity_id": "232_CA_3",
+          "response_window": "within thirty days of the receipt of certified copy of the order"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "232_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a transferor company or a transferee company contravenes the provisions of this section, the transferor company or the transferee company, as the case may be, shall be punishable with fine which shall not be less than one lakh rupees but which may extend to twenty-five lakh rupees...",
+          "penalty_summary": "The transferor or transferee company faces a fine of at least ₹1,00,000, up to ₹25,00,000, for any contravention of this section."
+        },
+        {
+          "penalty_id": "232_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "...and every officer of such transferor or transferee company who is in default, shall be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than one lakh rupees but which may extend to three lakh rupees, or with both.",
+          "penalty_summary": "Every officer in default may be imprisoned for up to 1 year, or fined between ₹1,00,000 and ₹3,00,000, or both."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

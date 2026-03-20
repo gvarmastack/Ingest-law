@@ -1,0 +1,60 @@
+{
+  "batch_id": "the_companies_management_and_administrat_R27",
+  "rule_no": "27",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "88_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 27(1) mandates that certain companies 'shall maintain its records, as required to be maintained under the Act or rules made there under, in electronic form'. This directly operationalises the 'how' for the general record-keeping obligation in 88_CA_1, which states a company 'shall keep and maintain the following registers in such form and in such manner as may be prescribed'. Rule 27 prescribes the electronic form and manner for a specific subset of companies, making it the primary match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": "electronic",
+        "deadline_days": 180,
+        "deadline_text": "within six months from the date of notification of provisions of section 120 of the Act.",
+        "deadline_basis": "from the date of notification of provisions of section 120 of the Act",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Maintain records in electronic form.",
+          "2. Ensure records are maintained in the same formats and in accordance with all other requirements as provided in the Act or the rules.",
+          "3. Ensure records, once dated and signed digitally, shall not be altered.",
+          "4. Ensure records shall be capable of being updated, with the date of updating recorded."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Every listed company or a company having not less than one thousand shareholders, debenture holders and other security holders",
+        "exemptions": [
+          "For existing companies, data may be converted from physical mode to electronic mode within six months from the date of notification of provisions of section 120 of the Act."
+        ],
+        "dependencies_revealed": [
+          "section 120"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

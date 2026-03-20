@@ -1,0 +1,73 @@
+{
+  "batch_id": "the_companies_management_and_administrat_R16",
+  "rule_no": "16",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "The rule creates a new obligation for the company to furnish copies of registers and returns upon request, which is distinct from the existing candidate activities. The candidates cover maintaining registers (88_CA_1), keeping them at the registered office (94_CA_1), and allowing for inspection (94_CA_2), but none cover the act of furnishing a physical or electronic copy upon request for a fee. This rule operationalizes the right to obtain a copy, which is a separate compliance action.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_94_(AR_1",
+    "activity_title": "Company — Furnish copies of registers and annual return — Upon request and payment of fee",
+    "action_type": "shall furnish copies of registers or annual return to any member, debenture-holder, other security holder or beneficial owner or any other person",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every company",
+    "deadline_text": "within a period of seven days from the date of deposit of fee to the company",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of deposit of fee to the company",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Request for copies of registers or annual return by a member, debenture-holder, security holder, beneficial owner, or any other person.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "88",
+      "92"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have first maintained the registers under Section 88 and filed the annual return under Section 92. ENABLES: This action allows members, security holders, and others to obtain their own copies of these key corporate documents.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Copies of the registers maintained under section 88 or entries therein and annual return filed under section 92 shall be furnished to any member, debenture-holder, other security holder or beneficial owner of the company or any other person on payment of such fee as may be specified in the Articles of Association of the company but not exceeding rupees ten for each page and such copy shall be supplied by the company within a period of seven days from the date of deposit of fee to the company.",
+    "plain_language_summary": "Upon request from a member, security holder, or any other person, the company must provide copies of its statutory registers (like the register of members) and its filed annual return. The company can charge a fee as specified in its Articles, up to a maximum of Rs. 10 per page. The copies must be supplied within 7 days of receiving the fee.",
+    "specific_actions": [
+      "1. Receive a request for copies of registers (maintained under Sec 88) or the annual return (filed under Sec 92).",
+      "2. Receive payment of the fee from the requestor, which must not exceed Rs. 10 per page as specified in the Articles of Association.",
+      "3. Prepare the requested copies of the documents.",
+      "4. Supply the copies to the requestor within 7 days from the date the fee was deposited."
+    ],
+    "source": "rules",
+    "source_rule": "16",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "94",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Upon request from a member, security holder, or any other person, the company must provide copies of its statutory registers (like the register of members) and its filed annual return. The company can charge a fee as specified in its Articles, up to a maximum of Rs. 10 per page. The copies must be supplied within 7 days of receiving the fee."
+}

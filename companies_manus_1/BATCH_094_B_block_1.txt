@@ -1,0 +1,197 @@
+```json
+{
+  "batch_id": "BATCH_094_B",
+  "batch_no": 94,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "II",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_II_CA_1",
+          "activity_title": "Company — Calculate Pro-rata Depreciation for Asset Changes — During Financial Year",
+          "action_type": "shall be calculated on a pro rata basis from the date of such addition or, as the case may be, up to the date on which such asset has been sold, discarded, demolished or destroyed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "any financial year, any addition has been made to any asset, or where any asset has been sold, discarded, demolished or destroyed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any addition has been made to any asset, or where any asset has been sold, discarded, demolished or destroyed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where, during any financial year, any addition has been made to any asset, or where any asset has been sold, discarded, demolished or destroyed, the depreciation on such assets shall be calculated on a pro rata basis from the date of such addition or, as the case may be, up to the date on which such asset has been sold, discarded, demolished or destroyed.",
+          "plain_language_summary": "When a company adds, sells, discards, or destroys an asset during a financial year, it must calculate the depreciation for that asset on a pro-rata basis. The calculation should be from the date of addition or up to the date of disposal.",
+          "specific_actions": [
+            "1. Identify any assets added, sold, discarded, or destroyed during the financial year.",
+            "2. Note the exact date of the addition or disposal event.",
+            "3. Calculate the depreciation for the asset proportionally for the part of the year it was in use.",
+            "4. Record this pro-rata depreciation amount in the company's books of account."
+          ],
+          "dependency_explanation": "REQUIRES: An asset transaction (addition, sale, demolition) must occur. ENABLES: Accurate calculation of total depreciation for the financial year."
+        },
+        {
+          "activity_id": "SCH_II_CA_2",
+          "activity_title": "Company — Disclose Depreciation Method and Useful Lives in Accounts — Yearly",
+          "action_type": "shall also be disclosed in the accounts, namely:— (i) depreciation methods used; and (ii) the useful lives of the assets for computing depreciation, if they are different from the life specified in the Schedule.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The following information",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "128_CA_1"
+          ],
+          "enables": [
+            "134_CA_1"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The following information shall also be disclosed in the accounts, namely:— (i) depreciation methods used; and (ii) the useful lives of the assets for computing depreciation, if they are different from the life specified in the Schedule.",
+          "plain_language_summary": "A company must disclose specific information about its depreciation calculations in its financial accounts. This includes the depreciation methods it uses and the useful lives of its assets if they differ from the standard lives specified in Schedule II.",
+          "specific_actions": [
+            "1. Identify the depreciation methods used for all asset classes (e.g., Straight-Line, Written Down Value).",
+            "2. Determine if the useful life adopted for any asset is different from the life prescribed in Part C of Schedule II.",
+            "3. Prepare a note to the accounts detailing the depreciation methods used.",
+            "4. In the same note, disclose the useful lives for assets where they differ from the Schedule, along with justification.",
+            "5. Ensure this disclosure is included in the annual financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: Maintenance of books of account (Section 128). ENABLES: Preparation of the Board's Report and Financial Statements (Section 134)."
+        },
+        {
+          "activity_id": "SCH_II_CA_3",
+          "activity_title": "Company — Determine Useful Life of Significant Asset Parts Separately — As needed",
+          "action_type": "useful life of that significant part shall be determined separately",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Where cost of a part of the asset is significant to total cost of the asset and useful life of that part is different from the useful life of the remaining asset",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "cost of a part of the asset is significant to total cost of the asset and useful life of that part is different from the useful life of the remaining asset",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where cost of a part of the asset is significant to total cost of the asset and useful life of that part is different from the useful life of the remaining asset, useful life of that significant part shall be determined separately.",
+          "plain_language_summary": "If a component of an asset is costly and has a different useful life from the rest of the asset, the company must determine the useful life of that significant component separately. This ensures more accurate depreciation calculation based on component accounting.",
+          "specific_actions": [
+            "1. When acquiring a complex asset, identify if any of its parts are significant in cost.",
+            "2. Assess if the useful life of such a significant part differs from the main asset's life.",
+            "3. If both conditions are met, determine and record the useful life for that part separately.",
+            "4. Calculate and apply depreciation for the significant part and the remaining asset independently."
+          ],
+          "dependency_explanation": "REQUIRES: An asset with a significant, distinct component is acquired or re-evaluated. ENABLES: More accurate component-based depreciation."
+        },
+        {
+          "activity_id": "SCH_II_CA_4",
+          "activity_title": "Company — Depreciate Asset Over Remaining Life from Schedule's Effective Date — One Time",
+          "action_type": "shall be depreciated over the remaining useful life of the asset as per this Schedule",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the carrying amount of the asset as on that date",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "From the date this Schedule comes into effect",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "From the date this Schedule comes into effect, the carrying amount of the asset as on that date— (a) shall be depreciated over the remaining useful life of the asset as per this Schedule;",
+          "plain_language_summary": "On the date this Schedule became effective, companies were required to take the existing book value (carrying amount) of their assets and depreciate them over the new remaining useful life as prescribed by this Schedule.",
+          "specific_actions": [
+            "1. Identify the carrying amount of the asset on the date the Schedule came into effect.",
+            "2. Determine the remaining useful life of the asset according to this Schedule.",
+            "3. Calculate the new depreciation amount based on the carrying value and new remaining life.",
+            "4. Apply this new depreciation charge in subsequent financial years."
+          ],
+          "dependency_explanation": "REQUIRES: The effective date of Schedule II to have passed. ENABLES: Transition to the new depreciation regime mandated by the Companies Act, 2013."
+        },
+        {
+          "activity_id": "SCH_II_CA_5",
+          "activity_title": "Company — Adjust Retained Earnings if Asset's Remaining Life is Nil — One Time",
+          "action_type": "after retaining the residual value, shall be recognised in the opening balance of retained earnings where the remaining useful life of an asset is nil",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the carrying amount of the asset as on that date",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "From the date this Schedule comes into effect",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "From the date this Schedule comes into effect, the carrying amount of the asset as on that date— (b) after retaining the residual value, shall be recognised in the opening balance of retained earnings where the remaining useful life of an asset is nil.",
+          "plain_language_summary": "When this Schedule became effective, if an existing asset's remaining useful life was determined to be zero under the new rules, its carrying amount (less any residual value) had to be adjusted directly against the opening balance of retained earnings.",
+          "specific_actions": [
+            "1. On the Schedule's effective date, identify assets whose remaining useful life became nil.",
+            "2. Determine the carrying amount of each such asset.",
+            "3. Subtract the asset's residual value from its carrying amount.",
+            "4. Adjust the opening balance of the 'retained earnings' account by this net amount."
+          ],
+          "dependency_explanation": "REQUIRES: The effective date of Schedule II to have passed and an asset's remaining life to be nil. ENABLES: A one-time accounting adjustment to align the balance sheet with the new depreciation rules."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_II_UE_1",
+          "trigger": "Asset added, sold, discarded or destroyed",
+          "category": "Asset Acquisition",
+          "urgency_level": "medium",
+          "trigger_phrase": "any addition has been made to any asset, or where any asset has been sold, discarded, demolished or destroyed",
+          "linked_activity_id": "SCH_II_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_II_UE_2",
+          "trigger": "Significant asset part with different useful life identified",
+          "category": "Asset Acquisition",
+          "urgency_level": "medium",
+          "trigger_phrase": "cost of a part of the asset is significant to total cost of the asset and useful life of that part is different from the useful life of the remaining asset",
+          "linked_activity_id": "SCH_II_CA_3",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_II_UE_3",
+          "trigger": "Effective date of Schedule II",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "From the date this Schedule comes into effect",
+          "linked_activity_id": "SCH_II_CA_4",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}
+```

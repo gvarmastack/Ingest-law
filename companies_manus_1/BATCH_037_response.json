@@ -1,0 +1,530 @@
+{
+  "batch_id": "BATCH_037",
+  "batch_no": 37,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "173",
+      "compliance_activities": [
+        {
+          "activity_id": "173_CA_1",
+          "activity_title": "Company — Hold First Board Meeting — Within 30 days of incorporation",
+          "action_type": "shall hold the first meeting of the Board of Directors within thirty days of the date of its incorporation",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "within thirty days of the date of its incorporation",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "date of incorporation",
+          "authority": null,
+          "form_reference": null,
+          "events": "date of its incorporation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1"
+          ],
+          "enables": [
+            "139_CA_1",
+            "10A_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that the Central Government may, by notification, direct that the provisions of this subsection shall not apply in relation to any class or description of companies or shall apply subject to such exceptions, modifications or conditions as may be specified in the notification."
+          ],
+          "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors every year in such a manner that not more than one hundred and twenty days\nshall intervene between two consecutive meetings of the Board:",
+          "plain_language_summary": "Every newly incorporated company must hold its first Board of Directors meeting within 30 days from its incorporation date. This is a critical first step to operationalize the company. Subsequently, the company must hold at least four Board meetings each year.",
+          "specific_actions": [
+            "1. Note the official date of incorporation from the Certificate of Incorporation.",
+            "2. Calculate the 30-day deadline for the first Board meeting.",
+            "3. Issue notice for the first Board meeting as per Section 173(3).",
+            "4. Convene and hold the first Board meeting within the 30-day timeframe."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be incorporated (related to Section 7). ENABLES: This meeting is required to appoint the first auditor (Section 139) and to authorize filing for the commencement of business certificate (Section 10A)."
+        },
+        {
+          "activity_id": "173_CA_2",
+          "activity_title": "Company — Hold Minimum Four Board Meetings — Yearly",
+          "action_type": "hold a minimum number of four meetings of its Board of Directors every year in such a manner that not more than one hundred and twenty days shall intervene between two consecutive meetings of the Board",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "not more than one hundred and twenty days shall intervene between two consecutive meetings",
+          "deadline_days": 120,
+          "frequency": "quarterly",
+          "schedule_anchor": "previous board meeting date",
+          "authority": null,
+          "form_reference": null,
+          "events": "every year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the Central Government may, by notification, direct that the provisions of this subsection shall not apply in relation to any class or description of companies or shall apply subject to such exceptions, modifications or conditions as may be specified in the notification.",
+            "Provided that nothing contained in this sub-section and in section 174 shall apply to One Person Company in which there is only one director on its Board of Directors."
+          ],
+          "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors every year in such a manner that not more than one hundred and twenty days\nshall intervene between two consecutive meetings of the Board:",
+          "plain_language_summary": "Every company must hold at least four Board meetings annually. The gap between any two consecutive meetings must not exceed 120 days. This ensures regular oversight by the Board throughout the year.",
+          "specific_actions": [
+            "1. Plan a calendar of Board meetings for the financial year, ensuring at least one per quarter.",
+            "2. Track the date of each Board meeting to calculate the 120-day maximum interval.",
+            "3. Ensure notice is sent for each meeting as required.",
+            "4. Convene and hold at least four meetings per year within the specified interval."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "173_CA_3",
+          "activity_title": "Company — Give Notice for Board Meeting — At least 7 days prior",
+          "action_type": "shall be called by giving not less than seven days‘ notice in writing to every director at his address registered with the company and such notice shall be sent by hand delivery or by post or by electronic means",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A meeting of the Board",
+          "deadline_text": "not less than seven days‘ notice",
+          "deadline_days": 7,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "A meeting of the Board shall be called",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that a meeting of the Board may be called at shorter notice to transact urgent business subject to the condition that at least one independent director, if any, shall be present at the meeting:",
+            "Provided further that in case of absence of independent directors from such a meeting of the Board, decisions taken at such a meeting shall be circulated to all the directors and shall be final only on ratification thereof by at least one independent director, if any."
+          ],
+          "obligation_text": "A meeting of the Board shall be called by giving not less than seven days‘ notice in writing to\nevery director at his address registered with the company and such notice shall be sent by hand delivery or\nby post or by electronic means:",
+          "plain_language_summary": "To call a Board meeting, the company must give at least seven days' written notice to every director at their registered address. The notice can be sent by hand, post, or electronic means. A shorter notice is allowed for urgent business, but specific conditions apply.",
+          "specific_actions": [
+            "1. Draft the notice for the Board meeting, including date, time, and agenda.",
+            "2. Send the notice to each director's registered address via hand, post, or email.",
+            "3. Ensure the notice is sent at least 7 clear days before the meeting date.",
+            "4. Maintain proof of sending the notice to all directors."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "173_CA_4",
+          "activity_title": "OPC/Small/Dormant Co. — Hold Board Meetings — At least one per half-year",
+          "action_type": "shall be deemed to have complied with the provisions of this section if at least one meeting of the Board of Directors has been conducted in each half of a calendar year and the gap between the two meetings is not less than ninety days",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "A One Person Company, small company and dormant company",
+          "deadline_text": "the gap between the two meetings is not less than ninety days",
+          "deadline_days": 90,
+          "frequency": "half_yearly",
+          "schedule_anchor": "calendar year half",
+          "authority": null,
+          "form_reference": null,
+          "events": "each half of a calendar year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that nothing contained in this sub-section and in section 174 shall apply to One Person Company in which there is only one director on its Board of Directors."
+          ],
+          "obligation_text": "A One Person Company, small company and dormant company shall be deemed to have complied\nwith the provisions of this section if at least one meeting of the Board of Directors has been conducted in\neach half of a calendar year and the gap between the two meetings is not less than ninety days:",
+          "plain_language_summary": "One Person Companies (with more than one director), small companies, and dormant companies have relaxed requirements for Board meetings. They must hold at least one meeting in each half of a calendar year, with a minimum gap of 90 days between the two meetings.",
+          "specific_actions": [
+            "1. Conduct one Board meeting between January 1st and June 30th.",
+            "2. Conduct a second Board meeting between July 1st and December 31st.",
+            "3. Ensure the time between these two meetings is at least 90 days.",
+            "4. This rule does not apply to a One Person Company with only a single director."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_1",
+          "chain_name": "Company Lifecycle",
+          "step_no": 3,
+          "activity_id": "173_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "173_SE_1",
+          "event_name": "Annual Board Meeting Cycle",
+          "category": "Board Meeting",
+          "calendar_anchor": "Financial Year",
+          "recurrence_rule": "At least four times every year, with no more than 120 days between meetings.",
+          "trigger_phrase": "every year",
+          "linked_activity_id": "173_CA_2"
+        },
+        {
+          "event_id": "173_SE_2",
+          "event_name": "Semi-Annual Board Meeting for OPC/Small/Dormant Co.",
+          "category": "Board Meeting",
+          "calendar_anchor": "Calendar Year Half",
+          "recurrence_rule": "Once per half of a calendar year, with at least 90 days gap.",
+          "trigger_phrase": "in each half of a calendar year",
+          "linked_activity_id": "173_CA_4"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "173_UE_1",
+          "trigger": "Company Incorporation",
+          "category": "Incorporation",
+          "urgency_level": "critical",
+          "trigger_phrase": "of the date of its incorporation",
+          "linked_activity_id": "173_CA_1",
+          "response_window": "within thirty days of the date of its incorporation"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "173_PEN_1",
+          "related_activity_id": "173_CA_3",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Every officer of the company whose duty is to give notice under this section and who fails to do\nso shall be liable to a penalty of twenty-five thousand rupees.",
+          "penalty_summary": "An officer who fails to give proper notice for a Board meeting is liable for a fixed penalty of ₹25,000."
+        }
+      ]
+    },
+    {
+      "section_no": "175",
+      "compliance_activities": [
+        {
+          "activity_id": "175_CA_1",
+          "activity_title": "Chairperson — Put resolution to meeting on director's demand — As required",
+          "action_type": "shall put the resolution to be decided at a meeting of the Board",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the chairperson",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "where not less than one-third of the total number of directors of the company for the time being require that any resolution under circulation must be decided at a meeting",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that, where not less than one-third of the total number of directors of the company for the\ntime being require that any resolution under circulation must be decided at a meeting, the chairperson\nshall put the resolution to be decided at a meeting of the Board.",
+          "plain_language_summary": "If a resolution is being passed by circulation (without a meeting), and at least one-third of the directors demand it be discussed in a physical meeting, the chairperson must cancel the circulation process and table the resolution for decision at a formal Board meeting.",
+          "specific_actions": [
+            "1. Monitor requests from directors regarding a resolution passed by circulation.",
+            "2. If at least one-third of directors demand a meeting, immediately halt the circulation process.",
+            "3. Include the resolution in the agenda for the next Board meeting.",
+            "4. Inform all directors that the resolution will be decided at the meeting instead of by circulation."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution must be under circulation and at least one-third of directors must demand a meeting. ENABLES: A formal discussion and vote at a Board meeting for a contentious resolution."
+        },
+        {
+          "activity_id": "175_CA_2",
+          "activity_title": "Board — Note circulated resolution in subsequent meeting minutes — Per resolution",
+          "action_type": "shall be noted at a subsequent meeting of the Board or the committee thereof, as the case may be, and made part of the minutes of such meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "A resolution under sub-section (1)",
+          "deadline_text": "at a subsequent meeting",
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "A resolution under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A resolution under sub-section (1) shall be noted at a subsequent meeting of the Board or the\ncommittee thereof, as the case may be, and made part of the minutes of such meeting.",
+          "plain_language_summary": "Any resolution that has been successfully passed by circulation must be formally recorded. It needs to be noted at the very next Board or committee meeting and included in the official minutes of that meeting to ensure a complete record of decisions.",
+          "specific_actions": [
+            "1. Identify all resolutions passed by circulation since the last meeting.",
+            "2. Add an agenda item to the next Board/committee meeting to 'Note resolutions passed by circulation'.",
+            "3. Formally record the text and result of the circulated resolution in the minutes of that meeting."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution must have been passed by circulation. ENABLES: Creates an official and final record of the decision in the company's statutory minute books."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "175_UE_1",
+          "trigger": "Director demand for meeting on circulated resolution",
+          "category": "Board Meeting",
+          "urgency_level": "medium",
+          "trigger_phrase": "where not less than one-third of the total number of directors of the company for the time being require that any resolution under circulation must be decided at a meeting",
+          "linked_activity_id": "175_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "177",
+      "compliance_activities": [
+        {
+          "activity_id": "177_CA_1",
+          "activity_title": "Board — Constitute an Audit Committee — As applicable",
+          "action_type": "shall constitute an Audit Committee",
+          "compliance_type": "one_time",
+          "obligated_party": "board",
+          "applicable_to": "The Board of Directors of every listed company and such other class or classes of companies, as may be prescribed,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "177_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board of Directors of every listed company and such other class or\nclasses of companies, as may be prescribed, shall constitute an Audit Committee.",
+          "plain_language_summary": "The Board of Directors of every listed company, and other specified classes of companies, is required to form a specialized committee known as the Audit Committee. This is a mandatory governance structure for applicable companies.",
+          "specific_actions": [
+            "1. Determine if the company is a listed company or falls into a class requiring an Audit Committee.",
+            "2. Pass a Board resolution to constitute the Audit Committee.",
+            "3. Appoint a minimum of three directors to the committee, ensuring a majority are independent directors."
+          ],
+          "dependency_explanation": "REQUIRES: The company must meet the criteria (e.g., being listed). ENABLES: The formation of the committee, which then has its own set of duties and responsibilities."
+        },
+        {
+          "activity_id": "177_CA_2",
+          "activity_title": "Existing Company — Reconstitute Audit Committee — Within one year of Act's commencement",
+          "action_type": "shall, within one year of such commencement, be reconstituted in accordance with sub-section (2)",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every Audit Committee of a company existing immediately before the commencement of this Act",
+          "deadline_text": "within one year of such commencement",
+          "deadline_days": 365,
+          "frequency": "one_time",
+          "schedule_anchor": "commencement of this Act",
+          "authority": null,
+          "form_reference": null,
+          "events": "commencement of this Act",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every Audit Committee of a company existing immediately before the commencement of this Act\nshall, within one year of such commencement, be reconstituted in accordance with sub-section (2).",
+          "plain_language_summary": "Companies that already had an Audit Committee before the Companies Act, 2013 came into force were given one year from the Act's commencement to reform their committees to meet the new structural requirements, such as having a majority of independent directors.",
+          "specific_actions": [
+            "1. Review the composition of the existing Audit Committee.",
+            "2. Compare its structure against the requirements of Section 177(2) (e.g., minimum three directors, majority independent).",
+            "3. Pass a Board resolution to change the committee's composition to comply with the new law within the one-year deadline."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "177_CA_3",
+          "activity_title": "Audit Committee — Act per Board's terms of reference — Ongoing",
+          "action_type": "shall act in accordance with the terms of reference specified in writing by the Board",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Every Audit Committee",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "177_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every Audit Committee shall act in accordance with the terms of reference specified in writing by\nthe Board which shall, inter alia, include,—",
+          "plain_language_summary": "The Audit Committee must perform its duties according to a written charter or 'terms of reference' provided by the Board of Directors. This charter must include specific responsibilities like recommending auditors, reviewing financial statements, and approving related party transactions.",
+          "specific_actions": [
+            "1. Obtain the written terms of reference from the Board of Directors.",
+            "2. Ensure all committee activities, such as auditor recommendations and financial reviews, align with this charter.",
+            "3. Document in committee minutes how its actions correspond to the terms of reference."
+          ],
+          "dependency_explanation": "REQUIRES: The Audit Committee must be constituted and the Board must provide it with written terms of reference. ENABLES: The proper functioning of the Audit Committee according to its legally mandated duties."
+        },
+        {
+          "activity_id": "177_CA_4",
+          "activity_title": "Board — Disclose Audit Committee composition in Board's Report — Yearly",
+          "action_type": "shall disclose the composition of an Audit Committee",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Board‘s report under sub-section (3) of section 134",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": "The Board‘s report under sub-section (3) of section 134",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Board‘s report under sub-section (3) of section 134 shall disclose the composition of an Audit\nCommittee and where the Board had not accepted any recommendation of the Audit Committee, the same\nshall be disclosed in such report along with the reasons therefor.",
+          "plain_language_summary": "In its annual Board's Report (prepared under Section 134), the Board of Directors must disclose the names of the directors who form the Audit Committee. This ensures transparency for shareholders and regulators.",
+          "specific_actions": [
+            "1. While preparing the annual Board's Report, create a section for committee compositions.",
+            "2. List the names and classifications (e.g., Independent Director, Chairperson) of all members of the Audit Committee.",
+            "3. Ensure this disclosure is included in the final Board's Report sent to shareholders."
+          ],
+          "dependency_explanation": "REQUIRES: The Board's Report must be prepared (Section 134). ENABLES: Fulfills a key disclosure requirement for the annual report."
+        },
+        {
+          "activity_id": "177_CA_5",
+          "activity_title": "Board — Disclose non-acceptance of Audit Committee recommendations — As applicable",
+          "action_type": "where the Board had not accepted any recommendation of the Audit Committee, the same shall be disclosed in such report along with the reasons therefor",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "The Board‘s report under sub-section (3) of section 134",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": "where the Board had not accepted any recommendation of the Audit Committee",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board‘s report under sub-section (3) of section 134 shall disclose the composition of an Audit\nCommittee and where the Board had not accepted any recommendation of the Audit Committee, the same\nshall be disclosed in such report along with the reasons therefor.",
+          "plain_language_summary": "If the Board of Directors decides to reject or ignore a recommendation made by the Audit Committee, it cannot do so silently. The Board must disclose this fact in its annual Board's Report, along with a detailed explanation of the reasons for not accepting the recommendation.",
+          "specific_actions": [
+            "1. Track all recommendations made by the Audit Committee to the Board during the year.",
+            "2. If the Board rejects any recommendation, document the reasons for the rejection in the Board minutes.",
+            "3. Include a specific disclosure in the annual Board's Report detailing the rejected recommendation and the Board's justification."
+          ],
+          "dependency_explanation": "REQUIRES: The Board's Report must be prepared (Section 134) and the Board must have rejected an Audit Committee recommendation. ENABLES: Provides crucial governance oversight for shareholders."
+        },
+        {
+          "activity_id": "177_CA_6",
+          "activity_title": "Company — Establish a vigil mechanism — As applicable",
+          "action_type": "shall establish a vigil mechanism for directors and employees to report genuine concerns in such manner as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every listed company or such class or classes of companies, as may be prescribed,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "177_CA_7"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every listed company or such class or classes of companies, as may be prescribed, shall establish\na vigil mechanism for directors and employees to report genuine concerns in such manner as may be\nprescribed.",
+          "plain_language_summary": "Every listed company and other specified companies must create a 'vigil mechanism,' commonly known as a whistleblower policy. This system allows directors and employees to report genuine concerns, such as unethical behavior or fraud, without fear of retaliation.",
+          "specific_actions": [
+            "1. Draft a vigil mechanism (whistleblower policy) as per prescribed rules.",
+            "2. Get the policy approved by the Board of Directors.",
+            "3. Communicate the existence and procedure of the mechanism to all directors and employees.",
+            "4. Ensure the mechanism provides for direct access to the Audit Committee Chairperson in exceptional cases."
+          ],
+          "dependency_explanation": "REQUIRES: The company must meet the criteria (e.g., being listed). ENABLES: The disclosure of this mechanism on the company's website and in the Board's Report."
+        },
+        {
+          "activity_id": "177_CA_7",
+          "activity_title": "Company — Disclose vigil mechanism details on website and in Board's Report — Yearly",
+          "action_type": "shall be disclosed by the company on its website, if any, and in the Board‘s report",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "the details of establishment of such mechanism",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": "establishment of such mechanism",
+          "event_type": "scheduled",
+          "depends_on": [
+            "177_CA_6",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that the details of establishment of such mechanism shall be disclosed by the company on its\nwebsite, if any, and in the Board‘s report.",
+          "plain_language_summary": "After establishing a vigil mechanism (whistleblower policy), the company must publicize its existence. Details of the mechanism must be disclosed on the company's official website (if it has one) and also included in the annual Board's Report.",
+          "specific_actions": [
+            "1. Upload the details of the vigil mechanism or the policy itself to the company's website.",
+            "2. Include a statement in the annual Board's Report confirming the establishment of the vigil mechanism.",
+            "3. Ensure the website information is kept current."
+          ],
+          "dependency_explanation": "REQUIRES: A vigil mechanism must be established (177_CA_6) and the Board's Report must be prepared (134_CA_1). ENABLES: Fulfills the public disclosure requirement for the whistleblower policy."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "177_SE_1",
+          "event_name": "Disclosure in Annual Board's Report",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "Financial Year Close",
+          "recurrence_rule": "Every financial year, as part of the Board's Report preparation.",
+          "trigger_phrase": "The Board‘s report under sub-section (3) of section 134",
+          "linked_activity_id": "177_CA_4"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "177_UE_1",
+          "trigger": "Board rejects Audit Committee recommendation",
+          "category": "Board Meeting",
+          "urgency_level": "high",
+          "trigger_phrase": "where the Board had not accepted any recommendation of the Audit Committee",
+          "linked_activity_id": "177_CA_5",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "297",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

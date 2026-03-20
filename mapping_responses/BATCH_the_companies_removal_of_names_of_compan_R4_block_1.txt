@@ -1,0 +1,90 @@
+```json
+{
+  "batch_id": "the_companies_removal_of_names_of_compan_R4",
+  "rule_no": "4",
+  "document": "Register of Companies) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "248_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4 details the specific procedure, forms (STK-2, STK-3A), fee (Rs 10,000), and attachments required for a company to apply for the removal of its name. This directly operationalises the activity in 248_CA_1, which is the high-level obligation for a company to 'file an application in the prescribed manner to the Registrar for removing the name of the company'. Rule 4 is that prescribed manner.",
+      "enrichment": {
+        "form_no": "Form STK-2",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "within fifteen days",
+        "deadline_basis": "from the date of such information, failing which the Registrar shall treat the F",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "no objection certificate from appropriate Regulatory Authority concerned",
+          "indemnity bond in Form STK-3A"
+        ],
+        "procedure_steps": [
+          "1. File an application in Form STK-2 with the Registrar.",
+          "2. Pay a fee of ten thousand rupees.",
+          "3. Attach a no objection certificate from the appropriate Regulatory Authority for specified companies (e.g., NBFCs, housing finance companies, insurance companies).",
+          "4. Attach an indemnity bond in Form STK-3.",
+          "5. If the form is found defective or incomplete, the applicant must remove defects or complete the form within fifteen days of being informed by the Registrar."
+        ],
+        "fee_amount": 10000,
+        "fee_payer": "applicant",
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that the company shall not file an application unless it has filed overdue financial statements under section 137 and overdue annual returns under section 92, up to the end of the financial year in which the company ceased to carry its business operations:",
+          "Provided further that in case a company intends to file the application after the action under subsection (1) of section 248 has been initiated by the Registrar, it shall file all pending financial statements under section 137 and all pending annual returns under section 92, before filing the application:",
+          "Provided also that once notice under sub-section (5) of section 248 has been issued by the Registrar for publication pursuant to the action initiated under sub-section (1) of section 248, a company shall not be allowed to file the application under this sub-rule.",
+          "Provided that in case of a ─ (a) Government company in which the entire paid up share capital is held by the Central Government, or by any State Government or Governments or by the Central Government and one or more State Governments; or (b) subsidiary of a Government company, referred to in clause (a), in which the entire paid up share capital is held by that Government company, a duly notarised indemnity bond in Form STK-3A shall be given by an authorised representative, not below the rank of Under Secretary or its equivalent, in the administrative Ministry or Department of the Government of India or the State Government, as the case may be, on behalf of the company;",
+          "Provided further that in case of any other Government Company, including its subsidiaries, the indemnity bond in Form STK-3A, in respect of one or more directors appointed or"
+        ],
+        "dependencies_revealed": [
+          "section 92",
+          "section 137"
+        ],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "248_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 4(2) explicitly lists the types of companies that must obtain a No Objection Certificate from their respective regulatory authorities. This directly operationalises the requirement in 248_CA_2, which mandates 'approval of the regulatory body' for companies regulated under a special Act.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "no objection certificate from appropriate Regulatory Authority"
+        ],
+        "procedure_steps": [
+          "1. Obtain a no objection certificate from the appropriate Regulatory Authority if the company is an NBFC, housing finance company, insurance company, or capital market intermediary."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "companies which have conducted or conducting non-banking financial and investment activities, housing finance companies, insurance companies, companies in the business of capital market intermediaries, companies engaged in collective investment schemes",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "137_CA_1",
+    "137_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

@@ -1,0 +1,51 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R164",
+  "rule_no": "164",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "343_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 164 specifies the procedural requirements for an application for sanction of a compromise or arrangement, which is an action the Company Liquidator is empowered to take under Section 343. Candidate 343_CA_1 is the activity where the liquidator makes a compromise or arrangement with the sanction of the Tribunal. Rule 164 directly operationalises this by detailing what must accompany the application for that sanction.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "copy of the proposed compromise or arrangement",
+          "affidavit of the Company Liquidator",
+          "final report of the Advisory committee"
+        ],
+        "procedure_steps": [
+          "1. Prepare an application for sanction of a compromise or arrangement.",
+          "2. Accompany the application with a copy of the proposed compromise or arrangement.",
+          "3. Support the application with an affidavit of the Company Liquidator, stating that the proposed compromise or arrangement is beneficial to the company.",
+          "4. Include the final report of the Advisory committee with the application."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 343"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

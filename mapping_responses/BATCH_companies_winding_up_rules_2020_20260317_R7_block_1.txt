@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R7",
+  "rule_no": "7",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Advertise Notice of Winding Up Petition — Not less than 14 days before hearing",
+    "action_type": "shall be advertised",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Company against which a winding up petition has been filed",
+    "deadline_text": "not less than fourteen days before the date fixed for hearing",
+    "deadline_days": 14,
+    "frequency": "one_time",
+    "schedule_anchor": "date fixed for hearing",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 6",
+      "filing_mode": null
+    },
+    "events": "A winding up petition has been filed and a date for hearing has been fixed by the Tribunal.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up petition must have been filed and the Tribunal must have fixed a date for the hearing. ENABLES: This advertisement informs stakeholders about the hearing, allowing them to participate.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Subject to any directions of the Tribunal, notice of the petition shall be advertised not less than fourteen days before the date fixed for hearing in any daily newspaper in English and vernacular language widely circulated in the State or Union territory in which the registered office of the company is situated, and the advertisement shall be in Form WIN 6.",
+    "plain_language_summary": "The company must advertise the notice of a winding up petition at least 14 days before the court hearing. This advertisement must be in Form WIN 6 and published in both an English and a local language newspaper that is widely circulated where the company's registered office is located.",
+    "specific_actions": [
+      "1. Receive directions from the Tribunal regarding the advertisement of the petition.",
+      "2. Identify a daily newspaper in English and a vernacular language newspaper widely circulated in the State/UT of the company's registered office.",
+      "3. Prepare the advertisement notice in the specified Form WIN 6.",
+      "4. Ensure the advertisement is published not less than 14 days before the scheduled hearing date.",
+      "5. Retain proof of publication for records."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

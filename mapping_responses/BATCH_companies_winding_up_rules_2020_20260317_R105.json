@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R105",
+  "rule_no": "105",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_7",
+    "activity_title": "Creditor — Produce Negotiable Instruments for Proof of Debt — Before proof is admitted",
+    "action_type": "shall produce before the Company Liquidator and be marked by him before the proof is admitted",
+    "compliance_type": "event_based",
+    "obligated_party": "creditor",
+    "applicable_to": "A creditor seeking to prove a debt in respect of a bill of exchange, promissory note or other negotiable instrument or security of a like nature on which the company is liable",
+    "deadline_text": "before the proof is admitted",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Admission of proof of debt",
+    "authority": "Company Liquidator",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Creditor submits a proof of debt based on a negotiable instrument during winding up proceedings.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A creditor must have a valid claim against the company based on a negotiable instrument and must be in the process of submitting a proof of debt. ENABLES: This action allows the Company Liquidator to admit the creditor's proof of debt.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Where a creditor seeks to prove in respect of a bill of exchange, promissory note or other negotiable instrument or security of a like nature on which the company is liable, such bill of exchange, note, instrument or security shall be produced before the Company Liquidator and be marked by him before the proof is admitted.",
+    "plain_language_summary": "During a company's winding up, any creditor whose claim is based on a negotiable instrument (like a bill of exchange or promissory note) must physically present that instrument to the Company Liquidator. The Liquidator will mark the document before officially accepting the creditor's claim.",
+    "specific_actions": [
+      "1. Identify that the debt to be proven is based on a bill of exchange, promissory note, or similar negotiable instrument.",
+      "2. Locate the original physical instrument.",
+      "3. Produce the instrument before the Company Liquidator.",
+      "4. Ensure the Company Liquidator marks the instrument as part of the proof of debt process."
+    ],
+    "source": "rules",
+    "source_rule": "105",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "During a company's winding up, any creditor whose claim is based on a negotiable instrument (like a bill of exchange or promissory note) must physically present that instrument to the Company Liquidator. The Liquidator will mark the document before officially accepting the creditor's claim."
+}

@@ -1,0 +1,62 @@
+```json
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R16",
+  "rule_no": "16",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — File Complaint Against Registered Valuer or RVO — When aggrieved",
+    "action_type": "may file a complaint against a registered valuer or registered valuers organisation before the authority",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any person",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "IBBI",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "physical"
+    },
+    "events": "Filing a complaint against a registered valuer or RVO",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A grievance against a registered valuer or RVO. ENABLES: The authority to examine the complaint and take necessary action.",
+    "urgency_level": "low",
+    "exceptions": [
+      "Provided that in case of a complaint against a registered valuer, who is a partner of a partnership entity or director of a company, the authority may refer the complaint to the relevant registered valuers organisation and such organisation shall handle the complaint in accordance with its bye laws."
+    ],
+    "obligation_text": "A complaint may be filed against a registered valuer or registered valuers organisation before the authority in person or by post or courier along with a non-refundable fees of rupees one thousand in favour of the authority and the authority shall examine the complaint and take such necessary action as it deems fit:",
+    "plain_language_summary": "Any person can file a complaint against a registered valuer or a registered valuers organisation with the authority (IBBI). The complaint can be submitted in person, by post, or by courier, and requires a non-refundable fee of one thousand rupees. The authority will then review the complaint and take appropriate action.",
+    "specific_actions": [
+      "1. Prepare the complaint against the registered valuer or registered valuers organisation.",
+      "2. Arrange for the payment of the non-refundable fee of one thousand rupees in favour of the authority.",
+      "3. File the complaint with the authority either in person, by post, or by courier."
+    ],
+    "source": "rules",
+    "source_rule": "16",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

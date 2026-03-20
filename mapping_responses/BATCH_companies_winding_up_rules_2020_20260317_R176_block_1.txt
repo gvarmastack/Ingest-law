@@ -1,0 +1,57 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R176",
+  "rule_no": "176",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activity 469_CA_1 relates to the government's obligation to lay rules before Parliament. Rule 176 imposes specific obligations on the Company Liquidator regarding payment of balances and filing of dissolution orders, which are private party obligations not covered by the candidate.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Pay balance and file dissolution order — Upon order for dissolution",
+    "action_type": "shall forthwith pay into the Company Liquidation Dividend and Undistributed Assets Account any unclaimed dividends payable to creditors or undistributed assets refundable to contributories in his hands on the date of the order of dissolution, and such other balance in his hands as he has been directed by the Tribunal to deposit",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator upon an order for dissolution being made",
+    "deadline_text": "forthwith",
+    "deadline_days": 0,
+    "frequency": "one_time",
+    "schedule_anchor": "Upon an order for dissolution being made",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "An order for dissolution is made by the Tribunal",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order for dissolution must be made by the Tribunal. The Tribunal must have issued directions regarding the application of the balance in the final account. ENABLES: This action completes the compliance requirements for the Company Liquidator following a dissolution order.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Upon an order for dissolution being made, the Company Liquidator shall forthwith pay into the Company Liquidation Dividend and Undistributed Assets Account any unclaimed dividends payable to creditors or undistributed assets refundable to contributories in his hands on the date of the order of dissolution, and such other balance in his hands as he has been directed by the Tribunal to deposit into the Company Liquidation Dividend and Undistributed Assets Account and every order of dissolution shall direct that the Company Liquidator shall forward a certified copy of the order to the Registrar of Companies not later than seven days from the date of the order, and along with the copy of the order shall be filed with the Registrar of Companies, a statement signed by the Company Liquidator that the directions of the Tribunal regarding the application of the balance as per his final account have been duly complied with.",
+    "plain_language_summary": "Immediately after a dissolution order is made, the Company Liquidator must pay any unclaimed dividends and undistributed assets into the 'Company Liquidation Dividend and Undistributed Assets Account'. The Liquidator must also file a certified copy of the dissolution order with the Registrar of Companies within seven days, along with a signed statement confirming compliance with the Tribunal's directions.",
+    "specific_actions": [
+      "1. Upon receiving the dissolution order, immediately pay any unclaimed dividends and undistributed assets into the Company Liquidation Dividend and Undistributed Assets Account.",
+      "2. Pay any other balance as directed by the Tribunal into the same account.",
+      "3. Obtain a certified copy of the dissolution order.",
+      "4. Prepare a statement confirming that the Tribunal's directions regarding the final account balance have been complied with.",
+      "5. Sign the statement.",
+      "6. Forward the certified copy of the order and the signed statement to the Registrar of Companies within seven days from the date of the order."
+    ],
+    "source": "rules",
+    "source_rule": "176",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

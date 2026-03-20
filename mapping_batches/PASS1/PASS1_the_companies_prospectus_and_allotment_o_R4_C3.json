@@ -1,0 +1,100 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_prospectus_and_allotment_o_R4_chunk3of3",
+  "rule_no": "4",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 25,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Reports to be set out in the Prospectus",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+    "authorising_sections": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "31",
+      "39",
+      "40",
+      "42",
+      "469"
+    ],
+    "rule_text_summary": "(1) The reports by the auditors with respect to profits and losses\nand assets and liabilities.\nExplanation.- For the purposes of this sub-rule, the report shall\nalso include the amounts or rates of dividends, if any, paid by\nthe issuer company in respect of each class of shares for each of\nthe five financial years immediately preceding the year of issue\nof the prospectus, giving particulars of each class of shares on\nwhich such dividends have been paid and particulars of the\ncases in which no dividends have been paid in respect of any\nclass of shares for any of those years:\nProvided that if no accounts have been made up in respect of\nany part of the period of five years ending on a date three\nmonths before the issue of the prospectus, a statement of that\nfact accompanied by a statement of the accounts of the issuer\ncompany in respect of that part of the said period up to a date\nnot earlier than six months of the date of issue of the\nprospectus indicating the profit or loss for that period and\nassets and liabilities position as at the end of that period\ntogether with a certificate from the auditors that such accounts\nhave been examined and found correct and the said statement\nmay indicate the nature of provision or adjustments made or\nwhich are yet to be made.\n(2) The reports relating to profits and losses for each of the five\nfinancial years or where five financial years have not expired,\nfor each of the financial year immediately preceding the issue\nof the prospectus shall-\n",
+    "compliance_signals": [
+      "reports shall be set out with the prospectus, namely:—",
+      "Explanation.- For the purposes of this sub-rule, the report shall",
+      "of the prospectus shall-",
+      "business of the company shall be stated in the prospectus"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that if no accounts have been made up in respect of any part of the period of five years ending on a date three months before the issue of the prospectus, a statement of that fact accompanied by a statement of the accounts of the issuer company in respect of that part of the said period up to a date not earlier than six months of the date of issue of the prospectus indicating the profit or loss for that period and assets and liabilities position as at the end of that period together with a certificate from the auditors that such accounts have been examined and found correct and the said statement may indicate the nature of provision or adjustments made or which are yet to be made."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "42_CA_3",
+      "action_type": "shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment against allotment of securities; or (b) for the repayment of monies where the company is unable to allot securities.",
+      "obligated_party": "company",
+      "applicable_to": "monies received on application under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that monies received on application under this section shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment ag"
+    },
+    {
+      "activity_id": "42_CA_4",
+      "action_type": "shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter",
+      "obligated_party": "company",
+      "applicable_to": "complete information about such offer",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "and complete information about such offer shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter."
+    },
+    {
+      "activity_id": "42_CA_5",
+      "action_type": "shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "a company makes any allotment of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Whenever a company makes any allotment of securities under this section, it shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all "
+    },
+    {
+      "activity_id": "42_CA_6",
+      "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty."
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "pass": 1,
+  "batch_id": "nclt_rules_2016_20260317_161727_R48",
+  "rule_no": "48",
+  "document": "The National Company Law Tribunal Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "tribunal",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "48",
+    "rule_title": "Consequence of non-appearance of applicant",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The National Company Law Tribunal Rules, 2016",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(1) Where on the\ndate fixed for hearing of the petition or application or on any other\ndate to which such hearing may be adjourned, the applicant does not\nappear when the petition or the application is called for hearing, the\nTribunal may, in its discretion, either dismiss the application for\ndefault or hear and decide it on merit.\n(2) Where the petition or application has been dismissed for default\nand the applicant files an application within thirty days from the date\nof dismissal and satisfies the Tribunal that there was sufficient cause\n\nfor his non-appearance when the petition or the application was called\nfor hearing, the Tribunal shall make an order restoring the same:\nProvided that where the case was disposed of on merits the decision\nshall not be re-opened.",
+    "compliance_signals": [
+      "for hearing, the Tribunal shall make an order restoring the same:",
+      "shall not be re-opened."
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the date\nof dismissal and satisfies the Tribunal that there was sufficient "
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that where the case was disposed of on merits the decision shall not be re-opened."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

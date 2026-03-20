@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R132",
+  "rule_no": "132",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Realise uncalled capital and collect arrears — During winding up",
+    "action_type": "shall be entitled to call and realise the uncalled capital of the company and to collect the arrears, if any, due on calls made prior to the winding up",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator of a company in winding up",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "commencement of winding up",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "During the course of winding up proceedings",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be in winding up and a Company Liquidator must be appointed. ENABLES: The realisation of these funds for distribution during the winding up process.",
+    "urgency_level": "high",
+    "exceptions": [
+      "The Company Liquidator shall hold all moneys so realised subject to the rights, if any, of the holder of any such charge or encumbrance."
+    ],
+    "obligation_text": "Notwithstanding any charge or encumbrance on the uncalled capital of the company, the Company Liquidator shall be entitled to call and realise the uncalled capital of the company and to collect the arrears, if any, due on calls made prior to the winding up, but shall hold all moneys so realised subject to the rights, if any, of the holder of any such charge or encumbrance.",
+    "plain_language_summary": "During a company's winding up, the Company Liquidator is required to call for and collect any uncalled share capital and any overdue payments on previous calls. These funds must be held subject to the rights of any secured creditors who have a charge over that capital.",
+    "specific_actions": [
+      "1. Identify the uncalled capital of the company.",
+      "2. Identify any arrears due on calls made before the winding up.",
+      "3. Issue a call to shareholders for the uncalled capital.",
+      "4. Collect the uncalled capital and any arrears.",
+      "5. Hold the collected money, acknowledging the rights of any charge holders on that capital."
+    ],
+    "source": "rules",
+    "source_rule": "132",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

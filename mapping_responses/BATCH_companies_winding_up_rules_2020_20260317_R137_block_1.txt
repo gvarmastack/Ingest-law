@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R137",
+  "rule_no": "137",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Apply for Order for Payment of Call — When moneys are due on calls",
+    "action_type": "may apply to the Tribunal for an order against any contributory or contributories for payment of moneys due on the calls made by him",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "not less than seven days before the date fixed for the hearing of the application",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 58",
+      "filing_mode": null
+    },
+    "events": "Moneys become due on calls made by the Company Liquidator from a contributory.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must have first made calls for payment from contributories. ENABLES: This application allows the Liquidator to obtain a formal Tribunal order (Form WIN 60) to enforce payment from a non-compliant contributory.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator may apply to the Tribunal for an order against any contributory or contributories for payment of moneys due on the calls made by him and the application shall be made in Form WIN 58 supported by an affidavit in Form WIN 59 and notice of the application together with a copy of the affidavit shall be served on the contributory by registered post or speed post not less than seven days before the date fixed for the hearing of the application, and the order for payment shall be in Form WIN 60.",
+    "plain_language_summary": "To enforce payment from a contributory, the Company Liquidator must apply to the Tribunal using Form WIN 58, supported by an affidavit in Form WIN 59. This application and affidavit must be served to the contributory at least seven days before the hearing. The resulting Tribunal order will be in Form WIN 60.",
+    "specific_actions": [
+      "1. Prepare the application for an order for payment in Form WIN 58.",
+      "2. Prepare a supporting affidavit in Form WIN 59.",
+      "3. Serve the notice of application and a copy of the affidavit to the relevant contributory via registered post or speed post.",
+      "4. Ensure service is completed not less than seven days before the scheduled hearing date.",
+      "5. Submit the application to the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "137",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

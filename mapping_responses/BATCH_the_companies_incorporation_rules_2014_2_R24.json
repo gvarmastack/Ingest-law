@@ -1,0 +1,77 @@
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R24",
+  "rule_no": "24",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The rule describes the procedure for verifying the registered office by filing Form INC.22. None of the candidate activities from sections 3, 4, 5, 7, or 8 relate to the verification of a registered office. The candidates cover memorandum/articles contents, name reservation, and incorporation document filing, which are distinct from post-incorporation address verification. Therefore, this rule creates a new compliance obligation not present in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_12_(R2_1",
+    "activity_title": "Company — File Verification of Registered Office — After incorporation",
+    "action_type": "shall file verification of the registered office",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "All companies",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "incorporation",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. INC.22",
+      "filing_mode": "electronic"
+    },
+    "events": "Verification of the registered office address after incorporation.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "12"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with Section 12 of the Act, which mandates having a registered office. ENABLES: This filing formally verifies the registered office address with the Registrar, allowing the company to be marked as compliant.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that any company which has not filed its due financial statements under section 137 or due annual returns under section 92 or both with the Registrar shall be restricted from filing e-FormACTIVE, unless such company is under management dispute and the Registrar has recorded the same on the register:",
+      "Provided further that companies which have been struck off or are under process of striking off or under liquidation or amalgamated or dissolved, as recorded in the register, shall not be required to file eForm ACTIVE:",
+      "Provided also that in case a company does not intimate the said particulars, the Company shall be marked as “ACTIVE-non-compliant” [on or after 16th June, 2019] and shall be liable for action under subsection (9) of section 12 of the Act:",
+      "Provided also that no request for recording the following event based information or changes shall be accepted by the Registrar from such companies marked as “ACTIVE-non-compliant”, unless “ e-Form ACTIVE” is filed- (i) SH-07 (Change in Authorized Capital);"
+    ],
+    "obligation_text": "The verification of the registered office shall be filed in Form No. INC.22 along with the fee...",
+    "plain_language_summary": "A company must verify its registered office by filing Form INC.22 with the Registrar, along with a fee. The form must be accompanied by specific documents proving the company's right to use the premises, such as a title deed, lease agreement, or authorization from the owner, plus a recent utility bill.",
+    "specific_actions": [
+      "1. Prepare Form No. INC.22.",
+      "2. Attach one of the required documents: (a) registered title deed, (b) notarized lease/rent agreement with a recent rent receipt, (c) authorization from the owner with proof of ownership, or (d) a utility bill showing the address.",
+      "3. Pay the prescribed fee.",
+      "4. File the completed Form INC.22 and attachments with the Registrar."
+    ],
+    "source": "rules",
+    "source_rule": "24",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "12",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company must verify its registered office by filing Form INC.22 with the Registrar, along with a fee. The form must be accompanied by specific documents proving the company's right to use the premises, such as a title deed, lease agreement, or authorization from the owner, plus a recent utility bill."
+}

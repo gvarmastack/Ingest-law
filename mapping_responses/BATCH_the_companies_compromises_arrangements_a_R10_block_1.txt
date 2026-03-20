@@ -1,0 +1,64 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R10",
+  "rule_no": "10",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "230_CA_4",
+      "confidence": "high",
+      "match_reason": "Rule 10 provides the specific procedural requirements for voting by proxy, including the form, signing, and filing deadline (48 hours before the meeting). This directly operationalises the provision in Section 230(4) which states that the notice of the meeting shall allow for voting through proxies. Therefore, 230_CA_4 is the most specific and primary match.",
+      "enrichment": {
+        "form_no": "as_prescribed",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": "not later than 48 hours before the meeting",
+        "deadline_basis": "before the meeting",
+        "deadline_source": "Rules",
+        "signatories": [
+          "person entitled to attend and vote"
+        ],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Obtain the prescribed proxy form.",
+          "2. Ensure the form is duly signed by the person entitled to attend and vote at the meeting.",
+          "3. File the proxy form with the company at its registered office.",
+          "4. Ensure filing is completed not later than 48 hours before the meeting.",
+          "5. If the member/creditor does not know English, ensure the witness certifies that the form was explained in the language known to them.",
+          "6. For a body corporate representative, a certified copy of the Board resolution authorising the person must be provided."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "No person shall be appointed as a proxy who is a minor."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

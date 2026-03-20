@@ -1,0 +1,46 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R7",
+  "rule_no": "7",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "381_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 7 specifies the form (FC.4) and deadline (60 days from end of financial year) for the annual filing obligation of a foreign company. Candidate activity 381_CA_1 describes the core obligation for a foreign company to 'make out a balance sheet and profit and loss account... and deliver a copy of those documents to the Registrar'. Rule 7 directly operationalises this delivery/filing requirement by providing the specific 'how' (Form FC.4) and 'when' (60 days). The other candidates relate to initial registration (380_CA_1), alteration of documents (380_CA_2), list of business places (381_CA_2), fees (385_CA_1), or parliamentary procedure (469_CA_1), none of which are the primary match for an annual return filing rule.",
+      "enrichment": {
+        "form_no": "Form FC.4",
+        "filing_mode": "electronic",
+        "deadline_days": 60,
+        "deadline_text": "within a period of sixty days from the last day of its financial year",
+        "deadline_basis": "from the last day of its financial year",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the annual return in Form FC.4 containing the particulars as they stood on the close of the financial year.",
+          "2. File the return with the Registrar within sixty days from the last day of the company's financial year.",
+          "3. Pay the fee as provided in the Companies (Registration Offices and Fees) Rules, 2014."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

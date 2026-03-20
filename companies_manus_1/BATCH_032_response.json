@@ -1,0 +1,330 @@
+{
+  "batch_id": "BATCH_032",
+  "batch_no": 32,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "141",
+      "compliance_activities": [
+        {
+          "activity_id": "141_CA_1",
+          "activity_title": "Auditor — Vacate office upon subsequent disqualification — Immediately",
+          "action_type": "shall vacate his office as such auditor",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "a person appointed as an auditor of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "incurs any of the disqualifications mentioned in sub-section (3) after his appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where a person appointed as an auditor of a company incurs any of the disqualifications mentioned in sub-section (3) after his appointment, he shall vacate his office as such auditor and such vacation shall be deemed to be a casual vacancy in the office of the auditor.",
+          "plain_language_summary": "If an appointed auditor becomes disqualified under any of the conditions listed in Section 141(3) after their appointment, they must immediately vacate their office. This vacation is legally considered a 'casual vacancy' in the auditor's office, which triggers other compliance requirements for the company to fill the vacancy.",
+          "specific_actions": [
+            "1. Continuously monitor for any of the disqualification criteria listed in Section 141(3).",
+            "2. Upon incurring a disqualification, immediately cease to act as the company's auditor.",
+            "3. Formally notify the company of the vacation of office.",
+            "4. Recognize that this action creates a casual vacancy to be filled by the company."
+          ],
+          "dependency_explanation": "REQUIRES: The auditor must have incurred one of the specific disqualifications (e.g., financial interest, prohibited relationship) listed in Section 141(3) after being appointed. ENABLES: Triggers the process for the company to fill a casual vacancy in the office of the auditor."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "141_UE_1",
+          "trigger": "Auditor incurs a post-appointment disqualification",
+          "category": "Auditor",
+          "urgency_level": "critical",
+          "trigger_phrase": "incurs any of the disqualifications mentioned in sub-section (3) after his appointment",
+          "linked_activity_id": "141_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "148",
+      "compliance_activities": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "action_type": "shall be conducted by a Cost Accountant in practice who shall be appointed by the Board",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the Board",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "direct that the audit of cost records of class of companies...shall be conducted",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that no person appointed under section 139 as an auditor of the company shall be appointed for conducting the audit of cost records:"
+          ],
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may be prescribed:",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it. The company's statutory auditor (appointed under Sec 139) cannot be appointed for this role. The remuneration for the cost auditor is to be determined by the company's members.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant.",
+            "4. Propose the remuneration for the cost auditor to the members for their determination."
+          ],
+          "dependency_explanation": "REQUIRES: A Central Government order directing a cost audit for the company's class. ENABLES: The appointed cost auditor can then conduct the audit and prepare the report (148_CA_2)."
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "action_type": "shall comply with the cost auditing standards",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "the auditor conducting the cost audit",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Institute of Cost and Works Accountants of India",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants of India. This is a mandatory professional requirement for the duration of the audit engagement.",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers.",
+            "4. Ensure the final cost audit report is prepared as per the specified standards."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as the cost auditor by the Board (148_CA_1). ENABLES: Preparation of a compliant cost audit report to be submitted to the Board (148_CA_3)."
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "action_type": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Cost Auditor",
+          "form_reference": null,
+          "events": "cost auditor appointed under this section for auditing the cost records",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books, records, and personnel required to conduct the cost audit effectively.",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions.",
+            "4. Ensure a suitable working environment and facilities for the audit team."
+          ],
+          "dependency_explanation": "REQUIRES: A cost auditor must have been appointed by the Board (148_CA_1). ENABLES: The successful and timely completion of the cost audit by the auditor."
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "action_type": "shall be submitted by the cost accountant in practice to the Board of Directors of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "the cost accountant in practice",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": "the report on the audit of cost records",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a prerequisite for the company's subsequent filing with the Central Government.",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company.",
+            "4. Obtain acknowledgement of receipt from the company."
+          ],
+          "dependency_explanation": "REQUIRES: The cost audit must be completed in compliance with auditing standards (148_CA_2). ENABLES: The company can then file the report with the Central Government (148_CA_5)."
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "action_type": "shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along with full information and explanation on every reservation or qualification contained therein",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of a copy of the cost audit report",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along with full information and explanation on every reservation or qualification contained therein.",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If the report contains any reservations or qualifications, the company must also provide full information and explanations for them.",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form.",
+            "4. Ensure filing is completed within the 30-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: Receipt of the cost audit report from the cost auditor (148_CA_4). ENABLES: The Central Government can review the report and may request further information (148_CA_6)."
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "action_type": "shall furnish the same within such time as may be specified by that Government",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within such time as may be specified by that Government",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "it may call for such further information and explanation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion that any further information or explanation is necessary, it may call for such further information and explanation and the company shall furnish the same within such time as may be specified by that Government.",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The company is then obligated to provide the requested information within the timeframe specified by the Government.",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations.",
+            "4. Submit the information to the Central Government before the specified deadline."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have already filed the initial cost audit report (148_CA_5), and the Central Government must have issued a specific request for more information. ENABLES: Satisfies the government's inquiry and concludes the cost audit reporting process for the year."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "148_UE_1",
+          "trigger": "Receipt of Cost Audit Report from Auditor",
+          "category": "Audit Completion",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of receipt of a copy of the cost audit report",
+          "linked_activity_id": "148_CA_5",
+          "response_window": "within thirty days"
+        },
+        {
+          "event_id": "148_UE_2",
+          "trigger": "Central Government calls for further information",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "it may call for such further information and explanation",
+          "linked_activity_id": "148_CA_6",
+          "response_window": "within such time as may be specified by that Government"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "148_PEN_1",
+          "related_activity_id": "148_CA_5",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "punishable in the manner as provided in sub-section (1) of section 147",
+          "cross_batch": true,
+          "penalty_text": "the company and every officer of the company who is in default shall be punishable in the manner as provided in sub-section (1) of section 147;",
+          "penalty_summary": "The company and its officers in default will be punished as per Section 147(1), which typically involves a fine and potential imprisonment for contravention of audit-related provisions."
+        },
+        {
+          "penalty_id": "148_PEN_2",
+          "related_activity_id": "148_CA_2",
+          "defaulting_party": "auditor",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "punishable in the manner as provided in sub-sections (2) to (4) of section 147",
+          "cross_batch": true,
+          "penalty_text": "the cost auditor of the company who is in default shall be punishable in the manner as provided in sub-sections (2) to (4) of section 147.",
+          "penalty_summary": "The cost auditor in default will be punished as per Sections 147(2) to 147(4), which can include fines, imprisonment for fraud, and liability to refund remuneration and pay damages."
+        }
+      ]
+    },
+    {
+      "section_no": "172",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "172_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes any of the provisions of this Chapter and for which no specific punishment is provided therein, the company and every officer of the company who is in default shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "For any default in Chapter XI (Appointment and Qualifications of Directors) without a specific penalty, the company and every officer in default face a fine between ₹50,000 and ₹5,00,000."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R27",
+  "rule_no": "27",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for a company to file the Regional Director's order approving an intra-state registered office change. None of the candidate activities from Sections 3, 4, 5, 7, or 8 cover this specific filing requirement, which is triggered by an order under Section 12.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Regional Director's Order for Office Transfer — Within 30 days of receipt of order",
+    "action_type": "shall be filed in Form No. INC-28 along with fee with the Registrar of State",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Company transferring its registered office within the same state, for which it has received an order from the Regional Director approving the alteration of memorandum.",
+    "deadline_text": "within thirty days from the date of receipt of certified copy of the order",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "date of receipt of certified copy of the order",
+    "authority": "Registrar of State",
+    "form_reference": {
+      "form_no": "Form No. INC-28",
+      "filing_mode": "electronic"
+    },
+    "events": "Receipt of a certified copy of the Regional Director's order approving the alteration of memorandum for the transfer of a registered office within the same state.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "12"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Company must have first applied for and received a certified copy of the Regional Director's order approving the alteration of its memorandum for an intra-state registered office transfer. ENABLES: This filing officially registers the change of office with the Registrar, completing the legal process for the transfer.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The certified copy of order of the Regional Director, approving the alteration of memorandum for transfer of registered office company within the same State, shall be filed in Form No. INC-28 along with fee with the Registrar of State within thirty days from the date of receipt of certified copy of the order.",
+    "plain_language_summary": "After receiving the Regional Director's approval to move its registered office to a new location within the same state, the company must file a certified copy of that approval order with the State Registrar. This filing must be done using Form INC-28 within 30 days of receiving the order and must include the required fee.",
+    "specific_actions": [
+      "1. Obtain the certified copy of the order from the Regional Director approving the memorandum alteration for the office transfer.",
+      "2. Prepare Form No. INC-28.",
+      "3. Attach the certified copy of the Regional Director's order to Form INC-28.",
+      "4. Arrange for payment of the prescribed filing fee.",
+      "5. File Form No. INC-28 with the fee to the Registrar of the State within 30 days of receiving the order."
+    ],
+    "source": "rules",
+    "source_rule": "27",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "12",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

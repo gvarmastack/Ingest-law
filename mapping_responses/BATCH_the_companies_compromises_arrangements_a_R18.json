@@ -1,0 +1,73 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R18",
+  "rule_no": "18",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "232_CA_1",
+    "232_CA_2",
+    "232_CA_3",
+    "232_CA_4",
+    "232_CA_5",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3"
+  ],
+  "no_match_reason": "The candidate activities relate to general disclosures for compromises (230_CA_1), circulating documents (232_CA_1), filing orders (232_CA_3), or filing annual statements (232_CA_5). Rule 18 creates a specific, new obligation to make a preliminary application to the Tribunal for directions on how to proceed with a scheme of reconstruction or amalgamation under Section 232, which is a distinct step not covered by any existing candidate.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_232_(_1",
+    "activity_title": "Company — Apply to Tribunal for Directions on Reconstruction/Amalgamation Scheme — When matters cannot be dealt with on the sanction petition",
+    "action_type": "shall make an application to the Tribunal under section 232 of the Act, by a notice of admission supported by an affidavit for directions of the Tribunal as to the proceedings to be taken",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company proposing a compromise or arrangement for reconstruction or amalgamation where matters cannot be adequately dealt with on the sanction petition.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "notice of admission",
+      "filing_mode": null
+    },
+    "events": "Proposing a scheme for reconstruction or amalgamation where the sanction petition is insufficient to address all matters.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "232"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A proposed scheme of reconstruction or amalgamation under Section 232 exists, and a determination has been made that the main sanction petition is inadequate. ENABLES: The Tribunal to issue directions on the specific proceedings to be taken to move the scheme forward.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Where the compromise or arrangement has been proposed for the purposes of or in connection with a scheme for the reconstruction of any company or companies or the amalgamation of any two or more companies, and the matters involved cannot be dealt with or dealt with adequately on the petition for sanction of the compromise or arrangement, an application shall be made to the Tribunal under section 232 of the Act, by a notice of admission supported by an affidavit for directions of the Tribunal as to the proceedings to be taken.",
+    "plain_language_summary": "If a company is undergoing a reconstruction or amalgamation and the main legal petition isn't enough to handle all the complex issues, the company must file a separate application with the Tribunal. This application, submitted as a 'notice of admission' with a supporting affidavit, asks the Tribunal for specific instructions on how to proceed.",
+    "specific_actions": [
+      "1. Determine that the matters involved in the reconstruction or amalgamation cannot be adequately dealt with on the main sanction petition.",
+      "2. Prepare a notice of admission to apply to the Tribunal for directions.",
+      "3. Prepare a supporting affidavit for the notice of admission.",
+      "4. Make the application to the Tribunal under section 232.",
+      "5. Serve the notice of admission to persons as directed by the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "18",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "232",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a company is undergoing a reconstruction or amalgamation and the main legal petition isn't enough to handle all the complex issues, the company must file a separate application with the Tribunal. This application, submitted as a 'notice of admission' with a supporting affidavit, asks the Tribunal for specific instructions on how to proceed."
+}

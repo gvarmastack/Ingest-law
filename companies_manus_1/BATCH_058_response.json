@@ -1,0 +1,273 @@
+{
+  "batch_id": "BATCH_058",
+  "batch_no": 58,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "253",
+      "compliance_activities": [
+        {
+          "activity_id": "253_CA_1",
+          "activity_title": "Company — Pay debt to secured creditors — Within 30 days of demand notice",
+          "action_type": "has failed to pay the debt within a period of thirty days of the service of the notice of demand or to secure or compound it to the reasonable satisfaction of the creditors",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": "within a period of thirty days of the service of the notice of demand",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "secured creditors",
+          "form_reference": null,
+          "events": "on a demand by the secured creditors of a company representing fifty per cent. or more of its outstanding amount of debt",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where on a demand by the secured creditors of a company representing fifty per cent. or more of its outstanding amount of debt, the company has failed to pay the debt within a period of thirty days of the service of the notice of demand or to secure or compound it to the reasonable satisfaction of the creditors, any secured creditor may file an application to the Tribunal in the prescribed manner along with the relevant evidence for such default, non-repayment or failure to offer security or compound it, for a determination that the company be declared as a sick company.",
+          "plain_language_summary": "When secured creditors representing 50% or more of outstanding debt issue a demand notice, the company must pay the debt, secure it, or compound it to the creditors' satisfaction within 30 days. Failure to do so allows the creditors to apply to the Tribunal to have the company declared sick.",
+          "specific_actions": [
+            "1. Receive notice of demand from secured creditors representing at least 50% of debt.",
+            "2. Within 30 days of receiving the notice, pay the full amount demanded.",
+            "3. Alternatively, negotiate and provide security for the debt to the reasonable satisfaction of the creditors.",
+            "4. Alternatively, compound the debt to the reasonable satisfaction of the creditors."
+          ],
+          "dependency_explanation": "REQUIRES: A valid demand notice must be served by secured creditors holding 50% or more of the debt. ENABLES: Successful payment or settlement prevents creditors from filing an application to declare the company sick."
+        },
+        {
+          "activity_id": "253_CA_2",
+          "activity_title": "Company — Do not dispose of assets after sickness application — Ongoing",
+          "action_type": "shall not dispose of or otherwise enter into any obligation with regard to, its properties or assets except as required in the normal course of business",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where an application under sub-section (1) or sub-section (4) has been filed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the company shall not dispose of or otherwise enter into any obligation with regard to, its properties or assets except as required in the normal course of business;",
+          "plain_language_summary": "Once an application has been filed with the Tribunal to declare a company as sick, the company is prohibited from disposing of its assets or properties. The only exception is for transactions that are required in the normal course of business.",
+          "specific_actions": [
+            "1. Acknowledge the filing of a sickness application with the Tribunal.",
+            "2. Immediately freeze all non-essential disposals of company properties and assets.",
+            "3. Ensure any ongoing transactions with assets are strictly within the normal course of business.",
+            "4. Document the justification for any asset-related transactions during this period."
+          ],
+          "dependency_explanation": "REQUIRES: An application for determination of sickness must have been filed with the Tribunal. ENABLES: Preserves the company's assets pending a decision by the Tribunal."
+        },
+        {
+          "activity_id": "253_CA_3",
+          "activity_title": "Board of Directors — Do not prejudice creditor interests — Ongoing",
+          "action_type": "shall not take any steps likely to prejudice the interests of the creditors",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the Board of Directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where an application under sub-section (1) or sub-section (4) has been filed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the Board of Directors shall not take any steps likely to prejudice the interests of the creditors.",
+          "plain_language_summary": "After an application to declare the company sick has been filed with the Tribunal, the Board of Directors must not take any action that could harm the interests of the company's creditors. This is a general duty to act responsibly during this period.",
+          "specific_actions": [
+            "1. Acknowledge the filing of a sickness application with the Tribunal.",
+            "2. Review all proposed Board actions for their potential impact on creditors.",
+            "3. Avoid actions such as paying unsecured creditors ahead of secured ones or creating new, unsupported charges.",
+            "4. Document Board decisions to demonstrate that creditor interests were considered."
+          ],
+          "dependency_explanation": "REQUIRES: An application for determination of sickness must have been filed with the Tribunal. ENABLES: Protects the position of creditors while the Tribunal evaluates the company's situation."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_9",
+          "chain_name": "Sick Company Revival",
+          "step_no": 1,
+          "activity_id": "253_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "253_UE_1",
+          "trigger": "Demand for debt repayment by secured creditors",
+          "category": "Application Received",
+          "urgency_level": "critical",
+          "trigger_phrase": "on a demand by the secured creditors of a company representing fifty per cent. or more of its outstanding amount of debt",
+          "linked_activity_id": "253_CA_1",
+          "response_window": "within a period of thirty days of the service of the notice of demand"
+        },
+        {
+          "event_id": "253_UE_2",
+          "trigger": "Application for sickness determination filed with Tribunal",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "Where an application under sub-section (1) or sub-section (4) has been filed",
+          "linked_activity_id": "253_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "254",
+      "compliance_activities": [
+        {
+          "activity_id": "254_CA_1",
+          "activity_title": "Company/Creditor — File for revival and rehabilitation — Within 60 days of sickness determination",
+          "action_type": "shall be made to the Tribunal within a period of sixty days from the date of determination of the company as a sick company by the Tribunal under section 253",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "any secured creditor of that company or the company",
+          "deadline_text": "within a period of sixty days",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "On the determination of a company as a sick company by the Tribunal under section 253",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that in case any reference had been made before the Tribunal and a scheme for revival and rehabilitation submitted, such reference shall abate if the secured creditors representing three-fourths in value of the amount outstanding against financial assistance disbursed to the borrower have taken",
+            "Provided further that no reference shall be made under this section if the secured creditors representing three-fourths in value of the amount outstanding against financial assistance disbursed to the borrower have taken measures to recover their secured debt under sub-section (4) of section 13 of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (54 of 2002):",
+            "Provided also that where the financial assets of the sick company had been acquired by any securitisation company or reconstruction company under sub-section (1) of section 5 of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (54 of 2002), no such application shall be made without the consent of securitization company or reconstruction company which has acquired such assets."
+          ],
+          "obligation_text": "An application under sub-section (1) shall be made to the Tribunal within a period of sixty days from the date of determination of the company as a sick company by the Tribunal under section 253.",
+          "plain_language_summary": "Once the Tribunal declares a company as sick, the company itself or any of its secured creditors must file an application for its revival and rehabilitation. This application must be submitted to the Tribunal within 60 days of the sickness determination order.",
+          "specific_actions": [
+            "1. Obtain the Tribunal's order determining the company as sick under Section 253.",
+            "2. Prepare the application for revival, including audited financials, prescribed documents, and a draft revival scheme.",
+            "3. If no scheme is available, prepare a declaration stating this fact.",
+            "4. File the complete application with the Tribunal within 60 days from the date of the sickness order."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have first issued an order under Section 253 determining the company to be sick. ENABLES: This application formally begins the process of revival and rehabilitation under the supervision of the Tribunal."
+        },
+        {
+          "activity_id": "254_CA_2",
+          "activity_title": "Company — File declaration if no revival scheme is offered — With revival application",
+          "action_type": "shall file a declaration to that effect along with the application",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the sick company",
+          "deadline_text": "along with the application",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "where the sick company has no draft scheme of revival and rehabilitation to offer",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "254_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that where the sick company has no draft scheme of revival and rehabilitation to offer, it shall file a declaration to that effect along with the application.",
+          "plain_language_summary": "If a sick company is filing an application for revival but does not have a draft revival scheme to propose, it must file a formal declaration stating this. This declaration must be submitted together with the main revival application.",
+          "specific_actions": [
+            "1. Determine that no draft scheme of revival and rehabilitation can be offered at the time of application.",
+            "2. Draft a formal declaration stating that the company has no scheme to offer.",
+            "3. Ensure the declaration is signed by an authorized person.",
+            "4. File this declaration simultaneously with the revival application under sub-section (1)."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be filing an application for revival (254_CA_1). ENABLES: Fulfills a procedural requirement when a draft scheme is not available, allowing the revival application to proceed."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "254_UE_1",
+          "trigger": "Tribunal determines company is sick",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "On the determination of a company as a sick company by the Tribunal under section 253",
+          "linked_activity_id": "254_CA_1",
+          "response_window": "within a period of sixty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "257",
+      "compliance_activities": [
+        {
+          "activity_id": "257_CA_1",
+          "activity_title": "Interim Administrator — Appoint a committee of creditors — Upon appointment",
+          "action_type": "shall appoint a committee of creditors with such number of members as he may determine, but not exceeding seven, and as far as possible a representative each of every class of creditors should be represented in that committee",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The interim administrator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The interim administrator shall appoint a committee of creditors with such number of members as he may determine, but not exceeding seven, and as far as possible a representative each of every class of creditors should be represented in that committee.",
+          "plain_language_summary": "The interim administrator appointed for a sick company must form a committee of creditors. This committee cannot have more than seven members, and the administrator should try to include a representative from each class of creditors.",
+          "specific_actions": [
+            "1. Identify the different classes of creditors of the sick company (e.g., secured, unsecured, financial, operational).",
+            "2. Determine the size of the committee, not exceeding seven members.",
+            "3. Select representatives from each creditor class to be on the committee.",
+            "4. Formally appoint the members to the committee of creditors."
+          ],
+          "dependency_explanation": "REQUIRES: An interim administrator must have been appointed by the Tribunal. ENABLES: Creates the committee of creditors, which plays a key role in the revival process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "258",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "259",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

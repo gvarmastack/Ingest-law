@@ -1,0 +1,56 @@
+{
+  "pass": 1,
+  "batch_id": "companies_winding_up_rules_2020_20260317_R11",
+  "rule_no": "11",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "11",
+    "rule_title": "Affidavit-in-objection",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(None) Any affidavit in objection to the petition\nunder sub-section (1) of section 272 shall be filed within thirty days\nfrom the date of order, and a copy of the affidavit shall be served on\nthe petitioner or his authorised representative forthwith and copies of\nthe affidavit shall also be given to any contributory appearing in\nsupport of the petition who may require the same on payment of five\n\nrupees per page within three working days.",
+    "compliance_signals": [
+      "under sub-section (1) of section 272 shall be filed within thirty days",
+      "from the date of order, and a copy of the affidavit shall be served on",
+      "the affidavit shall also be given to any contributory appearing in"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the date of order, and a copy of the affidavit shall be served on\nthe petit"
+      },
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within three working days",
+        "amount": "three working",
+        "unit": "day",
+        "basis": "."
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

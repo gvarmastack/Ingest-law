@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R126",
+  "rule_no": "126",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_16",
+    "activity_title": "Individual — File Appearance with Registry — Before attending proceedings before the Tribunal",
+    "action_type": "shall file an appearance with the Registry",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any contributory or creditor wishing to attend proceedings before the Tribunal",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal Registry",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Contributory or creditor decides to attend proceedings before the Tribunal.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The individual must be a contributory on the list or a creditor whose debt has been admitted. ENABLES: Filing an appearance allows the contributory or creditor to attend proceedings before the Tribunal.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "No contributory or creditor shall be entitled to attend any proceedings before the Tribunal, unless and until he or an authorised representative on his behalf has filed an appearance with the Registry.",
+    "plain_language_summary": "Before a contributory or creditor can attend any winding-up proceedings at the Tribunal, they (or their representative) must formally file an 'appearance' with the Tribunal's Registry. The Registry will record this in an 'Appearance Book'.",
+    "specific_actions": [
+      "1. Be a contributory on the list or a creditor with an admitted debt.",
+      "2. Decide to attend proceedings before the Tribunal.",
+      "3. File an appearance with the Tribunal's Registry, either personally or through an authorised representative.",
+      "4. Ensure the appearance is entered into the Registry's 'Appearance Book'."
+    ],
+    "source": "rules",
+    "source_rule": "126",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before a contributory or creditor can attend any winding-up proceedings at the Tribunal, they (or their representative) must formally file an 'appearance' with the Tribunal's Registry. The Registry will record this in an 'Appearance Book'."
+}

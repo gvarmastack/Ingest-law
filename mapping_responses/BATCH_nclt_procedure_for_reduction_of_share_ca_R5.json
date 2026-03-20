@@ -1,0 +1,61 @@
+{
+  "batch_id": "nclt_procedure_for_reduction_of_share_ca_R5",
+  "rule_no": "5",
+  "document": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "66_CA_1",
+    "66_CA_2",
+    "66_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for the company to submit representations and objections to the Tribunal. This specific procedural step is not covered by any of the candidate activities, which relate to the general reduction of capital (66_CA_1), publishing the Tribunal's order (66_CA_2), or filing the order with the Registrar (66_CA_3). 469_CA_1 is a government obligation. Therefore, this rule creates a new, distinct compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_66_OI(_1",
+    "activity_title": "Company — Submit Representations and Objections to Tribunal — Within 7 days of expiry of representation period",
+    "action_type": "shall submit to the Tribunal, within seven days of expiry of period upto which representations or objections were sought, the representations or objections so received along with the responses of the company thereto",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company seeking reduction of share capital under section 66",
+    "deadline_text": "within seven days of expiry of period upto which representations or objections were sought",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "expiry of period for receiving representations or objections",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Expiry of the period for receiving representations or objections in a share capital reduction process",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "66"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have already initiated the process for reduction of share capital under Section 66 and solicited representations or objections. ENABLES: This submission allows the Tribunal to proceed with hearings and issue directions for the proposed reduction.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The company shall submit to the Tribunal, within seven days of expiry of period upto which representations or objections were sought, the representations or objections so received along with the responses of the company thereto.",
+    "plain_language_summary": "After the deadline for receiving objections to a proposed share capital reduction has passed, the company must submit all received objections and its responses to them to the National Company Law Tribunal (NCLT) within seven days.",
+    "specific_actions": [
+      "1. Collate all representations and objections received from creditors and stakeholders.",
+      "2. Prepare the company's official responses to each representation and objection.",
+      "3. Compile the received representations/objections and the company's responses into a single submission.",
+      "4. Submit the compiled documents to the Tribunal within 7 days from the end of the objection period."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+    "authorising_section": "66",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "After the deadline for receiving objections to a proposed share capital reduction has passed, the company must submit all received objections and its responses to them to the National Company Law Tribunal (NCLT) within seven days."
+}

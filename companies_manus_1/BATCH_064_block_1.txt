@@ -1,0 +1,386 @@
+```json
+{
+  "batch_id": "BATCH_064",
+  "batch_no": 64,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "289",
+      "compliance_activities": [
+        {
+          "activity_id": "289_CA_1",
+          "activity_title": "Company Liquidator — Forward Tribunal Order to Registrar — Forthwith",
+          "action_type": "shall forthwith be forwarded by the Company Liquidator to the Registrar who shall make an endorsement of the order in his books and records relating to the company",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": "forthwith",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "every order made under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A copy of every order made under this section shall forthwith be forwarded by the Company Liquidator to the Registrar who shall make an endorsement of the order in his books and records relating to the company.",
+          "plain_language_summary": "When the Tribunal issues an order to stay winding up proceedings under this section, the Company Liquidator must immediately send a copy of that order to the Registrar of Companies. The Registrar will then update the company's records to reflect the stay order.",
+          "specific_actions": [
+            "1. Obtain a copy of the stay order issued by the Tribunal under Section 289.",
+            "2. Immediately prepare the order for dispatch to the Registrar of Companies.",
+            "3. Forward the copy of the order to the Registrar without delay.",
+            "4. Ensure the Registrar has received the order and made the necessary endorsement in the company's records."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have made an order to stay the winding up proceedings. ENABLES: Informs the Registrar that the winding up process has been officially paused, ensuring public records are accurate."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "289_UE_1",
+          "trigger": "Tribunal order for stay of winding up",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "every order made under this section",
+          "linked_activity_id": "289_CA_1",
+          "response_window": "forthwith"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "290",
+      "compliance_activities": [
+        {
+          "activity_id": "290_CA_1",
+          "activity_title": "Company Liquidator — Perform Specified Duties — As directed by Tribunal",
+          "action_type": "shall perform such other duties as the Tribunal may specify in this behalf",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "the Tribunal may specify in this behalf",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Notwithstanding the provisions of sub-section (1), the Company Liquidator shall perform such other duties as the Tribunal may specify in this behalf.",
+          "plain_language_summary": "In addition to the powers listed in the Act, the Company Liquidator is required to carry out any other specific duties that the Tribunal may assign during the winding up process. This is a binding obligation to follow the Tribunal's directions.",
+          "specific_actions": [
+            "1. Receive specific directions or orders from the Tribunal regarding duties to be performed.",
+            "2. Execute the duties as specified by the Tribunal.",
+            "3. Maintain records of the duties performed as per the Tribunal's directions.",
+            "4. Report completion or status of these duties back to the Tribunal as required."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must issue an order specifying additional duties for the liquidator. ENABLES: The proper and orderly conduct of the winding up as overseen by the Tribunal."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "292",
+      "compliance_activities": [
+        {
+          "activity_id": "292_CA_1",
+          "activity_title": "Company Liquidator — Consider Directions from Creditors/Contributories — Ongoing",
+          "action_type": "shall, in the administration of the assets of the company and the distribution thereof among its creditors, have regard to any directions which may be given by the resolution of the creditors or contributories at any general meeting or by the advisory committee",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "resolution of the creditors or contributories at any general meeting or by the advisory committee",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of this Act, the Company Liquidator shall, in the administration of the assets of the company and the distribution thereof among its creditors, have regard to any directions which may be given by the resolution of the creditors or contributories at any general meeting or by the advisory committee.",
+          "plain_language_summary": "While managing and distributing the company's assets, the Company Liquidator must take into account any directions given through a resolution passed by the creditors, contributories in a general meeting, or by the advisory committee. Directions from creditors/contributories override those from the advisory committee in case of a conflict.",
+          "specific_actions": [
+            "1. Monitor for any general meetings of creditors or contributories where resolutions are passed.",
+            "2. Receive and review directions given by resolution from creditors, contributories, or the advisory committee.",
+            "3. Incorporate these directions into the strategy for administering and distributing company assets.",
+            "4. In case of conflicting directions, prioritize those from the creditors or contributories over the advisory committee."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution must be passed by creditors, contributories, or the advisory committee. ENABLES: Ensures that the stakeholders' wishes are considered in the liquidation process."
+        },
+        {
+          "activity_id": "292_CA_2",
+          "activity_title": "Company Liquidator — Summon Meetings of Creditors/Contributories — Upon request or as directed",
+          "action_type": "shall summon such meetings at such times, as the creditors or contributories, as the case may be, may, by resolution, direct, or whenever requested in writing to do so by not less than one-tenth in value of the creditors or contributories, as the case may be",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "by resolution, direct, or whenever requested in writing to do so by not less than one-tenth in value of the creditors or contributories",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "shall summon such meetings at such times, as the creditors or contributories, as the case may be, may, by resolution, direct, or whenever requested in writing to do so by not less than one-tenth in value of the creditors or contributories, as the case may be.",
+          "plain_language_summary": "The Company Liquidator has a mandatory duty to call meetings of creditors or contributories. This duty is triggered either by a resolution from these stakeholders directing a meeting, or upon receiving a written request from creditors or contributories who represent at least one-tenth of the total value.",
+          "specific_actions": [
+            "1. Receive a resolution from creditors/contributories directing a meeting to be held.",
+            "2. Alternatively, receive a written request from creditors/contributories representing at least 10% in value.",
+            "3. Upon receiving the direction or request, schedule and summon the meeting of the relevant stakeholders.",
+            "4. Conduct the meeting to ascertain the wishes of the creditors or contributories."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution must be passed or a written request must be received from the specified threshold of creditors/contributories. ENABLES: Allows creditors and contributories to formally express their wishes and give directions to the liquidator."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "292_UE_1",
+          "trigger": "Request for meeting by creditors/contributories",
+          "category": "Application Received",
+          "urgency_level": "high",
+          "trigger_phrase": "whenever requested in writing to do so by not less than one-tenth in value of the creditors or contributories",
+          "linked_activity_id": "292_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "294",
+      "compliance_activities": [
+        {
+          "activity_id": "294_CA_1",
+          "activity_title": "Company Liquidator — Maintain Books of Account — Ongoing",
+          "action_type": "shall maintain proper and regular books of account including accounts of receipts and payments made by him in such form and manner as may be prescribed",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "294_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall maintain proper and regular books of account including accounts of receipts and payments made by him in such form and manner as may be prescribed.",
+          "plain_language_summary": "The Company Liquidator must keep accurate and consistent accounting records throughout the winding up process. These records must detail all money received and all payments made, and must be kept in the format specified by the rules.",
+          "specific_actions": [
+            "1. Establish a set of books of account for the liquidation process in the prescribed format.",
+            "2. Record all receipts and payments accurately and on a regular basis.",
+            "3. Ensure the accounts are always up-to-date and properly maintained.",
+            "4. Prepare for periodic presentation of these accounts to the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The liquidator must be in office. ENABLES: The preparation and submission of periodic accounts to the Tribunal for audit (294_CA_2)."
+        },
+        {
+          "activity_id": "294_CA_2",
+          "activity_title": "Company Liquidator — Present Accounts to Tribunal — At least twice a year",
+          "action_type": "shall, at such times as may be prescribed but not less than twice in each year during his tenure of office, present to the Tribunal an account of the receipts and payments as such liquidator in the prescribed form in duplicate, which shall be verified by a declaration in such form and manner as may be prescribed",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": "not less than twice in each year",
+          "deadline_days": 182,
+          "frequency": "half_yearly",
+          "schedule_anchor": "tenure of office",
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "during his tenure of office",
+          "event_type": "scheduled",
+          "depends_on": [
+            "294_CA_1"
+          ],
+          "enables": [
+            "294_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall, at such times as may be prescribed but not less than twice in each year during his tenure of office, present to the Tribunal an account of the receipts and payments as such liquidator in the prescribed form in duplicate, which shall be verified by a declaration in such form and manner as may be prescribed.",
+          "plain_language_summary": "The Company Liquidator must submit an account of all receipts and payments to the Tribunal at least two times every year. This submission must be in the prescribed format, provided in duplicate, and include a signed declaration verifying its accuracy.",
+          "specific_actions": [
+            "1. Prepare an account of receipts and payments from the books maintained (294_CA_1).",
+            "2. Ensure the account is in the prescribed form and prepare two copies.",
+            "3. Complete and sign the prescribed declaration to verify the account's accuracy.",
+            "4. Present the duplicate copies of the verified account to the Tribunal at least twice per year."
+          ],
+          "dependency_explanation": "REQUIRES: Proper books of account must be maintained (294_CA_1). ENABLES: The Tribunal to initiate an audit of the liquidator's accounts (294_CA_3)."
+        },
+        {
+          "activity_id": "294_CA_3",
+          "activity_title": "Company Liquidator — File Audited Accounts with Tribunal and Registrar — After audit",
+          "action_type": "shall be filed by the Company Liquidator with the Tribunal, and the other copy shall be delivered to the Registrar which shall be open to inspection by any creditor, contributory or person interested",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal, Registrar of Companies",
+          "form_reference": null,
+          "events": "When the accounts of the company have been audited",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "294_CA_2"
+          ],
+          "enables": [
+            "294_CA_4",
+            "294_CA_5"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "When the accounts of the company have been audited, one copy thereof shall be filed by the Company Liquidator with the Tribunal, and the other copy shall be delivered to the Registrar which shall be open to inspection by any creditor, contributory or person interested.",
+          "plain_language_summary": "Once the liquidator's accounts have been audited as per the Tribunal's direction, the Company Liquidator must file one copy of the audited accounts with the Tribunal and deliver a second copy to the Registrar of Companies. The copy filed with the Registrar will be available for public inspection.",
+          "specific_actions": [
+            "1. Receive the audited accounts from the auditor appointed by the Tribunal.",
+            "2. File one copy of the audited accounts with the Tribunal.",
+            "3. Deliver the second copy of the audited accounts to the Registrar of Companies.",
+            "4. Ensure the copy with the Registrar is available for inspection."
+          ],
+          "dependency_explanation": "REQUIRES: The liquidator's accounts must have been presented (294_CA_2) and subsequently audited by the Tribunal. ENABLES: Distribution of accounts to government bodies (294_CA_4) and to creditors/contributories (294_CA_5)."
+        },
+        {
+          "activity_id": "294_CA_4",
+          "activity_title": "Company Liquidator — Forward Audited Accounts to Government — For Government Companies",
+          "action_type": "shall forward a copy thereof— (a) to the Central Government, if that Government is a member of the Government company; or (b) to any State Government, if that Government is a member of the Government company; or (c) to the Central Government and any State Government, if both the Governments are members of the Government company",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government, State Government",
+          "form_reference": null,
+          "events": "Where an account referred to in sub-section (4) relates to a Government company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "294_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where an account referred to in sub-section (4) relates to a Government company, the Company Liquidator shall forward a copy thereof—\n(a) to the Central Government, if that Government is a member of the Government company; or\n(b) to any State Government, if that Government is a member of the Government company; or\n(c) to the Central Government and any State Government, if both the Governments are members of the Government company.",
+          "plain_language_summary": "If the company being wound up is a Government company, the Company Liquidator must send a copy of the audited accounts to the relevant government bodies. This includes the Central Government, the State Government, or both, depending on which government is a member of the company.",
+          "specific_actions": [
+            "1. Determine if the company is a 'Government company'.",
+            "2. Identify which government(s) (Central and/or State) are members.",
+            "3. After filing the audited accounts with the Tribunal and Registrar (294_CA_3), forward a copy to the appropriate government entity or entities."
+          ],
+          "dependency_explanation": "REQUIRES: The audited accounts must have been filed with the Tribunal and Registrar (294_CA_3). ENABLES: Keeps the government stakeholders informed about the financial status of the liquidation."
+        },
+        {
+          "activity_id": "294_CA_5",
+          "activity_title": "Company Liquidator — Send Audited Accounts to Creditors/Contributories — After audit",
+          "action_type": "shall cause the accounts when audited, or a summary thereof, to be printed, and shall send a printed copy of the accounts or summary thereof by post to every creditor and every contributory",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "the accounts when audited",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "294_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that the Tribunal may dispense with the compliance of the provisions of this sub-section in any case it deems fit."
+          ],
+          "obligation_text": "The Company Liquidator shall cause the accounts when audited, or a summary thereof, to be printed, and shall send a printed copy of the accounts or summary thereof by post to every creditor and every contributory:",
+          "plain_language_summary": "After the accounts are audited, the Company Liquidator must print the full audited accounts or a summary of them. A printed copy must then be sent by post to every creditor and every contributory of the company, unless the Tribunal grants an exemption from this requirement.",
+          "specific_actions": [
+            "1. Once accounts are audited, decide whether to print the full accounts or a summary.",
+            "2. Arrange for the printing of the selected document.",
+            "3. Compile a mailing list of all creditors and contributories.",
+            "4. Send a printed copy by post to each person on the list.",
+            "5. Alternatively, if applicable, apply to the Tribunal for an exemption from this requirement."
+          ],
+          "dependency_explanation": "REQUIRES: The accounts must have been audited and filed (294_CA_3). ENABLES: Informs all creditors and contributories of the financial transactions that occurred during the reporting period."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "294_SE_1",
+          "event_name": "Periodic submission of liquidator's accounts",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "tenure of office",
+          "recurrence_rule": "At least twice every year",
+          "trigger_phrase": "not less than twice in each year during his tenure of office",
+          "linked_activity_id": "294_CA_2"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "294_UE_1",
+          "trigger": "Completion of audit of liquidator's accounts",
+          "category": "Audit Completion",
+          "urgency_level": "high",
+          "trigger_phrase": "When the accounts of the company have been audited",
+          "linked_activity_id": "294_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "295",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "298",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

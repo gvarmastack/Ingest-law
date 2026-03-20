@@ -1,0 +1,79 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_removal_of_names_of_compan_R3",
+  "rule_no": "3",
+  "document": "Register of Companies) Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Removal of name of company from the Register on suo-motu basis",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Register of Companies) Rules, 2016",
+    "authorising_sections": [
+      "248",
+      "469"
+    ],
+    "rule_text_summary": "(1) The Registrar of Companies may remove the name of a\n\ncompany from the register of companies in terms of sub-section (1) of\nsection 248 of the Act:\nProvided that following categories of companies shall not be removed\nfrom the register of companies under this rule and rule 4, namely:-\n  (i) listed companies;\n  (ii) companies that have been delisted due to non-compliance of\nlisting regulations or listing agreement or any other statutory\nlaws;\n  (iv) companies where inspection or investigation is ordered and\nbeing carried out or actions on such order are yet to be taken up\nor were completed but prosecutions arising out of such inspection\nor investigation are pending in the Court;\n  (v) companies where notices under section 234 of the Companies\nAct, 1956 (1 of 1956) or section 206 or section 207 of the Act have\nbeen issued by the Registrar or Inspector and reply thereto is\npending or report under section 208 has not yet been submitted\nor follow up of instructions on report under section 208 is\npending or where any prosecution arising out of such inquiry or\nscrutiny, if any, is pending with the Court;\n  (vi) companies against which any prosecution for an offence is\npending in any court;\n  (ix) companies having charges which are pending for satisfaction;\nand\n  (x) companies registered under section 25 of the Companies Act,\n1956 or section 8 of the Act.\nExplanation.- For the purposes of clause (iii), the expression\n“vanishing company” means a company, registered under the Act\nor ",
+    "compliance_signals": [
+      "Provided that following categories of companies shall not be removed",
+      "(2) For the purpose of sub-rule (1), the Registrar shall give a notice in",
+      "writing in Form STK 1 which shall be sent to all the directors of the",
+      "(3) The notice shall contain the reasons on which the name of the",
+      "company is to be removed from the register of companies and shall"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "from the date of the\nnotice."
+      }
+    ],
+    "form_references": [
+      "STK"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that following categories of companies shall not be removed from the register of companies under this rule and rule 4, namely:- (i) listed companies; (ii) companies that have been delisted due to non-compliance of listing regulations or listing agreement or any other statutory laws; (iii) vanishing companies; (iv) companies where inspection or investigation is ordered and being carried out or actions on such order are yet to be taken up or were completed but prosecutions arising out of such inspection or investigation are pending in the Court; (v) companies where notices under section 234 of the Companies Act, 1956 (1 of 1956) or section 206 or section 207 of the Act have been issued by the Registrar or Inspector and reply thereto is pending or report under section 208 has not yet been submitted or follow up of instructions on report under section 208 is pending or where any prosecution arising out of such inquiry or scrutiny, if any, is pending with the Court; (vi) companies against which any prosecution for an offence is pending in any court; (vii) companies whose application for compounding is pending before the competent authority for compounding the offences committed by the company or any of its officers in default; (viii) companies, which have accepted public deposits which are either outstanding or the company is in default in repayment of"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "248_CA_1",
+      "action_type": "file an application in the prescribed manner to the Registrar for removing the name of the company from the register of companies on all or any of the grounds specified in sub-section (1)",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Without prejudice to the provisions of sub-section (1), a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up"
+    },
+    {
+      "activity_id": "248_CA_2",
+      "action_type": "shall also be obtained and enclosed with the application",
+      "obligated_party": "company",
+      "applicable_to": "a company regulated under a special Act",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that in the case of a company regulated under a special Act, approval of the regulatory body constituted or established under that Act shall also be obtained and enclosed with the application"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

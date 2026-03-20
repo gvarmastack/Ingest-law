@@ -1,0 +1,147 @@
+```json
+{
+  "batch_id": "BATCH_069",
+  "batch_no": 69,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "327",
+      "compliance_activities": [
+        {
+          "activity_id": "327_CA_1",
+          "activity_title": "Company in Winding Up — Pay Preferential Debts in Priority — During Winding Up",
+          "action_type": "shall be paid in priority to all other debts,—",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company in winding up",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "In a winding up",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "326_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "In a winding up, subject to the provisions of section 326, there shall be paid in priority to all other debts,—",
+          "plain_language_summary": "During a company's winding-up process, certain debts must be paid before all others. This priority payment is subject to the provisions for workmen's dues under section 326. The list of preferential debts includes government taxes, employee wages, holiday pay, statutory contributions like ESI, and employee welfare funds.",
+          "specific_actions": [
+            "1. Identify the commencement date of the winding up to determine the 'relevant date'.",
+            "2. Ascertain all preferential debts as listed in clauses (a) through (g) of subsection (1).",
+            "3. Ensure payment of these debts in priority over all other unsecured debts, after accounting for workmen's dues under section 326.",
+            "4. If assets are insufficient, ensure all preferential debts rank equally and are paid proportionately."
+          ],
+          "dependency_explanation": "REQUIRES: This obligation is subject to the provisions of section 326, which deals with overriding preferential payments for workmen's dues. ENABLES: Settling these priority claims allows for the subsequent distribution of remaining assets to other creditors."
+        },
+        {
+          "activity_id": "327_CA_2",
+          "activity_title": "Company in Winding Up — Discharge Preferential Debts Forthwith — During Winding Up",
+          "action_type": "shall be discharged forthwith so far as the assets are sufficient to meet them",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company in winding up",
+          "deadline_text": "forthwith",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Subject to the retention of such sums as may be necessary for the costs and expenses of the winding up",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "327_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Subject to the retention of such sums as may be necessary for the costs and expenses of the winding up, the debts under this section shall be discharged forthwith so far as the assets are sufficient to meet them, and in the case of the debts to which priority is given under clause (d) of sub-section (1), formal proof thereof shall not be required except in so far as may be otherwise prescribed.",
+          "plain_language_summary": "Once funds for winding-up costs are set aside, the identified preferential debts must be paid immediately, provided the company's assets are sufficient. For certain statutory dues like ESI contributions, formal proof is not required unless specifically prescribed.",
+          "specific_actions": [
+            "1. Retain sufficient funds to cover the costs and expenses of the winding-up process.",
+            "2. From the remaining assets, immediately pay the preferential debts identified under this section.",
+            "3. Note that formal proof for dues under clause (d) (e.g., ESI) is generally not needed unless required by other rules."
+          ],
+          "dependency_explanation": "REQUIRES: The preferential debts must be identified as per 327_CA_1. ENABLES: Clears the way for payment to general creditors."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_7",
+          "chain_name": "Voluntary Winding Up",
+          "step_no": 99,
+          "activity_id": "327_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "327_UE_1",
+          "trigger": "Commencement of Winding Up",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "In a winding up",
+          "linked_activity_id": "327_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "337",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "337_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": "imprisonment for a term which shall not be less than one year but which may extend to three years",
+          "cross_batch": true,
+          "penalty_text": "he shall be punishable with imprisonment for a term which shall not be less than one year but which may extend to three years and with fine which shall not be less than one lakh rupees but which may extend to three lakh rupees.",
+          "penalty_summary": "An officer committing fraud (inducing credit by false pretences, fraudulent transfer of property, or concealing property) before winding up is punishable with imprisonment for 1 to 3 years and a fine between ₹1,00,000 and ₹3,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "338",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "338_PEN_1",
+          "related_activity_id": "128_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": "imprisonment for a term which shall not be less than one year but which may extend to three years",
+          "cross_batch": true,
+          "penalty_text": "every officer of the company who is in default shall, unless he shows that he acted honestly and that in the circumstances in which the business of the company was carried on, the default was excusable, be punishable with imprisonment for a term which shall not be less than one year but which may extend to three years and with fine which shall not be less than one lakh rupees but which may extend to three lakh rupees.",
+          "penalty_summary": "If a company in winding up failed to keep proper books of account for the two years prior, every officer in default faces imprisonment for 1 to 3 years and a fine between ₹1,00,000 and ₹3,00,000."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}
+```

@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R17",
+  "rule_no": "17",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "The provided candidate activities relate to One Person Companies (Sec 3), private placements (Sec 42), and transfer of securities (Sec 56). Rule 17 details the extensive procedure for the buy-back of shares under Section 68, including requirements for the explanatory statement, letter of offer, declaration of solvency, and post-buy-back compliance. None of the candidate activities cover the specific obligations related to a share buy-back.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Declaration of Solvency for Buy-Back — Before buy-back of shares",
+    "action_type": "shall, before the buy-back of shares, file with the Registrar of Companies a declaration of solvency",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company proposing a buy-back of its shares or other specified securities.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Prior to commencement of buy-back",
+    "authority": "Registrar of Companies, Securities and Exchange Board (for listed companies)",
+    "form_reference": {
+      "form_no": "Form No. SH.9",
+      "filing_mode": "electronic"
+    },
+    "events": "Board or Shareholders approve a proposal for the buy-back of shares.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "68",
+      "102"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A board resolution approving the buy-back and a notice of general meeting (if required) prepared as per Section 102. ENABLES: The dispatch of the letter of offer to shareholders and the opening of the buy-back offer.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The company shall, before the buy-back of shares, file with the Registrar of Companies a declaration of solvency in Form No. SH.9 along with the fee and signed by at least two directors of the company, one of whom shall be the managing director, if any, and verified by an affidavit as specified in the said Form.",
+    "plain_language_summary": "Before a company can buy back its own shares, it must file a 'Declaration of Solvency' with the Registrar of Companies using Form SH.9. This declaration, which confirms the company's ability to meet its debts, must be signed by at least two directors (one being the MD, if any) and verified by an affidavit. For listed companies, this must also be filed with SEBI.",
+    "specific_actions": [
+      "1. Prepare a declaration of solvency in Form No. SH.9.",
+      "2. Have the declaration verified by an affidavit as specified in the form.",
+      "3. Ensure the declaration is signed by at least two directors, one of whom must be the managing director, if one exists.",
+      "4. File the signed and verified Form No. SH.9 with the Registrar of Companies along with the prescribed fee.",
+      "5. If the company is a listed company, file the declaration with the Securities and Exchange Board as well."
+    ],
+    "source": "rules",
+    "source_rule": "17",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "68",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

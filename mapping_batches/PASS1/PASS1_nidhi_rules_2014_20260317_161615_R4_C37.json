@@ -1,0 +1,182 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R4_chunk37of48",
+  "rule_no": "4",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "company",
+  "chunk_no": 37,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Incorporation and incidental matters",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi [**] shall be a\npublic company and shall have a minimum paid up equity share\ncapital of [ten lakh rupees].\n[Provided that every Nidhi existing as on the date of commencement\nof the Nidhi Amendment Rules,2022, shall comply with this\nrequirement within a period of eighteen months from the date of such\ncommencement.]\n(2) On and after the commencement of the Act, no Nidhi shall issue\npreference shares.\n(3) If preference shares had been issued by a Nidhi before the\ncommencement of this Act, such preference shares shall be redeemed\nin accordance with the terms of issue of such shares.\n(4) Except as provided under the proviso to sub-rule (e) to rule 6, no\nNidhi shall have any object in its Memorandum of Association other\nthan the object of cultivating the habit of thrift and savings amongst\nits members, receiving deposits from, and lending to, its members\nonly, for their mutual benefit.\n(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part\nof its name.\n[Provided that a company shall not use the words “Nidhi Limited” in\nits name unless it is declared as such under sub-section (1) of section\n406 of the Act.]",
+    "compliance_signals": [
+      "(1) A Nidhi [**] shall be a",
+      "public company and shall have a minimum paid up equity share",
+      "of the Nidhi Amendment Rules,2022, shall comply with this",
+      "(2) On and after the commencement of the Act, no Nidhi shall issue",
+      "commencement of this Act, such preference shares shall be redeemed",
+      "Nidhi shall have any object in its Memorandum of Association other",
+      "(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part",
+      "[Provided that a company shall not use the words “Nidhi Limited” in"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of eighteen months",
+        "amount": "a period of eighteen",
+        "unit": "month",
+        "basis": "from the date of such\ncommencement.]"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that every Nidhi existing as on the date of commencement of the Nidhi Amendment Rules,2022, shall comply with this requirement within a period of eighteen months from the date of such commencement.] (2) On and after the commencement of the Act, no Nidhi shall issue preference shares. (3) If preference shares had been issued by a Nidhi before the commencement of this Act, such preference shares shall be redeemed in accordance with the terms of issue of such shares. (4) Except as provided under the proviso to sub-rule (e) to rule 6, no Nidhi shall have any object in its Memorandum of Association other than the object of cultivating the habit of thrift and savings amongst its members, receiving deposits from, and lending to, its members only, for their mutual benefit. (5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part of its name. [Provided that a company shall not use the words “Nidhi Limited” in its name unless it is declared as such under sub-section (1) of section 406 of the Act.]"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "249_CA_1",
+      "action_type": "shall not be made if, at any time in the previous three months, the company— (a) has changed its name or shifted its registered office from one State to another; (b) has made a disposal for value of property or rights held by it...; (c) has engaged in any other activity except...; (d) has made an application to the Tribunal for the sanctioning of a compromise or arrangement...; or (e) is being wound up...",
+      "obligated_party": "company",
+      "applicable_to": "An application under sub-section (2) of section 248 on behalf of a company",
+      "compliance_type": "event_based",
+      "deadline_text": "at any time in the previous three months",
+      "form_reference": null,
+      "obligation_text": "An application under sub-section (2) of section 248 on behalf of a company shall not be made if, at any time in the previous three months, the company— (a) has changed its name or shifted its register"
+    },
+    {
+      "activity_id": "249_CA_2",
+      "action_type": "shall be withdrawn by the company or rejected by the Registrar as soon as conditions under sub-section (1) are brought to his notice",
+      "obligated_party": "company",
+      "applicable_to": "An application filed under sub-section (2) of section 248",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as conditions under sub-section (1) are brought to his notice",
+      "form_reference": null,
+      "obligation_text": "An application filed under sub-section (2) of section 248 shall be withdrawn by the company or rejected by the Registrar as soon as conditions under sub-section (1) are brought to his notice."
+    },
+    {
+      "activity_id": "252_CA_1",
+      "action_type": "shall be filed by the company with the Registrar within thirty days from the date of the order",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days from the date of the order",
+      "form_reference": null,
+      "obligation_text": "A copy of the order passed by the Tribunal shall be filed by the company with the Registrar within thirty days from the date of the order and on receipt of the order, the Registrar shall cause the nam"
+    },
+    {
+      "activity_id": "253_CA_1",
+      "action_type": "has failed to pay the debt within a period of thirty days of the service of the notice of demand or to secure or compound it to the reasonable satisfaction of the creditors",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days of the service of the notice of demand",
+      "form_reference": null,
+      "obligation_text": "Where on a demand by the secured creditors of a company representing fifty per cent. or more of its outstanding amount of debt, the company has failed to pay the debt within a period of thirty days of"
+    },
+    {
+      "activity_id": "253_CA_2",
+      "action_type": "shall not dispose of or otherwise enter into any obligation with regard to, its properties or assets except as required in the normal course of business",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the company shall not dispose of or otherwise enter into any obligation with regard to, its properties or assets except as required in the normal course of business;"
+    },
+    {
+      "activity_id": "253_CA_3",
+      "action_type": "shall not take any steps likely to prejudice the interests of the creditors",
+      "obligated_party": "board",
+      "applicable_to": "the Board of Directors",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the Board of Directors shall not take any steps likely to prejudice the interests of the creditors."
+    },
+    {
+      "activity_id": "254_CA_1",
+      "action_type": "shall be made to the Tribunal within a period of sixty days from the date of determination of the company as a sick company by the Tribunal under section 253",
+      "obligated_party": "other",
+      "applicable_to": "any secured creditor of that company or the company",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of sixty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "An application under sub-section (1) shall be made to the Tribunal within a period of sixty days from the date of determination of the company as a sick company by the Tribunal under section 253."
+    },
+    {
+      "activity_id": "254_CA_2",
+      "action_type": "shall file a declaration to that effect along with the application",
+      "obligated_party": "company",
+      "applicable_to": "the sick company",
+      "compliance_type": "one_time",
+      "deadline_text": "along with the application",
+      "form_reference": null,
+      "obligation_text": "Provided that where the sick company has no draft scheme of revival and rehabilitation to offer, it shall file a declaration to that effect along with the application."
+    },
+    {
+      "activity_id": "256_CA_1",
+      "action_type": "shall extend all possible assistance and cooperation to the interim administrator to manage the affairs of the company",
+      "obligated_party": "director",
+      "applicable_to": "the directors and the management of the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where an interim administrator has been directed to take over the management of the company, the directors and the management of the company shall extend all possible assistance and cooperation to the"
+    },
+    {
+      "activity_id": "257_CA_1",
+      "action_type": "shall appoint a committee of creditors with such number of members as he may determine, but not exceeding seven, and as far as possible a representative each of every class of creditors should be represented in that committee",
+      "obligated_party": "other",
+      "applicable_to": "The interim administrator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The interim administrator shall appoint a committee of creditors with such number of members as he may determine, but not exceeding seven, and as far as possible a representative each of every class o"
+    },
+    {
+      "activity_id": "261_CA_1",
+      "action_type": "shall prepare or cause to be prepared a scheme of revival and rehabilitation of the sick company after considering the draft scheme filed along with the application under section 254",
+      "obligated_party": "other",
+      "applicable_to": "The company administrator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The company administrator shall prepare or cause to be prepared a scheme of revival and rehabilitation of the sick company after considering the draft scheme filed along with the application under sec"
+    },
+    {
+      "activity_id": "262_CA_1",
+      "action_type": "shall be placed before the creditors of the sick company in a meeting convened for their approval by the company administrator within the period of sixty days from his appointment, which may be extended by the Tribunal up to a period not exceeding one hundred twenty days",
+      "obligated_party": "other",
+      "applicable_to": "The company administrator",
+      "compliance_type": "one_time",
+      "deadline_text": "within the period of sixty days from his appointment, which may be extended by the Tribunal up to a period not exceeding one hundred twenty days",
+      "form_reference": null,
+      "obligation_text": "The scheme prepared by the company administrator under section 261 shall be placed before the creditors of the sick company in a meeting convened for their approval by the company administrator within"
+    },
+    {
+      "activity_id": "262_CA_2",
+      "action_type": "shall convene separate meetings of secured and unsecured creditors of the sick company and if the scheme is approved by the unsecured creditors representing one-fourth in value of the amount owed by the company to such creditors and the secured creditors, representing threefourths in value of the amount outstanding against financial assistance disbursed by such creditors to the sick company, the company administrator shall submit the scheme before the Tribunal for sanctioning the scheme",
+      "obligated_party": "other",
+      "applicable_to": "The company administrator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The company administrator shall convene separate meetings of secured and unsecured creditors of the sick company and if the scheme is approved by the unsecured creditors representing one-fourth in val"
+    }
+  ]
+}

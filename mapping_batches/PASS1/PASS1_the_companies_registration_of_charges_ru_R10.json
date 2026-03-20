@@ -1,0 +1,59 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_registration_of_charges_ru_R10",
+  "rule_no": "10",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "10",
+    "rule_title": "Company’s register of charges",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_sections": [
+      "77",
+      "469"
+    ],
+    "rule_text_summary": "(1) Every company shall keep at\nits registered office a register of charges in Form No. CHG.7 and enter\ntherein particulars of all the charges registered with the Registrar on\nany of the property, assets or undertaking of the company and the\nparticulars of any property acquired subject to a charge as well as\nparticulars of any modification of a charge and satisfaction of charge.\n(2) The entries in the register of charges maintained by the company\nshall be made forthwith after the creation, modification or satisfaction\nof charge, as the case may be.\n(3) Entries in the register shall be authenticated by a director or the\nsecretary of the company or any other person authorised by the Board\nfor the purpose.\n(4) The register of charges shall be preserved permanently and the\ninstrument creating a charge or modification thereon shall be\npreserved for a period of eight years from the date of satisfaction of\ncharge by the company.",
+    "compliance_signals": [
+      "(1) Every company shall keep at",
+      "shall be made forthwith after the creation, modification or satisfaction",
+      "(3) Entries in the register shall be authenticated by a director or the",
+      "(4) The register of charges shall be preserved permanently and the",
+      "instrument creating a charge or modification thereon shall be"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "77_CA_1",
+      "action_type": "to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such manner as may be prescribed, with the Registrar within thirty days of its creation",
+      "obligated_party": "company",
+      "applicable_to": "every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India,",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of its creation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "It shall be the duty of every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India, "
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

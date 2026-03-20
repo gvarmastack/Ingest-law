@@ -1,0 +1,59 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R102",
+  "rule_no": "102",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "20_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_4",
+    "activity_title": "Creditor — Prove a debt to the Company Liquidator — During winding up proceedings",
+    "action_type": "shall prove a debt by delivering or sending an affidavit verifying the debt to the Company Liquidator",
+    "compliance_type": "event_based",
+    "obligated_party": "creditor",
+    "applicable_to": "A creditor of a company in winding up",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Company Liquidator",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Proving a debt during the winding up of a company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "20"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The mode of delivery must be as set out in section 20 of the Act. ENABLES: This action allows a creditor to have their debt formally recognized in the winding-up process.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A debt may be proved by delivering or sending to the Company Liquidator by such mode as set out in section 20, an affidavit verifying the debt made by the creditor or by some person authorised by him and if the affidavit is made by a person authorised by the creditor, it shall state the authority and means of knowledge of the deponent and a creditor need not attend upon the examination unless required so to do by the Company Liquidator.",
+    "plain_language_summary": "To prove a debt during a company's winding up, a creditor must send an affidavit verifying the debt to the Company Liquidator. The delivery method must follow the options specified in Section 20 of the Companies Act. If an authorized person submits the affidavit on the creditor's behalf, they must state their authority and how they know the information.",
+    "specific_actions": [
+      "1. Prepare an affidavit verifying the debt owed by the company.",
+      "2. If the affidavit is made by an authorized representative, ensure it states the authority and means of knowledge of the deponent.",
+      "3. Deliver or send the affidavit to the Company Liquidator.",
+      "4. Ensure the mode of delivery complies with the methods set out in Section 20 of the Companies Act, 2013."
+    ],
+    "source": "rules",
+    "source_rule": "102",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "To prove a debt during a company's winding up, a creditor must send an affidavit verifying the debt to the Company Liquidator. The delivery method must follow the options specified in Section 20 of the Companies Act. If an authorized person submits the affidavit on the creditor's behalf, they must state their authority and how they know the information."
+}

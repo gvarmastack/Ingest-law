@@ -1,0 +1,214 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R20_chunk15of48",
+  "rule_no": "20",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 15,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "20",
+    "rule_title": "Prudential norms",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) Every Nidhi shall adhere to the prudential\nnorms for revenue recognition and classification of assets in respect of\nmortgage loans or jewel loans as contained hereunder.\n(2) Income including interest or any other charges on non-performing\nassets shall be recognised only when it is actually realised and any\nsuch income recognised before the asset became non-performing and\nwhich remains unrealised in a year shall be reversed in the profit and\nloss account of the immediately succeeding year.\n  (a) In respect of mortgage loans, the classification of assets and the\nprovisioning required shall be as under:\nNATURE OF ASSET PROVISION REQUIRED\nStandard Asset No provision\nSub-standard Asset 10% of the aggregate outstanding amount\nDoubtful Asset 25% of the aggregate outstanding amount\nLoss Asset 100% of the aggregate outstanding amount\nProvided that a Nidhi may make provision for exceeding the\npercentage specific herein.\n  (b) The estimated realisable value of the collateral security to which a\nNidhi has valid recourse may be reduced from the aggregate\noutstanding amount, if the proceedings for the sale of the mortgaged\nproperty have been initiated in a court of law within the previous two\nyears of the interest, income or instalment remaining unrealised.\n(4) In case of companies which were incorporated on or before\n26-07-2001, such companies shall make provisions in respect of loans\n\ndisbursed and outstanding as on 31-03-2002 for income reversal and\nnon-performing assets as per tabl",
+    "compliance_signals": [
+      "(1) Every Nidhi shall adhere to the prudential",
+      "assets shall be recognised only when it is actually realised and any",
+      "which remains unrealised in a year shall be reversed in the profit and",
+      "provisioning required shall be as under:",
+      "26-07-2001, such companies shall make provisions in respect of loans",
+      "(5) (a) The Notes on the financial statements of a year shall disclose-",
+      "(b) Such disclosure shall continue to be made until the entire amount",
+      "of gold [or silver] or jewellery shall either be recovered or",
+      "shall make provision in the current year’s financial statements to",
+      "(c) no income shall be recognised on such loans outstanding after",
+      "(d) the loan to value ratio shall not exceed 80 per cent."
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within the previous two\nyears",
+        "amount": "the previous two",
+        "unit": "year",
+        "basis": "of the interest, income or instalment remaining unrealised."
+      },
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within three months",
+        "amount": "three",
+        "unit": "month",
+        "basis": "from the due date of repayment;"
+      },
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within the aforesaid period of three months",
+        "amount": "the aforesaid period of three",
+        "unit": "month",
+        "basis": "the company\nshall make provision in the current year’s financial statements to\nt"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that a Nidhi may make provision for exceeding the percentage specific herein. (b) The estimated realisable value of the collateral security to which a Nidhi has valid recourse may be reduced from the aggregate outstanding amount, if the proceedings for the sale of the mortgaged property have been initiated in a court of law within the previous two years of the interest, income or instalment remaining unrealised. (4) In case of companies which were incorporated on or before 26-07-2001, such companies shall make provisions in respect of loans"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "119_CA_2",
+      "action_type": "be open, during business hours, to the inspection by any member without charge, subject to such reasonable restrictions as the company may, by its articles or in general meeting, impose, so, however, that not less than two hours in each business day are allowed for inspection.",
+      "obligated_party": "company",
+      "applicable_to": "The books containing the minutes of the proceedings of any general meeting of a company or of a resolution passed by postal ballot",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "be open, during business hours, to the inspection by any member without charge, subject to such reasonable restrictions as the company may, by its articles or in general meeting, impose, so, however, "
+    },
+    {
+      "activity_id": "119_CA_3",
+      "action_type": "shall be entitled to be furnished, within seven working days after he has made a request in that behalf to the company, and on payment of such fees as may be prescribed, with a copy of any minutes referred to in sub-section (1).",
+      "obligated_party": "company",
+      "applicable_to": "Any member",
+      "compliance_type": "event_based",
+      "deadline_text": "within seven working days after he has made a request",
+      "form_reference": null,
+      "obligation_text": "Any member shall be entitled to be furnished, within seven working days after he has made a request in that behalf to the company, and on payment of such fees as may be prescribed, with a copy of any "
+    },
+    {
+      "activity_id": "121_CA_1",
+      "action_type": "shall prepare in the prescribed manner a report on each annual general meeting including the confirmation to the effect that the meeting was convened, held and conducted as per the provisions of this Act and the rules made thereunder.",
+      "obligated_party": "company",
+      "applicable_to": "Every listed public company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every listed public company shall prepare in the prescribed manner a report on each annual general meeting including the confirmation to the effect that the meeting was convened, held and conducted as"
+    },
+    {
+      "activity_id": "121_CA_2",
+      "action_type": "shall file with the Registrar a copy of the report referred to in subsection (1) within thirty days of the conclusion of the annual general meeting",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "periodic",
+      "deadline_text": "within thirty days of the conclusion of the annual general meeting",
+      "form_reference": {
+        "form_no": "MGT-15",
+        "filing_mode": "electronic"
+      },
+      "obligation_text": "The company shall file with the Registrar a copy of the report referred to in subsection (1) within thirty days of the conclusion of the annual general meeting with such fees as may be prescribed, or "
+    },
+    {
+      "activity_id": "125_CA_1",
+      "action_type": "shall administer the Fund and maintain separate accounts and other relevant records in relation to the Fund in such form as may be prescribed after consultation with the Comptroller and Auditor-General of India",
+      "obligated_party": "other",
+      "applicable_to": "The authority",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The authority shall administer the Fund and maintain separate accounts and other relevant records in relation to the Fund in such form as may be prescribed after consultation with the Comptroller and "
+    },
+    {
+      "activity_id": "125_CA_2",
+      "action_type": "shall be forwarded annually by the authority to the Central Government",
+      "obligated_party": "other",
+      "applicable_to": "the authority",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The accounts of the Fund shall be audited by the Comptroller and Auditor-General of India at such intervals as may be specified by him and such audited accounts together with the audit report thereon "
+    },
+    {
+      "activity_id": "125_CA_3",
+      "action_type": "shall prepare in such form and at such time for each financial year as may be prescribed its annual report giving a full account of its activities during the financial year and forward a copy thereof to the Central Government",
+      "obligated_party": "other",
+      "applicable_to": "The authority",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The authority shall prepare in such form and at such time for each financial year as may be prescribed its annual report giving a full account of its activities during the financial year and forward a"
+    },
+    {
+      "activity_id": "125_CA_4",
+      "action_type": "shall cause the annual report and the audit report given by the Comptroller and Auditor-General of India to be laid before each House of Parliament",
+      "obligated_party": "other",
+      "applicable_to": "the Central Government",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The authority shall prepare in such form and at such time for each financial year as may be prescribed its annual report giving a full account of its activities during the financial year and forward a"
+    },
+    {
+      "activity_id": "126_CA_1",
+      "action_type": "transfer the dividend in relation to such shares to the Unpaid Dividend Account referred to in section 124 unless the company is authorised by the registered holder of such shares in writing to pay such dividend to the transferee specified in such instrument of transfer",
+      "obligated_party": "company",
+      "applicable_to": "any company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "transfer the dividend in relation to such shares to the Unpaid Dividend Account referred to in section 124 unless the company is authorised by the registered holder of such shares in writing to pay su"
+    },
+    {
+      "activity_id": "126_CA_2",
+      "action_type": "keep in abeyance in relation to such shares, any offer of rights shares under clause (a) of subsection (1) of section 62 and any issue of fully paid-up bonus shares in pursuance of first proviso to sub-section (5) of section 123.",
+      "obligated_party": "company",
+      "applicable_to": "any company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "keep in abeyance in relation to such shares, any offer of rights shares under clause (a) of subsection (1) of section 62 and any issue of fully paid-up bonus shares in pursuance of first proviso to su"
+    },
+    {
+      "activity_id": "128_CA_1",
+      "action_type": "shall prepare and keep at its registered office books of account and other relevant books and papers and financial statement for every financial year which give a true and fair view of the state of the affairs of the company, including that of its branch office or offices, if any, and explain the transactions effected both at the registered office and its branches and such books shall be kept on accrual basis and according to the double entry system of accounting",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every company shall prepare and keep at its registered office books of account and other relevant books and papers and financial statement for every financial year which give a true and fair view of t"
+    },
+    {
+      "activity_id": "128_CA_2",
+      "action_type": "shall, within seven days thereof, file with the Registrar a notice in writing giving the full address of that other place",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within seven days thereof",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that all or any of the books of account aforesaid and other relevant papers may be kept at such other place in India as the Board of Directors may decide and where such a decision is taken, t"
+    },
+    {
+      "activity_id": "128_CA_3",
+      "action_type": "may keep such books of account or other relevant papers in electronic mode in such manner as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that the company may keep such books of account or other relevant papers in electronic mode in such manner as may be prescribed."
+    }
+  ]
+}

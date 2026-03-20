@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R134",
+  "rule_no": "134",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate activity 469_CA_1 relates to the Central Government's obligation to lay rules before Parliament. Rule 134 imposes an obligation on a private party (the liquidator, implied) to serve notice of an application for a call on contributories. These are completely different actions and obligated parties.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Liquidator — Serve Notice of Application for Leave to Make a Call — Before Hearing Date",
+    "action_type": "shall serve notice of an application for leave to make a call on every contributory",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Liquidator making an application for leave to make a call on contributories.",
+    "deadline_text": "not less than seven clear days before the date appointed for the hearing",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "date appointed for the hearing",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 54",
+      "filing_mode": null
+    },
+    "events": "Application is made for leave to make a call on contributories during winding up.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An application for leave to make a call must be ready to be filed with the Tribunal. ENABLES: This notice allows the application hearing to proceed and for the Tribunal to potentially grant leave to make the call.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Notice of an application for leave to make a call shall be served on every contributory proposed to be included in such call, by post under certificate of posting so as to reach such contributory, in the ordinary course of post not less than seven clear days before the date appointed for the hearing thereof, or if the Tribunal so directs, notice of the application may be given by advertisement in Form WIN 54 , in newspapers as the Tribunal may direct, not less than seven clear days before the date appointed for the hearing, without a separate notice to each contributory.",
+    "plain_language_summary": "The liquidator must serve a notice on every contributory included in a proposed call. This notice must be served at least 7 clear days before the hearing date, either by post or, if directed by the Tribunal, by advertisement in newspapers using Form WIN 54.",
+    "specific_actions": [
+      "1. Identify all contributories proposed to be included in the call.",
+      "2. Serve notice of the application for leave to make a call on each contributory by post under certificate of posting.",
+      "3. Ensure the notice is served so it reaches the contributory at least 7 clear days before the hearing date.",
+      "4. Alternatively, if directed by the Tribunal, publish the notice via advertisement in Form WIN 54 in the directed newspapers, at least 7 clear days before the hearing.",
+      "5. File an affidavit of service (for either post or advertisement) with the Tribunal three days before the hearing date."
+    ],
+    "source": "rules",
+    "source_rule": "134",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

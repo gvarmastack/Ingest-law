@@ -1,0 +1,68 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R4",
+  "rule_no": "4",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 4, however, details the specific methodology for how a company must maintain records for 'direct expenses' as part of its overall cost records. It does not operationalise the audit process itself but rather the underlying record-keeping that precedes the audit. Therefore, it creates a new, more granular obligation not present in the candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Proper Records of Direct Expenses — Ongoing",
+    "action_type": "shall maintain proper records in respect of direct expenses",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under Section 148",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Incurring of any direct expenses related to goods or services.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148 of the Companies Act, 2013. ENABLES: Proper maintenance of these records is a prerequisite for the preparation of cost statements and the subsequent conduct of a cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "If an item of direct expenses does not meet the test of materiality, it can be treated as part of overheads."
+    ],
+    "obligation_text": "Proper records shall be maintained in respect of direct expenses in such a manner as to enable company to book these expenses cost centre wise or cost abject or department wise with reference to goods or services under reference and to furnish necessary particulars.",
+    "plain_language_summary": "A company must keep detailed records of its direct expenses. These records must be structured to allow tracking of expenses by cost center, cost object, or department for specific goods or services. The rule specifies how to calculate these expenses, how to handle one-time payments, and what costs (like finance costs or penalties) to exclude.",
+    "specific_actions": [
+      "1. Establish a system to book direct expenses by cost centre, cost object, or department.",
+      "2. For bought-out resources, determine the expense based on the invoice price plus duties and taxes, net of any discounts or refundable taxes.",
+      "3. For other direct expenses, determine the cost based on the amount incurred.",
+      "4. Amortise any lump-sum or one-time direct expense payments over the estimated output or benefit period.",
+      "5. Exclude finance costs, imputed costs, abnormal expenses, penalties, and damages from direct expense calculations.",
+      "6. Reduce direct expenses by the amount of any subsidy, grant, or incentive received in the financial year it is recognized as income.",
+      "7. Deduct any credits or recoveries related to direct expenses to arrive at the net amount."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

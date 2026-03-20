@@ -1,0 +1,2551 @@
+{
+  "BATCH_ID": "RULE_BATCH_074",
+  "BATCH_NO": 74,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "doc_stem": "the-companies-acceptance-of-deposits-rules-2014-20260317-154846",
+  "authorising_sections": [
+    "2",
+    "73",
+    "76",
+    "469"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "12",
+      "rule_title": "Furnishing of deposit receipts to depositors",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Every company\nshall, on the acceptance or renewal of a deposit, furnish to the\ndepositor or his agent a receipt for the amount received by the\ncompany, within a period of twenty one days from the date of receipt\nof money or realisation of cheque or date of renewal."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The receipt referred to in sub-rule (1) shall be signed by an officer\nof the company duly authorised by the Board in this behalf and shall\nstate the date of deposit, the name and address of the depositor, the\n\namount received by the company as deposit, the rate of interest\npayable thereon and the date on which the deposit is repayable."
+        }
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "1",
+            "deadline_text": "within a period of twenty one days",
+            "amount": "a period of twenty one",
+            "unit": "day",
+            "basis": "from the date of receipt\nof money or realisation of cheque or date of renewal."
+          }
+        ],
+        "compliance_signals": [
+          "shall, on the acceptance or renewal of a deposit, furnish to the",
+          "(2) The receipt referred to in sub-rule (1) shall be signed by an officer",
+          "of the company duly authorised by the Board in this behalf and shall"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the com",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets cha",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "76",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1"
+      ],
+      "_sections_used": [
+        "2",
+        "73",
+        "76"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "13",
+      "rule_title": "Maintenance of liquid assets and creation of deposit repayment reserve account",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Every company referred to in sub-section (2) of\nsection 73 and every eligible company shall on or before the 30th day\nof April of each year deposit the sum as specified in clause (c) of the\nsaid sub-section with any scheduled bank and the amount so deposited\nshall not be utilised for any purpose other than for the repayment of\ndeposits:\n[Provided that the amount remaining deposited shall not at any time\nfall below twenty per cent. of the amount of deposits maturing during\nthe financial year.]"
+        }
+      ],
+      "provisos": [
+        "Provided that the amount remaining deposited shall not at any time fall below twenty per cent. of the amount of deposits maturing during the financial year.]"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "73"
+        ],
+        "compliance_signals": [
+          "section 73 and every eligible company shall on or before the 30th day",
+          "shall not be utilised for any purpose other than for the repayment of",
+          "[Provided that the amount remaining deposited shall not at any time"
+        ],
+        "provisos": [
+          "Provided that the amount remaining deposited shall not at any time fall below twenty per cent. of the amount of deposits maturing during the financial year.]"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1",
+        "76_CA_1",
+        "76_CA_2"
+      ],
+      "_sections_used": [
+        "73"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "14",
+      "rule_title": "Registers of deposits",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Every company accepting deposits shall\nmaintain at its registered office one or more separate registers for\ndeposits accepted or renewed, in which there shall be entered\nseparately in the case of each depositor the following particulars,\nnamely:—",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "name, address and PAN of the depositor/s;"
+            },
+            {
+              "clause_no": "b",
+              "text": "particulars of guardian, in case of a minor;"
+            },
+            {
+              "clause_no": "c",
+              "text": "particulars of the nominee;"
+            },
+            {
+              "clause_no": "d",
+              "text": "deposit receipt number;"
+            },
+            {
+              "clause_no": "e",
+              "text": "date and the amount of each deposit;"
+            },
+            {
+              "clause_no": "f",
+              "text": "duration of the deposit and the date on which each deposit is\nrepayable;"
+            },
+            {
+              "clause_no": "g",
+              "text": "rate of interest or such deposits to be payable to the depositor;"
+            },
+            {
+              "clause_no": "h",
+              "text": "due date for payment of interest;"
+            },
+            {
+              "clause_no": "i",
+              "text": "mandate and instructions for payment of interest and for nondeduction of tax at source, if any;"
+            },
+            {
+              "clause_no": "j",
+              "text": "date or dates on which the payment of interest shall be made;"
+            },
+            {
+              "clause_no": "k",
+              "text": "[***]"
+            },
+            {
+              "clause_no": "l",
+              "text": "particulars of security or charge created for repayment of\ndeposits;"
+            },
+            {
+              "clause_no": "m",
+              "text": "any other relevant particulars;"
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "The entries specified in sub-rule (1) shall be made within seven\ndays from the date of issuance of the receipt duly authenticated by a\ndirector or secretary of the company or by any other officer\nauthorised by the Board for this purpose."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The register referred to in sub-rule (1) shall be preserved in good\norder for a period of not less than eight years from the financial year\nin which the latest entry is made in the register."
+        }
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "2",
+            "deadline_text": "within seven\ndays",
+            "amount": "seven",
+            "unit": "day",
+            "basis": "from the date of issuance of the receipt duly authenticated by a\ndirector or sec"
+          }
+        ],
+        "compliance_signals": [
+          "(1) Every company accepting deposits shall",
+          "deposits accepted or renewed, in which there shall be entered",
+          "(j) date or dates on which the payment of interest shall be made;",
+          "(2) The entries specified in sub-rule (1) shall be made within seven",
+          "(3) The register referred to in sub-rule (1) shall be preserved in good"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the com",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets cha",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "76",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1"
+      ],
+      "_sections_used": [
+        "2",
+        "73",
+        "76"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "15",
+      "rule_title": "General provisions regarding premature repayment of deposits",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Where a company makes a repayment of deposits, on the\nrequest of the depositor, after the expiry of a period of six months\nfrom the date of such deposit but before the expiry of the period for\nwhich such deposit was accepted, the rate of interest payable on such\ndeposit shall be reduced by one per cent. from the rate which the\ncompany would have paid had the deposit been accented for the\nperiod for which such deposit had actually run and the company shall\nnot pay interest at any rate higher than the rate so reduced:\nProvided that nothing contained in this rule shall apply to the\nrepayment of any deposit before the expiry of the period for which\nsuch deposit was accepted by the company, if such repayment is made\n\nsolely for the purpose of—",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "complying with the provisions of rule 3; or"
+            },
+            {
+              "clause_no": "b",
+              "text": "providing war risk or other related benefits to the personnel\nof the naval, military or air forces or to their families, on an\napplication made by the associations or societies formed by such\npersonnel, during the period of emergency declared under article\n352 of the Constitution :\nProvided further that where a company referred to in under subsection (2) of section 73 or any eligible company permits a depositor to\nrenew his deposit, before the expiry of the period for which such\ndeposit was accepted by the company, for availing of a higher rate of\ninterest, the company shall pay interest to such depositor at the higher\nrate if such deposit is renewed in accordance with the other provisions\nof these rules and for a period longer than the unexpired period of the\ndeposit.\nExplanation: For the purposes of this rule, where the period for which\nthe deposit had run contains any part of a year, then, if such part is\nless than six months, it shall be excluded and if such part is six months\nor more, it shall be reckoned as one year."
+            }
+          ]
+        }
+      ],
+      "provisos": [
+        "Provided that nothing contained in this rule shall apply to the repayment of any deposit before the expiry of the period for which such deposit was accepted by the company, if such repayment is made",
+        "Provided further that where a company referred to in under subsection (2) of section 73 or any eligible company permits a depositor to renew his deposit, before the expiry of the period for which such deposit was accepted by the company, for availing of a higher rate of interest, the company shall pay interest to such depositor at the higher rate if such deposit is renewed in accordance with the other provisions of these rules and for a period longer than the unexpired period of the deposit. Explanation: For the purposes of this rule, where the period for which the deposit had run contains any part of a year, then, if such part is less than six months, it shall be excluded and if such part is six months or more, it shall be reckoned as one year."
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "73"
+        ],
+        "compliance_signals": [
+          "deposit shall be reduced by one per cent. from the rate which the",
+          "period for which such deposit had actually run and the company shall",
+          "interest, the company shall pay interest to such depositor at the higher",
+          "less than six months, it shall be excluded and if such part is six months",
+          "or more, it shall be reckoned as one year."
+        ],
+        "provisos": [
+          "Provided that nothing contained in this rule shall apply to the repayment of any deposit before the expiry of the period for which such deposit was accepted by the company, if such repayment is made",
+          "Provided further that where a company referred to in under subsection (2) of section 73 or any eligible company permits a depositor to renew his deposit, before the expiry of the period for which such deposit was accepted by the company, for availing of a higher rate of interest, the company shall pay interest to such depositor at the higher rate if such deposit is renewed in accordance with the other provisions of these rules and for a period longer than the unexpired period of the deposit. Explanation: For the purposes of this rule, where the period for which the deposit had run contains any part of a year, then, if such part is less than six months, it shall be excluded and if such part is six months or more, it shall be reckoned as one year."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1",
+        "76_CA_1",
+        "76_CA_2"
+      ],
+      "_sections_used": [
+        "73"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "16",
+      "rule_title": "Return of deposits to be filed with the Registrar",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "2",
+          "text": "Every private company shall disclose in its financial statement, by\nway of notes, about the money received from the directors, or\nrelatives of directors.]\n[(3) Every company other than Government company shall file a\nonetime return of outstanding receipt of money or loan by a company\nbut not considered as deposits, in terms of clause (c) of sub-rule 1 of\nrule 2 from the 01st April, 2014 to [31st March, 2019], as specified in\nForm DPT-3 within [ninety days from 31st March, 2019] along with\nfee as provided in the Companies (Registration Offices and Fees) Rules,\n2014.]"
+        }
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "2",
+            "deadline_text": "within [ninety days",
+            "amount": "ninety",
+            "unit": "day",
+            "basis": "from 31st March, 2019] along with\nfee as provided in the Companies (Registration"
+          }
+        ],
+        "form_references": [
+          "DPT-3"
+        ],
+        "compliance_signals": [
+          "company to which these rules apply, shall on or before the 30th day of",
+          "company [and declaration to that effect shall be submitted by the",
+          "[Explanation.- It is hereby clarified that Form DPT-3 shall be used for",
+          "other than a private company, shall disclose in its financial statement,",
+          "(2) Every private company shall disclose in its financial statement, by",
+          "[(3) Every company other than Government company shall file a"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the com",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets cha",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "76",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1"
+      ],
+      "_sections_used": [
+        "2",
+        "73",
+        "76"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "17",
+      "rule_title": "Penal rate of interest",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Every company shall pay a penal rate of\ninterest of eighteen per cent per annum for the overdue period in case\nof deposits, whether secured or unsecured, matured and claimed but\nremaining unpaid."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "Every company shall pay a penal rate of"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the com",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets cha",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "76",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1"
+      ],
+      "_sections_used": [
+        "2",
+        "73",
+        "76"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "18",
+      "rule_title": "Power of Central Government to decide certain questions",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "If\nany question arises as to the applicability of these rules to a particular\ncompany, such question shall be decided by the Central Government\nin consultation with the Reserve Bank of India."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "company, such question shall be decided by the Central Government"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the com",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets cha",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "76",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1"
+      ],
+      "_sections_used": [
+        "2",
+        "73",
+        "76"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "19",
+      "rule_title": "Applicability of sections 73 and 74 to eligible companies",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Pursuant to provisions of sub-section (2) of section 76 of the Act, the\nprovisions of sections 73 and 74 shall, mutatis mutandis, apply to\nacceptance of deposits from public by eligible companies.\nExplanation.- For the purposes of this rule, it is hereby clarified that in\ncase of a company which had accepted or invited public deposits\n\nunder the relevant provisions of the Companies Act, 1956 and rules\nmade under that Act (hereinafter known as “Earlier Deposits”) and has\nbeen repaying such deposits and interest thereon in accordance with\nsuch provisions, the provisions of clause (b) of sub-section (1) of\nsection 74 of the Act shall be deemed to have been complied with if the\ncompany complies with requirements under the Act and these rules\nand continues to repay such deposits and interest due thereon on due\ndates for the remaining period of such deposit in accordance with the\nterms and conditions and period of such Earlier Deposits and in\ncompliance with the requirements under the Act and these rules;\nProvided further that the fresh deposits by every eligible company\nshall have to be in accordance with the provisions of Chapter V of the\nAct and these rules;"
+        }
+      ],
+      "provisos": [
+        "Provided further that the fresh deposits by every eligible company shall have to be in accordance with the provisions of Chapter V of the Act and these rules;"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "76",
+          "73",
+          "74"
+        ],
+        "compliance_signals": [
+          "provisions of sections 73 and 74 shall, mutatis mutandis, apply to",
+          "shall have to be in accordance with the provisions of Chapter V of the"
+        ],
+        "provisos": [
+          "Provided further that the fresh deposits by every eligible company shall have to be in accordance with the provisions of Chapter V of the Act and these rules;"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the com",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of depos",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets cha",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "76",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "74_CA_1",
+          "activity_title": "Company - File Statement of Unpaid Pre-Act Deposits - Within 3 months",
+          "obligation_text": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remai",
+          "plain_language_summary": "If a company has unpaid deposits (including interest) that were accepted before the Companies Act, 2013 started, it must file a statement with the Reg",
+          "specific_actions": [
+            "1. Identify all deposits accepted before the commencement of the Companies Act, 2013.",
+            "2. Determine the outstanding principal and interest amounts as of the commencement date or due date.",
+            "3. Prepare a formal statement detailing these unpaid amounts and the arrangements made for their repayment."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "74",
+          "_broken": false
+        },
+        {
+          "activity_id": "74_CA_2",
+          "activity_title": "Company - Repay Pre-Act Deposits - Within 1 year",
+          "obligation_text": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier.",
+          "plain_language_summary": "A company with outstanding deposits accepted before the 2013 Act must repay them. The repayment must be completed within one year from the Act's comme",
+          "specific_actions": [
+            "1. Identify all outstanding pre-Act deposits and their due dates.",
+            "2. Arrange for sufficient funds to make the repayments.",
+            "3. Repay the full amount of principal and any due interest to the deposit holders."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "74",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "78_CA_1",
+        "77_CA_1",
+        "71_CA_1",
+        "71_CA_2",
+        "71_CA_3",
+        "71_CA_4",
+        "71_CA_5",
+        "71_CA_6",
+        "83_CA_1"
+      ],
+      "_sections_used": [
+        "76",
+        "73",
+        "74"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "20",
+      "rule_title": "Statement regarding deposits existing as on the date of commencement of the Act",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "For the purposes of clause (a) of subsection (1) of section 74, the statement shall be in Form DPT-4."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "74"
+        ],
+        "form_references": [
+          "DPT-4"
+        ],
+        "compliance_signals": [
+          "For the purposes of clause (a) of subsection (1) of section 74, the statement shall be in Form DPT-4."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "74_CA_1",
+          "activity_title": "Company - File Statement of Unpaid Pre-Act Deposits - Within 3 months",
+          "obligation_text": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remai",
+          "plain_language_summary": "If a company has unpaid deposits (including interest) that were accepted before the Companies Act, 2013 started, it must file a statement with the Reg",
+          "specific_actions": [
+            "1. Identify all deposits accepted before the commencement of the Companies Act, 2013.",
+            "2. Determine the outstanding principal and interest amounts as of the commencement date or due date.",
+            "3. Prepare a formal statement detailing these unpaid amounts and the arrangements made for their repayment."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "74",
+          "_broken": false
+        },
+        {
+          "activity_id": "74_CA_2",
+          "activity_title": "Company - Repay Pre-Act Deposits - Within 1 year",
+          "obligation_text": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier.",
+          "plain_language_summary": "A company with outstanding deposits accepted before the 2013 Act must repay them. The repayment must be completed within one year from the Act's comme",
+          "specific_actions": [
+            "1. Identify all outstanding pre-Act deposits and their due dates.",
+            "2. Arrange for sufficient funds to make the repayments.",
+            "3. Repay the full amount of principal and any due interest to the deposit holders."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "74",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "71_CA_1",
+        "71_CA_2",
+        "71_CA_3",
+        "71_CA_4",
+        "71_CA_5",
+        "71_CA_6",
+        "77_CA_1"
+      ],
+      "_sections_used": [
+        "74"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "21",
+      "rule_title": "Punishment for contravention",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "2",
+          "text": "The deposit insurance contract shall specifically provide\nthat in case the company defaults in repayment of principal\namount and interest thereon, the depositor shall be entitled to\nthe repayment of principal amount of deposits and the interest\nthereon by the insurer up to the aggregate monetary ceiling as\nspecified in the contract:\n\nProvided that in the case of any deposit and interest not\nexceeding twenty thousand rupees, the deposit insurance\ncontract shall provide for payment of the full amount of the\ndeposit and interest and in the case of any deposit and the\ninterest thereon in excess of twenty thousand rupees, the\ndeposit insurance contract shall provide for payment of an\namount not less than twenty thousand rupees for each\ndepositor."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The amount of insurance premium paid on the insurance of\nsuch deposits shall be borne by the company itself and shall not\nbe recovered from the depositors by deducting the same from\nthe principal amount or interest payable thereon."
+        },
+        {
+          "subsection_no": "4",
+          "text": "If any default is made by the company in complying with\nthe terms and conditions of the deposit insurance contract\nwhich makes the insurance cover ineffective, the company\nshall either rectify the default immediately or enter into a fresh\ncontract within thirty days and in case of non-compliance, the\namount of deposits covered under the deposit insurance\ncontract and interest payable thereon shall be repaid within\nthe next fifteen days and if such a company does not repay the\namount of deposits within said fifteen days it shall pay fifteen\nper cent. interest per annum for the period of delay and shall\nbe treated as having defaulted and shall be liable to be\npunished in accordance with the provisions of the Act.”\nReference:\n\nAmendment Rules, 2014 vide Notification No. G.S.R. 386(E)\ndated 6th June, 2014, w.e.f. 06.06.2014.\n\nDeposits) Amendment Rules, 2015 vide Notification No.\n\nG.S.R. 241(E) dated 31st March, 2015, w.e.f. 31.03.2015, for\nthe proviso “Provided that the companies may accept the\ndeposits without deposit insurance contract till the 31st\nMarch, 2015.“.\n\nAmendment Rules, 2016 vide Notification No. G.S.R. 639(E)\ndated 29th June, 2016, 29.06.2016, for the proviso “Provided\nthat the companies may accept deposits without deposit\ninsurance contract till the 31st March, 2016 or till the\navailability of a deposit insurance product, whichever is\nearlier.“.\n\nAmendment Rules, 2017 vide Notification No. G.S.R. 454(E)\ndated 11th May, 2017, w.e.f. 11.05.2017, for the proviso\n“Provided that the companies may accept deposits without\ndeposit insurance contract till the 31st March, 2017 or till\nthe availability of a deposit insurance product, whichever is\nearlier.“.[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 612(E).\ndated 5th July, 2018, w.e.f. 15.08.2018, for the proviso “Provided\nthat the amount remaining deposited shall not at any time fall\nbelow fifteen per cent of the amount of deposits maturing, until\nthe end of the current financial year and the next financial\nyear.“.[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 612(E).\ndated 5th July, 2018, w.e.f. 15.08.2018, for the sub-clause “(k)\ndetails of deposit insurance including extent of deposit\ninsurance;”.[↩]\n\nAmendment Rules, 2022 vide Notification No. GSR 663(E) dated\n29.08.2022, w.e.f. 29.08.2022.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 341(E)\ndated 30thApril, 2019, w.e.f. 30.04.2019, for the words “the date\nof publication of this notification in the Official Gazette“.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 341(E)\ndated 30thApril, 2019, w.e.f. 30.04.2019, for the words “ninety\ndays from the date of said publication of this notification“.[↩]"
+        }
+      ],
+      "provisos": [
+        "Provided that the director from whom money is received, furnishes to the company at the time of giving the money, a declaration in writing to the effect that the amount is not being given out of funds acquired by him by borrowing or accepting loans or deposits from others;“.[↩]",
+        "Provided that a private company may accept from its members monies not exceeding one hundred per cent of aggregate of the paid up share capital, free reserves and securities premium account and such company shall file the details of monies so accepted to the Registrar in such manner as may be",
+        "Provided that the companies may accept deposits without deposit insurance contract till the 31st March, 2018 or till the availability of deposit insurance product, whichever is earlier.]]]] Explanation– For the purposes of this sub-rule, the amount as specified in the deposit insurance contract shall be deemed to be the amount in respect of both principal amount and interest due thereon. (2) The deposit insurance contract shall specifically provide that in case the company defaults in repayment of principal amount and interest thereon, the depositor shall be entitled to the repayment of principal amount of deposits and the interest thereon by the insurer up to the aggregate monetary ceiling as specified in the contract:",
+        "Provided that in the case of any deposit and interest not exceeding twenty thousand rupees, the deposit insurance contract shall provide for payment of the full amount of the deposit and interest and in the case of any deposit and the interest thereon in excess of twenty thousand rupees, the deposit insurance contract shall provide for payment of an amount not less than twenty thousand rupees for each depositor. (3) The amount of insurance premium paid on the insurance of such deposits shall be borne by the company itself and shall not be recovered from the depositors by deducting the same from the principal amount or interest payable thereon. (4) If any default is made by the company in complying with the terms and conditions of the deposit insurance contract which makes the insurance cover ineffective, the company shall either rectify the default immediately or enter into a fresh contract within thirty days and in case of non-compliance, the amount of deposits covered under the deposit insurance contract and interest payable thereon shall be repaid within the next fifteen days and if such a company does not repay the amount of deposits within said fifteen days it shall pay fifteen per cent. interest per annum for the period of delay and shall be treated as having defaulted and shall be liable to be punished in accordance with the provisions of the Act.” Reference:",
+        "Provided that the companies may accept the deposits without deposit insurance contract till the 31st March, 2015.“.",
+        "Provided that the companies may accept deposits without deposit insurance contract till the 31st March, 2016 or till the availability of a deposit insurance product, whichever is earlier.“.",
+        "Provided that the companies may accept deposits without deposit insurance contract till the 31st March, 2017 or till the availability of a deposit insurance product, whichever is earlier.“.[↩]",
+        "Provided that the amount remaining deposited shall not at any time fall below fifteen per cent of the amount of deposits maturing, until the end of the current financial year and the next financial year.“.[↩]"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "73"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "4",
+            "deadline_text": "within thirty days",
+            "amount": "thirty",
+            "unit": "day",
+            "basis": "and in case of non-compliance, the\namount of deposits covered under the deposit "
+          },
+          {
+            "sub_rule_no": "4",
+            "deadline_text": "within\nthe next fifteen days",
+            "amount": "the next fifteen",
+            "unit": "day",
+            "basis": "and if such a company does not repay the\namount of deposits within said fifteen "
+          },
+          {
+            "sub_rule_no": "4",
+            "deadline_text": "within said fifteen days",
+            "amount": "said fifteen",
+            "unit": "day",
+            "basis": "it shall pay fifteen\nper cent. interest per annum for the period of delay and sh"
+          }
+        ],
+        "form_references": [
+          "DPT-3",
+          "OF",
+          "DPT-1"
+        ],
+        "compliance_signals": [
+          "dated 29th June, 2016, 29.06.2016, for the words “shall be",
+          "account and such company shall file the details of monies so",
+          "eligible company shall obtain, at least once in a year, credit",
+          "herein below and a copy of the rating shall be sent to the",
+          "eligible company intending to invite deposits shall issue a",
+          "other eligible company inviting deposits shall enter into a",
+          "(2) The deposit insurance contract shall specifically provide",
+          "amount and interest thereon, the depositor shall be entitled to",
+          "contract shall provide for payment of the full amount of the",
+          "deposit insurance contract shall provide for payment of an",
+          "such deposits shall be borne by the company itself and shall not",
+          "shall either rectify the default immediately or enter into a fresh",
+          "contract and interest payable thereon shall be repaid within",
+          "amount of deposits within said fifteen days it shall pay fifteen",
+          "per cent. interest per annum for the period of delay and shall",
+          "that the amount remaining deposited shall not at any time fall"
+        ],
+        "penalties": [
+          "officer of the company who is in default shall be punishable with fine",
+          "be treated as having defaulted and shall be liable to be"
+        ],
+        "provisos": [
+          "Provided that the director from whom money is received, furnishes to the company at the time of giving the money, a declaration in writing to the effect that the amount is not being given out of funds acquired by him by borrowing or accepting loans or deposits from others;“.[↩]",
+          "Provided that a private company may accept from its members monies not exceeding one hundred per cent of aggregate of the paid up share capital, free reserves and securities premium account and such company shall file the details of monies so accepted to the Registrar in such manner as may be",
+          "Provided that the companies may accept deposits without deposit insurance contract till the 31st March, 2018 or till the availability of deposit insurance product, whichever is earlier.]]]] Explanation– For the purposes of this sub-rule, the amount as specified in the deposit insurance contract shall be deemed to be the amount in respect of both principal amount and interest due thereon. (2) The deposit insurance contract shall specifically provide that in case the company defaults in repayment of principal amount and interest thereon, the depositor shall be entitled to the repayment of principal amount of deposits and the interest thereon by the insurer up to the aggregate monetary ceiling as specified in the contract:",
+          "Provided that in the case of any deposit and interest not exceeding twenty thousand rupees, the deposit insurance contract shall provide for payment of the full amount of the deposit and interest and in the case of any deposit and the interest thereon in excess of twenty thousand rupees, the deposit insurance contract shall provide for payment of an amount not less than twenty thousand rupees for each depositor. (3) The amount of insurance premium paid on the insurance of such deposits shall be borne by the company itself and shall not be recovered from the depositors by deducting the same from the principal amount or interest payable thereon. (4) If any default is made by the company in complying with the terms and conditions of the deposit insurance contract which makes the insurance cover ineffective, the company shall either rectify the default immediately or enter into a fresh contract within thirty days and in case of non-compliance, the amount of deposits covered under the deposit insurance contract and interest payable thereon shall be repaid within the next fifteen days and if such a company does not repay the amount of deposits within said fifteen days it shall pay fifteen per cent. interest per annum for the period of delay and shall be treated as having defaulted and shall be liable to be punished in accordance with the provisions of the Act.” Reference:",
+          "Provided that the companies may accept the deposits without deposit insurance contract till the 31st March, 2015.“.",
+          "Provided that the companies may accept deposits without deposit insurance contract till the 31st March, 2016 or till the availability of a deposit insurance product, whichever is earlier.“.",
+          "Provided that the companies may accept deposits without deposit insurance contract till the 31st March, 2017 or till the availability of a deposit insurance product, whichever is earlier.“.[↩]",
+          "Provided that the amount remaining deposited shall not at any time fall below fifteen per cent of the amount of deposits maturing, until the end of the current financial year and the next financial year.“.[↩]"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFC",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financ",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at ",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreemen",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose oth",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "73",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "83_CA_1",
+        "78_CA_1",
+        "76_CA_1",
+        "76_CA_2"
+      ],
+      "_sections_used": [
+        "73"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

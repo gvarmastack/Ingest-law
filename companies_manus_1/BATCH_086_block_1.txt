@@ -1,0 +1,74 @@
+```json
+{
+  "batch_id": "BATCH_086",
+  "batch_no": 86,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "465",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "466",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "467",
+      "compliance_activities": [
+        {
+          "activity_id": "467_CA_1",
+          "activity_title": "Central Government — Lay Schedule Alterations Before Parliament — After alteration is made",
+          "action_type": "shall be laid as soon as may be after it is made before each House of Parliament while it is in session for a total period of thirty days",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Every alteration made by the Central Government under sub-section (1)",
+          "deadline_text": "as soon as may be after it is made",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "alteration made by the Central Government under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "Every alteration made by the Central Government under sub-section (1) shall be laid as soon as may be after it is made before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the alteration, or both Houses agree that the alteration should not be made, the alteration shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done in pursuance of that alteration.",
+          "plain_language_summary": "When the Central Government alters any of the Schedules of the Act, it must present that alteration to both Houses of Parliament. This must be done as soon as possible after the alteration is made. The alteration must be before Parliament for a total of thirty days, which can span across one or more sessions.",
+          "specific_actions": [
+            "1. Central Government makes an alteration to a Schedule via notification.",
+            "2. The alteration must be prepared for presentation to Parliament.",
+            "3. Lay the alteration before each House of Parliament for a total period of thirty days.",
+            "4. Note any modifications or annulments agreed upon by both Houses, which will then affect the final version of the alteration."
+          ],
+          "dependency_explanation": "REQUIRES: The Central Government must have first made an alteration to a Schedule under subsection (1). ENABLES: Parliamentary review and potential modification or annulment of the Schedule alteration."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "467_UE_1",
+          "trigger": "Central Government alters a Schedule",
+          "category": "Regulatory Filing",
+          "urgency_level": "low",
+          "trigger_phrase": "alteration made by the Central Government under sub-section (1)",
+          "linked_activity_id": "467_CA_1",
+          "response_window": "as soon as may be after it is made"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

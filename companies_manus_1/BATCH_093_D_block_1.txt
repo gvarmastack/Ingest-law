@@ -1,0 +1,297 @@
+```json
+{
+  "batch_id": "BATCH_093_D",
+  "batch_no": 93,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "I",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_I_CA_1",
+          "activity_title": "OPC (One Director) — Record Board Business in Minutes Book — At time of business transaction",
+          "action_type": "shall be entered into minutes book maintained under section 118",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company is having only one director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "all the businesses to be transacted at the meeting of the Board",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "SCH_I_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "where the company is having only one director, all the businesses to be transacted at the meeting of the Board shall be entered into minutes book maintained under section 118;",
+          "plain_language_summary": "For a One Person Company (OPC) with only one director, all business that would normally be handled at a Board meeting must be recorded in the company's minutes book. This creates a formal record of decisions made by the sole director.",
+          "specific_actions": [
+            "1. Identify any business that requires Board approval.",
+            "2. Formulate the decision or resolution.",
+            "3. Enter the full text of the business transacted into the minutes book maintained under Section 118.",
+            "4. Ensure the entry is ready for signing by the director."
+          ],
+          "dependency_explanation": "REQUIRES: A business decision needs to be made by the sole director. ENABLES: Allows the sole director to sign and date the minutes, making the resolution effective (SCH_I_CA_2)."
+        },
+        {
+          "activity_id": "SCH_I_CA_2",
+          "activity_title": "OPC (One Director) — Sign and Date Minutes Book — After recording business",
+          "action_type": "shall be signed and dated by the director",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "the director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "after business is entered into minutes book",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "SCH_I_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "such minutes book shall be signed and dated by the director;",
+          "plain_language_summary": "After recording a business decision in the minutes book, the sole director of a One Person Company must sign and date the entry. This action makes the recorded resolution legally effective from the date of signing.",
+          "specific_actions": [
+            "1. Review the business entry made in the minutes book (SCH_I_CA_1).",
+            "2. Sign the minutes book entry.",
+            "3. Date the signature.",
+            "4. Note that the resolution is now effective as of this date."
+          ],
+          "dependency_explanation": "REQUIRES: The business transacted must first be entered into the minutes book (SCH_I_CA_1). ENABLES: Makes the resolution legally effective."
+        },
+        {
+          "activity_id": "SCH_I_CA_3",
+          "activity_title": "Board — Provide for Safe Custody of Company Seal — Ongoing",
+          "action_type": "shall provide for the safe custody of the seal",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "The Board",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Board shall provide for the safe custody of the seal.",
+          "plain_language_summary": "The Board of Directors is responsible for ensuring the company's common seal is kept in a secure location. This is a continuous duty to prevent misuse of the seal.",
+          "specific_actions": [
+            "1. Designate a secure physical location for the company seal.",
+            "2. Establish a policy for who has access to the seal.",
+            "3. Document the safe custody procedures in Board minutes.",
+            "4. Periodically review the security arrangements for the seal."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "SCH_I_CA_4",
+          "activity_title": "Company — Do Not Affix Seal Without Board Authority — Ongoing",
+          "action_type": "shall not be affixed to any instrument except by the authority of a resolution of the Board or of a committee of the Board authorised by it in that behalf, and except in the presence of at least two directors and of the secretary or such other person as the Board may appoint for the purpose",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The seal of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Board",
+          "form_reference": null,
+          "events": "affixing seal to an instrument",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "SCH_I_CA_5"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The seal of the company shall not be affixed to any instrument except by the authority of a resolution of the Board or of a committee of the Board authorised by it in that behalf, and except in the presence of at least two directors and of the secretary or such other person as the Board may appoint for the purpose; and those two directors and the secretary or other person aforesaid shall sign every instrument to which the seal of the company is so affixed in their presence.",
+          "plain_language_summary": "The company's common seal must not be used on any document without prior authorization from the Board of Directors (or an authorized committee). Furthermore, the seal must be affixed in the presence of at least two directors and the company secretary (or another person appointed by the Board), who must then all sign the document.",
+          "specific_actions": [
+            "1. Before using the seal, ensure a Board resolution exists authorizing its use for the specific instrument.",
+            "2. Arrange for at least two directors and the company secretary (or other appointee) to be present.",
+            "3. Affix the seal to the instrument in their presence.",
+            "4. Ensure the two directors and the secretary/appointee sign the instrument as witnesses to the affixation."
+          ],
+          "dependency_explanation": "REQUIRES: A Board resolution authorizing the use of the seal. ENABLES: The signing of the instrument by the witnessing directors and secretary (SCH_I_CA_5)."
+        },
+        {
+          "activity_id": "SCH_I_CA_5",
+          "activity_title": "Directors and Secretary — Sign Instruments Affixed with Seal — At time of affixation",
+          "action_type": "shall sign every instrument to which the seal of the company is so affixed in their presence",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "those two directors and the secretary or other person aforesaid",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "the seal of the company is so affixed",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "SCH_I_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "and those two directors and the secretary or other person aforesaid shall sign every instrument to which the seal of the company is so affixed in their presence.",
+          "plain_language_summary": "When the company seal is affixed to a document, the two directors and the secretary (or other authorized person) who are present must all sign the document. This serves as their attestation that the seal was affixed correctly and with proper authority.",
+          "specific_actions": [
+            "1. Witness the affixation of the company seal to the instrument.",
+            "2. As one of the two required directors, sign the instrument.",
+            "3. As the company secretary or other appointed person, sign the instrument.",
+            "4. Verify that all required signatures are present on the document."
+          ],
+          "dependency_explanation": "REQUIRES: The company seal must have been affixed in the presence of the signatories, as per the rules in SCH_I_CA_4. ENABLES: Finalizes the valid execution of the sealed document."
+        },
+        {
+          "activity_id": "SCH_I_CA_6",
+          "activity_title": "Company — Give Notice of Dividend Declaration — After declaration",
+          "action_type": "shall be given to the persons entitled to share therein in the manner mentioned in the Act",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Notice of any dividend that may have been declared",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any dividend that may have been declared",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Notice of any dividend that may have been declared shall be given to the persons entitled to share therein in the manner mentioned in the Act.",
+          "plain_language_summary": "After a dividend has been declared, the company must formally notify all shareholders who are entitled to receive it. This notice must be given in the manner prescribed by the Companies Act.",
+          "specific_actions": [
+            "1. Identify all shareholders entitled to the dividend as of the record date.",
+            "2. Prepare a formal notice of dividend declaration.",
+            "3. Send the notice to each entitled shareholder according to the procedures for sending notices under the Act.",
+            "4. Retain proof of dispatch of the notices."
+          ],
+          "dependency_explanation": "REQUIRES: A dividend must have been declared by the company in a general meeting. ENABLES: Informs shareholders of their entitlement to the dividend payment."
+        },
+        {
+          "activity_id": "SCH_I_CA_7",
+          "activity_title": "Board — Determine Inspection Rights for Members — From time to time",
+          "action_type": "shall from time to time determine whether and to what extent and at what times and places and under what conditions or regulations, the accounts and books of the company, or any of them, shall be open to the inspection of members not being directors",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "The Board",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "The Board shall from time to time determine whether and to what extent and at what times and places and under what conditions or regulations, the accounts and books of the company, or any of them, shall be open to the inspection of members not being directors.",
+          "plain_language_summary": "The Board of Directors must decide and set the rules for if, when, where, and how company accounts and books can be inspected by members who are not directors. This gives the Board control over member access to financial records, beyond what is legally mandated.",
+          "specific_actions": [
+            "1. Periodically review the company's policy on member inspection of books.",
+            "2. Pass a Board resolution to set or amend the conditions for inspection (e.g., timings, location, required notice).",
+            "3. Document the determined policy in the Board minutes.",
+            "4. Communicate the policy to members upon request."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "SCH_I_CA_8",
+          "activity_title": "Chairperson of the Board — Preside at General Meetings — At every general meeting",
+          "action_type": "shall preside as Chairperson at every general meeting of the company",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "The Chairperson, if any, of the Board",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "every general meeting of the company",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Chairperson, if any, of the Board shall preside as Chairperson at every general meeting of the company.",
+          "plain_language_summary": "The Chairperson of the Board of Directors is required to act as the Chairperson for every general meeting of the company. This ensures leadership continuity from the Board to shareholder meetings.",
+          "specific_actions": [
+            "1. Attend the general meeting.",
+            "2. Take the chair to preside over the proceedings.",
+            "3. Conduct the meeting in accordance with the Act and the company's articles.",
+            "4. Ensure proper order and facilitate discussion and voting."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "SCH_I_SE_1",
+          "event_name": "General Meeting of the Company",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Date of General Meeting",
+          "recurrence_rule": "As per statutory requirements for AGMs and EGMs",
+          "trigger_phrase": "at every general meeting of the company",
+          "linked_activity_id": "SCH_I_CA_8"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_I_UE_1",
+          "trigger": "Business to be transacted by sole director of OPC",
+          "category": "Board Meeting",
+          "urgency_level": "medium",
+          "trigger_phrase": "all the businesses to be transacted at the meeting of the Board",
+          "linked_activity_id": "SCH_I_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_I_UE_2",
+          "trigger": "Affixing company seal to an instrument",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "affixed to any instrument",
+          "linked_activity_id": "SCH_I_CA_4",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_I_UE_3",
+          "trigger": "Dividend declared by the company",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "any dividend that may have been declared",
+          "linked_activity_id": "SCH_I_CA_6",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}
+```

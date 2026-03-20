@@ -1,0 +1,65 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R5",
+  "rule_no": "5",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_1",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to registration of documents (380_CA_1, 380_CA_2), preparing and delivering financial statements (381_CA_1), delivering a list of business places (381_CA_2), and paying fees (385_CA_1). Rule 5 creates a new, distinct obligation for a foreign company to have its Indian business operations' accounts audited by a practicing Chartered Accountant in India, which is not covered by any existing candidate.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_381_(FC_1",
+    "activity_title": "Company — Get Indian Business Operations Accounts Audited — Annually",
+    "action_type": "shall get its accounts, pertaining to the Indian business operations prepared in accordance with the requirements of clause (a) of sub-section (1) of section 381 and rule 4, audited by a practicing Chartered Accountant in India or a firm or limited liability partnership of practicing chartered accountants.",
+    "compliance_type": "periodic",
+    "obligated_party": "company",
+    "applicable_to": "Every foreign company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "periodic",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Annual audit of accounts for Indian business operations.",
+    "event_type": "scheduled",
+    "depends_on_rules": [
+      "rule_4"
+    ],
+    "depends_on_act_sections": [
+      "381"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The accounts for Indian business operations must first be prepared in accordance with Section 381(1)(a) and Rule 4. ENABLES: Completion of this audit is a prerequisite for the finalization and subsequent filing of the company's annual financial statements.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Every foreign company shall get its accounts, pertaining to the Indian business operations prepared in accordance with the requirements of clause (a) of sub-section (1) of section 381 and rule 4, audited by a practicing Chartered Accountant in India or a firm or limited liability partnership of practicing chartered accountants.",
+    "plain_language_summary": "Every foreign company must have the accounts of its Indian operations audited by a practicing Chartered Accountant in India. This audit must follow the provisions of the Companies Act's chapter on Audit and Auditors.",
+    "specific_actions": [
+      "1. Prepare accounts for Indian business operations as per Section 381(1)(a) and Rule 4.",
+      "2. Appoint a practicing Chartered Accountant in India, or a firm/LLP of practicing CAs, to conduct the audit.",
+      "3. Ensure the audit is conducted in accordance with Chapter X (Audit and Auditors) of the Companies Act, 2013.",
+      "4. Obtain the audit report from the appointed auditor."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_section": "381",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Every foreign company must have the accounts of its Indian operations audited by a practicing Chartered Accountant in India. This audit must follow the provisions of the Companies Act's chapter on Audit and Auditors."
+}

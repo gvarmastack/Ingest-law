@@ -1,0 +1,51 @@
+```json
+{
+  "batch_id": "the_companies_authorised_to_register_rul_R4",
+  "rule_no": "4",
+  "document": "The Companies (Authorised to Register) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "374_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 4 directly operationalises the activity described in 374_CA_2. The Act requires publishing an advertisement in a prescribed form, and Rule 4(1) explicitly prescribes this form as 'Form No. URC. 2' and details the publication requirements (newspaper type, language, location). This is the most specific and direct match.",
+      "enrichment": {
+        "form_no": "Form No. URC. 2",
+        "filing_mode": null,
+        "deadline_days": 21,
+        "deadline_text": "within twenty one clear days from the date of publication of notice",
+        "deadline_basis": "from the date of publication of notice",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Publish an advertisement about the company's registration in Form No. URC. 2.",
+          "2. The advertisement must be published in a newspaper in English and in any vernacular language circulating in the district where the entity is situated.",
+          "3. The purpose of the advertisement is to seek objections, if any, within twenty-one clear days from the date of publication.",
+          "4. Attach a copy of the published notice and proof of service to the Registrar (LLP/Firms/Societies/Trust) with Form No. URC. 1."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "164_CA_1",
+    "164_CA_2",
+    "367_CA_1",
+    "374_CA_1",
+    "374_CA_3",
+    "374_CA_4",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

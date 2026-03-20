@@ -1,0 +1,303 @@
+```json
+{
+  "batch_id": "BATCH_050",
+  "batch_no": 50,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "224",
+      "compliance_activities": [
+        {
+          "activity_id": "224_CA_1",
+          "activity_title": "Company Officers & Employees — Assist Central Government in Prosecution — On initiation of prosecution",
+          "action_type": "it shall be the duty of all officers and other employees of the company or body corporate to give the Central Government the necessary assistance in connection with the prosecution.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "all officers and other employees of the company or body corporate",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "it appears to the Central Government that any person has, in relation to the company or in relation to any other body corporate or other person whose affairs have been investigated under this Chapter been guilty of any offence for which he is criminally liable, the Central Government may prosecute such person for the offence",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "223_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "it shall be the duty of all officers and other employees of the company or body corporate to give the Central Government the necessary assistance in connection with the prosecution.",
+          "plain_language_summary": "If the Central Government decides to prosecute a person based on an inspector's report finding criminal liability, it is the duty of all officers and employees of the company to provide all necessary assistance to the government for that prosecution. This obligation is triggered when the government initiates prosecution following an investigation.",
+          "specific_actions": [
+            "1. Await notification from the Central Government regarding the initiation of prosecution.",
+            "2. Identify the officers and employees required to assist.",
+            "3. Provide all documents, information, and support requested by the Central Government for the prosecution.",
+            "4. Cooperate fully with government authorities throughout the legal proceedings."
+          ],
+          "dependency_explanation": "REQUIRES: An inspector's report must be submitted to the Central Government under Section 223, and the government must decide to prosecute based on that report. ENABLES: Facilitates the legal prosecution of individuals found guilty of offences during the investigation."
+        },
+        {
+          "activity_id": "224_CA_2",
+          "activity_title": "Company — Indemnify Central Government for Legal Costs — When proceedings are brought in public interest",
+          "action_type": "shall be indemnified by such company or body corporate against any costs or expenses incurred by it in, or in connection with, any proceedings brought by virtue of sub-section (3).",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "such company or body corporate",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "the Central Government may itself bring proceedings for winding up in the name of such company or body corporate.",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "223_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Central Government, shall be indemnified by such company or body corporate against any costs or expenses incurred by it in, or in connection with, any proceedings brought by virtue of subsection (3).",
+          "plain_language_summary": "If the Central Government, based on an inspector's report, initiates legal proceedings in the public interest on behalf of a company to recover damages or property, the company must reimburse the government for all costs and expenses incurred in those proceedings. This ensures the government does not bear the financial burden of litigation undertaken for the company's benefit.",
+          "specific_actions": [
+            "1. Receive a demand from the Central Government for reimbursement of legal costs and expenses.",
+            "2. Verify the costs incurred in connection with proceedings brought under sub-section (3).",
+            "3. Make payment to the Central Government to cover the full amount of the incurred costs.",
+            "4. Record the payment as an expense in the company's books of account."
+          ],
+          "dependency_explanation": "REQUIRES: The Central Government must have initiated legal proceedings in the company's name based on an inspector's report under Section 223. ENABLES: Reimburses the government for expenses, fulfilling the company's statutory liability."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "224_UE_1",
+          "trigger": "Central Government initiates prosecution based on inspector's report",
+          "category": "SFIO Investigation",
+          "urgency_level": "high",
+          "trigger_phrase": "it appears to the Central Government that any person has, in relation to the company or in relation to any other body corporate or other person whose affairs have been investigated under this Chapter been guilty of any offence for which he is criminally liable, the Central Government may prosecute such person for the offence",
+          "linked_activity_id": "224_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "224_UE_2",
+          "trigger": "Central Government brings proceedings in company's name",
+          "category": "Court Order",
+          "urgency_level": "medium",
+          "trigger_phrase": "the Central Government may itself bring proceedings for winding up in the name of such company or body corporate.",
+          "linked_activity_id": "224_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "226",
+      "compliance_activities": [
+        {
+          "activity_id": "226_CA_1",
+          "activity_title": "Inspector — Inform Tribunal of Pending Investigation — On passing of winding up order",
+          "action_type": "shall inform the Tribunal about the pendency of the investigation proceedings before him",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the inspector",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "where a winding up order is passed by the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that where a winding up order is passed by the Tribunal in a proceeding referred to in clause (c), the inspector shall inform the Tribunal about the pendency of the investigation proceedings before him and the Tribunal shall pass such order as it may deem fit:",
+          "plain_language_summary": "If the Tribunal passes a winding-up order for a company while an investigation under Chapter XIV is already in progress, the inspector assigned to the case must inform the Tribunal about the ongoing investigation. This ensures the Tribunal is aware of all parallel proceedings and can issue appropriate orders.",
+          "specific_actions": [
+            "1. Monitor winding-up proceedings concerning the company under investigation.",
+            "2. Upon the passing of a winding-up order by the Tribunal, prepare a formal intimation.",
+            "3. File the intimation with the Tribunal, detailing the status of the pending investigation.",
+            "4. Comply with any subsequent orders issued by the Tribunal regarding the investigation."
+          ],
+          "dependency_explanation": "REQUIRES: A winding-up order must be passed by the Tribunal for a company that is concurrently under investigation. ENABLES: Allows the Tribunal to make an informed decision on how the winding-up and investigation should proceed."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "226_UE_1",
+          "trigger": "Tribunal passes a winding up order",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "where a winding up order is passed by the Tribunal",
+          "linked_activity_id": "226_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "229",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "229_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "punishable for fraud in the manner as provided in section 447",
+          "cross_batch": true,
+          "penalty_text": "he shall be punishable for fraud in the manner as provided in section 447.",
+          "penalty_summary": "Any person who destroys documents, makes false entries, or provides false explanations during an investigation shall be punishable for fraud under Section 447."
+        }
+      ]
+    },
+    {
+      "section_no": "231",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "234",
+      "compliance_activities": [
+        {
+          "activity_id": "234_CA_1",
+          "activity_title": "Foreign Company — Obtain RBI Approval for Merger — Prior to merging with an Indian company",
+          "action_type": "may with the prior approval of the Reserve Bank of India, merge into a company registered under this Act or vice versa",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a foreign company",
+          "deadline_text": "prior approval",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Reserve Bank of India",
+          "form_reference": null,
+          "events": "merge into a company registered under this Act or vice versa",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of any other law for the time being in force, a foreign company, may with the prior approval of the Reserve Bank of India, merge into a company registered under this Act or vice versa and the terms and conditions of the scheme of merger may provide, among other things, for the payment of consideration to the shareholders of the merging company in cash, or in Depository Receipts, or partly in cash and partly in Depository Receipts, as the case may be, as per the scheme to be drawn up for the purpose.",
+          "plain_language_summary": "A foreign company seeking to merge with an Indian company (or vice versa) must obtain prior approval from the Reserve Bank of India (RBI) before the merger can proceed. This is a mandatory prerequisite for any cross-border merger involving an Indian company.",
+          "specific_actions": [
+            "1. Draft the scheme of merger or amalgamation.",
+            "2. Prepare and submit an application to the Reserve Bank of India for approval of the cross-border merger.",
+            "3. Provide all necessary documentation and information as required by the RBI.",
+            "4. Await receipt of prior approval from the RBI before proceeding with the merger process under Chapter XV."
+          ],
+          "dependency_explanation": "REQUIRES: A scheme of merger must be planned. ENABLES: The legal process of merging a foreign company with an Indian company, or vice versa."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "234_UE_1",
+          "trigger": "Merger between an Indian and a foreign company",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "merge into a company registered under this Act or vice versa",
+          "linked_activity_id": "234_CA_1",
+          "response_window": "prior approval"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "237",
+      "compliance_activities": [
+        {
+          "activity_id": "237_CA_1",
+          "activity_title": "Transferee Company — Pay Compensation to Members/Creditors — After assessment by prescribed authority",
+          "action_type": "the compensation so assessed shall be paid to the member or creditor concerned by the transferee company.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the transferee company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "in case the interest or rights of such member or creditor in or against the transferee company are less than his interest in or rights against the original company, he shall be entitled to compensation to that extent, which shall be assessed by such authority as may be prescribed and every such assessment shall be published in the Official Gazette",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the compensation so assessed shall be paid to the member or creditor concerned by the transferee company.",
+          "plain_language_summary": "In a government-mandated amalgamation, if a member or creditor's rights in the new (transferee) company are diminished compared to their rights in the original company, they are entitled to compensation. After this compensation is assessed by a prescribed authority and published, the transferee company must pay the assessed amount to the affected member or creditor.",
+          "specific_actions": [
+            "1. Monitor the Official Gazette for the publication of the compensation assessment.",
+            "2. Identify the members and creditors entitled to compensation and the amounts payable.",
+            "3. Process and dispatch the payment to each concerned member or creditor.",
+            "4. Maintain records of all compensation payments made."
+          ],
+          "dependency_explanation": "REQUIRES: An assessment of compensation must be made by the prescribed authority and published in the Official Gazette. ENABLES: Fulfills the company's liability to compensate members and creditors whose rights were reduced by the amalgamation."
+        },
+        {
+          "activity_id": "237_CA_2",
+          "activity_title": "Central Government — Lay Amalgamation Order before Parliament — After making the order",
+          "action_type": "shall, as soon as may be after it has been made, be laid before each House of Parliament.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The copies of every order made under this section",
+          "deadline_text": "as soon as may be after it has been made",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "order made under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The copies of every order made under this section shall, as soon as may be after it has been made, be laid before each House of Parliament.",
+          "plain_language_summary": "After the Central Government issues a final order for the amalgamation of companies in the public interest, copies of that order must be presented to both Houses of Parliament. This is a procedural requirement to ensure legislative oversight of the government's action.",
+          "specific_actions": [
+            "1. Finalize and issue the amalgamation order under Section 237.",
+            "2. Prepare copies of the final order.",
+            "3. Transmit the copies to be laid before the Lok Sabha and the Rajya Sabha.",
+            "4. Ensure the action is completed as soon as possible after the order is made."
+          ],
+          "dependency_explanation": "REQUIRES: The Central Government must have issued a final amalgamation order. ENABLES: Fulfills a constitutional and statutory duty of executive accountability to the legislature."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "237_UE_1",
+          "trigger": "Compensation assessment for diminished rights is published",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "in case the interest or rights of such member or creditor in or against the transferee company are less than his interest in or rights against the original company, he shall be entitled to compensation to that extent, which shall be assessed by such authority as may be prescribed and every such assessment shall be published in the Official Gazette",
+          "linked_activity_id": "237_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

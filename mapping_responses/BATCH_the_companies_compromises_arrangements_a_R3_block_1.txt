@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R3",
+  "rule_no": "3",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": "Rule 3 creates a new obligation for an applicant (company, creditor, or member) to submit an application to the NCLT to initiate a compromise or arrangement. This pre-dates all candidate activities, which relate to actions taken *after* the Tribunal has ordered a meeting (e.g., sending notices, filing auditor certificates). The rule specifies the forms (NCLT-1, NCLT-2, NCLT-6) and attachments required for this initial application, which is a distinct, new compliance step not found in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Apply to NCLT for an order to call a meeting for a compromise or arrangement — Before calling a meeting",
+    "action_type": "shall submit an application to the NCLT in Form NCLT-1 to seek an order for calling a meeting of creditors or members",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company, creditor, or member proposing a compromise or arrangement.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "When a compromise or arrangement is proposed.",
+    "authority": "National Company Law Tribunal",
+    "form_reference": {
+      "form_no": "Form NCLT-1",
+      "filing_mode": "physical"
+    },
+    "events": "Proposing a scheme of compromise or arrangement.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "230"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A proposed scheme of compromise or arrangement under Section 230. ENABLES: The NCLT to consider the application and potentially order a meeting of creditors or members, which then triggers subsequent compliance activities like sending notices.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An application under sub-section (1) of section 230 of the Act may be submitted in Form no. NCLT- 1 (appended in the National Company Law Tribunal Rules, 2016) along with:-\n(i) a notice of admission in Form No. NCLT- 2 (appended in the National Company Law Tribunal Rules, 2016);\n(ii) an affidavit in Form No. NCLT- 6 (appended in the National Company Law Tribunal Rules, 2016);\n(iv) fee as prescribed in the Schedule of Fees.",
+    "plain_language_summary": "To start a compromise or arrangement process, the applicant (company, creditor, or member) must file an application with the National Company Law Tribunal (NCLT) using Form NCLT-1. This application must be accompanied by a notice of admission (Form NCLT-2), an affidavit (Form NCLT-6), and the required fee.",
+    "specific_actions": [
+      "1. Prepare the application in Form NCLT-1.",
+      "2. Prepare a notice of admission in Form NCLT-2.",
+      "3. Prepare an affidavit in Form NCLT-6.",
+      "4. Arrange for payment of the fee as prescribed in the Schedule of Fees.",
+      "5. Submit Form NCLT-1 along with Form NCLT-2, Form NCLT-6, and the fee to the National Company Law Tribunal.",
+      "6. If the company is not the applicant, serve a copy of the notice of admission and the affidavit on the company."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

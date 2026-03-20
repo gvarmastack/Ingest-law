@@ -1,0 +1,271 @@
+```json
+{
+  "batch_id": "BATCH_094",
+  "batch_no": 94,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "II",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_II_CA_1",
+          "activity_title": "Company (Prescribed Class) - Disclose Justification for Different Useful Life/Residual Value - In Financial Statements",
+          "action_type": "shall disclose the justification for the same",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "such a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of financial statements",
+          "authority": null,
+          "form_reference": null,
+          "events": "if such a company uses a useful life or residual value which is different from the useful life or residual value indicated therein",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "133_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "provided that if such a company uses a useful life or residual value which is different from the useful life or residual value indicated therein, it shall disclose the justification for the same.",
+          "plain_language_summary": "For a prescribed class of companies that comply with specific accounting standards, if the company chooses to use a useful asset life or residual value different from what is specified in Part C of this Schedule, it must disclose the reason for this deviation in its financial statements.",
+          "specific_actions": [
+            "1. Determine if the company is part of the prescribed class complying with accounting standards under Section 133.",
+            "2. Identify any assets where the useful life or residual value used for depreciation differs from Schedule II, Part C.",
+            "3. For each such asset, formulate a clear justification for the deviation.",
+            "4. Ensure this justification is included as a disclosure in the annual financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be of a class for which accounting standards are prescribed under Section 133. ENABLES: Provides transparency to stakeholders regarding the company's depreciation policy."
+        },
+        {
+          "activity_id": "SCH_II_CA_2",
+          "activity_title": "Company (Other) - Adhere to Maximum Useful Life and Minimum Residual Value - When Calculating Depreciation",
+          "action_type": "shall not be longer than the useful life and the residual value shall not be higher than that prescribed in Part C",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "other companies",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "In respect of other companies the useful life of an asset shall not be longer than the useful life and the residual value shall not be higher than that prescribed in Part C.",
+          "plain_language_summary": "For companies not covered by the specific class mentioned in the prior clause, the useful life of an asset used for depreciation must not exceed the duration specified in Part C of this Schedule. Similarly, the residual value used cannot be higher than what is prescribed in Part C.",
+          "specific_actions": [
+            "1. For every asset, identify the prescribed useful life from Part C of Schedule II.",
+            "2. When calculating depreciation, ensure the useful life adopted for the asset does not exceed this prescribed period.",
+            "3. Ensure the residual value adopted for the asset is not higher than the value prescribed in Part C.",
+            "4. Maintain records to demonstrate compliance with these limits."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this schedule. This rule sets a mandatory ceiling on useful life and a floor on residual value for depreciation calculations."
+        },
+        {
+          "activity_id": "SCH_II_CA_3",
+          "activity_title": "Company - Apply Regulatory Depreciation Rules - When Notified by Authority",
+          "action_type": "shall be applied in calculating the depreciation to be provided for such asset irrespective of the requirements of this Schedule",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Regulatory Authority constituted under an Act of Parliament or by the Central Government",
+          "form_reference": null,
+          "events": "as notified for accounting purposes by a Regulatory Authority constituted under an Act of Parliament or by the Central Government",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The useful life or residual value of any specific asset, as notified for accounting purposes by a Regulatory Authority constituted under an Act of Parliament or by the Central Government shall be applied in calculating the depreciation to be provided for such asset irrespective of the requirements of this Schedule.",
+          "plain_language_summary": "If a specific Regulatory Authority (like those for telecom or power) or the Central Government notifies a different useful life or residual value for a particular asset, the company must use those notified values for calculating depreciation. These specific notifications override the general rules provided in Schedule II.",
+          "specific_actions": [
+            "1. Monitor notifications from relevant sector-specific regulators (e.g., TRAI, CERC) or the Central Government regarding asset depreciation.",
+            "2. If a notification is issued for an asset owned by the company, adopt the specified useful life and/or residual value.",
+            "3. Apply these notified values when calculating depreciation for the specified asset, superseding the values in Schedule II.",
+            "4. Document the notification as the basis for the depreciation calculation."
+          ],
+          "dependency_explanation": "REQUIRES: A specific notification must be issued by a competent regulatory authority or the Central Government. ENABLES: Ensures compliance with sector-specific financial reporting and tariff-setting regulations."
+        },
+        {
+          "activity_id": "SCH_II_CA_4",
+          "activity_title": "Company - Disclose Depreciation Method and Useful Lives - In Accounts",
+          "action_type": "shall also be disclosed in the accounts, namely:— (i) depreciation methods used; and (ii) the useful lives of the assets for computing depreciation, if they are different from the life specified in the Schedule.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The following information shall also be disclosed in the accounts, namely:—\n(i) depreciation methods used; and\n(ii) the useful lives of the assets for computing depreciation, if they are different from the life specified in the Schedule.",
+          "plain_language_summary": "Every company must disclose two key pieces of information about its depreciation policy in its accounts: the depreciation method used (e.g., Straight Line, Written Down Value) and the useful lives of assets if they differ from those specified in Schedule II.",
+          "specific_actions": [
+            "1. Identify the depreciation method(s) applied across all asset classes during the financial year.",
+            "2. Note any asset classes where the useful life adopted is different from Schedule II.",
+            "3. Draft a note to the accounts that clearly states the depreciation methods used.",
+            "4. In the same note, disclose the useful lives for assets where they differ from the Schedule, along with the justification (as per SCH_II_CA_1 if applicable)."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this schedule. This is a standard annual disclosure requirement for financial transparency."
+        },
+        {
+          "activity_id": "SCH_II_CA_5",
+          "activity_title": "Company - Determine Useful Life of Significant Asset Parts Separately - If Different from Main Asset",
+          "action_type": "useful life of that significant part shall be determined separately",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where cost of a part of the asset is significant to total cost of the asset and useful life of that part is different from the useful life of the remaining asset",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where cost of a part of the asset is significant to total cost of the asset and useful life of that part is different from the useful life of the remaining asset, useful life of that significant part shall be determined separately.",
+          "plain_language_summary": "If a component of an asset is costly relative to the whole asset and has a different useful life, the company must treat that component as a separate asset for depreciation purposes. This means determining and applying a separate useful life for that significant part.",
+          "specific_actions": [
+            "1. When acquiring or re-evaluating a complex asset, identify its major components.",
+            "2. Assess if the cost of any component is significant relative to the total asset cost.",
+            "3. Determine if the useful life of that significant component differs from the rest of the asset.",
+            "4. If both conditions are met, account for the component separately and depreciate it over its own distinct useful life."
+          ],
+          "dependency_explanation": "Standalone obligation triggered by the nature of an asset. This is a principle of component accounting that ensures more accurate depreciation charges."
+        },
+        {
+          "activity_id": "SCH_II_CA_6",
+          "activity_title": "Company - Depreciate Existing Assets Over Remaining Useful Life - From Schedule's Effective Date",
+          "action_type": "shall be depreciated over the remaining useful life of the asset as per this Schedule;",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "Effective date of Schedule II",
+          "authority": null,
+          "form_reference": null,
+          "events": "From the date this Schedule comes into effect",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "From the date this Schedule comes into effect, the carrying amount of the asset as on that date—\n(a) shall be depreciated over the remaining useful life of the asset as per this Schedule;",
+          "plain_language_summary": "On the date this schedule became effective, companies were required to take the existing book value (carrying amount) of their assets and depreciate them over the remaining useful life as determined under this new schedule. This was a transitional requirement to align all existing assets with the new depreciation regime.",
+          "specific_actions": [
+            "1. On the schedule's effective date, identify the carrying amount of all existing assets.",
+            "2. Determine the new remaining useful life for each asset based on Schedule II.",
+            "3. Calculate the new depreciation charge based on the carrying amount and the new remaining useful life.",
+            "4. Apply this new depreciation charge in subsequent financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: This was a one-time transitional obligation effective from the date the Schedule was enacted. ENABLES: Harmonized the depreciation of old and new assets under a single framework."
+        },
+        {
+          "activity_id": "SCH_II_CA_7",
+          "activity_title": "Company - Adjust Retained Earnings for Assets with Nil Remaining Life - From Schedule's Effective Date",
+          "action_type": "after retaining the residual value, shall be recognised in the opening balance of retained earnings where the remaining useful life of an asset is nil.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "Effective date of Schedule II",
+          "authority": null,
+          "form_reference": null,
+          "events": "From the date this Schedule comes into effect",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "after retaining the residual value, shall be recognised in the opening balance of retained earnings where the remaining useful life of an asset is nil.",
+          "plain_language_summary": "As a transitional rule, if an existing asset's remaining useful life was zero under the new Schedule II on its effective date, the company had to write off its carrying amount. This amount, after accounting for any residual value, was to be adjusted directly against the opening balance of retained earnings.",
+          "specific_actions": [
+            "1. Identify all assets whose remaining useful life became nil under the new Schedule II.",
+            "2. Determine the carrying amount of these assets as of the effective date.",
+            "3. Subtract the prescribed residual value from the carrying amount.",
+            "4. Adjust the resulting amount directly in the opening balance of the statement of retained earnings."
+          ],
+          "dependency_explanation": "REQUIRES: This was a one-time transitional obligation for assets fully depreciated under the new rules. ENABLES: Cleared the books of assets whose useful lives had expired according to the new regime."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "SCH_II_SE_1",
+          "event_name": "Annual Disclosure of Depreciation Policy",
+          "category": "Financial Year Close",
+          "calendar_anchor": "Close of financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": null,
+          "linked_activity_id": "SCH_II_CA_4"
+        },
+        {
+          "event_id": "SCH_II_SE_2",
+          "event_name": "Transitional Depreciation Adjustment",
+          "category": "Other",
+          "calendar_anchor": "Effective date of Schedule II",
+          "recurrence_rule": "One-time on the effective date of the schedule",
+          "trigger_phrase": "From the date this Schedule comes into effect",
+          "linked_activity_id": "SCH_II_CA_6"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_II_UE_1",
+          "trigger": "Use of different useful life/residual value",
+          "category": "Regulatory Filing",
+          "urgency_level": "low",
+          "trigger_phrase": "if such a company uses a useful life or residual value which is different from the useful life or residual value indicated therein",
+          "linked_activity_id": "SCH_II_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_II_UE_2",
+          "trigger": "Notification of specific depreciation rules by a regulator",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "as notified for accounting purposes by a Regulatory Authority constituted under an Act of Parliament or by the Central Government",
+          "linked_activity_id": "SCH_II_CA_3",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_II_UE_3",
+          "trigger": "Asset has a significant part with a different useful life",
+          "category": "Asset Acquisition",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where cost of a part of the asset is significant to total cost of the asset and useful life of that part is different from the useful life of the remaining asset",
+          "linked_activity_id": "SCH_II_CA_5",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}
+```

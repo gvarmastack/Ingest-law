@@ -1,0 +1,73 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R7",
+  "rule_no": "7",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": "Rule 7 imposes multiple ongoing 'shall' obligations on a registered valuer post-registration. These are conditions for maintaining the registration, not the act of valuation itself (CA_1, CA_2, CA_3), nor the conflict of interest rule (CA_4). These conditions, such as maintaining records, taking prior permission for shifting RVO, and adhering to a code of conduct, are not present in any of the candidate activities derived from the Act. Therefore, this rule creates a new, ongoing compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_247_(VV_11",
+    "activity_title": "Registered Valuer — Comply with Conditions of Registration — Ongoing",
+    "action_type": "shall comply with multiple conditions to maintain registration",
+    "compliance_type": "ongoing",
+    "obligated_party": "registered_valuer",
+    "applicable_to": "A valuer granted registration under rule 6",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": "IBBI",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Maintaining status as a registered valuer after registration is granted.",
+    "event_type": "ongoing",
+    "depends_on_rules": [
+      "rule_6",
+      "rule_3",
+      "rule_4"
+    ],
+    "depends_on_act_sections": [
+      "247"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A valuer must have first obtained registration under Rule 6, which in turn depends on meeting eligibility (Rule 3) and qualification (Rule 4) criteria. ENABLES: Compliance with these ongoing conditions allows the valuer to maintain their registration and continue providing valuation services.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The registration granted under rule 6 shall be subject to the conditions that the valuer shall – (a) at all times possess the eligibility and qualification and experience criteria as specified under rule 3 and rule 4; (b) at all times comply with the provisions of the Act , these rules and the Bye-laws or internal regulations, as the case may be, of the respective registered valuers organisation; (c) in his capacity as a registered valuer, not conduct valuation of the assets or class(es) of assets other than for which he/it has been registered by the authority; (d) take prior permission of the authority for shifting his/ its membership from one registered valuers organisation to another; (e) take adequate steps for redressal of grievances; (f) maintain records of each assignment undertaken by him for at least three years from the completion of such assignment; (g) comply with the Code of Conduct (as per Annexure-I of these rules) of the registered valuers organisation of which he is a member; (h) in case a partnership entity or company is the registered valuer, allow only the partner or director who is a registered valuer for the asset class(es) that is being valued to sign and act on behalf of it; (i) in case a partnership entity or company is the registered valuer, it shall disclose to the company concerned, the extent of capital employed or contributed in the partnership entity or the company by the partner or director, as the case may be, who would sign and act in respect of relevant valuation assignment for the company;",
+    "plain_language_summary": "After receiving registration, a registered valuer must continuously meet several conditions to keep their registration valid. These include always meeting the initial eligibility and qualification criteria, complying with the Companies Act and these Rules, only valuing assets for which they are registered, getting permission before changing their RVO, handling grievances, keeping assignment records for three years, and following the Code of Conduct.",
+    "specific_actions": [
+      "1. Continuously possess the eligibility, qualification, and experience criteria from Rule 3 and Rule 4.",
+      "2. Always comply with the Companies Act, the Valuers Rules, and the internal regulations of your RVO.",
+      "3. Only conduct valuations for asset classes for which you are registered.",
+      "4. Obtain prior permission from the authority before shifting membership to a different RVO.",
+      "5. Implement adequate steps for redressing grievances.",
+      "6. Maintain records for every valuation assignment for at least three years after its completion.",
+      "7. Adhere to the Code of Conduct specified in Annexure-I of the rules.",
+      "8. If a firm, ensure only the registered partner/director signs the valuation report.",
+      "9. If a firm, disclose the capital contribution of the signing partner/director to the client company."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "After receiving registration, a registered valuer must continuously meet several conditions to keep their registration valid. These include always meeting the initial eligibility and qualification criteria, complying with the Companies Act and these Rules, only valuing assets for which they are registered, getting permission before changing their RVO, handling grievances, keeping assignment records for three years, and following the Code of Conduct."
+}

@@ -1,0 +1,68 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_removal_of_names_of_compan_R5",
+  "rule_no": "5",
+  "document": "Register of Companies) Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "board",
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Manner of filing of application",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Register of Companies) Rules, 2016",
+    "authorising_sections": [
+      "248",
+      "469"
+    ],
+    "rule_text_summary": "(1) The application in Form STK\n2 shall be signed by a director duly authorised by the Board in their\nbehalf.\n(2) Where the director concerned does not have a registered digital\nsignature certificate, a physical copy of the form duly filled in shall be\nsigned manually by the director duly authorised in that behalf and\nshall be attached with the Form STK 2 while uploading the form.",
+    "compliance_signals": [
+      "2 shall be signed by a director duly authorised by the Board in their",
+      "signature certificate, a physical copy of the form duly filled in shall be",
+      "shall be attached with the Form STK 2 while uploading the form."
+    ],
+    "deadlines": [],
+    "form_references": [
+      "STK",
+      "DULY"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "248_CA_1",
+      "action_type": "file an application in the prescribed manner to the Registrar for removing the name of the company from the register of companies on all or any of the grounds specified in sub-section (1)",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Without prejudice to the provisions of sub-section (1), a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up"
+    },
+    {
+      "activity_id": "248_CA_2",
+      "action_type": "shall also be obtained and enclosed with the application",
+      "obligated_party": "company",
+      "applicable_to": "a company regulated under a special Act",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that in the case of a company regulated under a special Act, approval of the regulatory body constituted or established under that Act shall also be obtained and enclosed with the application"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

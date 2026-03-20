@@ -1,0 +1,45 @@
+```json
+{
+  "batch_id": "the_companies_registration_of_charges_ru_R5",
+  "rule_no": "5",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "77_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 5 explicitly states that the provisions of Rule 4 shall apply 'mutatis mutandis' to the registration of charge under Section 79 (modification of charge). Rule 4 details the procedure for registering a charge under Section 77. Therefore, Rule 5 extends the procedural requirements of Rule 4 (which operationalises 77_CA_1) to the modification of charges. The core activity is the registration of particulars of a charge, which is the subject of 77_CA_1.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Apply the provisions of Rule 4, mutatis mutandis, to the registration of charge on any property acquired subject to such charge.",
+          "2. Apply the provisions of Rule 4, mutatis mutandis, to the modification of charge under Section 79 of the Act."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Applies to registration of charge on property acquired subject to a charge and modification of charge.",
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 79"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

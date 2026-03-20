@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_national_financial_reporting_authori_R9",
+  "rule_no": "9",
+  "document": "The National Financial Reporting Authority Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "132_CA_1",
+    "132_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Auditor — Report on Compliance with NFRA Directions — After receiving directions",
+    "action_type": "shall make the required improvements and send a report to the Authority explaining how it has complied with the directions made by the Authority",
+    "compliance_type": "event_based",
+    "obligated_party": "auditor",
+    "applicable_to": "An auditor who has been directed by the NFRA to take measures for improvement of audit quality.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Receipt of directions from NFRA",
+    "authority": "National Financial Reporting Authority",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Receipt of a direction from the NFRA to take measures for improvement of audit quality.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "132"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A direction must first be issued by the NFRA to the auditor under Rule 9(1). ENABLES: This report allows the NFRA to monitor the auditor's progress and take further action under Rule 9(3).",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "It shall be the duty of the auditor to make the required improvements and send a report to the Authority explaining how it has complied with the directions made by the Authority.",
+    "plain_language_summary": "If the National Financial Reporting Authority (NFRA) directs an auditor to improve their audit quality, the auditor must make those improvements and submit a report to the NFRA explaining how they have complied with the directions.",
+    "specific_actions": [
+      "1. Receive direction from the NFRA regarding required improvements to audit quality.",
+      "2. Implement the required improvements to audit processes, quality control, or audit reports as directed.",
+      "3. Prepare a report explaining in detail how the NFRA's directions have been complied with.",
+      "4. Send the compliance report to the NFRA."
+    ],
+    "source": "rules",
+    "source_rule": "9",
+    "source_document": "The National Financial Reporting Authority Rules, 2018",
+    "authorising_section": "132",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

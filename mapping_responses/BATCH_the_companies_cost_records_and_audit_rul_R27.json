@@ -1,0 +1,65 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R27",
+  "rule_no": "27",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities under Section 148 relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 27, however, specifies the detailed manner in which sales records must be maintained as part of the cost records. This is a new, specific obligation about record-keeping content that is not covered by the broader audit-related activities in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_15",
+    "activity_title": "Company — Maintain Detailed Sales Records — Ongoing",
+    "action_type": "shall maintain separate details of sales",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under Section 148.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing business operations involving sales of goods or provision of services.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148. ENABLES: Proper maintenance of these sales records is a prerequisite for the preparation of accurate cost statements and the subsequent cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Separate details of sales shall be maintained for domestic sales at control price, domestic sales at market price, export sales under advance license, export sales under other obligations, export sales at market price, and sales to related party or inter unit transfer. In case of services, details of domestic delivery or sales at control price, domestic delivery or sales at market price, export delivery or sales under advance license, export delivery or sales under other obligations, export delivery or sales under market price, and delivery or sales to related party or inter unit transfer. Such details shall be maintained separately for each plant or unit wise or service centre wise for total as well as per unit sales realisation.",
+    "plain_language_summary": "A company must maintain detailed and segregated records of its sales, categorizing them by type (e.g., domestic, export, related party) and pricing (e.g., control price, market price). This applies to both goods and services and must be done for each plant, unit, or service center, showing total and per-unit figures.",
+    "specific_actions": [
+      "1. Establish a system to record all sales transactions.",
+      "2. Categorize each sale of goods into: domestic at control price, domestic at market price, export under advance license, export under other obligations, export at market price, and sales to related party/inter-unit transfer.",
+      "3. Categorize each delivery or sale of services into: domestic at control price, domestic at market price, export under advance license, export under other obligations, export at market price, and delivery/sales to related party/inter-unit transfer.",
+      "4. Ensure these detailed sales records are maintained separately for each plant, unit, or service center.",
+      "5. For each category and location, maintain records for both total sales realization and per-unit sales realization."
+    ],
+    "source": "rules",
+    "source_rule": "27",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company must maintain detailed and segregated records of its sales, categorizing them by type (e.g., domestic, export, related party) and pricing (e.g., control price, market price). This applies to both goods and services and must be done for each plant, unit, or service center, showing total and per-unit figures."
+}

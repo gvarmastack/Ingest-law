@@ -1,0 +1,56 @@
+{
+  "batch_id": "the_iepf_accounting_audit_transfer_and_r_R10",
+  "rule_no": "10",
+  "document": "The Investor Education and Protection Fund Authority",
+  "sections_searched": [
+    "124",
+    "469"
+  ],
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "10",
+    "rule_title": "Returns and reports",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Investor Education and Protection Fund Authority",
+    "authorising_sections": [
+      "124",
+      "469"
+    ],
+    "full_text": "(1) The Authority shall furnish to the\nCentral Government at such time and in such form and manner as\nmay be specified or as the Central Government may direct, such\nreturns and statements and such particulars with regard to its activity.\n(2) Without prejudice to the provisions of sub-rule (1), the Authority\nshall, within one hundred and eighty days after the end of each\nfinancial year, submit to the Central Government a report in such\nform, as may be specified, giving a true and full account of its\nactivities during the previous financial year.",
+    "compliance_signals": [
+      "(1) The Authority shall furnish to the",
+      "shall, within one hundred and eighty days after the end of each"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within one hundred and eighty days",
+        "amount": "one hundred and eighty",
+        "unit": "day",
+        "basis": "after the end of each\nfinancial year, submit to the Central Government a report "
+      }
+    ],
+    "form_references": [
+      "AND"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 561
+}

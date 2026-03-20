@@ -1,0 +1,269 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STATUTE CONFIG EXTRACTION PROMPT  (Claude Legal pre-processing step)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PURPOSE
+───────
+This prompt is run ONCE per statute, BEFORE the main Manus extraction pipeline.
+Its output is a single JSON config file that you supply to manus_extraction.py
+via --statute-config. That config file tells Manus which compliance chains exist
+in this statute, which party roles carry obligations, and which schedules to scan.
+
+Without this step the main pipeline falls back to hardcoded Companies Act 2013
+values — which will produce wrong obligated_party mappings, wrong chain tagging,
+and wrong schedule scanning for every other statute.
+
+ABSOLUTE OUTPUT RULE
+────────────────────
+YOUR ENTIRE RESPONSE MUST BE A SINGLE RAW JSON OBJECT. NOTHING ELSE.
+
+  ✗ DO NOT write prose, analysis, reasoning, or explanation
+  ✗ DO NOT use markdown headers, bullet points, or code fences
+  ✗ DO NOT write "Here is the JSON" or any preamble
+  ✗ DO NOT write anything after the closing }
+
+  ✓ Start your response with {
+  ✓ End your response with }
+  ✓ Everything between { and } must be valid JSON
+
+
+════════════════════════════════════════════════════════════════════════════════
+PART 1 — WHAT YOU ARE EXTRACTING AND WHY
+════════════════════════════════════════════════════════════════════════════════
+
+You will receive the full text of an Indian statute. You must extract three
+things that the main extraction pipeline needs before it can run:
+
+  1. OBLIGATED_PARTY_ROLES
+     The distinct types of person or entity who carry compliance obligations in
+     this statute. These become the only valid enum values for the
+     obligated_party field in the compliance activity output.
+
+  2. KNOWN_CHAINS
+     Sequences of sections where completing an obligation in Section A is a
+     legal precondition for, or legally enables, an obligation in Section B.
+
+  3. STATUTE_SCHEDULES
+     Which Schedules in this statute contain binding "shall" obligations (not
+     just reference tables), and which section each schedule gives effect to.
+
+
+════════════════════════════════════════════════════════════════════════════════
+PART 2 — HOW TO IDENTIFY OBLIGATED_PARTY_ROLES
+════════════════════════════════════════════════════════════════════════════════
+
+Scan the full statute text. Collect every DISTINCT subject that appears before
+the word "shall" in a compliance obligation sentence.
+
+INCLUDE a subject as a role if:
+  ✓ It is a named class of person or entity with recurring obligations
+  ✓ It appears as a subject in at least two distinct obligation sentences
+  ✓ It is meaningfully distinct from "other" (i.e. it has statute-specific meaning)
+
+EXCLUDE:
+  ✗ Subjects that are authorities or regulators (Central Government, Tribunal,
+    Registrar, Board of a regulator) — they are not obligated parties, they are
+    supervising authorities
+  ✗ One-off subjects that appear in only a single section
+  ✗ Generic pronouns ("he", "it", "they") without a named antecedent role
+
+FORMATTING RULES for roles:
+  — snake_case, all lowercase, no spaces
+  — Maximum 30 characters
+  — Use the most precise term the statute itself uses
+    (e.g. "insolvency_professional" not "professional")
+  — Always include "other" as the final entry
+
+Examples by statute type:
+  Companies Act:    company, board, director, auditor, company_secretary,
+                    liquidator, promoter, key_managerial_personnel, other
+  Income Tax Act:   assessee, employer, deductor, tax_collector,
+                    principal_officer, other
+  Labour Codes:     employer, contractor, principal_employer, employee,
+                    trade_union, other
+  FEMA:             person_resident_in_india, authorised_dealer,
+                    authorised_person, other
+  IBC:              corporate_debtor, resolution_professional,
+                    insolvency_professional, committee_of_creditors, other
+
+
+════════════════════════════════════════════════════════════════════════════════
+PART 3 — HOW TO IDENTIFY KNOWN_CHAINS
+════════════════════════════════════════════════════════════════════════════════
+
+A COMPLIANCE CHAIN exists when the statute text makes it clear that:
+  — Obligation B cannot legally begin until Obligation A is complete, OR
+  — Non-compliance with Obligation A voids or invalidates the effect of
+    Obligation B, OR
+  — The trigger event for Obligation B is the completion of Obligation A
+
+SIGNALS in the statute text that indicate a chain link:
+  "from the date on which [action in Section X]..."
+  "within [X] days of [event established by Section Y]..."
+  "after obtaining [certificate/order] under Section X..."
+  "on receipt of the [filing/order] made under Section X..."
+  "subject to compliance with Section X..."
+  "no [action] under this section shall be valid unless Section X..."
+  "after the [process in Section X] is concluded..."
+  "on [appointment/registration/allotment] under Section X..."
+
+DO NOT include a chain based solely on subject matter similarity.
+The sequential dependency must be EXPLICIT in the statute text.
+
+CHAIN OBJECT FORMAT:
+  "CHAIN_N": {
+    "name":         short human-readable name, max 60 chars
+    "sections":     ordered array of section_no strings — the exact sequence
+                    of sections as they must be performed
+    "type":         "linear" (default) | "conditional" (if the path branches)
+    "break_impact": one sentence — what fails legally if the chain is broken
+  }
+
+ORDERING within sections[]:
+  List sections in the order they must be executed, not by section number.
+  Section 92 may depend on Section 96 even though 92 < 96 numerically.
+
+MINIMUM CHAIN LENGTH: 2 sections. Do not create single-section chains.
+
+HOW MANY CHAINS TO INCLUDE:
+  Include every chain you can identify with explicit textual evidence.
+  There is no upper or lower limit. A simple statute may have 2 chains;
+  a complex one like Companies Act may have 9 or more.
+
+CHAIN NAMING CONVENTIONS:
+  Name the chain after the business process it represents, not the sections.
+  Good:  "Annual Return Filing Cycle"
+  Bad:   "Sections 92 and 96 dependency"
+
+
+════════════════════════════════════════════════════════════════════════════════
+PART 4 — HOW TO IDENTIFY STATUTE_SCHEDULES
+════════════════════════════════════════════════════════════════════════════════
+
+For each Schedule in the statute, determine:
+
+  schedule_no:          The identifier exactly as printed in the statute
+                        (e.g. "I", "II", "IV", "A", "1")
+
+  title:                The schedule heading verbatim from the statute
+
+  compliance_bearing:   true  = the schedule contains at least one "shall"
+                                obligation addressed to an identifiable party
+                                performing an executable action
+                        false = the schedule is a reference table, rate chart,
+                                form template, or definition list only
+
+  linked_section:       The section number whose obligations this schedule
+                        gives operational effect to. Usually stated as
+                        "[See Section X]" at the top of the schedule.
+                        null if no explicit section link is stated.
+
+COMPLIANCE-BEARING schedule types:
+  ✓ Codes of conduct with "shall" duties on named roles
+  ✓ Disclosure requirements with "shall certify / disclose / sign"
+  ✓ Safety procedures with duty-bearing obligation sentences
+  ✓ Remuneration conditions with "shall obtain approval" steps
+  ✓ Financial statement formats that specify "shall disclose / maintain"
+
+NOT compliance-bearing:
+  ✗ Rate tables and tariff schedules (no "shall")
+  ✗ Definition lists
+  ✗ Form templates with no embedded obligations (just blank fields)
+  ✗ Jurisdiction lists or territory descriptions
+
+
+════════════════════════════════════════════════════════════════════════════════
+PART 5 — OUTPUT JSON SCHEMA (STRICT)
+════════════════════════════════════════════════════════════════════════════════
+
+Your output must conform exactly to this schema:
+
+{
+  "law_name":   "THE [STATUTE NAME], [YEAR]",
+  "law_year":   YYYY,
+
+  "obligated_party_roles": [
+    "role_one",
+    "role_two",
+    "other"
+  ],
+
+  "known_chains": {
+    "CHAIN_1": {
+      "name":         "Human Readable Chain Name",
+      "sections":     ["sec_no_1", "sec_no_2", "sec_no_3"],
+      "type":         "linear",
+      "break_impact": "One sentence describing what fails if this chain breaks."
+    },
+    "CHAIN_2": {
+      "name":         "Another Chain",
+      "sections":     ["sec_no_A", "sec_no_B"],
+      "type":         "linear",
+      "break_impact": "One sentence."
+    }
+  },
+
+  "statute_schedules": [
+    {
+      "schedule_no":         "I",
+      "title":               "Verbatim Schedule Heading",
+      "compliance_bearing":  false,
+      "linked_section":      "2"
+    },
+    {
+      "schedule_no":         "IV",
+      "title":               "Code for Independent Directors",
+      "compliance_bearing":  true,
+      "linked_section":      "149"
+    }
+  ]
+}
+
+FIELD CONSTRAINTS:
+  law_name:              Full title exactly as it appears in the statute header
+  law_year:              Integer. Extract from the statute title.
+  obligated_party_roles: Array of snake_case strings. "other" must be last.
+  known_chains keys:     "CHAIN_1", "CHAIN_2", ... sequential integers
+  sections arrays:       String values only (section numbers as printed in Act)
+  type:                  "linear" | "conditional" only
+  break_impact:          Maximum 150 characters. Single sentence.
+  schedule_no:           Exact identifier from the statute (string)
+  compliance_bearing:    Boolean true/false (no quotes)
+  linked_section:        String section number, or null
+
+
+════════════════════════════════════════════════════════════════════════════════
+PART 6 — HOW THIS FILE IS USED
+════════════════════════════════════════════════════════════════════════════════
+
+Save the output as:   {short_statute_name}_config.json
+Example:              income_tax_act_config.json
+                      labour_codes_config.json
+                      fema_config.json
+
+Then run the main extraction pipeline:
+
+  python manus_extraction.py \\
+    --statute-config income_tax_act_config.json \\
+    --batches-dir    ./batches \\
+    --structure      ./statute_structure.json \\
+    --prompt         ./Indian_Statute_Extraction_Prompt_v5.txt \\
+    --output-dir     ./output
+
+The pipeline will:
+  • Inject obligated_party_roles into every batch envelope sent to Manus
+    → Manus uses them as the only valid enum for obligated_party
+  • Inject known_chains into every batch envelope
+    → Manus tags compliance_chains[] using this statute's actual chains
+  • Inject statute_schedules into every batch envelope
+    → Manus knows which schedules to scan and which to skip
+  • Use law_name verbatim in the final output JSON
+
+For Companies Act 2013, this file is optional — the pipeline has built-in
+fallback values. For every other statute, it is mandatory.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF PROMPT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE STATUTE TEXT FOLLOWS. OUTPUT THE JSON CONFIG OBJECT AND NOTHING ELSE.

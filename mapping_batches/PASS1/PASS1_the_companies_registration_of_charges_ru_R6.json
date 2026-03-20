@@ -1,0 +1,57 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_registration_of_charges_ru_R6",
+  "rule_no": "6",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "6",
+    "rule_title": "Certificate of registration",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_sections": [
+      "77",
+      "469"
+    ],
+    "rule_text_summary": "(1) Where a charge is registered with\nthe Registrar under sub-section (1) of Section 77 or section 78, he shall\nissue a certificate of registration of such charge in Form No. CHG-2.\n(2) Where the particulars of modification of charge is registered under\nsection 79, the Registrar shall issue a certificate of modification of\ncharge in Form No. CHG-3.\n(3) The certificate issued by the Registrar under sub-rule (1) and subrule (2) shall be conclusive evidence that the requirements of Chapter\nVI of the Act and the rules made thereunder as to registration of\ncreation or modification of charge, as the case may be, have been\ncomplied with.",
+    "compliance_signals": [
+      "the Registrar under sub-section (1) of Section 77 or section 78, he shall",
+      "section 79, the Registrar shall issue a certificate of modification of",
+      "(3) The certificate issued by the Registrar under sub-rule (1) and subrule (2) shall be conclusive evidence that the requirements of Chapter"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "77_CA_1",
+      "action_type": "to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such manner as may be prescribed, with the Registrar within thirty days of its creation",
+      "obligated_party": "company",
+      "applicable_to": "every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India,",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of its creation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "It shall be the duty of every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India, "
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

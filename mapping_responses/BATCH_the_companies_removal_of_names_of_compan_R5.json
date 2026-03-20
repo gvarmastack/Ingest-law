@@ -1,0 +1,45 @@
+{
+  "batch_id": "the_companies_removal_of_names_of_compan_R5",
+  "rule_no": "5",
+  "document": "Register of Companies) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "248_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 5 specifies the signing requirements for Form STK-2, which is the application form for removing a company's name. Candidate activity 248_CA_1 is the primary action of filing this application. Rule 5 directly operationalises the 'how' of this filing by defining who must sign the application, making it the most specific and direct match.",
+      "enrichment": {
+        "form_no": "Form STK 2",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [
+          "director"
+        ],
+        "attachments": [],
+        "procedure_steps": [
+          "1. The application in Form STK 2 shall be signed by a director duly authorised by the Board.",
+          "2. If the director does not have a registered digital signature certificate, a physical copy of the form shall be signed manually by the authorised director.",
+          "3. The manually signed physical copy shall be attached with the Form STK 2 during upload."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "248_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

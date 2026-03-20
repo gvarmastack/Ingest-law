@@ -1,0 +1,81 @@
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R18",
+  "rule_no": "18",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "20_CA_1",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "45_CA_1",
+    "56_CA_1",
+    "56_CA_2"
+  ],
+  "no_match_reason": "The provided candidate activities from sections 2, 3, 20, 42, 45, and 56 do not contain any obligations related to the issuance of debentures, appointment of debenture trustees, or creation of a Debenture Redemption Reserve as detailed in Rule 18. This rule creates new, specific obligations not present in the candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_71_(CD_1",
+    "activity_title": "Company — Comply with conditions for issuing secured debentures — Before issuance",
+    "action_type": "shall not issue secured debentures, unless it complies with the following conditions",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company issuing secured debentures",
+    "deadline_text": "shall not exceed ten years from the date of issue",
+    "deadline_days": 3650,
+    "frequency": "event_based",
+    "schedule_anchor": "date of issue",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. SH.12",
+      "filing_mode": null
+    },
+    "events": "Issuance of secured debentures",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "71"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with Section 71 of the Companies Act, 2013, which governs the issuance of debentures. ENABLES: The lawful issuance of secured debentures to investors.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that the following classes of companies may issue secured debentures for a period exceeding ten years but not exceeding thirty years, (i) Companies engaged in setting up of infrastructure projects; (ii) ‘Infrastructure Finance Companies’ as defined in clause (viia) of sub-direction (1) of direction 2 of Non-Banking Financial (Non-deposit accepting or holding) Companies Prudential Norms (Reserve Bank) Directions, 2007; [(iii) Infrastructure Debt Fund Non-Banking Financial Companies’ as defined in clause (b) of direction 3 of Infrastructure Debt Fund Non-Banking Financial Companies (Reserve Bank) Directions, 2011; (iv) Companies permitted by a Ministry or Department of the Central Government or by Reserve Bank of India or by the National Housing Bank or by any other statutory authority to issue debentures for a period exceeding ten years.]",
+      "Provided that in case of a non-banking financial company, the charge or mortgage under sub-clause (i) may be created on any movable property.",
+      "Provided further that in case of any issue of debentures by a Government company which is fully secured by the guarantee given by the Central Government or one or more State Government or by both, the requirement for creation of charge under this sub-rule shall not apply.",
+      "Provided also that in case of any loan taken by a subsidiary company from any bank or financial institution the charge or mortgage under this sub-rule may also be created on the properties or assets of the holding company.",
+      "Nothing contained in this rule shall apply to any amount received by a company against issue of commercial paper or any other similar instrument issued in accordance with the guidelines or regulations or"
+    ],
+    "obligation_text": "The company shall not issue secured debentures, unless it complies with the following conditions, namely:-\n    (a) An issue of secured debentures may be made, provided the date of its redemption shall not exceed ten years from the date of issue.",
+    "plain_language_summary": "Before issuing secured debentures, a company must comply with several conditions. These include ensuring the redemption date is not more than 10 years from issue (with exceptions for infrastructure companies), securing the debentures by creating a charge on assets, appointing a debenture trustee, and creating a Debenture Redemption Reserve (DRR).",
+    "specific_actions": [
+      "1. Ensure the redemption date of secured debentures does not exceed ten years from the issue date, unless the company falls into a specified exempt class (e.g., infrastructure companies).",
+      "2. Secure the debentures by creating a charge on the company's properties or assets, sufficient to cover the principal and interest.",
+      "3. Appoint one or more debenture trustees before issuing the letter of offer.",
+      "4. Obtain written consent from the appointed debenture trustee(s).",
+      "5. Execute a trust deed in Form No. SH.12 within three months of the issue's closure.",
+      "6. Create a Debenture Redemption Reserve (DRR) out of profits available for dividend distribution.",
+      "7. On or before April 30th each year, deposit or invest at least fifteen percent of the amount of debentures maturing during the year ending March 31st of the next year."
+    ],
+    "source": "rules",
+    "source_rule": "18",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "71",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before issuing secured debentures, a company must comply with several conditions. These include ensuring the redemption date is not more than 10 years from issue (with exceptions for infrastructure companies), securing the debentures by creating a charge on assets, appointing a debenture trustee, and creating a Debenture Redemption Reserve (DRR)."
+}

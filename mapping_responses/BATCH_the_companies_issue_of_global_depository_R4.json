@@ -1,0 +1,49 @@
+{
+  "batch_id": "the_companies_issue_of_global_depository_R4",
+  "rule_no": "4",
+  "document": "The Companies (Issue of Global Depository Receipts) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "41_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4 lays down the specific conditions for issuing depository receipts, which directly operationalises the activity in Section 41 of issuing depository receipts 'subject to such conditions, as may be prescribed'. The rule details the required Board resolution, shareholder approval, appointment of an overseas depository bank, and compliance oversight, which are the prescribed conditions for the activity in 41_CA_1.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. The Board of Directors shall pass a resolution authorising the company to issue depository receipts.",
+          "2. The company shall take prior approval of its shareholders by a special resolution to be passed at a general meeting.",
+          "3. Appoint an overseas depository bank to issue the depository receipts.",
+          "4. Keep the underlying shares in the custody of a domestic custodian bank.",
+          "5. Ensure all applicable provisions of the Scheme and RBI rules/regulations/guidelines are complied with.",
+          "6. Appoint a merchant banker or a practising chartered accountant or a practising cost accountant or a practising company secretary to oversee all compliances.",
+          "7. Place the compliance report from the appointed professional at the Board meeting held immediately after the issue formalities are closed."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that a special resolution passed under section 62 for issue of shares underlying the depository receipts, shall be deemed to be a special resolution for the purpose of section 41 as well.",
+          "Provided that the committee of the Board of directors referred to above shall have at least one independent director in case the company is required to have independent directors."
+        ],
+        "dependencies_revealed": [
+          "section 62"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

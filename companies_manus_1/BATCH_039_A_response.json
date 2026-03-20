@@ -1,0 +1,452 @@
+{
+  "batch_id": "BATCH_039_A",
+  "batch_no": 39.1,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "179",
+      "compliance_activities": [
+        {
+          "activity_id": "179_CA_1",
+          "activity_title": "Board — Exercise powers via Board Resolution — Per meeting",
+          "action_type": "shall exercise the following powers on behalf of the company by means of resolutions passed at meetings of the Board, namely:—",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "The Board of Directors of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "meetings of the Board",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the Board may, by a resolution passed at a meeting, delegate to any committee of directors, the managing director, the manager or any other principal officer of the company or in the case of a branch office of the company, the principal officer of the branch office, the powers specified in clauses (d) to (f) on such conditions as it may specify:",
+            "Provided further that the acceptance by a banking company in the ordinary course of its business of deposits of money from the public repayable on demand or otherwise and withdrawable by cheque, draft, order or otherwise, or the placing of monies on deposit by a banking company with another banking company on such conditions as the Board may prescribe, shall not be deemed to be a borrowing of monies or, as the case may be, a making of loans by a banking company within the meaning of this section."
+          ],
+          "obligation_text": "The Board of Directors of a company shall exercise the following powers on behalf of the company by means of resolutions passed at meetings of the Board, namely:—",
+          "plain_language_summary": "The Board of Directors is required to exercise certain key powers only by passing resolutions at a formal Board meeting. These powers include making calls on shares, authorizing buy-backs, issuing securities, borrowing money, investing funds, granting loans, approving financial statements, and approving major strategic decisions like mergers or acquisitions. This ensures that significant corporate actions are formally deliberated and approved by the entire Board.",
+          "specific_actions": [
+            "1. Convene a formal Board meeting to consider any of the powers listed in Section 179(3).",
+            "2. Pass a resolution at the meeting to approve the specific action (e.g., borrowing monies, approving financial statements).",
+            "3. Ensure the resolution is properly recorded in the minutes of the meeting.",
+            "4. Note that powers related to borrowing, investing, and loans may be delegated to a committee or specific officers by passing a separate Board resolution."
+          ],
+          "dependency_explanation": "REQUIRES: A properly convened Board meeting must be held. ENABLES: This resolution is a legal prerequisite for the company to execute key financial and strategic actions, such as borrowing funds (clause d), approving the annual financial statements (clause g), or issuing new shares (clause c)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "181",
+      "compliance_activities": [
+        {
+          "activity_id": "181_CA_1",
+          "activity_title": "Company — Obtain General Meeting approval for large charitable contributions — Event-based",
+          "action_type": "shall be required for such contribution in case any amount the aggregate of which, in any financial year, exceed five per cent. of its average net profits for the three immediately preceding financial years.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "prior permission",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company in general meeting",
+          "form_reference": null,
+          "events": "in case any amount the aggregate of which, in any financial year, exceed five per cent. of its average net profits for the three immediately preceding financial years.",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that prior permission of the company in general meeting shall be required for such contribution in case any amount the aggregate of which, in any financial year, exceed five per cent. of its average net profits for the three immediately preceding financial years.",
+          "plain_language_summary": "If a company intends to make charitable contributions in a financial year that total more than 5% of its average net profits from the last three years, it must first obtain approval from its shareholders in a general meeting. The Board can approve contributions below this threshold without shareholder permission.",
+          "specific_actions": [
+            "1. Calculate the company's average net profits for the three immediately preceding financial years.",
+            "2. Determine the 5% threshold based on this average.",
+            "3. Track the aggregate amount of charitable contributions made during the current financial year.",
+            "4. If a proposed contribution will cause the total to exceed the 5% threshold, convene a general meeting to seek shareholder approval before making the contribution."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have proposed a charitable contribution that exceeds the statutory limit. ENABLES: Allows the company to legally make the large contribution."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "181_UE_1",
+          "trigger": "Charitable contribution exceeds 5% of average net profits",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "in case any amount the aggregate of which, in any financial year, exceed five per cent. of its average net profits for the three immediately preceding financial years.",
+          "linked_activity_id": "181_CA_1",
+          "response_window": "prior permission"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "183",
+      "compliance_activities": [
+        {
+          "activity_id": "183_CA_1",
+          "activity_title": "Company — Disclose National Defence Fund contributions in P&L Account — Yearly",
+          "action_type": "shall disclose in its profits and loss account the total amount or amounts contributed by it to the Fund referred to in sub-section (1) during the financial year to which the amount relates.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "close of financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "during the financial year",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every company shall disclose in its profits and loss account the total amount or amounts contributed by it to the Fund referred to in sub-section (1) during the financial year to which the amount relates.",
+          "plain_language_summary": "Every company that contributes to the National Defence Fund or another similar fund approved by the Central Government must disclose the total amount of such contributions in its Profit and Loss Account for that financial year. This ensures transparency to shareholders and the public regarding the company's support for national defence.",
+          "specific_actions": [
+            "1. Track all contributions made to the National Defence Fund or other approved funds during the financial year.",
+            "2. Calculate the total aggregate amount contributed.",
+            "3. Ensure this total amount is specifically disclosed as a line item or in the notes to the Profit and Loss Account when preparing the annual financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have made a contribution to the National Defence Fund. The disclosure is part of the annual financial statements, which are approved by the Board under Section 134. ENABLES: Fulfills the transparency requirement for such contributions."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "183_SE_1",
+          "event_name": "Preparation of Annual Profit and Loss Account",
+          "category": "Financial Year Close",
+          "calendar_anchor": "close of financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "during the financial year to which the amount relates.",
+          "linked_activity_id": "183_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "189",
+      "compliance_activities": [
+        {
+          "activity_id": "189_CA_1",
+          "activity_title": "Company — Maintain Register of contracts with interested directors — Ongoing",
+          "action_type": "shall keep one or more registers giving separately the particulars of all contracts or arrangements to which sub-section (2) of section 184 or section 188 applies, in such manner and containing such particulars as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "all contracts or arrangements to which sub-section (2) of section 184 or section 188 applies",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "189_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "for the sale, purchase or supply of any goods, materials or services if the value of such goods and materials or the cost of such services does not exceed five lakh rupees in the aggregate in any year; or",
+            "by a banking company for the collection of bills in the ordinary course of its business."
+          ],
+          "obligation_text": "Every company shall keep one or more registers giving separately the particulars of all contracts or arrangements to which sub-section (2) of section 184 or section 188 applies, in such manner and containing such particulars as may be prescribed and after entering the particulars, such register or registers shall be placed before the next meeting of the Board and signed by all the directors present at the meeting.",
+          "plain_language_summary": "Every company must maintain a formal register to record the details of any contracts or arrangements where a director has a personal interest (as defined in Sec 184) or which are related party transactions (as defined in Sec 188). This register must be kept updated and is a key tool for ensuring corporate governance and transparency regarding potential conflicts of interest.",
+          "specific_actions": [
+            "1. Procure or create a register in the prescribed format for recording director's interests and related party transactions.",
+            "2. Whenever the company enters into a contract covered by Sec 184(2) or Sec 188, enter the prescribed particulars into this register.",
+            "3. Ensure the register is kept at the company's registered office."
+          ],
+          "dependency_explanation": "REQUIRES: The company entering into a contract or arrangement where a director is interested or which qualifies as a related party transaction. ENABLES: The register to be placed before the Board for signing (189_CA_2) and made available for inspection (189_CA_4, 189_CA_5)."
+        },
+        {
+          "activity_id": "189_CA_2",
+          "activity_title": "Company — Place Register of contracts before Board for signing — Per meeting",
+          "action_type": "such register or registers shall be placed before the next meeting of the Board and signed by all the directors present at the meeting.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "before the next meeting of the Board",
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "Board Meeting",
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": "after entering the particulars",
+          "event_type": "scheduled",
+          "depends_on": [
+            "189_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall keep one or more registers giving separately the particulars of all contracts or arrangements to which sub-section (2) of section 184 or section 188 applies, in such manner and containing such particulars as may be prescribed and after entering the particulars, such register or registers shall be placed before the next meeting of the Board and signed by all the directors present at the meeting.",
+          "plain_language_summary": "After any new entry is made in the register of interested-director contracts, the register must be presented at the very next Board meeting. All directors present at that meeting are required to sign the register, confirming they have taken note of the entries.",
+          "specific_actions": [
+            "1. After updating the register with a new contract, add 'Signing of Register under Sec 189' to the agenda of the next Board meeting.",
+            "2. Physically place the updated register on the table at the Board meeting.",
+            "3. Ensure all directors who attended the meeting sign the register before the meeting concludes."
+          ],
+          "dependency_explanation": "REQUIRES: A new entry must have been made in the register of contracts (189_CA_1). ENABLES: Fulfills the requirement for Board oversight and acknowledgment of related party transactions."
+        },
+        {
+          "activity_id": "189_CA_3",
+          "activity_title": "Director/KMP — Disclose interest in other associations — Within 30 days of appointment/relinquishment",
+          "action_type": "shall, within a period of thirty days of his appointment, or relinquishment of his office, as the case may be, disclose to the company the particulars specified in sub-section (1) of section 184 relating to his concern or interest in the other associations which are required to be included in the register under that sub-section or such other information relating to himself as may be prescribed.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "Every director or key managerial personnel",
+          "deadline_text": "within a period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "of his appointment, or relinquishment of his office",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every director or key managerial personnel shall, within a period of thirty days of his appointment, or relinquishment of his office, as the case may be, disclose to the company the particulars specified in sub-section (1) of section 184 relating to his concern or interest in the other associations which are required to be included in the register under that sub-section or such other information relating to himself as may be prescribed.",
+          "plain_language_summary": "Every director and Key Managerial Personnel (KMP) must inform the company of their interests in other firms, companies, or associations. This disclosure must be made within 30 days of their appointment and also within 30 days of leaving their office. This information is used to maintain the company's register of interested directors.",
+          "specific_actions": [
+            "1. Upon appointment as a Director or KMP, identify all personal interests or concerns in other entities as per Section 184(1).",
+            "2. Prepare a formal disclosure notice containing these particulars.",
+            "3. Submit this disclosure to the company within 30 days of the appointment date.",
+            "4. Repeat the process by submitting a final disclosure within 30 days of relinquishing office."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment or relinquishment of office by a director or KMP. ENABLES: The company to maintain an accurate register of director's interests as required by Section 189(1)."
+        },
+        {
+          "activity_id": "189_CA_4",
+          "activity_title": "Company — Keep Register of contracts open for member inspection — Ongoing",
+          "action_type": "shall be open for inspection at such office during business hours and extracts may be taken therefrom, and copies thereof as may be required by any member of the company shall be furnished by the company to such extent, in such manner, and on payment of such fees as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The register referred to in sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "required by any member of the company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "189_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The register referred to in sub-section (1) shall be kept at the registered office of the company and it shall be open for inspection at such office during business hours and extracts may be taken therefrom, and copies thereof as may be required by any member of the company shall be furnished by the company to such extent, in such manner, and on payment of such fees as may be prescribed.",
+          "plain_language_summary": "The company must make the register of interested-director contracts available for inspection by any member at its registered office during business hours. Members are also entitled to take extracts or request copies of the register, for which the company may charge a prescribed fee.",
+          "specific_actions": [
+            "1. Ensure the register is physically present at the registered office.",
+            "2. Allow any member who requests inspection to view the register during business hours.",
+            "3. Upon receiving a request for a copy from a member, provide the copy in the prescribed manner and time, after collecting any prescribed fees."
+          ],
+          "dependency_explanation": "REQUIRES: The register must be maintained by the company (189_CA_1). ENABLES: Provides a mechanism for shareholder oversight of related party transactions."
+        },
+        {
+          "activity_id": "189_CA_5",
+          "activity_title": "Company — Produce Register of contracts at AGM — Yearly",
+          "action_type": "shall also be produced at the commencement of every annual general meeting of the company and shall remain open and accessible during the continuance of the meeting to any person having the right to attend the meeting.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The register to be kept under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "at the commencement of every annual general meeting of the company",
+          "event_type": "scheduled",
+          "depends_on": [
+            "189_CA_1",
+            "96_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The register to be kept under this section shall also be produced at the commencement of every annual general meeting of the company and shall remain open and accessible during the continuance of the meeting to any person having the right to attend the meeting.",
+          "plain_language_summary": "The company is required to produce its register of interested-director contracts at the start of every Annual General Meeting (AGM). The register must be kept open and accessible for inspection by any person attending the meeting for the entire duration of the AGM.",
+          "specific_actions": [
+            "1. Ensure the register of contracts is brought to the venue of the Annual General Meeting.",
+            "2. At the commencement of the AGM, announce that the register is available for inspection.",
+            "3. Keep the register accessible to attendees throughout the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The register must be maintained (189_CA_1) and the AGM must be held (96_CA_1). ENABLES: Allows shareholders and other attendees to inspect the register at the AGM."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "189_SE_1",
+          "event_name": "Annual General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "annual general meeting",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "at the commencement of every annual general meeting of the company",
+          "linked_activity_id": "189_CA_5"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "189_UE_1",
+          "trigger": "Appointment or relinquishment of office by Director/KMP",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "of his appointment, or relinquishment of his office",
+          "linked_activity_id": "189_CA_3",
+          "response_window": "within a period of thirty days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "189_PEN_1",
+          "related_activity_id": "189_CA_3",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Every director who fails to comply with the provisions of this section and the rules made thereunder shall be liable to a penalty of twenty-five thousand rupees.",
+          "penalty_summary": "Any director who fails to comply with the disclosure requirements of this section is liable for a flat penalty of ₹25,000."
+        }
+      ]
+    },
+    {
+      "section_no": "190",
+      "compliance_activities": [
+        {
+          "activity_id": "190_CA_1",
+          "activity_title": "Company — Keep copy of MD/WTD service contracts at registered office — Ongoing",
+          "action_type": "shall keep at its registered office,— (a) where a contract of service with a managing or whole-time director is in writing, a copy of the contract; or (b) where such a contract is not in writing, a written memorandum setting out its terms.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "contract of service with a managing or whole-time director",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "190_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [
+            "The provisions of this section shall not apply to a private company."
+          ],
+          "obligation_text": "Every company shall keep at its registered office,— (a) where a contract of service with a managing or whole-time director is in writing, a copy of the contract; or (b) where such a contract is not in writing, a written memorandum setting out its terms.",
+          "plain_language_summary": "Every public company must keep a copy of the service contract for its Managing Director (MD) or Whole-Time Director (WTD) at its registered office. If the contract is not in writing, a written memorandum detailing its terms must be created and kept instead. This rule does not apply to private companies.",
+          "specific_actions": [
+            "1. Upon appointing a MD or WTD, obtain a copy of their written service contract.",
+            "2. If the contract is not in writing, prepare a detailed memorandum of its terms.",
+            "3. File the copy of the contract or the memorandum at the company's registered office.",
+            "4. Ensure the document remains at the registered office for the duration of the director's employment."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment of a Managing or Whole-Time Director. ENABLES: The contract to be made available for inspection by members (190_CA_2)."
+        },
+        {
+          "activity_id": "190_CA_2",
+          "activity_title": "Company — Allow member inspection of MD/WTD contracts — Ongoing",
+          "action_type": "shall be open to inspection by any member of the company without payment of fee.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The copies of the contract or the memorandum kept under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "inspection by any member of the company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "190_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "The provisions of this section shall not apply to a private company."
+          ],
+          "obligation_text": "The copies of the contract or the memorandum kept under sub-section (1) shall be open to inspection by any member of the company without payment of fee.",
+          "plain_language_summary": "A public company must allow any of its members to inspect the service contracts or memorandums of its Managing and Whole-Time Directors. This inspection must be provided free of charge. This rule does not apply to private companies.",
+          "specific_actions": [
+            "1. Upon receiving a request from a member to inspect an MD/WTD's service contract, verify their membership.",
+            "2. Make the contract or memorandum available for their inspection at the registered office.",
+            "3. Do not charge any fee for this inspection."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have the contract or memorandum available at its registered office (190_CA_1). ENABLES: Shareholder oversight of the terms of employment for key executive directors."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "190_PEN_1",
+          "related_activity_id": "190_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the provisions of sub-section (1) or sub-section (2), the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees for each default.",
+          "penalty_summary": "If the company fails to keep or allow inspection of the contracts, it faces a penalty of ₹25,000, and every officer in default faces a penalty of ₹5,000."
+        },
+        {
+          "penalty_id": "190_PEN_2",
+          "related_activity_id": "190_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 5000,
+          "fine_max_inr": 5000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the provisions of sub-section (1) or sub-section (2), the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees for each default.",
+          "penalty_summary": "If the company fails to keep or allow inspection of the contracts, every officer in default faces a penalty of ₹5,000."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

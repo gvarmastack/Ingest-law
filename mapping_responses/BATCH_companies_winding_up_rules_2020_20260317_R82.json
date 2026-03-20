@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R82",
+  "rule_no": "82",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_75",
+    "activity_title": "Company Liquidator — Deposit Securities with Bank — As soon as they come into hands",
+    "action_type": "shall, as soon as they come into the hands of the Company Liquidator, be deposited by him with the bank",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "as soon as they come into the hands of the Company Liquidator",
+    "deadline_days": null,
+    "frequency": null,
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Receipt of bills, cheques, hundies, notes and other securities payable to the company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must have come into possession of securities payable to the company. ENABLES: This action ensures the proceeds from these securities are realized and credited to the company's special bank account.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "All bills, cheques, hundies, notes and other securities payable to the company or to the Company Liquidator thereof shall, as soon as they come into the hands of the Company Liquidator, be deposited by him with the bank for the purpose of being presented for acceptance and payment or for payment only, as the case may be and the proceeds when realised shall be credited by the bank to the special bank account.",
+    "plain_language_summary": "The Company Liquidator must deposit all securities like cheques, bills, and notes with the designated bank as soon as they are received. This is done so the bank can process them for payment and credit the realized funds into the company's special bank account.",
+    "specific_actions": [
+      "1. Take possession of any bills, cheques, hundies, notes, or other securities payable to the company.",
+      "2. As soon as these securities are received, deposit them with the designated bank.",
+      "3. Ensure the bank is instructed to present the securities for acceptance and payment.",
+      "4. Verify that the realized proceeds are credited by the bank to the special bank account."
+    ],
+    "source": "rules",
+    "source_rule": "82",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Company Liquidator must deposit all securities like cheques, bills, and notes with the designated bank as soon as they are received. This is done so the bank can process them for payment and credit the realized funds into the company's special bank account."
+}

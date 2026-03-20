@@ -1,0 +1,55 @@
+{
+  "batch_id": "the_companies_issue_of_global_depository_R8",
+  "rule_no": "8",
+  "document": "The Companies (Issue of Global Depository Receipts) Rules,",
+  "sections_searched": [
+    "41"
+  ],
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "8",
+    "rule_title": "Depository receipts prior to commencement",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Issue of Global Depository Receipts) Rules,",
+    "authorising_sections": [
+      "41"
+    ],
+    "full_text": "(1) A company\nwhich has issued depository receipts prior to commencement of these\nrules shall comply with the requirements under these rules within six\nmonths of such commencement.\n(2) Any issue of depository receipts after six months of commencement\nof these rules shall be in accordance with the requirements of these\nrules.",
+    "compliance_signals": [
+      "rules shall comply with the requirements under these rules within six",
+      "of these rules shall be in accordance with the requirements of these"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within six\nmonths",
+        "amount": "six",
+        "unit": "month",
+        "basis": "of such commencement."
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "41_CA_1",
+      "action_type": "issue depository receipts in any foreign country in such manner, and subject to such conditions, as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company may, after passing a special resolution in its general meeting, issue depository receipts in any foreign country in such manner, and subject to such conditions, as may be prescribed.",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 454
+}

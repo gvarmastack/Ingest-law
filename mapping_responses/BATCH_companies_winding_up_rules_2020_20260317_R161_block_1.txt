@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R161",
+  "rule_no": "161",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activity 469_CA_1 relates to the Central Government's obligation to lay rules before Parliament, which is not a private party obligation. Rule 161 imposes a specific filing obligation on the Company Liquidator, which is a private party. Since there is no candidate activity for the liquidator's action, this rule creates a new activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — File Disclaimer with Tribunal and Registrar — Upon making a disclaimer",
+    "action_type": "shall file a disclaimer in Tribunal and file a copy with the Registrar of Companies",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator making a disclaimer",
+    "deadline_text": "forthwith",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Disclaimer of a leasehold interest",
+    "authority": "Tribunal, Registrar of Companies",
+    "form_reference": {
+      "form_no": "Form WIN 85, Form WIN 86",
+      "filing_mode": null
+    },
+    "events": "A disclaimer is made by the Company Liquidator, particularly for a leasehold interest.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision by the Company Liquidator to disclaim property. ENABLES: Makes the disclaimer legally operative and notifies interested parties and the Registrar.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Every disclaimer shall be filed in Tribunal by the Company Liquidator and shall not be operative until it is so filed and where the disclaimer is in respect of a leasehold interest, it shall be filed in Tribunal forthwith; the notice of the filing of the disclaimer shall be given to the persons interested in the property; the disclaimer shall contain particulars of the interest disclaimed and a statement of the persons to whom notice of the disclaimer has been given; a disclaimer shall be in Form WIN 85, and a notice of disclaimer in Form WIN 86, and where a disclaimer has been filed in Tribunal, the Company Liquidator shall file a copy thereof with the Registrar of Companies.",
+    "plain_language_summary": "The Company Liquidator must file any disclaimer of property with the Tribunal using Form WIN 85 to make it effective. For leasehold interests, this must be done 'forthwith'. The liquidator must also notify interested parties using Form WIN 86 and file a copy of the disclaimer with the Registrar of Companies.",
+    "specific_actions": [
+      "1. Prepare the disclaimer in Form WIN 85, including particulars of the interest being disclaimed.",
+      "2. File the disclaimer (Form WIN 85) with the Tribunal. If it is for a leasehold interest, file it 'forthwith'.",
+      "3. Prepare a notice of disclaimer in Form WIN 86.",
+      "4. Give the notice of disclaimer (Form WIN 86) to all persons interested in the property.",
+      "5. After filing with the Tribunal, file a copy of the disclaimer with the Registrar of Companies."
+    ],
+    "source": "rules",
+    "source_rule": "161",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

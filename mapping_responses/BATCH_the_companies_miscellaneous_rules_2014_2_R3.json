@@ -1,0 +1,64 @@
+{
+  "batch_id": "the_companies_miscellaneous_rules_2014_2_R3",
+  "rule_no": "3",
+  "document": "The Companies (Miscellaneous) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "455_CA_1",
+    "464_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided candidates do not match the core obligation of this rule. 455_CA_1 is about a dormant company RETAINING its status, not APPLYING for it. 464_CA_1 is about the formation of associations/partnerships. 469_CA_1 is about laying rules before Parliament. Rule 3 creates a new, distinct obligation for a company to apply for dormant status, which is not present in the candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_455_(R2_1",
+    "activity_title": "Company — Apply for Status of Dormant Company — After passing a special resolution",
+    "action_type": "shall make an application to the authority in Form MSC-1",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company eligible under the conditions of Rule 3",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form MSC-1",
+      "filing_mode": "electronic"
+    },
+    "events": "Company decides to obtain dormant status.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "455"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must pass a special resolution or get consent from 3/4th of shareholders. It must also meet eligibility criteria (no pending investigations, prosecutions, outstanding loans without lender consent, etc.) as per the provisos of this rule. The application is made under the provisions of Section 455. ENABLES: Successfully obtaining dormant status, which then requires ongoing compliance to maintain that status.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Provided that if there is any outstanding unsecured loan, the company may apply under this rule after obtaining concurrence of the lender"
+    ],
+    "obligation_text": "For the purposes of sub-section (1) of section 455, a company may make an application in Form MSC-1 along with such fee as provided in the Companies (Registration Offices and Fees) Rules, 2014 to the Registrar for obtaining the status of a Dormant Company in accordance with the provisions of section 455 after passing a special resolution to this effect in the general meeting of the company or after issuing a notice to all the shareholders of the company for this purpose and obtaining consent of at least 3/4th shareholders (in value):",
+    "plain_language_summary": "A company can apply to the Registrar to become a 'Dormant Company' by filing Form MSC-1. Before applying, the company must either pass a special resolution in a general meeting or get consent from shareholders holding at least 3/4ths of the value. The company must meet several eligibility conditions, such as having no ongoing investigations, no outstanding statutory dues, and no disputes in management.",
+    "specific_actions": [
+      "1. Verify eligibility to apply for dormant status as per the provisos in Rule 3 (e.g., no pending inquiries, no outstanding statutory dues).",
+      "2. If there is an outstanding unsecured loan, obtain the concurrence of the lender.",
+      "3. Pass a special resolution in a general meeting OR issue a notice and obtain consent from at least 3/4th of shareholders by value.",
+      "4. Prepare the application in Form MSC-1.",
+      "5. Pay the prescribed fee as per the Companies (Registration Offices and Fees) Rules, 2014.",
+      "6. File Form MSC-1 with the Registrar."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Miscellaneous) Rules, 2014",
+    "authorising_section": "455",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company can apply to the Registrar to become a 'Dormant Company' by filing Form MSC-1. Before applying, the company must either pass a special resolution in a general meeting or get consent from shareholders holding at least 3/4ths of the value. The company must meet several eligibility conditions, such as having no ongoing investigations, no outstanding statutory dues, and no disputes in management."
+}

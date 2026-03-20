@@ -1,0 +1,151 @@
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R14",
+  "rule_no": "14",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1"
+  ],
+  "no_match_reason": "Rule 14 creates new obligations for directors and companies related to disqualification notifications (Forms DIR-8 and DIR-9) that are not present in the candidate activities. The candidates cover general appointment, DIN application, and consent, but none specifically address the proactive reporting of disqualification as mandated by this rule.",
+  "creates_new_activity": true,
+  "new_activity": [
+    {
+      "activity_id": null,
+      "activity_title": "Director — Inform Company of Disqualification — Before appointment or re-appointment",
+      "action_type": "shall inform to the company concerned about his disqualification under sub-section (1) or sub-section (2) of section 164, if any, in Form DIR-8",
+      "compliance_type": "event_based",
+      "obligated_party": "director",
+      "applicable_to": "Every director",
+      "deadline_text": "before he is appointed or re-appointed",
+      "deadline_days": null,
+      "frequency": "event_based",
+      "schedule_anchor": "Appointment or re-appointment",
+      "authority": null,
+      "form_reference": {
+        "form_no": "Form DIR-8",
+        "filing_mode": null
+      },
+      "events": "Director is appointed or re-appointed while having a disqualification under Section 164(1) or 164(2).",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "164"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: A disqualification event under Section 164 must have occurred. ENABLES: The company to receive the information and subsequently file Form DIR-9.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "Every director shall inform to the company concerned about his disqualification under [sub-section (1) or] sub-section (2) of section 164, if any, in Form DIR-8 before he is appointed or re-appointed.",
+      "plain_language_summary": "Before being appointed or re-appointed, every director must inform the company of any existing disqualification under Section 164 by submitting Form DIR-8.",
+      "specific_actions": [
+        "1. Identify if any disqualification exists under Section 164(1) or 164(2).",
+        "2. Obtain and complete Form DIR-8.",
+        "3. Submit the completed Form DIR-8 to the company before the appointment or re-appointment is finalized."
+      ],
+      "source": "rules",
+      "source_rule": "14",
+      "source_document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+      "authorising_section": "164",
+      "jurisdiction": "central",
+      "state_name": null
+    },
+    {
+      "activity_id": null,
+      "activity_title": "Company — File Form DIR-9 with Registrar — Within 30 days of receiving DIR-8",
+      "action_type": "shall, within thirty days of such receipt, file Form DIR-9 with the Registrar",
+      "compliance_type": "event_based",
+      "obligated_party": "company",
+      "applicable_to": "A company that receives information in Form DIR-8",
+      "deadline_text": "within thirty days of such receipt",
+      "deadline_days": 30,
+      "frequency": "event_based",
+      "schedule_anchor": "Receipt of Form DIR-8",
+      "authority": "Registrar",
+      "form_reference": {
+        "form_no": "Form DIR-9",
+        "filing_mode": "electronic"
+      },
+      "events": "Company receives Form DIR-8 from a director indicating a disqualification.",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "164"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: The company must have received Form DIR-8 from a director. ENABLES: The Registrar to be officially notified of the director's disqualification.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "Whenever a company receives the information in Form DIR-8, company shall, within thirty days of such receipt, file Form DIR-9 with the Registrar.",
+      "plain_language_summary": "When a company receives a DIR-8 form from a director about their disqualification, the company must file Form DIR-9 with the Registrar within 30 days.",
+      "specific_actions": [
+        "1. Receive Form DIR-8 from the director.",
+        "2. Prepare Form DIR-9 based on the information received.",
+        "3. File the completed Form DIR-9 with the Registrar within 30 days of receiving Form DIR-8."
+      ],
+      "source": "rules",
+      "source_rule": "14",
+      "source_document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+      "authorising_section": "164",
+      "jurisdiction": "central",
+      "state_name": null
+    },
+    {
+      "activity_id": null,
+      "activity_title": "Company — File Form DIR-9 upon Default — Immediately",
+      "action_type": "shall Immediately file Form DIR-9, to the Registrar furnishing therein the names and addresses of all the directors of the company during the relevant financial years",
+      "compliance_type": "event_based",
+      "obligated_party": "company",
+      "applicable_to": "A company that fails to file financial statements or annual returns, or fails to repay any deposit, interest, dividend, or fails to redeem its debentures, as specified in sub-section (2) of section 164",
+      "deadline_text": "Immediately",
+      "deadline_days": 0,
+      "frequency": "event_based",
+      "schedule_anchor": "Failure to comply with provisions in Section 164(2)",
+      "authority": "Registrar",
+      "form_reference": {
+        "form_no": "Form DIR-9",
+        "filing_mode": "electronic"
+      },
+      "events": "Company defaults on filing financial statements, annual returns, repaying deposits/interest/dividends, or redeeming debentures.",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "164"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: A default event as specified in Section 164(2) must have occurred. ENABLES: The Registrar to be notified of the default and the directors who are consequently disqualified.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "Whenever a company fails to file the financial statements or annual returns, or fails to repay any deposit, interest, dividend, or fails to redeem its debentures, as specified in sub-section (2) of section 164, the company shall Immediately file Form DIR-9, to the Registrar furnishing therein the names and addresses of all the directors of the company during the relevant financial years.",
+      "plain_language_summary": "If a company defaults on certain financial obligations (like filing returns or repaying deposits), it must immediately file Form DIR-9 with the Registrar, listing all its directors.",
+      "specific_actions": [
+        "1. Identify that a default specified in Section 164(2) has occurred.",
+        "2. Compile the names and addresses of all directors during the relevant financial years.",
+        "3. Prepare Form DIR-9 with the required director details.",
+        "4. Immediately file Form DIR-9 with the Registrar."
+      ],
+      "source": "rules",
+      "source_rule": "14",
+      "source_document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+      "authorising_section": "164",
+      "jurisdiction": "central",
+      "state_name": null
+    }
+  ]
+}

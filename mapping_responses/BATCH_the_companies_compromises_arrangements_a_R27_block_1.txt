@@ -1,0 +1,69 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R27",
+  "rule_no": "27",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": "Rule 27 creates a new obligation for a Registered Valuer to provide a valuation report to the Board of Directors. None of the candidate activities from sections 230, 233, or 235 cover this specific action by a Registered Valuer. The candidates relate to company actions like disclosures, sending notices, and filing schemes, not the valuer's duty to prepare a report for the board.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Registered Valuer — Provide Valuation Report to Board — For purchase of minority shareholding",
+    "action_type": "shall also provide a valuation report on the basis of valuation addressed to the Board of directors of the company giving justification for such valuation",
+    "compliance_type": "event_based",
+    "obligated_party": "registered_valuer",
+    "applicable_to": "A registered valuer involved in determining the price for purchase of minority shareholding in a listed, unlisted, or private company.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Determination of price for purchase of minority shareholding.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An acquirer intending to purchase minority shareholding. ENABLES: The Board of Directors to have a justified valuation for determining the offer price for minority shareholders.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "the registered valuer shall also provide a valuation report on the basis of valuation addressed to the Board of directors of the company giving justification for such valuation.",
+    "plain_language_summary": "When determining the price for buying out minority shareholders, a registered valuer must prepare and provide a valuation report to the company's Board of Directors, which includes a justification for the valuation.",
+    "specific_actions": [
+      "1. Conduct a valuation to determine the fair price of the company's shares.",
+      "2. Prepare a formal valuation report based on the valuation.",
+      "3. Ensure the report includes a clear justification for the valuation conclusion.",
+      "4. Address and submit the valuation report to the Board of Directors of the company."
+    ],
+    "source": "rules",
+    "source_rule": "27",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,322 @@
+{
+  "batch_id": "the_companies_management_and_administrat_R23",
+  "rule_no": "23",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "sections_searched": [
+    "88",
+    "89",
+    "91",
+    "92",
+    "93",
+    "94",
+    "100",
+    "102",
+    "109",
+    "112",
+    "114",
+    "115",
+    "117",
+    "118",
+    "186"
+  ],
+  "total_candidates": 15,
+  "rule": {
+    "rule_no": "23",
+    "rule_title": "Special Notice",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_sections": [
+      "88",
+      "89",
+      "91",
+      "92",
+      "93",
+      "94",
+      "100",
+      "114",
+      "102",
+      "109",
+      "112",
+      "186",
+      "115",
+      "117",
+      "118"
+    ],
+    "full_text": "(1) A special notice required to be given to the company shall be\nsigned, either individually or collectively by such number of members\nholding not less than one percent of total voting power or holding\n20 21\nshares on which an aggregate sum of [ [not less than five lakh\nrupees]] has been paid up on the date of the notice.\n(2) The notice referred to in sub-rule (1) shall be sent by members to\nthe company not earlier than three months but at least fourteen days\nbefore the date of the meeting at which the resolution is to be moved,\nexclusive of the day on which the notice is given and the day of the\nmeeting.\n(3) The company shall immediately after receipt of the notice, give its\nmembers notice of the resolution at least seven days before the\nmeeting , exclusive of the day of dispatch of noti",
+    "compliance_signals": [
+      "(1) A special notice required to be given to the company shall be",
+      "(2) The notice referred to in sub-rule (1) shall be sent by members to",
+      "(3) The company shall immediately after receipt of the notice, give its",
+      "it gives notice of any general meetings, the notice shall be published in",
+      "shall also be posted on the website, if any, of the Company.",
+      "(5) The notice shall be published at least seven days before the"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "88_CA_1",
+      "action_type": "shall keep and maintain the following registers in such form and in such manner as may be prescribed, namely:— (a) register of members indicating separately for each class of equity and preference sha",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall keep and maintain the following registers in such form and in such manner as may be prescribed, namely:—",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "89_CA_1",
+      "action_type": "shall make a declaration within such time and in such form as may be prescribed to the company specifying the name and other particulars of the person who holds the beneficial interest in such shares.",
+      "obligated_party": "other",
+      "applicable_to": "person is entered in the register of members of a company as the holder of shares in that company but who does not hold ",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time",
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where the name of a person is entered in the register of members of a company as the holder of shares in that company but who does not hold the beneficial interest in such shares, such person shall make a declaration within such time and in such form",
+      "depends_on": [],
+      "enables": [
+        "89_CA_4"
+      ]
+    },
+    {
+      "activity_id": "89_CA_2",
+      "action_type": "shall make a declaration to the company specifying the nature of his interest, particulars of the person in whose name the shares stand registered in the books of the company and such other particular",
+      "obligated_party": "other",
+      "applicable_to": "Every person who holds or acquires a beneficial interest in share of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every person who holds or acquires a beneficial interest in share of a company shall make a declaration to the company specifying the nature of his interest, particulars of the person in whose name the shares stand registered in the books of the comp",
+      "depends_on": [],
+      "enables": [
+        "89_CA_4"
+      ]
+    },
+    {
+      "activity_id": "89_CA_3",
+      "action_type": "shall, within a period of thirty days from the date of such change, make a declaration to the company in such form and containing such particulars as may be prescribed.",
+      "obligated_party": "other",
+      "applicable_to": "the person referred to in sub-section (1) and the beneficial owner specified in sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any change occurs in the beneficial interest in such shares, the person referred to in subsection (1) and the beneficial owner specified in sub-section (2) shall, within a period of thirty days from the date of such change, make a declaration t",
+      "depends_on": [],
+      "enables": [
+        "89_CA_4"
+      ]
+    },
+    {
+      "activity_id": "89_CA_4",
+      "action_type": "shall make a note of such declaration in the register concerned and shall file, within thirty days from the date of receipt of declaration by it, a return in the prescribed form with the Registrar in ",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days from the date of receipt of declaration by it",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any declaration under this section is made to a company, the company shall make a note of such declaration in the register concerned and shall file, within thirty days from the date of receipt of declaration by it, a return in the prescribed fo",
+      "depends_on": [
+        "89_CA_1",
+        "89_CA_2",
+        "89_CA_3"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "91_CA_1",
+      "action_type": "close the register of members or the register of debenture-holders or the register of other security holders for any period or periods not exceeding in the aggregate forty-five days in each year, but ",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "at least seven days",
+      "deadline_days": 7,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company may close the register of members or the register of debenture-holders or the register of other security holders for any period or periods not exceeding in the aggregate forty-five days in each year, but not exceeding thirty days at any one",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "92_CA_1",
+      "action_type": "shall prepare a return (hereinafter referred to as the annual return) in the prescribed form containing the particulars as they stood on the close of the financial year regarding—",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall prepare a return (hereinafter referred to as the annual return) in the prescribed form containing the particulars as they stood on the close of the financial year regarding—",
+      "depends_on": [],
+      "enables": [
+        "92_CA_4"
+      ]
+    },
+    {
+      "activity_id": "92_CA_2",
+      "action_type": "shall be certified by a company secretary in practice in the prescribed form, stating that the annual return discloses the facts correctly and adequately and that the company has complied with all the",
+      "obligated_party": "company",
+      "applicable_to": "a listed company or, by a company having such paid-up capital and turnover as may be prescribed",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The annual return, filed by a listed company or, by a company having such paid-up capital and turnover as may be prescribed, shall be certified by a company secretary in practice in the prescribed form, stating that the annual return discloses the fa",
+      "depends_on": [
+        "92_CA_1"
+      ],
+      "enables": [
+        "92_CA_4"
+      ]
+    },
+    {
+      "activity_id": "92_CA_3",
+      "action_type": "shall form part of the Board‘s report",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "An extract of the annual return in such form as may be prescribed shall form part of the Board‘s report.",
+      "depends_on": [
+        "92_CA_1",
+        "134_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "92_CA_4",
+      "action_type": "shall file with the Registrar a copy of the annual return, within sixty days from the date on which the annual general meeting is held or where no annual general meeting is held in any year within six",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": "within sixty days",
+      "deadline_days": 60,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall file with the Registrar a copy of the annual return, within sixty days from the date on which the annual general meeting is held or where no annual general meeting is held in any year within sixty days from the date on which the a",
+      "depends_on": [
+        "92_CA_1",
+        "96_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "93_CA_1",
+      "action_type": "shall file a return in the prescribed form with the Registrar with respect to change in the number of shares held by promoters and top ten shareholders of such company, within fifteen days of such cha",
+      "obligated_party": "company",
+      "applicable_to": "Every listed company",
+      "compliance_type": "event_based",
+      "deadline_text": "within fifteen days of such change",
+      "deadline_days": 15,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every listed company shall file a return in the prescribed form with the Registrar with respect to change in the number of shares held by promoters and top ten shareholders of such company, within fifteen days of such change.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "94_CA_1",
+      "action_type": "shall be kept at the registered office of the company",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The registers required to be kept and maintained by a company under section 88 and copies of the annual return filed under section 92 shall be kept at the registered office of the company:",
+      "depends_on": [
+        "88_CA_1",
+        "92_CA_1"
+      ],
+      "enables": [
+        "94_CA_2"
+      ]
+    },
+    {
+      "activity_id": "94_CA_2",
+      "action_type": "shall be open for inspection by any member, debenture-holder, other security holder or beneficial owner, during business hours without payment of any fees and by any other person on payment of such fe",
+      "obligated_party": "company",
+      "applicable_to": "The registers and their indices, except when they are closed under the provisions of this Act, and the copies of all the",
+      "compliance_type": "event_based",
+      "deadline_text": "during business hours",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The registers and their indices, except when they are closed under the provisions of this Act, and the copies of all the returns shall be open for inspection by any member, debenture-holder, other security holder or beneficial owner, during business ",
+      "depends_on": [
+        "94_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "100_CA_1",
+      "action_type": "shall, at the requisition made by,... call an extraordinary general meeting of the company within the period specified in sub-section (4).",
+      "obligated_party": "board",
+      "applicable_to": "The Board",
+      "compliance_type": "event_based",
+      "deadline_text": "within twenty-one days from the date of receipt of a valid requisition",
+      "deadline_days": 21,
+      "form_reference": null,
+      "obligation_text": "The Board shall, at the requisition made by,— (a) in the case of a company having a share capital, such number of members who hold, on the date of the receipt of the requisition, not less than one-tenth of such of the paid-up share capital of the com",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "100_CA_2",
+      "action_type": "shall be reimbursed to the requisitionists by the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Any reasonable expenses incurred by the requisitionists in calling a meeting under sub-section (4) shall be reimbursed to the requisitionists by the company and the sums so paid shall be deducted from any fee or other remuneration under section 197 p",
+      "depends_on": [],
+      "enables": [
+        "100_CA_3"
+      ]
+    }
+  ],
+  "estimated_tokens": 3313
+}

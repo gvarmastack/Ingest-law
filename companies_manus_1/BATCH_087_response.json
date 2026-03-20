@@ -1,0 +1,93 @@
+{
+  "batch_id": "BATCH_087",
+  "batch_no": 87,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "468",
+      "compliance_activities": [
+        {
+          "activity_id": "468_CA_1",
+          "activity_title": "Central Government — Make rules for winding up of companies — As needed",
+          "action_type": "shall, make rules consistent with the Code of Civil Procedure, 1908 (5 of 1908) providing for all matters relating to the winding up of companies, which by this Act, are to be prescribed, and may make rules providing for all such matters, as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Central Government",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "The Central Government shall, make rules consistent with the Code of Civil Procedure, 1908 (5 of 1908) providing for all matters relating to the winding up of companies, which by this Act, are to be prescribed, and may make rules providing for all such matters, as may be prescribed.",
+          "plain_language_summary": "The Central Government is required to create rules for all matters related to the winding up of companies. These rules must be consistent with the Code of Civil Procedure, 1908 and cover all aspects that the Companies Act, 2013 specifies should be prescribed by rules.",
+          "specific_actions": [
+            "1. Identify all matters concerning company winding up that require rules as per the Companies Act.",
+            "2. Draft rules consistent with the Code of Civil Procedure, 1908.",
+            "3. Publish the rules to bring them into effect."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "469",
+      "compliance_activities": [
+        {
+          "activity_id": "469_CA_1",
+          "activity_title": "Government/SEBI — Lay rules and regulations before Parliament — After making",
+          "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+          "deadline_text": "as soon as may be after it is made",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "after it is made",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.",
+          "plain_language_summary": "After the Central Government makes a rule or SEBI makes a regulation under this Act, it must be presented to both Houses of Parliament as soon as possible. Parliament then has a total of thirty session days to review, modify, or annul the rule or regulation.",
+          "specific_actions": [
+            "1. After a new rule or regulation is made, prepare it for submission to Parliament.",
+            "2. Lay the rule or regulation before each House of Parliament while it is in session.",
+            "3. Track the thirty-day review period across parliamentary sessions.",
+            "4. Implement any modifications or annulments agreed upon by both Houses."
+          ],
+          "dependency_explanation": "REQUIRES: A rule must be made by the Central Government or a regulation by SEBI under the Act. ENABLES: Parliamentary oversight and approval of delegated legislation."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "469_UE_1",
+          "trigger": "Rule or Regulation made by Government or SEBI",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "after it is made",
+          "linked_activity_id": "469_CA_1",
+          "response_window": "as soon as may be after it is made"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R60",
+  "rule_no": "60",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The provided candidate activities relate to incorporation (Sec 3, 4, 5, 7) and alteration for Section 8 companies. Rule 60 governs the shifting of a registered office between two Registrars within the same state, an action authorized by Section 12, not the sections covered by the candidates. Therefore, this rule creates a new activity not present in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Apply for Regional Director Confirmation for Shifting Registered Office — Before shifting office between ROCs in the same state",
+    "action_type": "shall file an application with the Regional Director in Form No. INC.23 along with the fee",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company shifting its registered office from the jurisdiction of one Registrar of Companies to another within the same state.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Shifting of registered office between ROC jurisdictions in the same state",
+    "authority": "Regional Director",
+    "form_reference": {
+      "form_no": "Form No. INC.23",
+      "filing_mode": "electronic"
+    },
+    "events": "Decision to shift the registered office from the jurisdiction of one Registrar to another within the same state.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision by the company to shift its registered office. ENABLES: The company to proceed with the legal process of changing its registered office's jurisdiction within the state.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided further that the shifting of registered office shall not be allowed if any inquiry, inspection or investigation has been initiated against the company or any prosecution is pending against the company under the Act."
+    ],
+    "obligation_text": "An application seeking confirmation from the Regional Director for shifting the registered office within the same State from the jurisdiction of one Registrar of Companies to the jurisdiction of another Registrar of Companies, shall be filed by the company with the Regional Director in Form No. INC.23 along with the fee.",
+    "plain_language_summary": "A company must file Form INC.23 with the Regional Director to get approval for shifting its registered office to a different ROC's jurisdiction within the same state. Before filing, the company must publish a newspaper notice and inform all debenture holders, depositors, and creditors at least one month in advance.",
+    "specific_actions": [
+      "1. Publish a notice of the proposed shift at least once in a daily newspaper in English and the principal local language of the district of the registered office, not less than one month before filing the application.",
+      "2. Serve individual notices to each debenture holder, depositor, and creditor of the company, not less than one month before filing the application.",
+      "3. Prepare the application in Form No. INC.23.",
+      "4. Pay the prescribed fee.",
+      "5. File the completed Form No. INC.23 along with the fee with the Regional Director."
+    ],
+    "source": "rules",
+    "source_rule": "60",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "12",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

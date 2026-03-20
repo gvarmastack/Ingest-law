@@ -1,0 +1,57 @@
+```json
+{
+  "batch_id": "the_iepf_accounting_audit_transfer_and_r_R42",
+  "rule_no": "42",
+  "document": "The Investor Education and Protection Fund Authority",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Furnish Statement of Deviation to IEPF Authority — Within 30 days of financial year account closure",
+    "action_type": "shall also furnish a statement to the authority within thirty days of the closure of its accounts for the financial year stating therein the reasons of deviation",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "The company",
+    "deadline_text": "within thirty days of the closure of its accounts for the financial year",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "closure of its accounts for the financial year",
+    "authority": "IEPF Authority",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Closure of the company's accounts for the financial year, where there is a deviation between amounts detailed in sub-rule (1) and actual amounts transferred to the Fund.",
+    "event_type": "scheduled",
+    "depends_on_rules": [
+      "rule_42(1)"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with sub-rule (1) regarding the transfer of amounts to the IEPF Fund. This statement is only required if there is a deviation to report. ENABLES: Provides the IEPF Authority with reasons for any discrepancies in fund transfers.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The company shall also furnish a statement to the authority within thirty days of the closure of its accounts for the financial year stating therein the reasons of deviation, if any, of amounts detailed in sub-rule (1) above and actual amounts transferred to the Fund.",
+    "plain_language_summary": "If there is any difference between the amounts a company was supposed to transfer to the IEPF and the actual amounts transferred, the company must submit a statement to the IEPF Authority explaining the reasons for this deviation. This statement is due within 30 days after the company closes its annual accounts.",
+    "specific_actions": [
+      "1. Reconcile the amounts detailed for transfer under sub-rule (1) with the actual amounts transferred to the IEPF Fund for the financial year.",
+      "2. If a deviation exists, prepare a statement detailing the reasons for the deviation.",
+      "3. Furnish this statement to the IEPF Authority.",
+      "4. Ensure the statement is furnished within 30 days of the closure of the company's accounts for that financial year."
+    ],
+    "source": "rules",
+    "source_rule": "42",
+    "source_document": "The Investor Education and Protection Fund Authority",
+    "authorising_section": "124",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

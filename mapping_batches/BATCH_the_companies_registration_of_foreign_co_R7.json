@@ -1,0 +1,151 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R7",
+  "rule_no": "7",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "sections_searched": [
+    "380",
+    "381",
+    "385",
+    "386",
+    "389",
+    "390",
+    "469"
+  ],
+  "total_candidates": 6,
+  "rule": {
+    "rule_no": "7",
+    "rule_title": "Annual Return",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_sections": [
+      "380",
+      "381",
+      "385",
+      "386",
+      "389",
+      "390",
+      "469"
+    ],
+    "full_text": "(None) Every foreign company shall prepare and file,\nwithin a period of sixty days from the last day of its financial year, to\nthe Registrar annual return in Form FC.4 along with such fee as\nprovided in the Companies (Registration Offices and Fees) Rules, 2014\ncontaining the particulars as they stood on the close of the financial\nyear",
+    "compliance_signals": [
+      "Every foreign company shall prepare and file,"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within a period of sixty days",
+        "amount": "a period of sixty",
+        "unit": "day",
+        "basis": "from the last day of its financial year, to\nthe Registrar annual return in Form "
+      }
+    ],
+    "form_references": [
+      "FC"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "380_CA_1",
+      "action_type": "shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles...",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles, of the company or other instr",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "380_CA_2",
+      "action_type": "shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of the alteration in the prescribed form",
+      "obligated_party": "company",
+      "applicable_to": "the foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section, the foreign company shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of",
+      "depends_on": [
+        "380_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "381_CA_1",
+      "action_type": "shall, in every calendar year,— (a) make out a balance sheet and profit and loss account... and (b) deliver a copy of those documents to the Registrar",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, in every calendar year,— (a) make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached thereto such documents as may be prescribed; and (b) ",
+      "depends_on": [],
+      "enables": [
+        "381_CA_2"
+      ]
+    },
+    {
+      "activity_id": "381_CA_2",
+      "action_type": "shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company in India as at the date wit",
+      "depends_on": [
+        "381_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "385_CA_1",
+      "action_type": "shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "There",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "There shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1443
+}

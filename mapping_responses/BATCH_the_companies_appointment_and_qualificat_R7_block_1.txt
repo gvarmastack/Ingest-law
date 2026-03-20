@@ -1,0 +1,77 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R7",
+  "rule_no": "7",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": "Rule 7 creates a new obligation for small shareholders to give notice to the company when proposing a small shareholders' director. This specific obligation does not exist in any of the candidate activities, which cover general director appointments, independent director declarations, and DIN applications. The rule operationalizes Section 151, but none of the provided candidates are from Section 151.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Small Shareholders — Give Notice to Propose a Small Shareholders' Director — At least 14 days before the meeting",
+    "action_type": "shall leave a notice of their intention with the company",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Small shareholders of a listed company intending to propose a person as a candidate for the post of small shareholders’ director.",
+    "deadline_text": "at least fourteen days before the meeting",
+    "deadline_days": 14,
+    "frequency": "event_based",
+    "schedule_anchor": "date of the meeting",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "physical"
+    },
+    "events": "Proposing a candidate for the post of small shareholders' director.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "151"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A group of at least one thousand small shareholders, or one-tenth of the total number of such shareholders, must intend to propose a director. The proposed person must be eligible. ENABLES: This notice allows the company to consider the appointment of the proposed small shareholders' director at the meeting.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that nothing in this sub-rule shall prevent a listed company to opt to have a director representing small shareholders suo motu and in such a case the provisions of sub-rule (2) shall not apply for appointment of such director.",
+      "Provided that if the person being proposed does not hold any shares in the company, the details of shares held and folio number need not be specified in the notice."
+    ],
+    "obligation_text": "The small shareholders intending to propose a person as a candidate for the post of small shareholders’ director shall leave a notice of their intention with the company at least fourteen days before the meeting under their signatures specifying the name, address, shares held and folio number of the person whose name is being proposed for the post of director and of the small shareholders who are proposing such person for the office of director.",
+    "plain_language_summary": "To propose a small shareholders' director in a listed company, a group of small shareholders must submit a signed notice to the company at least 14 days before the relevant meeting. This notice must include details of the proposed candidate and the proposing shareholders. This process is not required if the company decides to appoint such a director on its own.",
+    "specific_actions": [
+      "1. Gather a group of at least 1000 small shareholders or one-tenth of the total number of small shareholders, whichever is lower.",
+      "2. Prepare a written notice of intention to propose a candidate for small shareholders' director.",
+      "3. Ensure the notice specifies the name, address, shares held, and folio number of the proposed candidate (unless they hold no shares).",
+      "4. Include the names, addresses, shares held, and folio numbers of the proposing small shareholders in the notice.",
+      "5. All proposing shareholders must sign the notice.",
+      "6. Ensure the notice is accompanied by a statement from the proposed candidate including their DIN, a declaration of not being disqualified, and their consent to act as a director.",
+      "7. Deliver the signed notice and accompanying statement to the company at least 14 days before the meeting."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+    "authorising_section": "151",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

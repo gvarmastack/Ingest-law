@@ -1,0 +1,51 @@
+{
+  "pass": 1,
+  "batch_id": "companies_winding_up_rules_2020_20260317_R25",
+  "rule_no": "25",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "pool_source": "authorising_sections",
+  "rule_party": "mixed",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "25",
+    "rule_title": "Report by Company Liquidator",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(1) The report to be submitted\nby the Company Liquidator under sub-section (1) of section 281 shall\nbe in Form WIN 16 with such variations as may be necessary and the\nCompany Liquidator may make further report or reports, if he thinks\nfit, according to the provisions of sub-section (4) of the said section.\n(2) It shall be the duty of the promoters, directors, officers, employees\nand every person who has made or concurred in making of the\nstatement of affairs, if and when required, to attend on the Company\nLiquidator and answer all such questions as may be put to him, give\nall such further information as may be required from him, and\nprovide such assistance as may be required by the Company\nLiquidator.\n(3) The Tribunal shall, within seven days from the receipt of such\nreport, fix a date for the consideration thereof by the Tribunal and\nnotify the date on the notice board of the Tribunal and to the Company\nLiquidator.",
+    "compliance_signals": [
+      "by the Company Liquidator under sub-section (1) of section 281 shall",
+      "(2) It shall be the duty of the promoters, directors, officers, employees",
+      "(3) The Tribunal shall, within seven days from the receipt of such"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within seven days",
+        "amount": "seven",
+        "unit": "day",
+        "basis": "from the receipt of such\nreport, fix a date for the consideration thereof by the"
+      }
+    ],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R17",
+  "rule_no": "17",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "7_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 17 specifies that particulars and consent of first directors must be filed in Form DIR.12. This directly operationalises a component of the master incorporation filing activity described in Section 7(1) (7_CA_1), which requires various documents and information to be filed for registration. The rule provides the specific form (DIR.12) for a piece of that required information.",
+      "enrichment": {
+        "form_no": "Form No. DIR.12",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Gather particulars of each person named as a first director in the articles.",
+          "2. Collect details of their interest in other firms or bodies corporate.",
+          "3. Obtain their consent to act as a director.",
+          "4. File all particulars and consents in Form No. DIR.12.",
+          "5. Pay the fee as provided in the Companies (Registration offices and fees) Rules, 2014."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

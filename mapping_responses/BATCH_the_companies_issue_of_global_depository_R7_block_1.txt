@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "the_companies_issue_of_global_depository_R7",
+  "rule_no": "7",
+  "document": "The Companies (Issue of Global Depository Receipts) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "41_CA_1"
+  ],
+  "no_match_reason": "Candidate 41_CA_1 is about the company's authority to issue GDRs after a special resolution. Rule 7 governs the handling of the *proceeds* from that issue, which is a distinct, subsequent obligation. It does not operationalise the act of issuing itself.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Handle Proceeds of Depository Receipt Issue — Following an issue",
+    "action_type": "shall either be remitted to a bank account in India or deposited in an Indian bank operating abroad or any foreign bank (which is a Scheduled Bank under the Reserve Bank of India Act, 1934) having operations in India",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company that has issued depository receipts",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Issue of depository receipts",
+    "authority": "Reserve Bank of India",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Receipt of proceeds from an issue of depository receipts",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "41"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have first completed the issue of depository receipts as per Section 41. ENABLES: This activity ensures the proceeds are correctly banked, allowing for their subsequent use.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that proceeds of issue of depository receipts may be remitted in an International Financial Services Centre Banking Unit (IBU) and utilised in accordance with the instructions issued by the Reserve Bank of India from time to time."
+    ],
+    "obligation_text": "The proceeds of issues of depository receipts shall either be remitted to a bank account in India or deposited in an Indian bank operating abroad or any foreign bank (which is a Scheduled Bank under the Reserve Bank of India Act, 1934) having operations in India with an agreement that the foreign bank having operations in India shall take responsibility for furnishing all the information which may be required and in the event of a sponsored issue of Depository Receipts, the proceeds of the sale shall be credited to the respective bank account of the shareholders.",
+    "plain_language_summary": "After a company issues Global Depository Receipts (GDRs), it must handle the money received by either sending it to a bank account in India or depositing it with an approved Indian or foreign bank abroad. If a foreign bank is used, it must agree to provide any required information. For sponsored issues, the proceeds go directly to the shareholders' bank accounts.",
+    "specific_actions": [
+      "1. Upon receiving proceeds from a depository receipt issue, determine the appropriate banking channel.",
+      "2. Option A: Remit the proceeds to a bank account located in India.",
+      "3. Option B: Deposit the proceeds in an Indian bank operating abroad or a qualified foreign Scheduled Bank with operations in India.",
+      "4. If using a foreign bank, ensure an agreement is in place for the bank to furnish required information.",
+      "5. For a sponsored issue, ensure proceeds are credited directly to the respective shareholders' bank accounts.",
+      "6. Alternatively, remit proceeds to an International Financial Services Centre Banking Unit (IBU) and use them as per RBI instructions."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Issue of Global Depository Receipts) Rules,",
+    "authorising_section": "41",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

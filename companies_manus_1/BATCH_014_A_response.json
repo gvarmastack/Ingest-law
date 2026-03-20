@@ -1,0 +1,191 @@
+{
+  "batch_id": "BATCH_014_A",
+  "batch_no": "14.1",
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "66",
+      "compliance_activities": [
+        {
+          "activity_id": "66_CA_1",
+          "activity_title": "Company - Pass Special Resolution for Reduction of Share Capital",
+          "action_type": "reduce the share capital in any manner",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company limited by shares or limited by guarantee and having a share capital",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Decision to reduce share capital",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that no such reduction shall be made if the company is in arrears in the repayment of any deposits accepted by it, either before or after the commencement of this Act, or the interest payable thereon."
+          ],
+          "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share capital in any manner and in particular, may—",
+          "plain_language_summary": "A company wanting to reduce its share capital must first pass a special resolution authorizing the reduction. This action is a prerequisite for applying to the National Company Law Tribunal (NCLT) for confirmation. The company cannot proceed if it is in default of repaying any deposits or interest.",
+          "specific_actions": [
+            "1. Verify that the company is not in arrears on repayment of deposits or interest.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed reduction of share capital.",
+            "4. Prepare to file an application with the Tribunal for confirmation."
+          ],
+          "dependency_explanation": "REQUIRES: The company must not be in arrears on deposit repayments. ENABLES: This special resolution is the primary requirement to apply to the Tribunal for an order confirming the capital reduction (66_CA_2)."
+        },
+        {
+          "activity_id": "66_CA_2",
+          "activity_title": "Company - Publish Tribunal's Order Confirming Capital Reduction",
+          "action_type": "shall be published by the company in such manner as the Tribunal may direct.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+          "plain_language_summary": "Once the Tribunal issues an order confirming the reduction of share capital, the company must publish this order. The publication must be done in the specific manner directed by the Tribunal. Failure to comply results in a significant fine for the company.",
+          "specific_actions": [
+            "1. Receive the confirmation order for capital reduction from the Tribunal.",
+            "2. Review the order for any specific directions on the manner of publication.",
+            "3. Publish the order as directed (e.g., in newspapers, on the company website).",
+            "4. Retain proof of publication for compliance records."
+          ],
+          "dependency_explanation": "REQUIRES: Receipt of the Tribunal's confirmation order for capital reduction. ENABLES: Fulfills a key step before the final filing with the Registrar of Companies (66_CA_3)."
+        },
+        {
+          "activity_id": "66_CA_3",
+          "activity_title": "Company - File Tribunal Order and Minute with Registrar",
+          "action_type": "shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal...to the Registrar within thirty days of the receipt of the copy of the order",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "within thirty days of the receipt of the copy of the order",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of the copy of the order",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "66_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of shares into which it is to be divided; (c) the amount of each share; and (d) the amount, if any, at the date of registration deemed to be paid-up on each share, to the Registrar within thirty days of the receipt of the copy of the order, who shall register the same and issue a certificate to that effect.",
+          "plain_language_summary": "Within 30 days of receiving the Tribunal's order confirming the capital reduction, the company must file a certified copy of that order with the Registrar of Companies. Along with the order, a 'minute' approved by the Tribunal detailing the new share capital structure must also be filed. The Registrar will then register the change and issue a certificate.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order and the approved minute.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. File the documents with the Registrar of Companies within the 30-day window.",
+            "4. Receive and securely store the registration certificate issued by the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have issued its order confirming the capital reduction (linked to 66_CA_2). ENABLES: This filing officially registers the reduced share capital, making it legally effective."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "66_UE_1",
+          "trigger": "Tribunal confirms reduction of share capital",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3)",
+          "linked_activity_id": "66_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "66_UE_2",
+          "trigger": "Company receives copy of Tribunal's order",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "receipt of the copy of the order",
+          "linked_activity_id": "66_CA_3",
+          "response_window": "within thirty days of the receipt of the copy of the order"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "66_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "liable under section 447",
+          "cross_batch": true,
+          "penalty_text": "If any officer of the company— (a) knowingly conceals the name of any creditor entitled to object to the reduction; (b) knowingly misrepresents the nature or amount of the debt or claim of any creditor; or (c) abets or is privy to any such concealment or misrepresentation as aforesaid, he shall be liable under section 447.",
+          "penalty_summary": "An officer who knowingly conceals or misrepresents creditor information during a capital reduction process shall be liable for fraud under Section 447."
+        },
+        {
+          "penalty_id": "66_PEN_2",
+          "related_activity_id": "66_CA_2",
+          "defaulting_party": "company",
+          "fine_min_inr": 500000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to comply with the provisions of sub-section (4), it shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-five lakh rupees.",
+          "penalty_summary": "If the company fails to publish the Tribunal's order as directed, it will be fined a minimum of ₹5,00,000, which can extend to ₹25,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "72",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "75",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "75_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "personally responsible, without any limitation of liability, for all or any of the losses or damages that may have been incurred by the depositors.",
+          "cross_batch": true,
+          "penalty_text": "Where a company fails to repay the deposit or part thereof or any interest thereon referred to in section 74 within the time specified in sub-section (1) of that section or such further time as may be allowed by the Tribunal under sub-section (2) of that section, and it is proved that the deposits had been accepted with intent to defraud the depositors or for any fraudulent purpose, every officer of the company who was responsible for the acceptance of such deposit shall, without prejudice to the provisions contained in subsection (3) of that section and liability under section 447, be personally responsible, without any limitation of liability, for all or any of the losses or damages that may have been incurred by the depositors.",
+          "penalty_summary": "If a company fails to repay deposits that were accepted with fraudulent intent, every responsible officer becomes personally liable, without limit, for all losses incurred by depositors, in addition to liability for fraud under Section 447."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

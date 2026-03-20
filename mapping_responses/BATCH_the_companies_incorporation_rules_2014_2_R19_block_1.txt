@@ -1,0 +1,75 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R19",
+  "rule_no": "19",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for a person or association of persons to apply for a license under Section 8. This specific activity of applying for a license is not present in the provided candidate activities, which relate to general incorporation, memorandum/articles contents, and post-registration alterations for Section 8 companies.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Apply for License for a new Section 8 Company — Before incorporation",
+    "action_type": "shall make an application in SPICe+ (Simplified Proforma for Incorporating Company Electronically Plus: INC-32) along with the fee as provided in the Companies (Registration offices and fees) Rules, 2014 to the Registrar for a license under sub-section (1) of section 8",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "A person or an association of persons desirous of incorporating a company with limited liability under sub-section (1) of section 8",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "SPICe+ (Simplified Proforma for Incorporating Company Electronically Plus: INC-32)",
+      "filing_mode": "electronic"
+    },
+    "events": "Incorporation of a new company with charitable objects under Section 8",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "8"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A desire to incorporate a company under Section 8. ENABLES: Obtaining the license required to proceed with the incorporation of a Section 8 company without 'Limited' or 'Private Limited' in its name.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A person or an association of persons (hereinafter referred to in this rule as “the proposed company”), desirous of incorporating a company with limited liability under sub-section (1) of section 8 without the addition to its name of the word “Limited”, or as the case may be, the words “Private Limited”, shall make an application in [SPICe+ (Simplified Proforma for Incorporating Company Electronically Plus: INC-32)] along with the fee as provided in the Companies (Registration offices and fees) Rules, 2014 to the Registrar for a license under sub-section (1) of section 8.",
+    "plain_language_summary": "To incorporate a new Section 8 company (for charitable objects), the promoters must apply to the Registrar for a license. This application is made using the electronic form SPICe+ (INC-32) and must be accompanied by the prescribed fee, memorandum (in Form INC.13), articles, a professional's declaration, and a 3-year financial projection.",
+    "specific_actions": [
+      "1. Prepare the memorandum of association in Form No. INC.13.",
+      "2. Prepare the articles of association.",
+      "3. Obtain a declaration from an Advocate, Chartered Accountant, Cost Accountant, or Company Secretary in practice confirming compliance with Section 8 provisions.",
+      "4. Prepare an estimate of the future annual income and expenditure for the next three years.",
+      "5. Obtain a declaration from each applicant.",
+      "6. Make an application in Form SPICe+ (INC-32) to the Registrar.",
+      "7. Attach the memorandum, articles, professional's declaration, financial estimate, and applicant declarations to the application.",
+      "8. Pay the fee as prescribed in the Companies (Registration offices and fees) Rules, 2014."
+    ],
+    "source": "rules",
+    "source_rule": "19",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "8",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

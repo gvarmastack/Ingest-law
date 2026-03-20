@@ -1,0 +1,60 @@
+{
+  "pass": 1,
+  "batch_id": "nfra_manner_of_appointment_and_other_ter_R3",
+  "rule_no": "3",
+  "document": "The National Financial Reporting Authority (Manner of",
+  "pool_source": "authorising_sections",
+  "rule_party": "authority",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Composition of Authority",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The National Financial Reporting Authority (Manner of",
+    "authorising_sections": [
+      "132"
+    ],
+    "rule_text_summary": "(1) The Authority shall consist of the\nfollowing persons to be appointed by the Central Government,\nnamely:-\n  (a) a chairperson;\n  (b) three full time members; and\n  (c) nine part time members.\n(2) The chairperson shall be a person of eminence, ability, integrity\nand standing and having expertise and experience of not less than\ntwenty-five years in the field of accountancy, auditing, finance or law.\n(3) A full-time member shall be a person of ability, integrity and\nstanding and having expertise and experience of not less than twenty\nyears in the field of accountancy, auditing, finance or law.\n(4) The chairperson and all members, before being appointed, shall\nsubmit a declaration to the Central Government confirming that they\nhave no conflict of interest or lack of independence in respect of such\nappointment as chairperson or members in Form I annexed to these\nrules, failing which their appointment shall not be considered.\n(5) The chairperson and full-time members, shall not be associated\nwith any audit firm including related consultancy firms during the\ncourse of their appointment and two years after ceasing to hold such\nappointment.\n(6) A part-time member shall be a person who shall not, have any such\nfinancial or other interest as is likely to affect prejudicially his\nfunctions as a part-time member.",
+    "compliance_signals": [
+      "(1) The Authority shall consist of the",
+      "(2) The chairperson shall be a person of eminence, ability, integrity",
+      "(3) A full-time member shall be a person of ability, integrity and",
+      "(4) The chairperson and all members, before being appointed, shall",
+      "rules, failing which their appointment shall not be considered.",
+      "(5) The chairperson and full-time members, shall not be associated",
+      "(6) A part-time member shall be a person who shall not, have any such"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "I"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "132_CA_1",
+      "action_type": "shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his or their appointment",
+      "obligated_party": "other",
+      "applicable_to": "the chairperson and members",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that the chairperson and members shall make a declaration to the Central Government in the prescribed form regarding no conflict of interest or lack of independence in respect of his "
+    },
+    {
+      "activity_id": "132_CA_2",
+      "action_type": "shall not be associated with any audit firm (including related consultancy firms) during the course of their appointment and two years after ceasing to hold such appointment",
+      "obligated_party": "other",
+      "applicable_to": "the chairperson and members, who are in full-time employment with National Financial Reporting Authority",
+      "compliance_type": "event_based",
+      "deadline_text": "during the course of their appointment and two years after ceasing to hold such appointment",
+      "form_reference": null,
+      "obligation_text": "Provided also that the chairperson and members, who are in full-time employment with National Financial Reporting Authority shall not be associated with any audit firm (including related consultancy f"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R15",
+  "rule_no": "15",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 15 creates a new obligation for the preservation of various registers and returns for specific durations (permanently or 8 years). None of the candidate activities, which relate to keeping, maintaining, preparing, or filing, specifically cover the 'preservation' for a defined period as mandated by this rule. The rule imposes a distinct, new compliance requirement.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Preserve Registers and Annual Returns — For specified durations",
+    "action_type": "shall preserve registers and returns for specified periods and keep them in proper custody",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "All companies",
+    "deadline_text": "Permanently for register of members; Eight years for register of debenture holders and annual returns",
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing maintenance of statutory records",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "88",
+      "92"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The registers under Section 88 and annual returns under Section 92 must have been created and maintained first. ENABLES: Compliance with this rule ensures the company meets its statutory record-keeping obligations, which is foundational for inspections, audits, and corporate governance.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "(1) The register of members along with the index shall be preserved permanently and shall be kept in the custody of the company secretary of the company or any other person authorized by the Board for such purpose; and (2) The register of debenture holders or any other security holders along with the index shall be preserved for a period of eight years from the date of redemption of debentures or securities, as the case may be, and shall be kept in the custody of the company secretary of the company or any other person authorized by the Board for such purpose. (3) Copies of all annual returns prepared under section 92 and copies of all certificates and documents required to be annexed thereto shall be preserved for a period of eight years from the date of filing with the Registrar.",
+    "plain_language_summary": "A company must permanently preserve its register of members. The register of debenture/security holders and copies of all annual returns must be preserved for eight years. These records must be kept in the custody of the Company Secretary or another person authorized by the Board.",
+    "specific_actions": [
+      "1. Ensure the register of members and its index are preserved permanently.",
+      "2. Ensure the register of debenture holders or other security holders and its index are preserved for eight years from the date of redemption.",
+      "3. Ensure copies of all annual returns filed under section 92, along with their annexures, are preserved for eight years from the filing date.",
+      "4. Designate the Company Secretary or another person authorized by the Board to have custody of these records.",
+      "5. Implement a record management policy to ensure compliance with these preservation periods."
+    ],
+    "source": "rules",
+    "source_rule": "15",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "88, 92",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

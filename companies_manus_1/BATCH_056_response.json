@@ -1,0 +1,313 @@
+{
+  "batch_id": "BATCH_056",
+  "batch_no": 56,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "245",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "245_PEN_1",
+          "related_activity_id": "245_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 500000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Any company which fails to comply with an order passed by the Tribunal under this section shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-five lakh rupees",
+          "penalty_summary": "Company liable to minimum ₹5,00,000 fine extending up to ₹25,00,000 for failing to comply with Tribunal order."
+        },
+        {
+          "penalty_id": "245_PEN_2",
+          "related_activity_id": "245_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years and with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "Officer in default liable to imprisonment up to 3 years and minimum ₹25,000 fine extending up to ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "247",
+      "compliance_activities": [
+        {
+          "activity_id": "247_CA_1",
+          "activity_title": "Valuer — Make Impartial Valuation — Event-based on appointment",
+          "action_type": "shall make an impartial, true and fair valuation of any assets which may be required to be valued",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The valuer appointed under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where a valuation is required to be made",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The valuer appointed under sub-section (1) shall,— make an impartial, true and fair valuation of any assets which may be required to be valued;",
+          "plain_language_summary": "The appointed valuer must provide an impartial, true, and fair valuation of the required assets. This is an event-based obligation triggered upon appointment for valuation.",
+          "specific_actions": [
+            "1. Assess the assets requiring valuation.",
+            "2. Prepare an impartial, true, and fair valuation report."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as valuer under sub-section (1). ENABLES: Standalone obligation with no downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "247_CA_2",
+          "activity_title": "Valuer — Exercise Due Diligence — Event-based on appointment",
+          "action_type": "shall exercise due diligence while performing the functions as valuer",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The valuer appointed under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The valuer appointed under sub-section (1) shall,— exercise due diligence while performing the functions as valuer;",
+          "plain_language_summary": "The appointed valuer must exercise due diligence throughout the performance of their valuation functions. This is a continuous obligation while acting as a valuer.",
+          "specific_actions": [
+            "1. Apply professional care and due diligence in all valuation tasks."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as valuer under sub-section (1). ENABLES: Standalone obligation with no downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "247_CA_3",
+          "activity_title": "Valuer — Follow Prescribed Rules — Event-based on appointment",
+          "action_type": "shall make the valuation in accordance with such rules as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The valuer appointed under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The valuer appointed under sub-section (1) shall,— make the valuation in accordance with such rules as may be prescribed;",
+          "plain_language_summary": "The appointed valuer must conduct the valuation following the prescribed rules. This ensures standardization and compliance with regulatory methods.",
+          "specific_actions": [
+            "1. Review prescribed valuation rules.",
+            "2. Ensure the valuation process adheres to these rules."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as valuer under sub-section (1). ENABLES: Standalone obligation with no downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "247_CA_4",
+          "activity_title": "Valuer — Avoid Conflict of Interest — Ongoing",
+          "action_type": "shall not undertake valuation of any assets in which he has a direct or indirect interest or becomes so interested at any time during or after the valuation of assets",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The valuer appointed under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The valuer appointed under sub-section (1) shall,— not undertake valuation of any assets in which he has a direct or indirect interest or becomes so interested at any time during or after the valuation of assets.",
+          "plain_language_summary": "The valuer is prohibited from undertaking the valuation of any assets in which they have a direct or indirect interest. This prohibition applies continuously, before, during, and after the valuation.",
+          "specific_actions": [
+            "1. Disclose any direct or indirect interest in assets to be valued.",
+            "2. Decline valuation assignments where a conflict of interest exists."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as valuer under sub-section (1). ENABLES: Standalone obligation with no downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "247_CA_5",
+          "activity_title": "Valuer — Refund Remuneration on Conviction — Event-based on conviction",
+          "action_type": "shall be liable to refund the remuneration received by him to the company",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Where a valuer has been convicted under sub-section (3), he",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "Where a valuer has been convicted under sub-section (3)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a valuer has been convicted under sub-section (3), he shall be liable to— refund the remuneration received by him to the company;",
+          "plain_language_summary": "If convicted for contravening valuation provisions, the valuer must refund any remuneration received to the company. This is a direct consequence of a criminal conviction.",
+          "specific_actions": [
+            "1. Await conviction order under sub-section (3).",
+            "2. Refund the full remuneration amount to the company."
+          ],
+          "dependency_explanation": "REQUIRES: Conviction under sub-section (3). ENABLES: Standalone obligation with no downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "247_CA_6",
+          "activity_title": "Valuer — Pay Damages on Conviction — Event-based on conviction",
+          "action_type": "shall be liable to pay for damages to the company or to any other person for loss arising out of incorrect or misleading statements of particulars made in his report",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Where a valuer has been convicted under sub-section (3), he",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where a valuer has been convicted under sub-section (3)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a valuer has been convicted under sub-section (3), he shall be liable to— pay for damages to the company or to any other person for loss arising out of incorrect or misleading statements of particulars made in his report.",
+          "plain_language_summary": "Upon conviction for contravening valuation provisions, the valuer must pay damages for any loss caused by incorrect or misleading statements in their report. This applies to losses suffered by the company or any other person.",
+          "specific_actions": [
+            "1. Await conviction order under sub-section (3).",
+            "2. Assess and pay damages for losses arising from misleading report statements."
+          ],
+          "dependency_explanation": "REQUIRES: Conviction under sub-section (3). ENABLES: Standalone obligation with no downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "247_UE_1",
+          "trigger": "Valuation Required",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where a valuation is required to be made",
+          "linked_activity_id": "247_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "247_UE_2",
+          "trigger": "Valuer Convicted",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "Where a valuer has been convicted under sub-section (3)",
+          "linked_activity_id": "247_CA_5",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "247_PEN_1",
+          "related_activity_id": "247_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a valuer contravenes the provisions of this section or the rules made thereunder, the valuer shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees",
+          "penalty_summary": "Valuer liable to minimum ₹25,000 fine extending up to ₹1,00,000 for contravening valuation provisions."
+        },
+        {
+          "penalty_id": "247_PEN_2",
+          "related_activity_id": "247_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Provided that if the valuer has contravened such provisions with the intention to defraud the company or its members, he shall be punishable with imprisonment for a term which may extend to one year and with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "Valuer liable to imprisonment up to 1 year and minimum ₹1,00,000 fine extending up to ₹5,00,000 for intentional fraud."
+        }
+      ]
+    },
+    {
+      "section_no": "251",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "251_PEN_1",
+          "related_activity_id": "248_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "be jointly and severally liable to any person or persons who had incurred loss or damage as a result of the company being notified as dissolved",
+          "cross_batch": true,
+          "penalty_text": "the persons in charge of the management of the company shall, notwithstanding that the company has been notified as dissolved— be jointly and severally liable to any person or persons who had incurred loss or damage as a result of the company being notified as dissolved",
+          "penalty_summary": "Management liable jointly and severally for loss or damage caused by fraudulent application for removal of name."
+        },
+        {
+          "penalty_id": "251_PEN_2",
+          "related_activity_id": "248_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "be punishable for fraud in the manner as provided in section 447",
+          "cross_batch": true,
+          "penalty_text": "the persons in charge of the management of the company shall, notwithstanding that the company has been notified as dissolved— be punishable for fraud in the manner as provided in section 447.",
+          "penalty_summary": "Management punishable for fraud under Section 447 for fraudulent application for removal of name."
+        }
+      ]
+    },
+    {
+      "section_no": "255",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "263",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

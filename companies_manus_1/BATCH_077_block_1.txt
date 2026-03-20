@@ -1,0 +1,498 @@
+```json
+{
+  "batch_id": "BATCH_077",
+  "batch_no": 77,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "387",
+      "compliance_activities": [
+        {
+          "activity_id": "387_CA_1",
+          "activity_title": "Foreign Company Issuer — Ensure Prospectus is Dated and Signed — Before Issuance in India",
+          "action_type": "shall issue, circulate or distribute in India any prospectus offering to subscribe for securities of a company incorporated or to be incorporated outside India... unless the prospectus is dated and signed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "offering to subscribe for securities of a company incorporated or to be incorporated outside India",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that sub-clauses (i), (ii) and (iii) of clause (a) of this sub-section shall not apply in the case of a prospectus issued more than two years after the date at which the company is entitled to commence business.",
+            "shall not apply to the issue to existing members or debenture holders of a company of a prospectus or form of application relating to securities of the company, whether an applicant for securities will or will not have the right to renounce in favour of other persons; and",
+            "except in so far as it requires a prospectus to be dated, to the issue of a prospectus relating to securities which are or are to be in all respects uniform with securities previously issued and for the time being dealt in or quoted on a recognised stock exchange,"
+          ],
+          "obligation_text": "No person shall issue, circulate or distribute in India any prospectus offering to subscribe for securities of a company incorporated or to be incorporated outside India, whether the company has or has not established, or when formed will or will not establish, a place of business in India, unless the prospectus is dated and signed, and—",
+          "plain_language_summary": "Before any person issues, circulates, or distributes a prospectus in India for securities of a foreign company, they must ensure the prospectus is dated and signed. This is a mandatory prerequisite for any such offering to the public in India.",
+          "specific_actions": [
+            "1. Before circulating the prospectus in India, confirm it has been dated.",
+            "2. Verify that the prospectus has been properly signed by the authorized signatories.",
+            "3. Ensure the prospectus contains all the particulars required by this section before distribution."
+          ],
+          "dependency_explanation": "REQUIRES: This is a primary obligation for issuing a prospectus for a foreign company. ENABLES: Legal circulation of the prospectus in India."
+        },
+        {
+          "activity_id": "387_CA_2",
+          "activity_title": "Foreign Company Issuer — Include Required Particulars in Prospectus — Before Issuance in India",
+          "action_type": "contains particulars with respect to the following matters, namely:— (i) the instrument constituting or defining the constitution of the company; (ii) the enactments or provisions by or under which the incorporation of the company was effected; (iii) address in India where the said instrument, enactments or provisions, or copies thereof, and if the same are not in the English language, a certified translation thereof in the English language can be inspected; (iv) the date on which and the country in which the company would be or was incorporated; and (v) whether the company has established a place of business in India and, if so, the address of its principal office in India; and (b) states the matters specified under section 26",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "offering to subscribe for securities of a company incorporated or to be incorporated outside India",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "26_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that sub-clauses (i), (ii) and (iii) of clause (a) of this sub-section shall not apply in the case of a prospectus issued more than two years after the date at which the company is entitled to commence business."
+          ],
+          "obligation_text": "No person shall issue, circulate or distribute in India any prospectus offering to subscribe for securities of a company incorporated or to be incorporated outside India... unless the prospectus... contains particulars with respect to the following matters... and states the matters specified under section 26:",
+          "plain_language_summary": "Any prospectus for a foreign company's securities issued in India must contain specific details. These include the company's constitutional documents, its incorporation details, an inspection address in India for these documents, and whether it has a place of business in India. It must also include all matters required under Section 26 for a domestic prospectus.",
+          "specific_actions": [
+            "1. Draft the prospectus to include the company's constitutional documents and incorporation laws.",
+            "2. Specify an address in India where these documents (and certified English translations, if needed) can be inspected.",
+            "3. Clearly state the company's incorporation date and country, and the address of its principal office in India if any.",
+            "4. Ensure all disclosures required by Section 26 are also included in the prospectus."
+          ],
+          "dependency_explanation": "REQUIRES: Compliance with the disclosure requirements of Section 26. ENABLES: Legal issuance of the prospectus in India."
+        },
+        {
+          "activity_id": "387_CA_3",
+          "activity_title": "Foreign Company Issuer — Issue Application Form with Compliant Prospectus — Before Issuance in India",
+          "action_type": "shall issue to any person in India a form of application for securities of such a company or intended company as is mentioned in sub-section (1), unless the form is issued with a prospectus which complies with the provisions of this Chapter and such issue does not contravene the provisions of section 388",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "issue to any person in India a form of application for securities of such a company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "387_CA_1",
+            "387_CA_2",
+            "388_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that this sub-section shall not apply if it is shown that the form of application was issued in connection with a bona fide invitation to a person to enter into an underwriting agreement with respect to securities."
+          ],
+          "obligation_text": "No person shall issue to any person in India a form of application for securities of such a company or intended company as is mentioned in sub-section (1), unless the form is issued with a prospectus which complies with the provisions of this Chapter and such issue does not contravene the provisions of section 388:",
+          "plain_language_summary": "A person cannot issue an application form for a foreign company's securities in India unless it is accompanied by a prospectus that fully complies with the requirements of this Chapter (Chapter XXII). This ensures that potential investors receive all necessary information at the time of application.",
+          "specific_actions": [
+            "1. Prepare a prospectus that meets all requirements of Chapter XXII, including Sections 387 and 389.",
+            "2. Ensure the expert consent requirements under Section 388 are met.",
+            "3. Attach the compliant prospectus to every application form distributed in India."
+          ],
+          "dependency_explanation": "REQUIRES: A fully compliant prospectus (387_CA_1, 387_CA_2) and adherence to expert consent rules (388_CA_1). ENABLES: Legal distribution of application forms for the securities offering."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "387_UE_1",
+          "trigger": "Offering securities of a foreign company in India",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "offering to subscribe for securities of a company incorporated or to be incorporated outside India",
+          "linked_activity_id": "387_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "387_UE_2",
+          "trigger": "Issuing application form for foreign company securities",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "issue to any person in India a form of application for securities of such a company",
+          "linked_activity_id": "387_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "389",
+      "compliance_activities": [
+        {
+          "activity_id": "389_CA_1",
+          "activity_title": "Foreign Company Issuer — Deliver Certified Prospectus to Registrar — Before Issuance in India",
+          "action_type": "shall issue, circulate or distribute in India any prospectus... unless before the issue, circulation or distribution of the prospectus in India, a copy thereof certified by the chairperson of the company and two other directors of the company as having been approved by resolution of the managing body has been delivered for registration to the Registrar",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No person",
+          "deadline_text": "before the issue, circulation or distribution of the prospectus in India",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "388_CA_1"
+          ],
+          "enables": [
+            "387_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No person shall issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India, whether the company has or has not established, or when formed will or will not establish, a place of business in India, unless before the issue, circulation or distribution of the prospectus in India, a copy thereof certified by the chairperson of the company and two other directors of the company as having been approved by resolution of the managing body has been delivered for registration to the Registrar and the prospectus states on the face of it that a copy has been so delivered, and there is endorsed on or attached to the copy, any consent to the issue of the prospectus required by section 388 and such documents as may be prescribed.",
+          "plain_language_summary": "Before a prospectus for a foreign company's securities is issued in India, a copy must be delivered to the Registrar for registration. This copy must be certified by the company's chairperson and two other directors, confirming it was approved by a board resolution. The prospectus itself must state that this delivery has been made.",
+          "specific_actions": [
+            "1. Obtain a resolution from the managing body (Board) approving the prospectus.",
+            "2. Get the prospectus copy certified by the chairperson and two directors.",
+            "3. Attach any expert consents required under Section 388 and other prescribed documents.",
+            "4. Deliver the certified copy and attachments to the Registrar for registration.",
+            "5. Add a statement on the face of the final prospectus confirming that a copy has been delivered to the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: Approval by the company's managing body and obtaining any expert consents under Section 388. ENABLES: The legal right to issue, circulate, or distribute the prospectus in India (387_CA_1)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "389_UE_1",
+          "trigger": "Issuing prospectus for foreign company securities in India",
+          "category": "Regulatory Filing",
+          "urgency_level": "critical",
+          "trigger_phrase": "issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India",
+          "linked_activity_id": "389_CA_1",
+          "response_window": "before the issue, circulation or distribution of the prospectus in India"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "390",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "391",
+      "compliance_activities": [
+        {
+          "activity_id": "391_CA_1",
+          "activity_title": "Foreign Company — Comply with Winding Up Provisions — Upon Closure of Business in India",
+          "action_type": "shall apply mutatis mutandis for closure of the place of business of a foreign company in India as if it were a company incorporated in India",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "closure of the place of business of a foreign company in India",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The provisions of Chapter XX shall apply mutatis mutandis for closure of the place of business of a foreign company in India as if it were a company incorporated in India.",
+          "plain_language_summary": "When a foreign company closes its place of business in India, it must follow the procedures for winding up as laid out in Chapter XX of the Companies Act, 2013. These rules apply to the foreign company just as they would to a company incorporated in India.",
+          "specific_actions": [
+            "1. Upon deciding to close the Indian place of business, initiate the winding-up process.",
+            "2. Follow all procedural requirements specified in Chapter XX of the Act.",
+            "3. Complete all filings and formalities as if the entity were an Indian company being wound up."
+          ],
+          "dependency_explanation": "REQUIRES: The decision to close the place of business in India. ENABLES: The legal and orderly closure of the foreign company's Indian operations."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "391_UE_1",
+          "trigger": "Closure of a foreign company's place of business in India",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "closure of the place of business of a foreign company in India",
+          "linked_activity_id": "391_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "392",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "392_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": 50000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "if a foreign company contravenes the provisions of this Chapter, the foreign company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to three lakh rupees and in the case of a continuing offence, with an additional fine which may extend to fifty thousand rupees for every day after the first during which the contravention continues",
+          "penalty_summary": "A foreign company contravening Chapter XXII is liable for a fine between ₹1,00,000 and ₹3,00,000, plus up to ₹50,000 per day for continuing offences."
+        },
+        {
+          "penalty_id": "392_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "imprisonment for a term which may extend to six months",
+          "cross_batch": true,
+          "penalty_text": "and every officer of the foreign company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "Every officer in default of a foreign company is punishable with up to 6 months imprisonment or a fine between ₹25,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "393",
+      "compliance_activities": [
+        {
+          "activity_id": "393_CA_1",
+          "activity_title": "Foreign Company — Comply with Act to Restore Legal Action Rights — After Non-compliance",
+          "action_type": "shall not be entitled to bring any suit, claim any set-off, make any counter-claim or institute any legal proceeding in respect of any such contract, dealing or transaction, until the company has complied with the provisions of this Act applicable to it",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "until the company has complied with the provisions of this Act applicable to it",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "failure by a company to comply with the provisions of this Chapter",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Any failure by a company to comply with the provisions of this Chapter shall not affect the validity of any contract, dealing or transaction entered into by the company or its liability to be sued in respect thereof, but the company shall not be entitled to bring any suit, claim any set-off, make any counter-claim or institute any legal proceeding in respect of any such contract, dealing or transaction, until the company has complied with the provisions of this Act applicable to it.",
+          "plain_language_summary": "If a foreign company fails to comply with Chapter XXII, it loses the right to sue, claim a set-off, or start any legal proceedings related to its contracts in India. To regain this right, the company must first rectify its non-compliance and fulfill all applicable provisions of the Act.",
+          "specific_actions": [
+            "1. Identify all instances of non-compliance with Chapter XXII.",
+            "2. Take corrective measures to comply with all applicable provisions of the Companies Act.",
+            "3. Complete all pending filings and formalities.",
+            "4. Only after full compliance is achieved can the company initiate legal proceedings."
+          ],
+          "dependency_explanation": "REQUIRES: A state of non-compliance with Chapter XXII. ENABLES: The restoration of the company's right to initiate legal action in India regarding its business transactions."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "393_UE_1",
+          "trigger": "Failure by a foreign company to comply with Chapter XXII",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "failure by a company to comply with the provisions of this Chapter",
+          "linked_activity_id": "393_CA_1",
+          "response_window": "until the company has complied with the provisions of this Act applicable to it"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "394",
+      "compliance_activities": [
+        {
+          "activity_id": "394_CA_1",
+          "activity_title": "Central Government — Prepare Annual Report on Government Company — Within 3 months of AGM",
+          "action_type": "shall cause an annual report on the working and affairs of that company to be prepared within three months of its annual general meeting",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "the Central Government",
+          "deadline_text": "within three months of its annual general meeting",
+          "deadline_days": 90,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": null,
+          "form_reference": null,
+          "events": "annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "96_CA_1",
+            "143_CA_1"
+          ],
+          "enables": [
+            "394_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where the Central Government is a member of a Government company, the Central Government shall cause an annual report on the working and affairs of that company to be— prepared within three months of its annual general meeting before which the comments given by the Comptroller and Auditor-General of India and the audit report is placed under the proviso to sub-section (6) of section 143; and",
+          "plain_language_summary": "When the Central Government is a member of a Government company, it must ensure that an annual report on the company's performance is prepared. This report must be prepared within three months of the company's Annual General Meeting (AGM).",
+          "specific_actions": [
+            "1. Note the date of the Government company's AGM.",
+            "2. Gather information on the working and affairs of the company for the financial year.",
+            "3. Ensure the annual report is fully prepared before the three-month deadline from the AGM date expires."
+          ],
+          "dependency_explanation": "REQUIRES: The Annual General Meeting (96_CA_1) must have been held, and the C&AG comments and audit report (143_CA_1) must have been placed before it. ENABLES: The laying of this report before Parliament (394_CA_2)."
+        },
+        {
+          "activity_id": "394_CA_2",
+          "activity_title": "Central Government — Lay Annual Report before Parliament — After Preparation",
+          "action_type": "shall cause an annual report on the working and affairs of that company to be... as soon as may be after such preparation, laid before both Houses of Parliament together with a copy of the audit report and comments upon or supplement to the audit report, made by the Comptroller and Auditor-General of India.",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "the Central Government",
+          "deadline_text": "as soon as may be after such preparation",
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": "Parliament",
+          "form_reference": null,
+          "events": "after such preparation",
+          "event_type": "scheduled",
+          "depends_on": [
+            "394_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where the Central Government is a member of a Government company, the Central Government shall cause an annual report on the working and affairs of that company to be— as soon as may be after such preparation, laid before both Houses of Parliament together with a copy of the audit report and comments upon or supplement to the audit report, made by the Comptroller and Auditor-General of India.",
+          "plain_language_summary": "After preparing the annual report for a Government company, the Central Government must present it to both Houses of Parliament. This submission must also include the audit report and any comments made on it by the Comptroller and Auditor-General of India (C&AG).",
+          "specific_actions": [
+            "1. Once the annual report is prepared (394_CA_1), collate it with the audit report and C&AG's comments.",
+            "2. Schedule the laying of these documents before the Lok Sabha.",
+            "3. Schedule the laying of these documents before the Rajya Sabha."
+          ],
+          "dependency_explanation": "REQUIRES: The preparation of the annual report (394_CA_1). ENABLES: Parliamentary oversight of the Government company's affairs."
+        },
+        {
+          "activity_id": "394_CA_3",
+          "activity_title": "State Government — Lay Annual Report before State Legislature — After Preparation",
+          "action_type": "shall cause a copy of the annual report prepared under sub-section (1) to be laid before the House or both Houses of the State Legislature together with a copy of the audit report and the comments upon or supplement to the audit report referred to in sub-section (1).",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "that State Government",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": "State Legislature",
+          "form_reference": null,
+          "events": "Where in addition to the Central Government, any State Government is also a member of a Government company",
+          "event_type": "scheduled",
+          "depends_on": [
+            "394_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where in addition to the Central Government, any State Government is also a member of a Government company, that State Government shall cause a copy of the annual report prepared under subsection (1) to be laid before the House or both Houses of the State Legislature together with a copy of the audit report and the comments upon or supplement to the audit report referred to in sub-section (1).",
+          "plain_language_summary": "If a State Government is also a member of a Government company (along with the Central Government), it must present the company's annual report to its State Legislature. This report must be accompanied by the audit report and the C&AG's comments.",
+          "specific_actions": [
+            "1. Obtain the annual report prepared by the Central Government under sub-section (1).",
+            "2. Collate the report with the audit report and C&AG comments.",
+            "3. Arrange for the documents to be laid before the House(s) of the State Legislature."
+          ],
+          "dependency_explanation": "REQUIRES: The preparation of the annual report by the Central Government (394_CA_1). ENABLES: State-level legislative oversight of the Government company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "394_SE_1",
+          "event_name": "Annual General Meeting of Government Company",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "annual general meeting",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "annual general meeting",
+          "linked_activity_id": "394_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "395",
+      "compliance_activities": [
+        {
+          "activity_id": "395_CA_1",
+          "activity_title": "State Government — Prepare Annual Report on Government Company — Within 3 months of AGM",
+          "action_type": "shall cause an annual report on the working and affairs of the company to be prepared within the time specified in sub-section (1) of section 394",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "every State Government which is a member of that company, or where only one State Government is a member of the company, that State Government",
+          "deadline_text": "within the time specified in sub-section (1) of section 394",
+          "deadline_days": 90,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": null,
+          "form_reference": null,
+          "events": "annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "96_CA_1",
+            "143_CA_1",
+            "394_CA_1"
+          ],
+          "enables": [
+            "395_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where the Central Government is not a member of a Government company, every State Government which is a member of that company, or where only one State Government is a member of the company, that State Government shall cause an annual report on the working and affairs of the company to be— prepared within the time specified in sub-section (1) of section 394; and",
+          "plain_language_summary": "If only State Governments are members of a Government company (and not the Central Government), the member State Government(s) must prepare an annual report on the company's affairs. This must be done within three months of the company's AGM, the same timeline as specified in Section 394.",
+          "specific_actions": [
+            "1. Note the date of the Government company's AGM.",
+            "2. Gather information on the company's working and affairs.",
+            "3. Ensure the annual report is prepared within three months of the AGM."
+          ],
+          "dependency_explanation": "REQUIRES: The AGM (96_CA_1) must be held and the audit report with C&AG comments (143_CA_1) must be available. The timeline is dependent on Section 394 (394_CA_1). ENABLES: The laying of this report before the State Legislature (395_CA_2)."
+        },
+        {
+          "activity_id": "395_CA_2",
+          "activity_title": "State Government — Lay Annual Report before State Legislature — After Preparation",
+          "action_type": "shall cause an annual report on the working and affairs of the company to be... as soon as may be after such preparation, laid before the House or both Houses of the State Legislature together with a copy of the audit report and comments upon or supplement to the audit report referred to in sub-section (1) of that section.",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "every State Government which is a member of that company, or where only one State Government is a member of the company, that State Government",
+          "deadline_text": "as soon as may be after such preparation",
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": "State Legislature",
+          "form_reference": null,
+          "events": "after such preparation",
+          "event_type": "scheduled",
+          "depends_on": [
+            "395_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where the Central Government is not a member of a Government company, every State Government which is a member of that company, or where only one State Government is a member of the company, that State Government shall cause an annual report on the working and affairs of the company to be— as soon as may be after such preparation, laid before the House or both Houses of the State Legislature together with a copy of the audit report and comments upon or supplement to the audit

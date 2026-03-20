@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R7",
+  "rule_no": "7",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to company incorporation, memorandum/articles content, and name restrictions. Rule 7 creates a new, distinct compliance process for the conversion of an existing private company into a One Person Company, which is not covered by any of the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Convert a Private Company into a One Person Company — After obtaining member and creditor approval",
+    "action_type": "shall file an application in e-Form No. INC-6 for its conversion into One Person Company",
+    "compliance_type": "one_time",
+    "obligated_party": "company",
+    "applicable_to": "A private company other than a company registered under section 8 of the Act",
+    "deadline_text": "within thirty days from the date of passing such resolution",
+    "deadline_days": 30,
+    "frequency": "one_time",
+    "schedule_anchor": "date of passing special resolution",
+    "authority": "Registrar of Companies",
+    "form_reference": {
+      "form_no": "e-Form No. INC-6",
+      "filing_mode": "electronic"
+    },
+    "events": "Decision by a private company to convert into a One Person Company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "8"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must not be a Section 8 company. It must pass a special resolution and obtain written No Objection Certificates (NOCs) from all members and creditors. ENABLES: Successful filing and approval results in the company's conversion into a One Person Company.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "(1) A private company other than a company registered under section 8 of the Act may convert itself into one person company by passing a special resolution in the general meeting.\n(2) Before passing such resolution, the company shall obtain No objection in writing from members and creditors.\n(3) The one person company shall file copy of the special resolution with the Registrar of Companies within thirty days from the date of passing such resolution in Form No. MGT.14.\n(4) The company shall file an application in e-Form No. INC-6 for its conversion into One Person Company alongwith fees as provided in the Companies (Registration Offices and Fees) Rules, 2014 by attaching the following details or documents, namely:-\n    (i) altered e-MOA and e-AOA;\n    (ii) copy of NOC of eve",
+    "plain_language_summary": "A private company (but not a Section 8 company) can convert into a One Person Company (OPC). To do this, it must first get written 'No Objection' from its members and creditors, then pass a special resolution. Within 30 days, it must file the resolution with the Registrar in Form MGT-14. It must also file an application for conversion in e-Form INC-6, attaching the altered MOA/AOA and the NOCs.",
+    "specific_actions": [
+      "1. Obtain No Objection Certificates (NOCs) in writing from all members and creditors.",
+      "2. Pass a special resolution in a general meeting to approve the conversion.",
+      "3. File a copy of the special resolution with the Registrar of Companies in Form No. MGT.14 within 30 days of passing it.",
+      "4. Prepare an application for conversion in e-Form No. INC-6.",
+      "5. Attach the altered e-MOA, altered e-AOA, and copies of the NOCs from members and creditors to Form INC-6.",
+      "6. File the completed e-Form No. INC-6 with the Registrar, along with the prescribed fees."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

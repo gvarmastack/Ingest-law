@@ -1,0 +1,1392 @@
+{
+  "BATCH_ID": "RULE_BATCH_097",
+  "BATCH_NO": 97,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Cost Records and Audit) Rules, 2014",
+  "doc_stem": "the-companies-cost-records-and-audit-rules-2014-20260317-161143",
+  "authorising_sections": [
+    "469",
+    "148"
+  ],
+  "rule_count": 4,
+  "rules": [
+    {
+      "rule_no": "28",
+      "rule_title": "Cost Statements",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "[(a) Cost statements (monthly, quarterly and annually) showing\nquantitative information in respect of each goods or service under\nreference shall be prepared showing details of available capacity,\nactual production, production as per excise records, production as per\nGST records, capacity utilisation (inhouse), stock purchased for\ntrading, stock and other adjustments, quantity available for sale,\nwastage and actual sale, total quantity of outward supplies as per cost\nrecords and total outward supplies as per GST records during current\nfinancial year and previous year.]",
+          "clauses": [
+            {
+              "clause_no": "b",
+              "text": "Such statements shall also include details in respect of all major\nitems of costs constituting cost of production of goods and services,\ncost of sales of goods or services and margin in total as well as per unit\nof the goods and services. The goods or services emerging from a\nprocess, which forms raw material or an input material or service for\na subsequent process, shall be valued at the cost of production or cost\nof service up to the previous stage.\n[(c) Cost statements (monthly, quarterly and annually) in respect of\nreconciliation of indirect taxes showing details of total clearances of\ngoods or services, assessable value/ taxable value, duties or taxes paid,\nCENVAT or VAT or Service Tax or GST Credit utilised, duties or taxes\nrecovered and interest or penalty paid.]"
+            },
+            {
+              "clause_no": "d",
+              "text": "If the company is operating more than one plant, factory or service\ncentre, separate cost statements as specified above shall be prepared\nin respect of each plant, factory or service centre."
+            },
+            {
+              "clause_no": "e",
+              "text": "Any other statement or information considered necessary for\nsuitable presentation of costs and profitability of goods or services\nproduced by the company shall also be prepared."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "reference shall be prepared showing details of available capacity,",
+          "(b) Such statements shall also include details in respect of all major",
+          "a subsequent process, shall be valued at the cost of production or cost",
+          "centre, separate cost statements as specified above shall be prepared",
+          "produced by the company shall also be prepared."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "29",
+      "rule_title": "Statistical Records",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "The records regarding available machine hours or direct labour\nhours in different production departments and actually utilised shall\nbe maintained for production of goods or rendering of services under\nreference and shortfall suitably analysed. Suitable records for\ncomputation of idle time of machines or labour shall also be\nmaintained and analysed."
+            },
+            {
+              "clause_no": "b",
+              "text": "Proper records shall be maintained to enable company to identify\nthe capital employed, net fixed assets and working capital separately\nfor the production of goods or rendering of services under reference\nand other goods or services to the extent such elements are separately\nidentifiable. Non-identifiable items shall be allocated on a suitable and\nreasonable basis to different goods or services. Fresh investments on\nfixed assets for production of goods or rendering of services under\nreference that have not contributed to the production of goods or\nrendering of services during the relevant period or year shall be\nindicated in cost records. The records shall, in addition, show assets\nadded as replacement and those added for increasing existing\ncapacity."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "hours in different production departments and actually utilised shall",
+          "computation of idle time of machines or labour shall also be",
+          "(b) Proper records shall be maintained to enable company to identify",
+          "identifiable. Non-identifiable items shall be allocated on a suitable and",
+          "rendering of services during the relevant period or year shall be",
+          "indicated in cost records. The records shall, in addition, show assets"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "30",
+      "rule_title": "Records of Physical Verification",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Records for physical verification may be maintained in respect of all\nitems held in the stock such as raw material, process materials,\npacking materials, consumables, stores, machinery spares, chemicals,\n\nfuels, finished goods and fixed assets etc. Reasons for shortages or\nsurplus arising out of such verifications and the method followed for\nadjusting the same in the cost of the goods or services shall be\nindicated in the records.\n[31. Unit of Measurement (UOM).\nThe Unit of Measurement (UOM) for each Customs Tariff Act Heading,\nwherever applicable, shall be the same as provided for in the Customs\nTariff Act, 1975 (51 of 1975) corresponding to that particular Customs\nTariff Act Heading.]\nForm CRA-3\n[See rule 6(4) of the Companies (Cost Records and Audit) Rules,\n2014]\nFORM OF THE COST AUDIT REPORT\nI/We,……………………………………. having been appointed as Cost\nAuditor(s) under sub-section (3) of section 148 of the Companies Act,\n2013 (18 of 2013) of …………………………………………………(mention name\nof the company) having its registered office at\n…………………………………………….. (mention registered office address of\nthe company) (hereinafter referred to as the company), have audited\nthe Cost Records maintained under section 148 of the said Act, in\ncompliance with the cost auditing standards, in respect of\nthe………………………………[mention name (s) of Product(s) / service(s)]\nfor the period/year……………………….. (mention the financial year)\nmaintained by the company and report, in addition to my/our\nobservations and suggestions in paragraph 2.",
+          "clauses": [
+            {
+              "clause_no": "i",
+              "text": "I/We have/have not obtained all the information and explanations,\nwhich to the best of my/our knowledge and belief were necessary for\nthe purpose of this audit."
+            },
+            {
+              "clause_no": "ii",
+              "text": "In my/our opinion, proper cost records, as per rule 5 of the\nCompanies (Cost Records and Audit) Rules, 2014 have/have not been\nmaintained by the company in respect of product(s)/service(s) under\nreference.",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "In my/our opinion, proper returns adequate for the purpose of the\nCost Audit have/have not been received from the branches not visited\nby me/us."
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "In my/our opinion and to the best of my/our information, the said\nbooks and records give/do not give the information required by the\nCompanies Act, 2013, in the manner so required."
+            },
+            {
+              "clause_no": "v",
+              "text": "In my/our opinion, the company has/does not have adequate\nsystem of internal audit of cost records which to my/our opinion is\ncommensurate to its nature and size of its business."
+            },
+            {
+              "clause_no": "vi",
+              "text": "In my/our opinion, information, statements in the annexure to this\ncost audit report gives/does not give a true and fair view of the cost of\nproduction of product(s)/rendering of service(s), cost of sales, margin\nand other information relating to product(s)/service(s) under\nreference.",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "Detailed unit-wise and product/service-wise cost statements and\nschedules thereto in respect of the product/service under reference of\nthe company duly audited and certified by me/us are/are not kept in\nthe company."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "148"
+        ],
+        "form_references": [
+          "CRA-3",
+          "OF"
+        ],
+        "compliance_signals": [
+          "adjusting the same in the cost of the goods or services shall be",
+          "wherever applicable, shall be the same as provided for in the Customs"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "2",
+      "rule_title": "Observations and suggestions, if any, of the Cost Auditor, relevant to the cost audit",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Delete words not applicable."
+        },
+        {
+          "subsection_no": "2",
+          "text": "If as a result of the examination of the books of account, the Cost\nAuditor desires to point out any material deficiency or give a qualified\nreport, he or she shall indicate the same against the relevant para (i) to",
+          "clauses": [
+            {
+              "clause_no": "vi",
+              "text": "in the prescribed form of the Cost Audit Report giving details of\ndiscrepancies he/she has come across."
+            }
+          ]
+        },
+        {
+          "subsection_no": "3",
+          "text": "The report, suggestions, observations and conclusions given by the\nCost Auditor under this paragraph shall be based on verified data,\nreference to which shall be made here and shall, wherever\npracticable, be included after the company has been afforded an\nopportunity to comment on them.\n[Note. (3) The Unit of Measurement (UOM) for each Customs Tariff\nAct Heading, wherever applicable, shall be the same as provided for in\nthe Customs Tariff Act, 1975 (51 of 1975) corresponding to that\nparticular Customs Tariff Act Heading.]\nAnnexure to the Cost Audit Report\n\nAccess complete Bare Act here. To research Section and sub-section\nwise judgments, visit here.\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\nSubscribe Now\nCorporate Plan\nDashboard/OnePage\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\nWeekly Bulletins\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\n\nFacebook\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\nSubscribe Daily Email Newsletter\nReferences:\n\nAmendment Rules, 2014 vide Notification No. G.S.R. 01(E) dated\n31st December, 2014, w.e.f. 31.12.2014.[↩][↩][↩]\n\nAmendment Rules, 2017 vide Notification No. G.S.R. 1526(E)\ndated 20th December, 2017, w.e.f. 01.07.2017, for the clause\n“(aa) “Central Excise Tariff Act Heading” means the heading as\nreferred to in the Additional Notes in the First Schedule to the\nCentral Excise Tariff Act, 1985 [5 of 1986].“.[↩]\n\nAmendment Rules, 2016 vide Notification No. G.S.R. 695(E)\ndated 14th July, 2016, w.e.f. 14.07.2016, for the clause “(d) “cost\naudit report” means the report duly audited and signed by the\ncost auditor including attachment, annexure, qualifications or\nobservations etc. to cost audit report;“.[↩]\n\nRules, 2017 vide Notification No. G.S.R. 1498(E) dated 7th\nDecember, 2017, w.e.f. 01.04.2016.[↩]\n\nAmendment Rules, 2014 vide Notification No. G.S.R. 01(E) dated\n31st December, 2014, w.e.f. 31.12.2014, for the Rule-3:\n“3. Application of cost records.—For the purpose of subsection (1) of section 148 of the Act, the following class of\ncompanies, including Foreign Companies defined in sub-section"
+        },
+        {
+          "subsection_no": "42",
+          "text": "of section 2 of the Act, shall be required to include cost\nrecords in their books of account, namely:-\n(A) Companies engaged in the production of following goods in\nstrategic sectors, such as:",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "i",
+                  "text": "machinery and mechanical appliances used in\ndefence, space and atomic energy sectors excluding any\nancillary item or items;\nExplanation: – For the purposes of this sub-clause, any\ncompany which is engaged in any item or items supplied\nexclusively for use under this clause, shall be deemed to be\ncovered under these rules."
+                }
+              ]
+            },
+            {
+              "clause_no": "ii",
+              "text": "turbo jets and turbo propellers;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "arms and ammunitions;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "propellant powders; prepared explosives, (other than\npropellant powders); safety fuses; detonating fuses;\npercussion or detonating caps; igniters; electric\ndetonators;"
+            },
+            {
+              "clause_no": "v",
+              "text": "radar apparatus, radio navigational aid apparatus and\nradio remote control apparatus;"
+            },
+            {
+              "clause_no": "vi",
+              "text": "tanks and other armoured fighting vehicles, motorised,\nwhether or not fitted with weapons and parts of such\nvehicles, that are funded (investment made in the\n\ncompany) to the extent of ninety per cent. or more by the\nGovernment or Government Agencies;"
+            },
+            {
+              "clause_no": "b",
+              "text": "provisions of clause (A) shall be applicable, if the net\nworth of the company is rupees five hundred crore or\nmore or the turnover is rupees five hundred crore or\nmore.\n(B) companies engaged in an industry regulated by a Sectoral\nRegulator or a Ministry or Department of Central Government:"
+            },
+            {
+              "clause_no": "a",
+              "text": "",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "i",
+                  "text": "Port services of stevedoring, pilotage, hauling,\nmooring, re-mooring, hooking, measuring, loading and\nunloading services rendered by a Port in relation to a\nvessel or goods regulated by the Tariff Authority for Major\nPorts under section 111 of the Major Port Trusts Act,\n1963(38 of 1963);"
+                }
+              ]
+            },
+            {
+              "clause_no": "ii",
+              "text": "Aeronautical services of air traffic management,\naircraft operations, ground safety services, ground\nhandling, cargo facilities and supplying fuel rendered by\nairports and regulated by the Airports Economic\nRegulatory Authority under the Airports Economic\nRegulatory Authority of India Act, 2008 (27 of 2008);",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "Telecommunication services made available to users\nby means of any transmission or reception of signs,\nsignals, writing, images and sounds or intelligence of any\nnature (other than broadcasting services) and regulated by\nthe Telecom Regulatory Authority of India under the\nTelecom Regulatory Authority of India Act, 1997 (24 of\n1997);"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "Generation, transmission, distribution and supply of\nelectricity regulated by the relevant regulatory body or\n\nauthority under the Electricity Act, 2003 (36 of 2003), other\nthan for captive generation (as defined under the\nElectricity Rules 2005);"
+            },
+            {
+              "clause_no": "v",
+              "text": "Steel;"
+            },
+            {
+              "clause_no": "vi",
+              "text": "Roads and other infrastructure projects;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "Drugs and Pharmaceuticals;"
+                },
+                {
+                  "sub_clause_no": "viii",
+                  "text": "Fertilisers;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ix",
+              "text": "Sugar and industrial alcohol;"
+            },
+            {
+              "clause_no": "x",
+              "text": "Petroleum products regulated by the Petroleum and\nNatural Gas Regulatory Board under the Petroleum and\nNatural Gas Regulatory Board Act, 2006(19 of 2006);"
+            },
+            {
+              "clause_no": "xi",
+              "text": "Rubber and allied products being regulated by the\nRubber Board."
+            },
+            {
+              "clause_no": "b",
+              "text": "For the purposes of clause (B), the thresholds limit shall\nbe as under, –"
+            },
+            {
+              "clause_no": "i",
+              "text": "in the case of a multi-product or a multi services\ncompany (i.e. a company producing more than one\nproduct or service), any product or a service for which the\nindividual turnover (from such specific product or such\nspecific service) is rupees fifty crore or more;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "in the case of a company, producing any one specific\nproduct or service, if the net worth of the company is\nrupees one hundred and fifty crore or more or the\nturnover is rupees twenty five crore or more."
+            },
+            {
+              "clause_no": "c",
+              "text": "in the case of companies engaged in an industry\n\nregulated by a sectoral regulator, the requirements of\nsectoral regulator regarding cost records shall be taken\ninto account.\n(C) Companies operating in areas involving public interest such\nas:"
+            },
+            {
+              "clause_no": "a",
+              "text": "",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "i",
+                  "text": "Railway or tramway locomotives, rolling stock,\nrailway or tramway fixtures and fittings, mechanical\n(including electro mechanical) traffic signalling\nequipment’s of all kind;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ii",
+              "text": "Mineral products including cement;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "Ores;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "Mineral fuels (other than Petroleum), mineral oils etc.;"
+            },
+            {
+              "clause_no": "v",
+              "text": "Base metals;"
+            },
+            {
+              "clause_no": "vi",
+              "text": "Inorganic chemicals, organic or inorganic compounds\nof precious metals, rare-earth metals of radioactive\nelements or isotopes, and Organic Chemicals;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "Jute and Jute Products;"
+                },
+                {
+                  "sub_clause_no": "viii",
+                  "text": "Edible Oil under Administrative Price Mechanism;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ix",
+              "text": "Construction Industry;"
+            },
+            {
+              "clause_no": "x",
+              "text": "Companies engaged in health services viz. functioning\nas or running hospitals, diagnostic centres, clinical centres\nor test laboratories;"
+            },
+            {
+              "clause_no": "xi",
+              "text": "Companies engaged in education services, other than\nsuch similar services falling under philanthropy or as part\nof social spend which do not form part of any business."
+            },
+            {
+              "clause_no": "b",
+              "text": "For the purposes of clause (C), the thresholds limit shall\nbe as under, –"
+            },
+            {
+              "clause_no": "i",
+              "text": "in the case of a multi-product or a multi services\ncompany (i.e. a company producing more than one\nproduct or service), any product or a service for which the\nindividual turnover (from such specific product or such\nspecific service) is rupees fifty crore or more;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "in the case of a company producing any one specific\nproduct or service, if the net worth of the company is\nrupees one hundred and fifty crore or more or the\nturnover is rupees twenty five crore or more.\n(D) Companies (including foreign companies other than those\nhaving only liaison offices) engaged in the production, import\nand supply or trading of following medical devices, namely:-"
+            },
+            {
+              "clause_no": "a",
+              "text": "",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "i",
+                  "text": "Cardiac Stents;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ii",
+              "text": "Drug Eluting Stents;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "Catheters;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "Intra Ocular Lenses;"
+            },
+            {
+              "clause_no": "v",
+              "text": "Bone Cements;"
+            },
+            {
+              "clause_no": "vi",
+              "text": "Heart Valves;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "Orthopaedic Implants;"
+                },
+                {
+                  "sub_clause_no": "viii",
+                  "text": "Internal Prosthetic Replacements;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ix",
+              "text": "Scalp Vein Set;"
+            },
+            {
+              "clause_no": "x",
+              "text": "Deep Brain Stimulator;"
+            },
+            {
+              "clause_no": "xi",
+              "text": "Ventricular peripheral Shud;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "xii",
+                  "text": "Spinal Implants;"
+                },
+                {
+                  "sub_clause_no": "xiii",
+                  "text": "Automatic Impalpable Cardiac Deflobillator;"
+                },
+                {
+                  "sub_clause_no": "xiv",
+                  "text": "Pacemaker (temporary and permanent);"
+                }
+              ]
+            },
+            {
+              "clause_no": "xv",
+              "text": "patent ductus arteriosus, atrial septal defect and\nventricular septal defect closure device;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "xvi",
+                  "text": "Cardiac Re-synchronize Therapy;"
+                },
+                {
+                  "sub_clause_no": "xvii",
+                  "text": "Urethra Spinicture Devices;"
+                },
+                {
+                  "sub_clause_no": "xviii",
+                  "text": "Sling male or female;"
+                },
+                {
+                  "sub_clause_no": "xix",
+                  "text": "Prostate occlusion device; and"
+                }
+              ]
+            },
+            {
+              "clause_no": "xx",
+              "text": "Urethral Stents."
+            },
+            {
+              "clause_no": "b",
+              "text": "For the purposes of clause (D), the thresholds limit shall\nbe as under, –"
+            },
+            {
+              "clause_no": "i",
+              "text": "in the case of a company engaged in multiple products,\nany product or device for which the individual turnover\n(from such specific product or device) is rupees ten crore\nor more, or one third of the turnover, whichever is less."
+            },
+            {
+              "clause_no": "ii",
+              "text": "in the case of a company engaged in one specific\nproduct or device, if it has net worth of rupees one\nhundred and fifty crore or more or the turnover is rupees\ntwenty five crores or more.”[↩]\n\nAmendment Rules, 2016 vide Notification No. G.S.R. 695(E)\ndated 14th July, 2016, w.e.f. 14.07.2016, for the Table:\n\n“TABLE\n(A) Regulated Sectors\nSl. No. Industry/ Sector/ Product/ Service CETA\nHeading\n(wherever\napplicable)\n1 Telecommunication services made available to Not\nusers by means of any transmission or reception of applicable.\nsigns, signals, writing, images and sounds or\nintelligence of any nature (other than broadcasting\nservices) and regulated by the Telecom Regulatory\nAuthority of India under the Telecom Regulatory\nAuthority of India Act, 1997 (24 of 1997);\n2 Generation, transmission, distribution and supply ————-\nof electricity regulated by the relevant regulatory\nbody or authority under the Electricity Act, 2003\n(36 of 2003), other than for captive generation\n(referred to in the Electricity Rules, 2005);\n3 Petroleum products regulated by the Petroleum 2709 to 2715;\nand Natural Gas Regulatory Board under the\nPetroleum and Natural Gas Regulatory Board Act,\n2006 (19 of 2006);\n4 Drugs and pharmaceuticals; 2901 to 2942;\n3001 to 3006.\n5 Fertilisers; 3102 to 3105.\n6 Sugar and industrial alcohol; 1701; 1703;\n2207.\n(B) Non-regulated Sectors\nS.N. Industry/ Sector/ Product/ Service CETA Heading\n(wherever\napplicable)\n\n1 Machinery and mechanical appliances used in 8401 to 8402; 8801\ndefence, space and atomic energy sectors to 8805; 8901 to\nexcluding any ancillary item or items; 8908.\nExplanation. – For the purposes of this sub-clause,\nany company which is engaged in any item or\nitems supplied exclusively for use under this\nclause, shall be deemed to be covered under these\nrules.\n2 Turbo jets and turbo propellers; 8411\n3 Arms and ammunitions; 3601 to 3603; 9301\nto 9306.\n4 Propellant powders; prepared explosives (other 3601 to 3603\nthan propellant powders); safety fuses; detonating\nfuses; percussion or detonating caps; igniters;\nelectric detonators;\n5 Radar apparatus, radio navigational aid 8526\napparatus and radio remote control apparatus;\n6 Tanks and other armoured fighting vehicles, 8710\nmotorised, whether or not fitted with weapons\nand parts of such vehicles, that are funded\n(investment made in the company) to the extent\nof ninety per cent or more by the Government or\nGovernment agencies;\n7 Port services of stevedoring, pilotage, hauling, Not applicable.\nmooring, re-mooring, hooking, measuring,\nloading and unloading services rendered by a\nPort in relation to a vessel or goods regulated by\nthe Tariff Authority for Major Ports under section\n111 of the Major Port Trusts Act, 1963(38 of 1963);\n8 Aeronautical services of air traffic management, Not applicable.\naircraft operations, ground safety services,\nground handling, cargo facilities and supplying\nfuel rendered by airports and regulated by the\nAirports Economic Regulatory Authority under\nthe Airports Economic Regulatory Authority of\nIndia Act, 2008 (27 of 2008);\n9 Steel; 7201 to 7229; 7301\nto 7326\n10 Roads and other infrastructure projects Not applicable.\ncorresponding to para No. (1) (a) as specified in\nSchedule VI of the Companies Act, 2013;\n11 Rubber and allied products being regulated by the 4001 to 4017\nRubber Board constituted under the Rubber Act,\n1947 (XXIV of 1947).\n\n12 Coffee and tea; 0901 to 0902\n13 Railway or tramway locomotives, rolling stock, 8601 to 8608.\nrailway or tramway fixtures and fittings,\nmechanical (including electro mechanical) traffic\nsignalling equipment’s of all kind;\n14 Cement; 2523; 6811 to 6812\n15 Ores and Mineral products; 2502 to 2522; 2524\nto 2526; 2528 to\n2530; 2601 to 2617\n16 Mineral fuels (other than Petroleum), mineral oils 2701 to 2708\netc.;\n17 Base metals; 7401 to 7403; 7405\nto 7413; 7419; 7501\nto 7508; 7601 to\n7614; 7801 to 7802;\n7804; 7806; 7901 to\n7905; 7907; 8001;\n8003; 8007; 8101 to\n8113.\n18 Inorganic chemicals, organic or inorganic 2801 to 2853; 2901\ncompounds of precious metals, rare-earth metals to 2942; 3801 to\nof radioactive elements or isotopes, and Organic 3807; 3402 to 3403;\nChemicals; 3809 to 3824.\n19 Jute and Jute Products; 5303, 5310\n20 Edible Oil; 1507 to 1518\n21 Construction Industry as per para No. (5) (a) as Not applicable.\nspecified in Schedule VI of the Companies Act,\n2013 (18 of 2013)\n22 Health services, namely functioning as or running Not applicable.\nhospitals, diagnostic centres, clinical centres or\ntest laboratories;\n23 Education services, other than such similar Not applicable.\nservices falling under philanthropy or as part of\nsocial spend which do not form part of any\nbusiness.\n24 Milk powder; 402\n25 Insecticides; 3808\n26 Plastics and polymers; 3901 to 3914; 3916\nto 3921; 3925\n27 Tyres and tubes; 4011 to 4013\n28 Paper; 4801 to 4802.\n\n29 Textiles; 5004 to 5007; 5106\nto 5113; 5205 to\n5212; 5303; 5310;\n5401 to 5408; 5501\nto 5516\n30 Glass; 7003 to 7008; 7011;\n31 Other machinery; 8403 to 8487\n32 Electricals or electronic machinery; 8501 to 8507; 8511\nto 8512; 8514 to\n8515; 8517; 8525 to\n8536; 8538 to 8547.\n33 Production, import and supply or trading of 9018 to 9022\nfollowing medical devices, namely:-"
+            },
+            {
+              "clause_no": "i",
+              "text": "Cardiac stents;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "Drug eluting stents;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "Catheters;"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "Intra ocular lenses;"
+            },
+            {
+              "clause_no": "v",
+              "text": "Bone cements;"
+            },
+            {
+              "clause_no": "vi",
+              "text": "Heart valves;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "Orthopaedic implants;"
+                },
+                {
+                  "sub_clause_no": "viii",
+                  "text": "Internal prosthetic replacements;"
+                }
+              ]
+            },
+            {
+              "clause_no": "ix",
+              "text": "Scalp vein set;"
+            },
+            {
+              "clause_no": "x",
+              "text": "Deep brain stimulator;"
+            },
+            {
+              "clause_no": "xi",
+              "text": "Ventricular peripheral shud;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "xii",
+                  "text": "Spinal implants;"
+                },
+                {
+                  "sub_clause_no": "xiii",
+                  "text": "Automatic impalpable cardiac deflobillator;"
+                },
+                {
+                  "sub_clause_no": "xiv",
+                  "text": "Pacemaker (temporary and permanent);"
+                }
+              ]
+            },
+            {
+              "clause_no": "xv",
+              "text": "Patent ductus arteriosus, atrial septal defect\nand\nventricular septal defect closure device;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "xvi",
+                  "text": "Cardiac re-synchronize therapy ;"
+                },
+                {
+                  "sub_clause_no": "xvii",
+                  "text": "Urethra spinicture devices;"
+                },
+                {
+                  "sub_clause_no": "xviii",
+                  "text": "Sling male or female;"
+                },
+                {
+                  "sub_clause_no": "xix",
+                  "text": "Prostate occlusion device; and"
+                }
+              ]
+            },
+            {
+              "clause_no": "xx",
+              "text": "Urethral stents:\n[↩]\n\nAmendment Rules, 2017 vide Notification No. G.S.R. 1526(E)\ndated 20th December, 2017, w.e.f. 01.07.2017, for the heading\n“Central Excise Tariff Act Heading“.[↩]\n\nAmendment Rules, 2017 vide Notification No. G.S.R. 1526(E)\ndated 20th December, 2017, w.e.f. 01.07.2017, for the heading\n“Central Excise Tariff Act Heading“.[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 1157(E)\ndated 3rd December, 2018, 03.12.2018, for the words “services\nrendered by a Port in relation to a vessel or goods regulated by\nthe Tariff Authority for Major Ports“.[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 1157(E)\ndated 3rd December, 2018, 03.12.2018, for the words “by\nairports“.[↩]\n\nRules, 2018 vide Notification No. G.S.R. 1157(E) dated 3rd\nDecember, 2018, 03.12.2018.[↩][↩][↩][↩][↩][↩][↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 1157(E)\ndated 3rd December, 2018, 03.12.2018, for the words “Paper“.[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 1157(E)\ndated 3rd December, 2018, 03.12.2018, for the words\n“deflobillator“.[↩]\n\nAmendment Rules, 2014 vide Notification No. G.S.R. 01(E) dated\n31st December, 2014, w.e.f. 31.12.2014, for the Rule-4:\n“4. Applicability for cost audit.-\n(1) Every company engaged in a strategic industry and covered\nunder sub-clause (b) of clause (A) of rule 3 shall be required to\nget its cost records audited in accordance with these rules.\n(2) In the case of a multi-product or a multi services company\n\nspecified in sub-clause (b) of clause (B) and sub-clause (b) of\nclause (C) of rule 3, the requirement for cost audit shall apply to\na product or a service for which the individual turnover (from\nsuch specific product or such specific service) is rupees one\nhundred crore or more;\n(3) In the case of a company producing any one specific product\nor service specified in sub-clause (b) of clause (B) and subclause (b) of clause (C) of rule 3, the requirement for cost audit\nshall apply if the net worth of the company is rupees five\nhundred crore or more or the turnover from such product or\nsuch service is rupees one hundred crore or more.\n(4) In the case of a company engaged in medical products or\ndevices referred to in sub-clause (b) of clause (D) of rule 3, –"
+            },
+            {
+              "clause_no": "i",
+              "text": "which has multiple products or devices (i.e. a company\nproducing, importing and supplying or trading in more\nthan one medical device or product), the requirement for\ncost audit shall apply to a medical device or product for\nwhich the individual turnover (from such specific medical\ndevice or product) is rupees ten crore or more, or one\nthird of the turnover, whichever is less;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "which has only one product or device (i.e. a company\nproducing, importing and supplying or trading one\nmedical device or product), the requirement for cost audit\nshall apply if the net worth of the company is rupees one\nhundred fifty crores or more or the turnover is rupees\ntwenty five crores or more.”.[↩]\n\nRules, 2016 vide Notification No. G.S.R. 695(E) dated 14th July,\n2016, w.e.f. 14.07.2016.[↩][↩][↩][↩][↩]\n\nAmendment Rules, 2016 vide Notification No. G.S.R. 695(E)\ndated 14th July, 2016, w.e.f. 14.07.2016, for the sub-rule “(5)\nEvery cost auditor shall forward his report to the Board of\nDirectors of the company within a period of one hundred and\neighty days from the closure of the financial year to which the\nreport relates and the Board of Directors shall consider and\nexamine such report particularly any reservation or qualification\ncontained therein.“.[↩]\n\nAmendment Rules, 2016 vide Notification No. G.S.R. 695(E)\ndated 14th July, 2016, w.e.f. 14.07.2016, for the sub-rule “(6)\nEvery company covered under these rules shall, within a period\nof thirty days from the date of receipt of a copy of the cost audit\nreport, furnish the Central Government with such report along\nwith full information and explanation on every reservation or\nqualification contained therein, in Form CRA-4 along with fees\nspecified in the Companies (Registration Offices and Fees) Rules,\n2014.”.[↩]\n\nAmendment Rules, 2014 vide Notification No. G.S.R. 01(E) dated\n31st December, 2014, w.e.f. 31.12.2014, the Rule-7:\n“7. Rules not to apply in certain cases.– The requirement for\ncost audit under these rules shall not be applicable to a\ncompany which is covered under rule 3, and,"
+            },
+            {
+              "clause_no": "i",
+              "text": "whose revenue from exports, in foreign exchange,\nexceeds seventy five per cent of its total revenue or"
+            },
+            {
+              "clause_no": "ii",
+              "text": "which is operating from a special economic zone.”.[↩]\n\n2014 vide Notification No. G.S.R. 1498(E) dated 7th December,\n2017 , w.e.f. 01.04.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 792(E)\ndated 15th October, 2019, w.e.f. 01.04.2018, for the “(m)\nOverheads shall be classified according to functions, viz.,\nworks, administration, selling and distribution, head office,\ncorporate etc.”.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 792(E)\ndated 15th October, 2019, w.e.f. 01.04.2018, for the “(q)\nAssignment of administration overheads shall be in accordance\nwith paragraph number 8.“.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 792(E)\ndated 15th October, 2019, w.e.f. 01.04.2018, for the “(r)\nMarketing overheads that can be identified to a product or\nservice shall be assigned to that product or service.“.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 792(E)\ndated 15th October, 2019, w.e.f. 01.04.2018, for the “(s)\nMarketing overheads that cannot be identified to a product or\nservice shall be assigned to the products or services on the most\nappropriate basis.“.[↩]\n\nRules, 2019 vide Notification No. G.S.R. 792(E) dated 15th\nOctober, 2019, w.e.f. 01.04.2018, the the paragraph 8:\n“8. Administrative Overheads.-"
+            },
+            {
+              "clause_no": "a",
+              "text": "Administrative overheads shall be the aggregate of cost of\nresources consumed in activities relating to general\nmanagement and administration of an organisation."
+            },
+            {
+              "clause_no": "b",
+              "text": "In case of leased assets, if the lease is an operating lease, the\nentire rentals shall be included in the administrative\n\noverheads. If the lease is a financial lease, the finance cost\nportion shall be segregated and treated as part of finance costs."
+            },
+            {
+              "clause_no": "c",
+              "text": "The cost of software (developed in house, purchased,\nlicensed or customised), including up-gradation cost shall be\namortised over its estimated useful life."
+            },
+            {
+              "clause_no": "d",
+              "text": "The cost of administrative services procured from outside\nshall be determined at invoice or agreed price including duties\nand taxes, and other expenditure directly attributable thereto\nnet of discounts (other than cash discount), taxes and duties\nrefundable or to be credited."
+            },
+            {
+              "clause_no": "e",
+              "text": "Subsidy or grant or incentive and any such payment\nreceived or receivable with respect to any administrative\noverheads shall be reduced from cost of the cost object in the\nfinancial year when such subsidy or grant or incentive and any\nsuch payment is recognised as income."
+            },
+            {
+              "clause_no": "f",
+              "text": "Administrative overheads shall not include any abnormal\nadministrative cost."
+            },
+            {
+              "clause_no": "g",
+              "text": "Fines, penalties, damages and similar levies paid to\nstatutory authorities or other third parties shall not form part\nof the administrative overheads."
+            },
+            {
+              "clause_no": "h",
+              "text": "Credits or recoveries relating to the administrative\noverheads including those rendered without any consideration,\nmaterial and quantifiable, shall be deducted to arrive at the net\nadministrative overheads."
+            },
+            {
+              "clause_no": "i",
+              "text": "Any change in the cost accounting principles applied for the\nmeasurement of the administrative overheads should be made\nonly if it is required by law or a change would result in a more\nappropriate preparation or presentation of cost statements of\n\nan organisation."
+            },
+            {
+              "clause_no": "j",
+              "text": "While assigning administrative overheads, traceability to a\ncost object in an economically feasible manner shall be the\nguiding principle."
+            },
+            {
+              "clause_no": "k",
+              "text": "Assignment of administrative overheads to the cost objects\nshall be based on either of the following two principles;\nnamely:-"
+            },
+            {
+              "clause_no": "i",
+              "text": "Cause and Effect – Cause is the process or operation or\nactivity and effect is the incurrence of cost."
+            },
+            {
+              "clause_no": "ii",
+              "text": "Benefits received – overheads are to be apportioned to\nthe various cost objects in proportion to the benefits\nreceived by them.”.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 792(E)\ndated 15th October, 2019, w.e.f. 01.04.2018, for the “(k) Records\nfor transportation cost for exempted goods, excisable goods\ncleared for export shall be maintained separately.“.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 792(E)\ndated 15th October, 2019, w.e.f. 01.04.2018, for the:\n“(a) Cost statements (monthly, quarterly and annually) showing\nquantitative information in respect of each good or service under\nreference shall be prepared showing details of available capacity,\nactual production, production as per excise records, capacity\nutilisation (in-house), stock purchased for trading, stock and\nother adjustments, quantity available for sale, wastage and\nactual sale during currentfinancial year and previous year.“.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 792(E)\ndated 15th October, 2019, w.e.f. 01.04.2018, for the:\n“(c) Cost statements (monthly, quarterly and annually) in respect\nof reconciliation of indirect taxes showing details of total\nclearances of goods or services, assessable value, duties or taxes\npaid, CENVAT or VAT or Service Tax credit utilised, duties or\ntaxes recovered and interest or penalty paid.“.[↩]"
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "148",
+          "2",
+          "111"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "42",
+            "deadline_text": "within a period of one hundred and\neighty days",
+            "amount": "a period of one hundred and\neighty",
+            "unit": "day",
+            "basis": "from the closure of the financial year to which the\nreport relates and the Board"
+          },
+          {
+            "sub_rule_no": "42",
+            "deadline_text": "within a period\nof thirty days",
+            "amount": "a period\nof thirty",
+            "unit": "day",
+            "basis": "from the date of receipt of a copy of the cost audit\nreport, furnish the Central"
+          }
+        ],
+        "form_references": [
+          "OF",
+          "PART",
+          "CRA-4"
+        ],
+        "fee_schedule": [
+          {
+            "amount_text": "five hundred crore or\nmore or the turnover is rupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "one hundred and fifty crore or more or the\nturnover is rupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "one\nhundred and fifty crore or more or the turnover is rupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "five\nhundred crore or more or the turnover from such product or\nsuch service is rupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "one\nhundred fifty crores or more or the turnover is rupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          }
+        ],
+        "compliance_signals": [
+          "report, he or she shall indicate the same against the relevant para (i) to",
+          "Cost Auditor under this paragraph shall be based on verified data,",
+          "reference to which shall be made here and shall, wherever",
+          "Act Heading, wherever applicable, shall be the same as provided for in",
+          "(42) of section 2 of the Act, shall be required to include cost",
+          "(b) provisions of clause (A) shall be applicable, if the net",
+          "(b) For the purposes of clause (B), the thresholds limit shall",
+          "sectoral regulator regarding cost records shall be taken",
+          "(b) For the purposes of clause (C), the thresholds limit shall",
+          "(b) For the purposes of clause (D), the thresholds limit shall",
+          "under sub-clause (b) of clause (A) of rule 3 shall be required to",
+          "shall apply if the net worth of the company is rupees five",
+          "shall apply if the net worth of the company is rupees one",
+          "Every cost auditor shall forward his report to the Board of",
+          "report relates and the Board of Directors shall consider and",
+          "Every company covered under these rules shall, within a period",
+          "cost audit under these rules shall not be applicable to a",
+          "Overheads shall be classified according to functions, viz.,",
+          "Assignment of administration overheads shall be in accordance",
+          "service shall be assigned to that product or service.“.[↩]",
+          "service shall be assigned to the products or services on the most",
+          "(a) Administrative overheads shall be the aggregate of cost of",
+          "entire rentals shall be included in the administrative",
+          "portion shall be segregated and treated as part of finance costs.",
+          "licensed or customised), including up-gradation cost shall be",
+          "shall be determined at invoice or agreed price including duties",
+          "overheads shall be reduced from cost of the cost object in the",
+          "(f) Administrative overheads shall not include any abnormal",
+          "statutory authorities or other third parties shall not form part",
+          "material and quantifiable, shall be deducted to arrive at the net",
+          "cost object in an economically feasible manner shall be the",
+          "shall be based on either of the following two principles;",
+          "cleared for export shall be maintained separately.“.[↩]",
+          "reference shall be prepared showing details of available capacity,"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "148_CA_1",
+          "activity_title": "Board — Appoint Cost Accountant for cost audit — As required",
+          "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b",
+          "plain_language_summary": "For companies required by the Central Government to have a cost audit, the Board of Directors must appoint a practicing Cost Accountant to conduct it.",
+          "specific_actions": [
+            "1. Identify a practicing Cost Accountant who is eligible for appointment.",
+            "2. Verify that the chosen Cost Accountant is not the company's statutory auditor.",
+            "3. Pass a Board resolution to appoint the Cost Accountant."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "148_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_2",
+          "activity_title": "Cost Auditor — Comply with cost auditing standards — During audit",
+          "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+          "plain_language_summary": "The Cost Accountant appointed to conduct a cost audit must adhere to the cost auditing standards issued by the Institute of Cost and Works Accountants",
+          "specific_actions": [
+            "1. Obtain the latest cost auditing standards from the Institute of Cost and Works Accountants of India.",
+            "2. Plan and execute the cost audit procedures in accordance with these standards.",
+            "3. Document compliance with the standards in the audit working papers."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [
+            "148_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_3",
+          "activity_title": "Company — Provide assistance and facilities to Cost Auditor — During audit",
+          "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+          "plain_language_summary": "The company has a legal duty to provide all necessary assistance and facilities to the appointed cost auditor. This includes providing access to books",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the cost auditor.",
+            "2. Provide timely access to all relevant cost records and supporting documents.",
+            "3. Make relevant employees and management available for queries and discussions."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_4",
+          "activity_title": "Cost Accountant — Submit Cost Audit Report to Board — After audit completion",
+          "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+          "plain_language_summary": "After completing the audit, the practicing Cost Accountant must submit the cost audit report directly to the company's Board of Directors. This is a p",
+          "specific_actions": [
+            "1. Finalize the cost audit report after completing all audit procedures.",
+            "2. Sign the report as the appointed cost accountant.",
+            "3. Formally submit the signed report to the Board of Directors of the company."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_2"
+          ],
+          "enables": [
+            "148_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_5",
+          "activity_title": "Company — Furnish Cost Audit Report to Central Government — Within 30 days of receipt",
+          "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor",
+          "plain_language_summary": "Within 30 days of receiving the cost audit report from the cost auditor, the company must furnish a copy of that report to the Central Government. If ",
+          "specific_actions": [
+            "1. Note the date of receipt of the cost audit report from the cost auditor to start the 30-day countdown.",
+            "2. Prepare explanations for any reservations or qualifications in the report.",
+            "3. File the cost audit report and the accompanying explanations with the Central Government in the prescribed form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_4"
+          ],
+          "enables": [
+            "148_CA_6"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "148_CA_6",
+          "activity_title": "Company — Furnish further information to Central Government — Within specified time",
+          "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion ",
+          "plain_language_summary": "If the Central Government, after reviewing the cost audit report, requires more information or clarification, it can request it from the company. The ",
+          "specific_actions": [
+            "1. Receive the request for further information from the Central Government.",
+            "2. Note the deadline specified in the government's request.",
+            "3. Compile the required information and explanations."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "148_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "148",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "111_CA_1",
+          "activity_title": "Company — Give notice of member's resolution — On valid requisition",
+          "obligation_text": "A company shall, on requisition in writing of such number of members, as required in section 100,— give notice to members of any resolution which may properly be moved and is intended to be moved at a",
+          "plain_language_summary": "Upon receiving a valid written request from a specified number of members (as per Section 100), the company must issue a notice to all members about a",
+          "specific_actions": [
+            "1. Receive a written requisition from members who meet the threshold defined in Section 100.",
+            "2. Verify the requisition was deposited at the registered office at least six weeks before the meeting.",
+            "3. Confirm that a sum sufficient to cover expenses has been deposited by the requisitionists."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "100_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "111",
+          "_broken": false
+        },
+        {
+          "activity_id": "111_CA_2",
+          "activity_title": "Company — Circulate member's statement — On valid requisition",
+          "obligation_text": "A company shall, on requisition in writing of such number of members, as required in section 100,— circulate to members any statement with respect to the matters referred to in proposed resolution or ",
+          "plain_language_summary": "Upon receiving a valid written request from a specified number of members, the company must circulate a statement provided by them regarding a propose",
+          "specific_actions": [
+            "1. Receive a written requisition and statement from members meeting the Section 100 threshold.",
+            "2. Verify the requisition was deposited at the registered office at least two weeks before the meeting.",
+            "3. Confirm that a sum sufficient to cover expenses has been deposited."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "100_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "111",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "118_CA_1",
+        "118_CA_2",
+        "118_CA_3",
+        "118_CA_4",
+        "115_CA_1",
+        "115_CA_2",
+        "141_CA_1"
+      ],
+      "_sections_used": [
+        "148",
+        "2",
+        "111"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

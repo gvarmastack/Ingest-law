@@ -1,0 +1,83 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_miscellaneous_rules_2014_2_R8",
+  "rule_no": "8",
+  "document": "The Companies (Miscellaneous) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "8",
+    "rule_title": "Application for seeking status of an active company",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Miscellaneous) Rules, 2014",
+    "authorising_sections": [
+      "455",
+      "464",
+      "469"
+    ],
+    "rule_text_summary": "(1) An\napplication, under sub-section (5) of section 455, for obtaining the\nstatus of an active company shall be made in Form MSC-4 along with\nfees as provided in the Companies (Registration Offices and Fees)\nRules, 2014 and shall be accompanied by a return in Form MSC-3 in\nrespect of the financial year in which the application for obtaining the\nstatus of an active company is being filed:\nProvided that the Registrar shall initiate the process of striking off the\nname of the company if the company remains as a dormant company\nfor a period of consecutive five years.\n(2) The Registrar shall, after considering the application filed under\nsub-rule (1), issue a certificate in Form MSC-5 allowing the status of an\nactive company to the applicant.\n(3) Where a dormant company does or omits to do any act mentioned\nin the Grounds of application in Form MSC-1 submitted to Registrar\nfor obtaining the status of dormant company, affecting its status of\ndormant company, the directors shall within seven days from such\nevent, file an application, under sub-rule (1) of this rule, for obtaining\nthe status of an active company.\n(4) Where the Registrar has reasonable cause to believe that any\ncompany registered as ‘dormant company’ under his jurisdiction has\nbeen functioning in any manner, directly or indirectly, he may initiate\nthe proceedings for enquiry under section 206 of the Act and if, after\ngiving a reasonable opportunity of being heard to the company in this\nregard, it is found that the co",
+    "compliance_signals": [
+      "status of an active company shall be made in Form MSC-4 along with",
+      "Rules, 2014 and shall be accompanied by a return in Form MSC-3 in",
+      "Provided that the Registrar shall initiate the process of striking off the",
+      "(2) The Registrar shall, after considering the application filed under",
+      "dormant company, the directors shall within seven days from such"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within seven days",
+        "amount": "seven",
+        "unit": "day",
+        "basis": "from such\nevent, file an application, under sub-rule (1) of this rule, for obtai"
+      }
+    ],
+    "form_references": [
+      "MSC-4",
+      "MSC-3",
+      "MSC-5",
+      "MSC-1"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the Registrar shall initiate the process of striking off the name of the company if the company remains as a dormant company for a period of consecutive five years. (2) The Registrar shall, after considering the application filed under sub-rule (1), issue a certificate in Form MSC-5 allowing the status of an active company to the applicant. (3) Where a dormant company does or omits to do any act mentioned in the Grounds of application in Form MSC-1 submitted to Registrar for obtaining the status of dormant company, affecting its status of dormant company, the directors shall within seven days from such event, file an application, under sub-rule (1) of this rule, for obtaining the status of an active company. (4) Where the Registrar has reasonable cause to believe that any company registered as ‘dormant company’ under his jurisdiction has been functioning in any manner, directly or indirectly, he may initiate the proceedings for enquiry under section 206 of the Act and if, after giving a reasonable opportunity of being heard to the company in this regard, it is found that the company has actually been functioning, the Registrar may remove the name of such company from register of dormant companies and treat it as an active company."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "455_CA_1",
+      "action_type": "shall have such minimum number of directors, file such documents and pay such annual fee as may be prescribed to the Registrar to retain its dormant status in the register",
+      "obligated_party": "company",
+      "applicable_to": "A dormant company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A dormant company shall have such minimum number of directors, file such documents and pay such annual fee as may be prescribed to the Registrar to retain its dormant status in the register and may be"
+    },
+    {
+      "activity_id": "464_CA_1",
+      "action_type": "shall be formed for the purpose of carrying on any business that has for its object the acquisition of gain by the association or partnership or by the individual members thereof, unless it is registered as a company under this Act or is formed under any other law for the time being in force:",
+      "obligated_party": "other",
+      "applicable_to": "No association or partnership consisting of more than such number of persons as may be prescribed",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No association or partnership consisting of more than such number of persons as may be prescribed shall be formed for the purpose of carrying on any business that has for its object the acquisition of"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

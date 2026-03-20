@@ -1,0 +1,29 @@
+{
+  "task_id": "TvTV3J8aBb7v3SWFta8Ms2",
+  "output": [
+    {
+      "id": "0FD2HTiz3MPySuCygyehh3",
+      "status": "completed",
+      "role": "user",
+      "type": "message",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "You are a senior legal compliance expert specialising in Indian corporate law.\n\nYou are given ONE RULE from the Companies Act 2013 Rules, and a numbered list of CANDIDATE COMPLIANCE ACTIVITIES from the Companies Act 2013.\n\nYOUR TASK: Identify which candidate activities this rule operationalises, elaborates, or provides procedure for.\n\nMATCHING LOGIC:\n- A rule MATCHES an activity if it prescribes the HOW, WHEN, or FORM for that activity\n- A rule about \"application for registration\" matches an activity about \"getting registered\"\n- A rule about \"conditions of registration\" matches an activity about \"maintaining registration\"\n- A rule may match MORE THAN ONE activity (e.g. procedure applies to individual AND entity)\n- A rule may match ZERO activities if it is purely procedural with no corresponding Act obligation\n\nSTRICT RULES:\n1. DO NOT hallucinate — only match if there is clear textual connection\n2. Return activity IDs EXACTLY as shown in the candidate list (e.g. \"247_CA_1\")\n3. If no activity matches, set matched_activity_ids to [] and set standalone to true\n4. Output ONLY valid JSON — no prose, no markdown\n\nOUTPUT FORMAT:\n{\n  \"rule_no\": \"\",\n  \"matched_activity_ids\": [],\n  \"standalone\": false,\n  \"standalone_reason\": \"\",\n  \"confidence\": \"high | medium | low\",\n  \"matching_rationale\": \"one sentence explaining the match\"\n}\n\n═══════════════════════════════════════════\nRULE: Rule 4 — Listing on permitted stock exchanges in permissible jurisdictions\nCandidate pool: Section(s) ['2'] (rule_refs)\n═══════════════════════════════════════════\n\nRULE TEXT:\nRule 4. Listing on permitted stock exchanges in permissible jurisdictions\n\n(1) An unlisted public company, which does not fall\nunder rule 5 and which has no partly paid-up shares, may issue equity\nshares for the purposes of listing on a stock exchange in a permissible\njurisdiction.\nExplanation. — For the purposes of this sub-rule, issue of equity shares\nshall include, offer for sale of equity shares by existing shareholders of\nthe unlisted public company for listing on a stock exchange in a\npermissible jurisdiction.\n\n(2) The unlisted public company or its existing shareholders referred\nto in sub-rule (1) shall also comply with the requirements of the\nScheme.\n\n(3) Listing of equity shares on permitted stock exchanges in\npermissible jurisdiction by an unlisted public company which also\n\nintends to get its equity shares listed with any recognised stock\nexchange as defined under clause (f) of section 2 of the Securities\nContracts (Regulation) Act, 1956 (42 of 1956) shall also be in\ncompliance with such conditions as may be specified by the Securities\nand Exchange Board of India.\n\n(4) The unlisted public company shall file the prospectus in e-Form\nLEAP-1 specified in the Second Schedule along with the fees within a\nperiod of seven days after the same has been finalised and filed in the\npermitted exchange.\n\n(5) After the listing of the equity shares of a company on any of the\nstock exchanges in a permissible jurisdiction, the company shall\ncomply with Indian Accounting Standards as specified in the\nAnnexure to the Companies (Indian Accounting Standards) Rules, 2015\nin preparation of their financial statements, in addition to any other\naccounting standard, which they may be required to comply for the\npreparation of the financial statements filed before the securities\nregulator concerned, or with the stock exchange concerned, as the\ncase may be.\n\n[Act sections referenced: 2]\n[Deadlines detected by parser:]\n  Sub-rule (4): within a\nperiod of seven days — after the same has been finalised and filed in the\npermitted\n[Forms referenced: LEAP-1]\n\n═══════════════════════════════════════════\nCANDIDATE ACTIVITIES (2 total):\n\n1. [2_CA_1]\n   Title   : Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing\n   Party   : company | Type: event_based\n   Summary : Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified\n\n2. [2_CA_2]\n   Title   : Company — Align financial year to March 31st — Within two years of Act's commencement\n   Party   : company | Type: one_time\n   Summary : Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financ\n\nReturn ONLY the JSON object. Start with { end with }."
+        }
+      ]
+    },
+    {
+      "id": "rVykSf9zCEu1yIjR5oWV1O",
+      "status": "completed",
+      "role": "assistant",
+      "type": "message",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "```json\n{\n  \"rule_no\": \"Rule 4\",\n  \"matched_activity_ids\": [],\n  \"standalone\": true,\n  \"standalone_reason\": \"This rule details the procedure for an unlisted public company to list its equity shares on a stock exchange in a permissible jurisdiction, a topic not covered by the provided candidate activities which relate to layers of subsidiaries and financial year alignment.\",\n  \"confidence\": \"high\",\n  \"matching_rationale\": \"The rule concerns the listing of shares on foreign stock exchanges and associated compliance (prospectus filing, accounting standards), which does not textually or thematically connect to the candidate activities regarding subsidiary layers or financial year alignment.\"\n}\n```"
+        }
+      ]
+    }
+  ]
+}

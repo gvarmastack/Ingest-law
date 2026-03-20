@@ -1,0 +1,70 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R11",
+  "rule_no": "11",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": "Rule 11 creates a new, distinct obligation for a DIN holder to apply for surrender of their DIN under specific conditions. This action of 'surrendering a DIN' is not present in any of the candidate activities, which relate to director appointments, qualifications, and obtaining a DIN, not giving it up.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Apply for Surrender of Director Identification Number (DIN) — When DIN was never used",
+    "action_type": "shall make an application in Form DIR-5 to surrender his or her DIN",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A DIN holder who has never been appointed as a director and whose DIN has never been used for filing any document.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Central Government",
+    "form_reference": {
+      "form_no": "Form DIR-5",
+      "filing_mode": null
+    },
+    "events": "Decision by an individual to surrender an unused DIN.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The individual must hold a DIN that has never been used for a director appointment or for filing any documents. ENABLES: Successful surrender and deactivation of the DIN by the Central Government.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "on an application made in Form DIR-5 by the DIN holder to surrender his or her DIN along with declaration that he has never been appointed as director in any company and the said DIN has never been used for filing of any document with any authority, the Central Government may deactivate such DIN:",
+    "plain_language_summary": "An individual holding a Director Identification Number (DIN) that has never been used for a director appointment or for any official filing can apply to the Central Government to surrender and deactivate it. The application must be made in Form DIR-5 and include a declaration confirming the DIN has never been used.",
+    "specific_actions": [
+      "1. Verify that the DIN has never been used for appointment as a director in any company.",
+      "2. Verify that the DIN has never been used for filing any document with any authority.",
+      "3. Prepare a declaration stating the DIN has never been used.",
+      "4. Complete and submit an application in Form DIR-5 to the Central Government.",
+      "5. Attach the declaration to the Form DIR-5 application."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+    "authorising_section": "153",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

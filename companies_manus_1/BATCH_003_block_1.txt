@@ -1,0 +1,436 @@
+```json
+{
+  "batch_id": "BATCH_003",
+  "batch_no": 3,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "8",
+      "compliance_activities": [
+        {
+          "activity_id": "8_CA_1",
+          "activity_title": "Section 8 Company — Obtain Central Government Approval for Alteration of MoA/AoA — Prior to alteration",
+          "action_type": "shall not alter the provisions of its memorandum or articles except with the previous approval of the Central Government",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company registered under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "alter the provisions of its memorandum or articles",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company registered under this section shall not alter the provisions of its memorandum or articles except with the previous approval of the Central Government.",
+          "plain_language_summary": "A company registered under Section 8 (for charitable objects) is prohibited from altering its Memorandum or Articles of Association without first obtaining approval from the Central Government. This is a strict pre-condition for any such changes. Non-compliance can lead to severe penalties, including a fine of at least ₹10 lakh for the company and potential imprisonment for defaulting officers.",
+          "specific_actions": [
+            "1. Before attempting to alter the Memorandum or Articles, prepare an application for the Central Government's approval.",
+            "2. Submit the application and await the grant of previous approval.",
+            "3. Only after receiving approval, proceed with the procedural steps for alteration (e.g., passing a special resolution).",
+            "4. Ensure not to proceed with any alteration without this prior government consent."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the company to alter its memorandum or articles. ENABLES: The legal ability to proceed with the alteration process (e.g., calling a general meeting to pass a resolution)."
+        },
+        {
+          "activity_id": "8_CA_2",
+          "activity_title": "Section 8 Company — Comply with Prescribed Conditions for Conversion — Before converting to another class of company",
+          "action_type": "may convert itself into company of any other kind only after complying with such conditions as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company registered under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "convert itself into company of any other kind",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company registered under this section may convert itself into company of any other kind only after complying with such conditions as may be prescribed.",
+          "plain_language_summary": "A company registered under Section 8 can convert into a different type of company (e.g., a standard private or public company) only after it has fulfilled all the specific conditions that are prescribed for such a conversion. This is a mandatory prerequisite. Failure to comply with the requirements of this section can result in significant fines for the company and its officers.",
+          "specific_actions": [
+            "1. Identify the prescribed rules and conditions for converting a Section 8 company.",
+            "2. Fulfill all procedural and substantive requirements as laid out in the rules.",
+            "3. Prepare and file the necessary forms and applications for conversion.",
+            "4. Do not complete the conversion until all prescribed conditions have been met."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the company to convert its status. ENABLES: The legal conversion of the company into another class."
+        },
+        {
+          "activity_id": "8_CA_3",
+          "activity_title": "Section 8 Company — Amalgamate Only with another Section 8 Company — During amalgamation",
+          "action_type": "shall amalgamate only with another company registered under this section and having similar objects",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company registered under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "amalgamate",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company registered under this section shall amalgamate only with another company registered under this section and having similar objects.",
+          "plain_language_summary": "This rule places a strict limitation on mergers for Section 8 companies. Such a company is only permitted to amalgamate with another company that is also registered under Section 8 and shares similar charitable or non-profit objectives. Any merger with a standard for-profit company is prohibited. Violating this is a serious default under the section.",
+          "specific_actions": [
+            "1. When considering amalgamation, verify that the target company is also registered under Section 8 of the Companies Act, 2013.",
+            "2. Confirm that the objects of the other company are similar to your own.",
+            "3. Do not enter into any scheme of amalgamation with a company that does not meet these two criteria.",
+            "4. Proceed with the amalgamation process only if both conditions are satisfied."
+          ],
+          "dependency_explanation": "REQUIRES: A plan or scheme of amalgamation. ENABLES: A legally valid amalgamation for a Section 8 company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "8_UE_1",
+          "trigger": "Alteration of Memorandum or Articles",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "alter the provisions of its memorandum or articles",
+          "linked_activity_id": "8_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "8_UE_2",
+          "trigger": "Conversion to another class of company",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "convert itself into company of any other kind",
+          "linked_activity_id": "8_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "8_UE_3",
+          "trigger": "Amalgamation of the company",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "amalgamate",
+          "linked_activity_id": "8_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "8_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 1000000,
+          "fine_max_inr": 10000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company makes any default in complying with any of the requirements laid down in this section, the company shall, without prejudice to any other action under the provisions of this section, be punishable with fine which shall not be less than ten lakh rupees but which may extend to one crore rupees",
+          "penalty_summary": "If the company defaults on any requirement in this section, it faces a minimum fine of ₹10,00,000, which can extend up to ₹1,00,00,000."
+        },
+        {
+          "penalty_id": "8_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "and the directors and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years or with fine which shall not be less than twentyfive thousand rupees but which may extend to twenty-five lakh rupees, or with both:",
+          "penalty_summary": "Directors and officers in default face imprisonment up to 3 years, or a fine from ₹25,000 to ₹25,00,000, or both."
+        },
+        {
+          "penalty_id": "8_PEN_3",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "liable for action under section 447",
+          "cross_batch": true,
+          "penalty_text": "Provided that when it is proved that the affairs of the company were conducted fraudulently, every officer in default shall be liable for action under section 447.",
+          "penalty_summary": "If the company's affairs were conducted fraudulently, every officer in default will be liable for action for fraud under Section 447."
+        }
+      ]
+    },
+    {
+      "section_no": "14",
+      "compliance_activities": [
+        {
+          "activity_id": "14_CA_1",
+          "activity_title": "Company — Pass Special Resolution to Alter Articles of Association — Before alteration",
+          "action_type": "may, by a special resolution, alter its articles including alterations having the effect of conversion of—",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "alter its articles",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "14_CA_3"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that where a company being a private company alters its articles in such a manner that they no longer include the restrictions and limitations which are required to be included in the articles of a private company under this Act, the company shall, as from the date of such alteration, cease to be a private company:",
+            "Provided further that any alteration having the effect of conversion of a public company into a private company shall not take effect except with the approval of the Tribunal which shall make such order as it may deem fit."
+          ],
+          "obligation_text": "Subject to the provisions of this Act and the conditions contained in its memorandum, if any, a company may, by a special resolution, alter its articles including alterations having the effect of conversion of—",
+          "plain_language_summary": "A company can change its Articles of Association by passing a special resolution in a general meeting. This process applies to all alterations, including converting a private company to a public one, or vice-versa. For converting a public company to a private one, prior approval from the National Company Law Tribunal (NCLT) is also mandatory.",
+          "specific_actions": [
+            "1. Draft the proposed alterations to the Articles of Association.",
+            "2. Convene a general meeting of members to vote on the changes.",
+            "3. Ensure the proposal is passed by a special resolution (at least 75% majority).",
+            "4. If converting from public to private, obtain Tribunal approval before the alteration can take effect."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the company to alter its articles. ENABLES: The legal basis for filing the altered articles with the Registrar (14_CA_3)."
+        },
+        {
+          "activity_id": "14_CA_2",
+          "activity_title": "Public Company — Obtain Tribunal Approval for Conversion to Private Company — Before conversion takes effect",
+          "action_type": "shall not take effect except with the approval of the Tribunal which shall make such order as it may deem fit",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "any alteration having the effect of conversion of a public company into a private company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "conversion of a public company into a private company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "14_CA_1"
+          ],
+          "enables": [
+            "14_CA_3"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided further that any alteration having the effect of conversion of a public company into a private company shall not take effect except with the approval of the Tribunal which shall make such order as it may deem fit.",
+          "plain_language_summary": "If a public company alters its articles to become a private company, the change is not legally effective until it has been approved by the National Company Law Tribunal (NCLT). The company must apply to the Tribunal and secure its order of approval before the conversion can be completed and registered.",
+          "specific_actions": [
+            "1. After passing the special resolution for conversion, prepare and file an application with the NCLT.",
+            "2. Comply with all procedures and hearings as directed by the Tribunal.",
+            "3. Obtain the formal order from the Tribunal approving the conversion.",
+            "4. Retain a copy of the Tribunal's order for filing with the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: A special resolution to convert from a public to a private company (14_CA_1). ENABLES: The filing of the conversion documents with the Registrar (14_CA_3)."
+        },
+        {
+          "activity_id": "14_CA_3",
+          "activity_title": "Company — File Altered Articles with Registrar — Within 15 days of alteration/order",
+          "action_type": "shall be filed with the Registrar, together with a printed copy of the altered articles, within a period of fifteen days in such manner as may be prescribed, who shall register the same",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every alteration of the articles under this section and a copy of the order of the Tribunal approving the alteration as per sub-section (1)",
+          "deadline_text": "within a period of fifteen days",
+          "deadline_days": 15,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "alteration of the articles",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "14_CA_1",
+            "14_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every alteration of the articles under this section and a copy of the order of the Tribunal approving the alteration as per sub-section (1) shall be filed with the Registrar, together with a printed copy of the altered articles, within a period of fifteen days in such manner as may be prescribed, who shall register the same.",
+          "plain_language_summary": "After altering the Articles of Association, the company must file the necessary documents with the Registrar of Companies within 15 days. This filing must include a copy of the special resolution, the Tribunal's order (if applicable), and a printed copy of the newly altered articles. The Registrar will then register the change, making it legally valid.",
+          "specific_actions": [
+            "1. Collate the special resolution, the Tribunal order (if any), and the final, printed version of the altered articles.",
+            "2. Prepare and submit the prescribed form to the Registrar within 15 days of the alteration (or date of Tribunal order).",
+            "3. Ensure the filing is accepted and the Registrar registers the alteration.",
+            "4. Obtain confirmation of registration from the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: The alteration must be approved via special resolution (14_CA_1) and, if converting from public to private, approved by the Tribunal (14_CA_2). ENABLES: The legal validity and public record of the altered articles."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "14_UE_1",
+          "trigger": "Alteration of Articles of Association",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "alter its articles",
+          "linked_activity_id": "14_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "14_UE_2",
+          "trigger": "Conversion of a public company into a private company",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "conversion of a public company into a private company",
+          "linked_activity_id": "14_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "18",
+      "compliance_activities": [
+        {
+          "activity_id": "18_CA_1",
+          "activity_title": "Company — Convert to another class by altering MoA and AoA — During conversion",
+          "action_type": "may convert itself as a company of other class under this Act by alteration of memorandum and articles of the company in accordance with the provisions of this Chapter",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company of any class registered under this Act",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "convert itself as a company of other class",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "18_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A company of any class registered under this Act may convert itself as a company of other class under this Act by alteration of memorandum and articles of the company in accordance with the provisions of this Chapter.",
+          "plain_language_summary": "Any registered company can convert itself into a different class of company (e.g., private to public, or OPC to private) by altering its Memorandum and Articles of Association. This alteration must follow the procedures laid out in Chapter II of the Companies Act, which typically involves passing special resolutions and obtaining necessary approvals.",
+          "specific_actions": [
+            "1. Determine the target class of company for conversion.",
+            "2. Follow the relevant procedures in Chapter II for altering the Memorandum and Articles (e.g., Section 13 for MoA, Section 14 for AoA).",
+            "3. Pass the required resolutions at a general meeting.",
+            "4. Prepare the altered documents for application to the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to convert the company's class. ENABLES: The ability to apply to the Registrar for a new certificate of incorporation (18_CA_2)."
+        },
+        {
+          "activity_id": "18_CA_2",
+          "activity_title": "Company — Apply to Registrar for Conversion — After altering MoA and AoA",
+          "action_type": "the Registrar shall on an application made by the company, after satisfying himself that the provisions of this Chapter applicable for registration of companies have been complied with, close the former registration of the company and after registering the documents referred to in sub-section (1), issue a certificate of incorporation in the same manner as its first registration",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "conversion is required to be done under this section",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "18_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where the conversion is required to be done under this section, the Registrar shall on an application made by the company, after satisfying himself that the provisions of this Chapter applicable for registration of companies have been complied with, close the former registration of the company and after registering the documents referred to in sub-section (1), issue a certificate of incorporation in the same manner as its first registration.",
+          "plain_language_summary": "After a company has altered its memorandum and articles for conversion, it must apply to the Registrar of Companies. The Registrar will review the application to ensure all legal requirements have been met. If satisfied, the Registrar will close the old registration, register the new documents, and issue a fresh Certificate of Incorporation reflecting the company's new class.",
+          "specific_actions": [
+            "1. Prepare an application to the Registrar for the conversion.",
+            "2. Submit the altered Memorandum and Articles along with the application.",
+            "3. Provide any other documents required to prove compliance with Chapter II.",
+            "4. Await the issuance of the new Certificate of Incorporation from the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: The successful alteration of the company's Memorandum and Articles (18_CA_1). ENABLES: The official and legal completion of the company's conversion to a new class."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "18_UE_1",
+          "trigger": "Conversion to another class of company",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "convert itself as a company of other class",
+          "linked_activity_id": "18_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "30",
+      "compliance_activities": [
+        {
+          "activity_id": "30_CA_1",
+          "activity_title": "Company — Specify Key Memorandum Details in Prospectus Advertisement — Whenever prospectus is advertised",
+          "action_type": "it shall be necessary to specify therein the contents of its memorandum as regards the objects, the liability of members and the amount of share capital of the company, and the names of the signatories to the memorandum and the number of shares subscribed for by them, and its capital structure",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "an advertisement of any prospectus of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "an advertisement of any prospectus of a company is published in any manner",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where an advertisement of any prospectus of a company is published in any manner, it shall be necessary to specify therein the contents of its memorandum as regards the objects, the liability of members and the amount of share capital of the company, and the names of the signatories to the memorandum and the number of shares subscribed for by them, and its capital structure.",
+          "plain_language_summary": "Whenever a company publishes an advertisement for its prospectus, that advertisement must include specific key details from its Memorandum of Association. These mandatory details include the company's objects, the liability of its members, its share capital amount, the names of the memorandum signatories and the shares they subscribed to, and the overall capital structure. This ensures potential investors see crucial information upfront.",
+          "specific_actions": [
+            "1. Before publishing any advertisement of a prospectus, review its content.",
+            "2. Ensure the advertisement explicitly states the company's objects, member liability, and share capital.",
+            "3. Include the names of the original subscribers to the memorandum and the number of shares each took.",
+            "4. Verify that the company's capital structure is also specified in the advertisement."
+          ],
+          "dependency_explanation": "REQUIRES: The company decides to publish an advertisement of its prospectus. ENABLES: A legally compliant advertisement that provides essential information to the public."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "30_UE_1",
+          "trigger": "Publication of a prospectus advertisement",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "an advertisement of any prospectus of a company is published in any manner",
+          "linked_activity_id": "30_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

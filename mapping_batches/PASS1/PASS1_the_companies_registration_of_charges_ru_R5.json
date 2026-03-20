@@ -1,0 +1,53 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_registration_of_charges_ru_R5",
+  "rule_no": "5",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Application of rules in certain matters",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_sections": [
+      "77",
+      "469"
+    ],
+    "rule_text_summary": "(None) The provisions of rule 4\nshall apply, mutatis mutandis, to the registration of charge on any\nproperty acquired subject to such charge and modification of charge\nunder Section 79 of the Act.",
+    "compliance_signals": [
+      "shall apply, mutatis mutandis, to the registration of charge on any"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "77_CA_1",
+      "action_type": "to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such manner as may be prescribed, with the Registrar within thirty days of its creation",
+      "obligated_party": "company",
+      "applicable_to": "every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India,",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of its creation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "It shall be the duty of every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India, "
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

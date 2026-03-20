@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_companies_mediation_and_conciliation_R11",
+  "rule_no": "11",
+  "document": "The Companies (Mediation and Conciliation) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Party to Mediation/Conciliation — Provide Brief Memorandum to Mediator/Conciliator — Before a session",
+    "action_type": "shall, ten days before a session, provide to the mediator or conciliator a brief memorandum setting forth the issues, which need to be resolved, and his position in respect of those issues and all information reasonably required for the mediator or conciliator to understand the issue",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Each party to a mediation or conciliation proceeding",
+    "deadline_text": "ten days before a session",
+    "deadline_days": 10,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of each mediation or conciliation session",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A mediation or conciliation session is scheduled.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "442"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A matter must be referred to mediation or conciliation under Section 442 and a session must be fixed by the mediator/conciliator. ENABLES: This action provides the mediator/conciliator with the necessary information to conduct the session and attempt to resolve the dispute.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that in suitable or appropriate cases, the above mentioned period may be reduced at the discretion of the mediator or conciliator"
+    ],
+    "obligation_text": "each party shall, ten days before a session, provide to the mediator or conciliator a brief memorandum setting forth the issues, which need to be resolved, and his position in respect of those issues and all information reasonably required for the mediator or conciliator to understand the issue and a copy of such memorandum shall also be given to the opposite party or parties",
+    "plain_language_summary": "At least 10 days before each mediation or conciliation session, every party involved must give the mediator/conciliator a brief memo. This memo must outline the issues, the party's position on them, and any other necessary information. A copy must also be shared with the opposing party.",
+    "specific_actions": [
+      "1. Identify the date of the upcoming mediation or conciliation session.",
+      "2. Prepare a brief memorandum detailing the issues for resolution, your position on those issues, and any other information the mediator/conciliator needs to understand the case.",
+      "3. Provide the memorandum to the mediator or conciliator at least 10 days before the session.",
+      "4. Provide a copy of the same memorandum to the opposing party or parties."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "The Companies (Mediation and Conciliation) Rules, 2016",
+    "authorising_section": "442",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

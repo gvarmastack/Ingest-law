@@ -1,0 +1,449 @@
+{
+  "BATCH_ID": "RULE_BATCH_077",
+  "BATCH_NO": 77,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Accounts) Rules, 2014",
+  "doc_stem": "the-companies-accounts-rules-2014-20260317-160940",
+  "authorising_sections": [
+    "128",
+    "129",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "469"
+  ],
+  "rule_count": 3,
+  "rules": [
+    {
+      "rule_no": "11",
+      "rule_title": "Manner of circulation of financial statements in certain cases",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "In case of all listed companies and such public companies which have\na net worth of more than one crore rupees and turnover of more than\nten crore rupees, the financial statements may be sent-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "by electronic mode to such members whose shareholding is in\ndematerialised format and whose email Ids are registered with\nDepository for communication purposes;"
+            },
+            {
+              "clause_no": "b",
+              "text": "where Shareholding is held otherwise than by dematerialised\nformat, to such members who have positively consented in\nwriting for receiving by electronic mode; and"
+            },
+            {
+              "clause_no": "c",
+              "text": "by despatch of physical copies through any recognised mode of\ndelivery as specified under section 20 of the Act, in all other cases."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "20"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "20_CA_1",
+          "activity_title": "Member - Pay Fees for Specific Document Delivery Mode - Event-based",
+          "obligation_text": "Provided that a member may request for delivery of any document through a particular mode, for which he shall pay such fees as may be determined by the company in its annual general meeting.",
+          "plain_language_summary": "If a member requests that the company send them documents using a specific method (e.g., a particular courier), that member must pay a fee for this sp",
+          "specific_actions": [
+            "1. Make a formal request to the company for document delivery via a specific mode.",
+            "2. Ascertain the fee determined by the company for this service.",
+            "3. Pay the required fee to the company."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "20",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "13_CA_1",
+        "13_CA_2",
+        "13_CA_3",
+        "13_CA_4",
+        "13_CA_5",
+        "13_CA_6",
+        "13_CA_7"
+      ],
+      "_sections_used": [
+        "20"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "12",
+      "rule_title": "Filing of financial statements and fees to be paid thereon",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "2",
+          "text": "The class of companies as may be notified by the Central\nGovernment from time to time, shall mandatorily file their financial\nstatement in Extensible Business Reporting Language (XBRL) format\nand the Central Government may specify the manner of such filing\nunder such notification for such class of companies.\nExplanation.- For the purposes of this sub-rule, the term “Extensible\nBusiness Reporting Language” means a standardised language for\ncommunication in electronic form to express, report or file financial\ninformation by companies under this rule."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The fees or additional fees referred to in sub-section (1) of section\n137 and in the second proviso to the said sub-section and in subsection (2) of the said section shall be as specified in the Companies\n(Registration Offices and Fees) Rules, 2014."
+        }
+      ],
+      "provisos": [
+        "Provided that for the preceding financial year (2020-2021), Form CSR-2 22 23 shall be filed separately on or before [ [30th June, 2022]], after filing Form AOC-4 or AOC-4 XBRL or AOC-4 NBFC (Ind AS), as the case may be.] [Provided further that for the financial year 2021-2022, Form CSR-2 shall be filed separately on or before 31st March, 2023 after filing Form AOC-4 or AOC-4 XBRL or AOC-4 NBFC (Ind AS), as the case may be.] [Provided also that for the financial year 2022-2023, Form CSR-2 shall be filed separately on or before 31st March, 2024 after filing Form No. AOC-4 or Form No. AOC-4-NBFC (Ind AS), as specified in these rules or Form No. AOC-4 XBRL as specified in the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015 as the case may be.] [Provided also that for the financial year 2023-2024, Form CSR-2 shall 27 28 be filed separately [ [on or before 30th June, 2025]] after filing Form No. AOC-4 or Form No. AOC-4-NBFC (Ind AS), as specified in these rules or Form No. AOC-4 XBRL as specified in the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015 as the case may be.] [(1C) Every company, along with the relevant e-Form No. AOC-4, AOC-4 CFS, AOC-4 XBRL, AOC-4 NBFC (Ind AS) or AOC-4 CFS NBFC (Ind",
+        "Provided that a copy of signed financial statements duly authenticated as per section 134 of the Act (including Board‘s report, auditors‘ report and other documents) in portable document format shall also be attached with XBRL Forms.] (2) The class of companies as may be notified by the Central Government from time to time, shall mandatorily file their financial statement in Extensible Business Reporting Language (XBRL) format and the Central Government may specify the manner of such filing under such notification for such class of companies. Explanation.- For the purposes of this sub-rule, the term “Extensible Business Reporting Language” means a standardised language for communication in electronic form to express, report or file financial information by companies under this rule. (3) The fees or additional fees referred to in sub-section (1) of section 137 and in the second proviso to the said sub-section and in subsection (2) of the said section shall be as specified in the Companies (Registration Offices and Fees) Rules, 2014."
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "134"
+        ],
+        "form_references": [
+          "AOC-4",
+          "CSR-2",
+          "NO",
+          "EXTRACT",
+          "TO"
+        ],
+        "compliance_signals": [
+          "Every company shall file the financial statements with Registrar",
+          "to comply with Indian Accounting Standards (Ind AS) shall file the",
+          "to section 135 shall furnish a report on Corporate Social Responsibility",
+          "shall be filed separately on or before [ [30th June, 2022]], after filing",
+          "shall be filed separately on or before 31st March, 2023 after filing",
+          "[Provided also that for the financial year 2022-2023, Form CSR-2 shall",
+          "[Provided also that for the financial year 2023-2024, Form CSR-2 shall",
+          "required, shall also file e-Form Extract of Board Report, Extract of",
+          "and other documents) in portable document format shall also be",
+          "Government from time to time, shall mandatorily file their financial",
+          "137 and in the second proviso to the said sub-section and in subsection (2) of the said section shall be as specified in the Companies"
+        ],
+        "provisos": [
+          "Provided that for the preceding financial year (2020-2021), Form CSR-2 22 23 shall be filed separately on or before [ [30th June, 2022]], after filing Form AOC-4 or AOC-4 XBRL or AOC-4 NBFC (Ind AS), as the case may be.] [Provided further that for the financial year 2021-2022, Form CSR-2 shall be filed separately on or before 31st March, 2023 after filing Form AOC-4 or AOC-4 XBRL or AOC-4 NBFC (Ind AS), as the case may be.] [Provided also that for the financial year 2022-2023, Form CSR-2 shall be filed separately on or before 31st March, 2024 after filing Form No. AOC-4 or Form No. AOC-4-NBFC (Ind AS), as specified in these rules or Form No. AOC-4 XBRL as specified in the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015 as the case may be.] [Provided also that for the financial year 2023-2024, Form CSR-2 shall 27 28 be filed separately [ [on or before 30th June, 2025]] after filing Form No. AOC-4 or Form No. AOC-4-NBFC (Ind AS), as specified in these rules or Form No. AOC-4 XBRL as specified in the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015 as the case may be.] [(1C) Every company, along with the relevant e-Form No. AOC-4, AOC-4 CFS, AOC-4 XBRL, AOC-4 NBFC (Ind AS) or AOC-4 CFS NBFC (Ind",
+          "Provided that a copy of signed financial statements duly authenticated as per section 134 of the Act (including Board‘s report, auditors‘ report and other documents) in portable document format shall also be attached with XBRL Forms.] (2) The class of companies as may be notified by the Central Government from time to time, shall mandatorily file their financial statement in Extensible Business Reporting Language (XBRL) format and the Central Government may specify the manner of such filing under such notification for such class of companies. Explanation.- For the purposes of this sub-rule, the term “Extensible Business Reporting Language” means a standardised language for communication in electronic form to express, report or file financial information by companies under this rule. (3) The fees or additional fees referred to in sub-section (1) of section 137 and in the second proviso to the said sub-section and in subsection (2) of the said section shall be as specified in the Companies (Registration Offices and Fees) Rules, 2014."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "134_CA_1",
+          "activity_title": "Board of Directors — Approve Financial Statements — Before signing and submission to auditor",
+          "obligation_text": "The financial statement, including consolidated financial statement, if any, shall be approved by the Board of Directors before they are signed on behalf of the Board at least by the chairperson of th",
+          "plain_language_summary": "The company's Board of Directors must formally approve the annual financial statements, including any consolidated statements, before they are signed.",
+          "specific_actions": [
+            "1. Convene a Board Meeting after the finalization of financial statements.",
+            "2. Present the financial statements to the Board for consideration and approval.",
+            "3. Pass a formal resolution approving the financial statements."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "128_CA_1"
+          ],
+          "enables": [
+            "134_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "134",
+          "_broken": false
+        },
+        {
+          "activity_id": "134_CA_2",
+          "activity_title": "Chairperson/Directors/KMP — Sign Financial Statements — After Board Approval",
+          "obligation_text": "The financial statement, including consolidated financial statement, if any, shall be approved by the Board of Directors before they are signed on behalf of the Board at least by the chairperson of th",
+          "plain_language_summary": "After the Board approves the financial statements, they must be signed. [1, 4, 6] The signing is done by the Chairperson (if authorized), or by two di",
+          "specific_actions": [
+            "1. Verify that the Board has approved the financial statements as per 134_CA_1.",
+            "2. Identify the correct signatories as per the company's structure (OPC, presence of MD, CEO, CFO, CS).",
+            "3. Obtain the signatures of the authorized persons on the approved financial statements."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [
+            "143_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "134",
+          "_broken": false
+        },
+        {
+          "activity_id": "134_CA_3",
+          "activity_title": "Company — Attach Auditor's Report to Financial Statements — For all circulation",
+          "obligation_text": "The auditors‘ report shall be attached to every financial statement.",
+          "plain_language_summary": "The company must attach the auditor's report to every copy of the financial statement that is issued, circulated, or published. [6, 14] This ensures t",
+          "specific_actions": [
+            "1. Receive the final, signed auditor's report from the statutory auditor.",
+            "2. Ensure that every physical and digital copy of the financial statements to be circulated has the complete auditor's report attached.",
+            "3. Verify attachment before sending statements to shareholders or filing with the Registrar."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "143_CA_1"
+          ],
+          "enables": [
+            "136_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "134",
+          "_broken": false
+        },
+        {
+          "activity_id": "134_CA_4",
+          "activity_title": "Board of Directors — Prepare and Attach Board's Report to Financial Statements — For AGM",
+          "obligation_text": "There shall be attached to statements laid before a company in general meeting, a report by its Board of Directors, which shall include—",
+          "plain_language_summary": "The Board of Directors is required to prepare a detailed Board's Report and attach it to the financial statements that are presented to shareholders a",
+          "specific_actions": [
+            "1. Draft the Board's Report ensuring all mandatory contents specified in Section 134(3) are included.",
+            "2. Include explanations for any qualifications or adverse remarks from the auditor's report or secretarial audit report.",
+            "3. Get the Board's Report approved and signed by the Chairperson or authorized directors as per Section 134(6)."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "92_CA_1",
+            "143_CA_1",
+            "149_CA_1",
+            "178_CA_1",
+            "186_CA_1",
+            "188_CA_1"
+          ],
+          "enables": [
+            "136_CA_1",
+            "137_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "134",
+          "_broken": true
+        },
+        {
+          "activity_id": "134_CA_5",
+          "activity_title": "Board of Directors — Prepare Directors' Responsibility Statement — For Board's Report",
+          "obligation_text": "The Directors‘ Responsibility Statement referred to in clause (c) of sub-section (3) shall state that—",
+          "plain_language_summary": "As a key part of the Board's Report, the directors must provide a formal 'Directors' Responsibility Statement'. [4] This statement confirms that they ",
+          "specific_actions": [
+            "1. Draft the Directors' Responsibility Statement covering all points from (a) to (f) of subsection (5).",
+            "2. Ensure the Board discusses and confirms the truthfulness of each declaration in the statement.",
+            "3. Include the final statement within the Board's Report under the designated heading."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "134_CA_4"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "134",
+          "_broken": false
+        },
+        {
+          "activity_id": "134_CA_6",
+          "activity_title": "Chairperson/Directors — Sign Board's Report — After preparation",
+          "obligation_text": "The Board‘s report and any annexures thereto under sub-section (3) shall be signed by its chairperson of the company if he is authorised by the Board and where he is not so authorised, shall be signed",
+          "plain_language_summary": "The Board's Report and its annexures must be signed. [1] The signing is to be done by the company's chairperson if the Board has authorized them, othe",
+          "specific_actions": [
+            "1. Verify that the Board's Report has been finalized and approved by the Board.",
+            "2. Identify the correct signatories based on whether the chairperson is authorized or if an MD exists.",
+            "3. Obtain the required signatures on the final Board's Report and all its annexures."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "134_CA_4"
+          ],
+          "enables": [
+            "136_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "134",
+          "_broken": false
+        },
+        {
+          "activity_id": "134_CA_7",
+          "activity_title": "Company — Circulate Signed Financials, Auditor's & Board's Reports — To Members",
+          "obligation_text": "A signed copy of every financial statement, including consolidated financial statement, if any, shall be issued, circulated or published along with a copy each of— (a) any notes annexed to or forming ",
+          "plain_language_summary": "The company must issue, circulate, or publish a complete package of annual documents. This package must include a signed copy of the financial stateme",
+          "specific_actions": [
+            "1. Collate the complete set of documents: signed financial statements, notes, auditor's report, and signed Board's report.",
+            "2. Ensure all components are present before any distribution.",
+            "3. Circulate the full package to all members, debenture trustees, and other entitled persons as per Section 136."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "134_CA_2",
+            "134_CA_3",
+            "134_CA_6"
+          ],
+          "enables": [
+            "96_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "134",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "156_CA_1",
+        "144_CA_1",
+        "144_CA_2"
+      ],
+      "_sections_used": [
+        "134"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "13",
+      "rule_title": "Companies required to appoint internal auditor",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The\nfollowing class of companies shall be required to appoint an internal\nauditor [which may be either an individual or a partnership firm or a\nbody corporate], namely:-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "every listed company;"
+            },
+            {
+              "clause_no": "b",
+              "text": "every unlisted public company having-"
+            },
+            {
+              "clause_no": "i",
+              "text": "paid up share capital of fifty crore rupees or more during\n\nthe preceding financial year; or"
+            },
+            {
+              "clause_no": "ii",
+              "text": "turnover of two hundred crore rupees or more during the\npreceding financial year; or",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "outstanding loans or borrowings from banks or public\nfinancial institutions exceeding one hundred crore rupees or\nmore at any point of time during the preceding financial\nyear; or"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "outstanding deposits of twenty five crore rupees or more\nat any point of time during the preceding financial year; and"
+            },
+            {
+              "clause_no": "c",
+              "text": "every private company having-"
+            },
+            {
+              "clause_no": "i",
+              "text": "turnover of two hundred crore rupees or more during the\npreceding financial year; or"
+            },
+            {
+              "clause_no": "ii",
+              "text": "outstanding loans or borrowings from banks or public\nfinancial institutions exceeding one hundred crore rupees or\nmore at any point of time during the preceding financial\nyear:\nProvided that an existing company covered under any of the\nabove criteria shall comply with the requirements of section 138\nand this rule within six months of commencement of such section.\nExplanation.- For the purposes of this rule –"
+            },
+            {
+              "clause_no": "i",
+              "text": "the internal auditor may or may not be an employee of the\ncompany;\n[(ii) the term “Chartered Accountant” or “Cost Accountant”\nshall mean a “Chartered Accountant” or a “Cost Accountant”,\nas the case may be, whether engaged in practice or not.]"
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "The Audit Committee of the company or the Board shall, in\nconsultation with the Internal Auditor, formulate the scope,\nfunctioning, periodicity and methodology for conducting the\ninternal audit.\n[F. No. 1/19/2013-CL-V]\nRENUKA KUMAR, Jt. Secy.\nAccess complete Bare Act here. To research Section and sub-section\nwise judgments, visit here.\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\nSubscribe Now\nCorporate Plan\nDashboard/OnePage\n\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\nWeekly Bulletins\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\nFacebook\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\nSubscribe Daily Email Newsletter\nReferences:\n\nRules, 2015 vide Notification No. G.S.R. 680(E) dated 4th\nSeptember, 2015, w.e.f. 04.09.[↩][↩][↩]\n\nvide Notification No. G.S.R. 37(E) dated 6th January, 2015, w.e.f.\n16.01.[↩][↩]\n\nRules, 2022 vide Notification No. G.S.R. 624(E) dated 5th August,\n2022, w.e.f. 05.08.2022, for the words “accessible in India“.[↩]\n\nvide Notification No. G.S.R. 205(E) dated 24th March, 2021,\nw.e.f. 01.04.[↩][↩]\n\nRules, 2021 vide Notification No. G.S.R. 247(E) dated e 1st April,\n2021, w.e.f. 01.04.2021 for words “1st day of April, 2021″[↩]\n\nRules, 2022 vide Notification No. G.S.R. 235(E) dated 31st March,\n2022, w.e.f. 31.03.2022, for the words “1st day of April, 2022“.[↩]\n\nRules, 2022 vide Notification No. G.S.R. 624(E) dated 5th August,\n2022, w.e.f. 05.08.2022, for the words “periodic basis“.[↩]\n\nRules, 2022 vide Notification No. G.S.R. 624(E) dated 5th August,\n2022, w.e.f. 05.08.2022.[↩]\n\nRules, 2025 vide Notification No. G.S.R. 357(E) dated 30th May,\n2025, w.e.f. 14.07.2025, for the words “Form AOC-1″.[↩]\n\nvide Notification No. G.S.R. 723(E) dated 14th October, 2014,\nw.e.f. 14.10.[↩]\n\n2016 vide Notification No. G.S.R. 742(E) dated 27th July, 2016,\nw.e.f. 27.07.2016, for proviso:\n“Provided further that nothing in this rule shall apply in\nrespect of preparation of consolidated financial statement\nby an intermediate wholly-owned subsidiary, other than a\nwholly-owned subsidiary whose immediate parent is a\n\ncompany incorporated outside India:”[↩]\n\n2016 vide Notification No. G.S.R. 742(E) dated 27th July, 2016,\nw.e.f. 27.07.2016, for the words:\n“and the report shall contain a separate section wherein a\nreport on the performance and financial position of each of\nthe subsidiaries, associates and joint venture companies\nincluded in the consolidated financial statement is\npresented“[↩]\n\nRules, 2025 vide Notification No. G.S.R. 357(E) dated 30th May,\n2025, w.e.f. 14.07.2025, for the words “Form AOC-2”.[↩]\n\nvide Notification No. G.S.R. 803(E) dated 22nd October, 2019,\nw.e.f. 01.12.[↩]\n\nvide Notification No. G.S.R. 725(E) dated 31st July, 2018, w.e.f.\n31.07.[↩][↩][↩]\n\nRules, 2025 vide Notification No. G.S.R. 357(E) dated 30th May,\n2025, w.e.f. 14.07.2025.[↩][↩][↩]\n\nvide Notification No. G.S.R.191(E) dated 27th February, 2018,\nw.e.f. 27.02.[↩]\n\nRules, 2015 vide Notification No. G.S.R. 680(E) dated 4th\nSeptember, 2015, w.e.f. 04.09.2015, for sub-rule:\n“(1) Every company shall file the financial statements with\nRegistrar together with Form AOC-4.“[↩]\n\nvide Notification No. G.S.R. 60(E) dated 30th January, 2020,\nw.e.f. 30.01.2020.[↩]\n\nvide Notification No. G.S.R. 107(E) dated 11th February, 2022,\nw.e.f. 11.02.2022.[↩]\n\nRules, 2022 vide Notification No. G.S.R. 235(E) dated 31st March,\n2022, w.e.f. 31.03.2022, for the words “31st March 2022“.[↩]\n\nRules, 2022 vide Notification No. G.S.R. 407(E) dated 31st May,\n2022, w.e.f. 31.05.2022, for the words “31st May, 2022“.[↩]\n\n2022 vide Notification No. G.S.R. 407(E) dated 31st May, 2022,\nw.e.f. 31.05.2022.[↩]\n\nRules, 2023 vide Notification No. G.S.R. 408(E) dated 31st May,\n2023, w.e.f. 31.05.2023.[↩]\n\nvide Notification No. G.S.R. 587(E) dated 24th September, 2024,\nw.e.f. 24.09.2024.[↩]\n\nRules, 2024 vide Notification No. 31st December, 2024, w.e.f.\n31.12.2024, for the words “on or before 31st December,\n2024″.[↩]\n\nvide Notification No. G.S.R. 317(E) dated 19th May, 2025, w.e.f.\n19.05.2025, for the words “on or before 31st March, 2025”[↩]\n\n2016 vide Notification No. G.S.R. 742(E) dated 27th July, 2016,\nw.e.f. 27.07.2016, for the words “or a firm of internal\nauditors“[↩]\n\n2016 vide Notification No. G.S.R. 742(E) dated 27th July, 2016,\n\nw.e.f. 27.07.2016, for the words “(ii) the term “Chartered\nAccountant” shall mean a Chartered Accountant whether\nengaged in practice or not.”[↩]"
+        }
+      ],
+      "provisos": [
+        "Provided that an existing company covered under any of the above criteria shall comply with the requirements of section 138 and this rule within six months of commencement of such section. Explanation.- For the purposes of this rule – (i) the internal auditor may or may not be an employee of the company; [(ii) the term “Chartered Accountant” or “Cost Accountant” shall mean a “Chartered Accountant” or a “Cost Accountant”, as the case may be, whether engaged in practice or not.]",
+        "Provided further that nothing in this rule shall apply in respect of preparation of consolidated financial statement by an intermediate wholly-owned subsidiary, other than a wholly-owned subsidiary whose immediate parent is a"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "138"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "1",
+            "deadline_text": "within six months",
+            "amount": "six",
+            "unit": "month",
+            "basis": "of commencement of such section.\nExplanation.- For the purposes of this rule –"
+          }
+        ],
+        "form_references": [
+          "AOC-1",
+          "AOC-2",
+          "AOC-4"
+        ],
+        "compliance_signals": [
+          "following class of companies shall be required to appoint an internal",
+          "above criteria shall comply with the requirements of section 138",
+          "(2) The Audit Committee of the company or the Board shall, in",
+          "“Provided further that nothing in this rule shall apply in",
+          "“and the report shall contain a separate section wherein a",
+          "“(1) Every company shall file the financial statements with"
+        ],
+        "provisos": [
+          "Provided that an existing company covered under any of the above criteria shall comply with the requirements of section 138 and this rule within six months of commencement of such section. Explanation.- For the purposes of this rule – (i) the internal auditor may or may not be an employee of the company; [(ii) the term “Chartered Accountant” or “Cost Accountant” shall mean a “Chartered Accountant” or a “Cost Accountant”, as the case may be, whether engaged in practice or not.]",
+          "Provided further that nothing in this rule shall apply in respect of preparation of consolidated financial statement by an intermediate wholly-owned subsidiary, other than a wholly-owned subsidiary whose immediate parent is a"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "138_CA_1",
+          "activity_title": "Board — Appoint Internal Auditor — For prescribed classes of companies",
+          "obligation_text": "Such class or classes of companies as may be prescribed shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as",
+          "plain_language_summary": "Certain classes of companies, as specified by the rules, must appoint an internal auditor to review the company's functions and activities. The Board ",
+          "specific_actions": [
+            "1. Determine if the company falls into a class requiring an internal auditor based on the criteria in the Companies (Accounts) Rules, 2014. [1, 10]",
+            "2. The Board must identify and decide on a qualified individual (Chartered Accountant, Cost Accountant, or other professional) to be the internal auditor. [2, 5]",
+            "3. Formally appoint the internal auditor in a Board meeting."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "138",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "138"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

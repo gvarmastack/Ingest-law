@@ -1,0 +1,67 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R6",
+  "rule_no": "6",
+  "document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": "Rule 6 creates a new obligation for an individual, partnership, or company to apply for a certificate of registration as a valuer. This is a prerequisite to performing valuation services. None of the candidate activities (which focus on the conduct of valuation, due diligence, and penalties) cover this initial registration application process. Therefore, this is a new activity created by the Rules.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_247_(VV_10",
+    "activity_title": "Individual or Entity — Apply for Certificate of Registration as a Registered Valuer — Before providing valuation services",
+    "action_type": "shall make an application to the authority",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "An individual, partnership entity or company eligible for registration as a registered valuer under rule 3",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "authority",
+    "form_reference": {
+      "form_no": "Form-A or Form-B",
+      "filing_mode": null
+    },
+    "events": "Seeking to become a registered valuer",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_3"
+    ],
+    "depends_on_act_sections": [
+      "247"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Applicant must first be eligible for registration under Rule 3. ENABLES: Successful registration allows the applicant to carry on the activities of a registered valuer.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "(1) An individual eligible for registration as a registered valuer under rule 3 may make an application to the authority in Form-A of Annexure-II along with a non-refundable application fee of five thousand rupees in favour of the authority.\n(2) A partnership entity or company eligible for registration as a registered valuer under rule 3 may make an application to the authority in Form-B of Annexure-II along with a non-refundable application fee of ten thousand rupees in favour of the authority .",
+    "plain_language_summary": "An individual, partnership, or company that meets the eligibility criteria under Rule 3 must apply to the designated authority to obtain a certificate of registration before acting as a registered valuer. The application must be made in Form-A (for individuals) or Form-B (for entities) and be accompanied by a non-refundable fee of Rs. 5,000 or Rs. 10,000, respectively.",
+    "specific_actions": [
+      "1. Confirm eligibility for registration as a registered valuer under Rule 3.",
+      "2. Complete the appropriate application form: Form-A for an individual or Form-B for a partnership entity or company.",
+      "3. Arrange for the payment of the non-refundable application fee: five thousand rupees for an individual or ten thousand rupees for an entity.",
+      "4. Submit the completed application form and fee to the authority.",
+      "5. Respond to any requests from the authority for deficiency removal, additional documents, or personal appearance within the specified timelines (typically 21 days)."
+    ],
+    "source": "rules",
+    "source_rule": "6",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "An individual, partnership, or company that meets the eligibility criteria under Rule 3 must apply to the designated authority to obtain a certificate of registration before acting as a registered valuer. The application must be made in Form-A (for individuals) or Form-B (for entities) and be accompanied by a non-refundable fee of Rs. 5,000 or Rs. 10,000, respectively."
+}

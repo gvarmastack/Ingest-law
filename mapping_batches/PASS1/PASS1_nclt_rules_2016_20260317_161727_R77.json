@@ -1,0 +1,62 @@
+{
+  "pass": 1,
+  "batch_id": "nclt_rules_2016_20260317_161727_R77",
+  "rule_no": "77",
+  "document": "The National Company Law Tribunal Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "mixed",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "77",
+    "rule_title": "Application under section 131",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The National Company Law Tribunal Rules, 2016",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(1) Where it appears to the\ndirectors of a company that the financial statement of the company or\nthe report of the Board do not comply with the provisions of section\n129 or section 134, the application shall be filed in Form No. NCLT-1\nwithin fourteen days of the decision taken by the Board.\n(2) In case the majority of the directors of company or the auditor of\nthe company has been changed immediately before the decision is\ntaken to apply under section 131, the company shall disclose such facts\nin the application.\n(3) The application shall, inter alia, set forth the following particulars,\nnamely’-\n  (a) financial year or period to which such accounts relates;\n  (b) the name and contact details of the Managing Director, Chief\nFinancial Officer, directors, Company Secretary and officer of the\ncompany responsible for making and maintaining such books of\naccounts and financial statement;\n  (c) where such accounts are audited, the name and contact details\nof the auditor or any former auditor who audited such accounts;\n  (d) copy of the Board resolution passed by the Board of Directors;\n  (e) grounds for seeking revision of financial statement or Board’s\nReport.\n(4) The company shall at least fourteen days before the date of hearing\nadvertise the application in accordance with rule 35.\n(5) The Tribunal shall issue notice and hear the auditor of the original\nfinancial statement, if present auditor is different and after\nconsidering the application and hearing the auditor and any ot",
+    "compliance_signals": [
+      "129 or section 134, the application shall be filed in Form No. NCLT-1",
+      "taken to apply under section 131, the company shall disclose such facts",
+      "(3) The application shall, inter alia, set forth the following particulars,",
+      "(4) The company shall at least fourteen days before the date of hearing",
+      "(5) The Tribunal shall issue notice and hear the auditor of the original",
+      "(6) A certified copy of the order of the Tribunal shall be filed with the",
+      "the Board, as the case may be, shall be filed with the Registrar of"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within fourteen days",
+        "amount": "fourteen",
+        "unit": "day",
+        "basis": "of the decision taken by the Board."
+      },
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of the date of receipt of the\ncertified copy."
+      }
+    ],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

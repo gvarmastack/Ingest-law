@@ -1,0 +1,921 @@
+{
+  "BATCH_ID": "RULE_BATCH_009",
+  "BATCH_NO": 9,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Winding Up) Rules, 2020",
+  "doc_stem": "companies-winding-up-rules-2020-20260317-161516",
+  "authorising_sections": [
+    "469"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "21",
+      "rule_title": "Declaration by Company Liquidator",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The declaration by the\nCompany Liquidator regarding disclosing conflict of interest or lack of\nindependence, if any, in respect of his appointment as Company\nLiquidator as referred to in sub-section (6) of section 275 shall be filed\nin Form WIN 10 with the Tribunal."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "275",
+          "10"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "Liquidator as referred to in sub-section (6) of section 275 shall be filed"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "275_CA_1",
+          "activity_title": "Liquidator — File Declaration of Independence — Within 7 days of appointment",
+          "obligation_text": "On appointment as provisional liquidator or Company Liquidator, as the case may be, such liquidator shall file a declaration within seven days from the date of appointment in the prescribed form discl",
+          "plain_language_summary": "Within seven days of being appointed as a provisional or Company Liquidator, the individual or firm must file a formal declaration with the Tribunal. ",
+          "specific_actions": [
+            "1. Upon appointment, immediately assess any potential conflicts of interest or issues of independence.",
+            "2. Prepare the declaration in the prescribed form.",
+            "3. File the declaration with the Tribunal within seven days of the appointment date."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "275",
+          "_broken": false
+        },
+        {
+          "activity_id": "10_CA_1",
+          "activity_title": "Member — Pay monies due to the company under MoA/AoA — When payable",
+          "obligation_text": "All monies payable by any member to the company under the memorandum or articles shall be a debt due from him to the company.",
+          "plain_language_summary": "Any money that a member owes to the company as specified in the Memorandum or Articles of Association is considered a legal debt. This means the compa",
+          "specific_actions": [
+            "1. Identify any amount payable by a member as per the company's Memorandum or Articles.",
+            "2. If the member fails to pay, treat the amount as a formal debt.",
+            "3. The company can then initiate legal proceedings to recover this debt from the member."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "10",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "272_CA_1",
+        "272_CA_2",
+        "272_CA_3",
+        "17_CA_1",
+        "15_CA_1",
+        "274_CA_1",
+        "274_CA_2",
+        "5_CA_1",
+        "5_CA_2",
+        "5_CA_3",
+        "276_CA_1",
+        "7_CA_1",
+        "7_CA_2",
+        "7_CA_3"
+      ],
+      "_sections_used": [
+        "275",
+        "10"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "22",
+      "rule_title": "Company Liquidator to take charge of assets and books and papers of company",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "On a winding up order being made, the\n\nCompany Liquidator shall, forthwith take into his custody or under his\ncontrol all the properties and effects, actionable claims and the books\nand papers of the company, and it shall be the duty of all persons\nhaving custody of any of the properties, books and papers, cash or any\nother assets of the company, to deliver possession thereof to the\nCompany Liquidator."
+        },
+        {
+          "subsection_no": "2",
+          "text": "Where the company, its promoters, its key managerial personnel or\nany other person required to cooperate with the liquidator does not so\ncooperate, the liquidator may make an application to the Tribunal for\nan appropriate order."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The Tribunal, on receiving an application under sub-rule (2), shall\nby an order, direct such promoters, key managerial personnel or other\nperson (including contractual counter party, supplier, service provider\nor auditor) –",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "to provide the information requested by the liquidator; and"
+            },
+            {
+              "clause_no": "b",
+              "text": "to comply with the instructions of the liquidator and to\ncooperate with him in collection of information and taking\ncustody of the assets, properties and books of accounts."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "Company Liquidator shall, forthwith take into his custody or under his",
+          "and papers of the company, and it shall be the duty of all persons",
+          "(3) The Tribunal, on receiving an application under sub-rule (2), shall"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "23",
+      "rule_title": "Form of proceedings after winding up order is made",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "After a\nwinding up order is made or a provisional liquidator is appointed,\nevery subsequent proceeding in the winding up shall bear the original\nnumber of the winding up petition besides its own distinctive number,\nbut against the name of the company in the cause-title, the words ‘in\nliquidation’ or ‗in provisional liquidation‘ as the case may be, shall\nappear in brackets.\nAPPLICATION FOR STAY OF SUITS ETC. ON WINDING UP ORDER"
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "every subsequent proceeding in the winding up shall bear the original",
+          "liquidation’ or ‗in provisional liquidation‘ as the case may be, shall"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "24",
+      "rule_title": "Application for leave to commence or continue suit or proceeding",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "An application under sub-section (1) of section 279 for\n\nleave of the Tribunal to commence or continue any suit or other legal\nproceeding by or against the company shall be made in Form WIN 15\nupon notice to the Company Liquidator and the parties to the suit or\nproceeding sought to be commenced or continued.\nREPORTS BY COMPANY LIQUIDATOR UNDER SECTION 281"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "279"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "proceeding by or against the company shall be made in Form WIN 15"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "279_CA_1",
+          "activity_title": "Company — Do not commence or proceed with legal proceedings without Tribunal leave — After winding up order",
+          "obligation_text": "When a winding up order has been passed or a provisional liquidator has been appointed, no suit or other legal proceeding shall be commenced, or if pending at the date of the winding up order, shall b",
+          "plain_language_summary": "Once a winding up order is passed or a provisional liquidator is appointed, no new legal cases can be started by or against the company, and any pendi",
+          "specific_actions": [
+            "1. Identify all pending legal proceedings involving the company at the time of the winding up order.",
+            "2. Cease all activity in pending legal proceedings.",
+            "3. Do not initiate any new legal proceedings by or against the company."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "279",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "281_CA_1",
+        "281_CA_2",
+        "281_CA_3",
+        "284_CA_1",
+        "283_CA_1",
+        "277_CA_1",
+        "277_CA_2",
+        "277_CA_3",
+        "277_CA_4",
+        "277_CA_5",
+        "291_CA_1"
+      ],
+      "_sections_used": [
+        "279"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "25",
+      "rule_title": "Report by Company Liquidator",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The report to be submitted\nby the Company Liquidator under sub-section (1) of section 281 shall\nbe in Form WIN 16 with such variations as may be necessary and the\nCompany Liquidator may make further report or reports, if he thinks\nfit, according to the provisions of sub-section (4) of the said section."
+        },
+        {
+          "subsection_no": "2",
+          "text": "It shall be the duty of the promoters, directors, officers, employees\nand every person who has made or concurred in making of the\nstatement of affairs, if and when required, to attend on the Company\nLiquidator and answer all such questions as may be put to him, give\nall such further information as may be required from him, and\nprovide such assistance as may be required by the Company\nLiquidator."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The Tribunal shall, within seven days from the receipt of such\nreport, fix a date for the consideration thereof by the Tribunal and\nnotify the date on the notice board of the Tribunal and to the Company\nLiquidator."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "281",
+          "16"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "3",
+            "deadline_text": "within seven days",
+            "amount": "seven",
+            "unit": "day",
+            "basis": "from the receipt of such\nreport, fix a date for the consideration thereof by the"
+          }
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "by the Company Liquidator under sub-section (1) of section 281 shall",
+          "(2) It shall be the duty of the promoters, directors, officers, employees",
+          "(3) The Tribunal shall, within seven days from the receipt of such"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "281_CA_1",
+          "activity_title": "Company Liquidator — Submit Report to Tribunal — Within 60 days of winding up order",
+          "obligation_text": "Where the Tribunal has made a winding up order or appointed a Company Liquidator, such liquidator shall, within sixty days from the order, submit to the Tribunal, a report containing the following par",
+          "plain_language_summary": "When a winding up order is made, the Company Liquidator must submit a detailed report to the Tribunal within 60 days. [6, 14, 17] This report must inc",
+          "specific_actions": [
+            "1. Note the date of the winding up order to track the 60-day deadline.",
+            "2. Appoint registered valuers to get the company's assets valued.",
+            "3. Compile all required particulars, including asset details, liabilities, list of contributories, and legal cases."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        },
+        {
+          "activity_id": "281_CA_2",
+          "activity_title": "Company Liquidator — Report on Fraud and Company Formation — Within 60 days of winding up order",
+          "obligation_text": "The Company Liquidator shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or form",
+          "plain_language_summary": "As part of the main report to the Tribunal, the Company Liquidator must also report on how the company was formed and promoted. [14, 18] Crucially, th",
+          "specific_actions": [
+            "1. Investigate the promotion and formation history of the company.",
+            "2. Review company records and conduct inquiries to assess for any fraudulent activities.",
+            "3. Formulate an opinion on the existence of fraud."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        },
+        {
+          "activity_id": "281_CA_3",
+          "activity_title": "Company Liquidator — Report on Business Viability — Within 60 days of winding up order",
+          "obligation_text": "The Company Liquidator shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+          "plain_language_summary": "The Company Liquidator must also report to the Tribunal on whether the company's business is viable or what steps should be taken to get the maximum p",
+          "specific_actions": [
+            "1. Assess the current state of the company's business operations.",
+            "2. Evaluate the potential for continuing the business or parts of it.",
+            "3. Identify strategies to maximize the value of the company's assets (e.g., sale as a going concern vs. piecemeal sale)."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        },
+        {
+          "activity_id": "16_CA_1",
+          "activity_title": "Company — Change Name on Direction from Central Government — Within 3 months of direction",
+          "obligation_text": "the company shall change\nits name or new name, as the case may be, within a period of three months from the issue of such\ndirection, after adopting an ordinary resolution for the purpose;",
+          "plain_language_summary": "If the Central Government directs a company to change its name because it is too similar to an existing company's name, the company must do so within ",
+          "specific_actions": [
+            "1. Convene a general meeting to pass an ordinary resolution for the name change.",
+            "2. Complete the name change process within three months from the date of the government's direction.",
+            "3. Proceed to notify the Registrar of the change."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "16_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "16",
+          "_broken": false
+        },
+        {
+          "activity_id": "16_CA_2",
+          "activity_title": "Company — Change Name on Trademark Objection — Within 6 months of direction",
+          "obligation_text": "the company shall change its name or new name, as the case may be,\nwithin a period of six months from the issue of such direction, after adopting an ordinary resolution\nfor the purpose.",
+          "plain_language_summary": "If a registered trademark owner complains and the Central Government agrees that a company's name is too similar, the government can direct the compan",
+          "specific_actions": [
+            "1. Upon receiving the direction, convene a general meeting to pass an ordinary resolution for the name change.",
+            "2. Ensure the entire name change process is completed within six months of the government's order.",
+            "3. Notify the Registrar of the change once completed."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "16_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "16",
+          "_broken": false
+        },
+        {
+          "activity_id": "16_CA_3",
+          "activity_title": "Company — Give Notice of Name Change to Registrar — Within 15 days of change",
+          "obligation_text": "Where a company changes its name or obtains a new name under sub-section (1), it shall within a\nperiod of fifteen days from the date of such change, give notice of the change to the Registrar along wi",
+          "plain_language_summary": "After a company changes its name following a government direction, it must inform the Registrar of Companies within 15 days. This notice must be accom",
+          "specific_actions": [
+            "1. Note the effective date of the name change.",
+            "2. Prepare a notice of the change for the Registrar.",
+            "3. File the notice along with a copy of the Central Government's order within 15 days of the change."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "16_CA_1",
+            "16_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "16",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "19_CA_1",
+        "19_CA_2",
+        "284_CA_1",
+        "283_CA_1",
+        "277_CA_1",
+        "277_CA_2",
+        "277_CA_3",
+        "277_CA_4",
+        "277_CA_5",
+        "291_CA_1",
+        "12_CA_1",
+        "12_CA_2",
+        "12_CA_3",
+        "12_CA_4",
+        "12_CA_5",
+        "12_CA_6",
+        "279_CA_1"
+      ],
+      "_sections_used": [
+        "281",
+        "16"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "26",
+      "rule_title": "Inspection of statement of affairs and report",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Every creditor or\ncontributory, by himself, or by his agent, shall be entitled to inspect\nthe statement of affairs submitted under sub-section (4) of section 272\nor sub-section (1) of section 274 and the report of the Company\nLiquidator submitted under sub-rule (1) of rule 25, on payment of a fee\nof one thousand rupees and to obtain copies thereof or extracts\ntherefrom on payment of a fee of five rupees per page."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "272",
+          "274"
+        ],
+        "fee_schedule": [
+          {
+            "amount_text": "five rupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          }
+        ],
+        "compliance_signals": [
+          "contributory, by himself, or by his agent, shall be entitled to inspect"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "272_CA_1",
+          "activity_title": "Company — Accompany Winding Up Petition with Statement of Affairs — At time of petition",
+          "obligation_text": "A petition presented by the company for winding up before the Tribunal shall be admitted only if accompanied by a statement of affairs in such form and in such manner as may be prescribed.",
+          "plain_language_summary": "When a company itself files a petition with the Tribunal to wind itself up, it must include a 'statement of affairs' along with the petition. This sta",
+          "specific_actions": [
+            "1. Prepare the winding-up petition for the Tribunal.",
+            "2. Prepare a complete Statement of Affairs in the legally prescribed form and manner.",
+            "3. Ensure the Statement of Affairs is attached to the winding-up petition before filing it with the Tribunal."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "272",
+          "_broken": false
+        },
+        {
+          "activity_id": "272_CA_2",
+          "activity_title": "Petitioner — File copy of Winding Up Petition with Registrar — Concurrently with Tribunal filing",
+          "obligation_text": "A copy of the petition made under this section shall also be filed with the Registrar and the Registrar shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty ",
+          "plain_language_summary": "Whoever files a winding-up petition with the Tribunal must also file a copy of that same petition with the Registrar of Companies. This allows the Reg",
+          "specific_actions": [
+            "1. Prepare the winding-up petition for filing with the Tribunal.",
+            "2. Make a copy of the finalized petition.",
+            "3. File the copy of the petition with the Registrar of Companies."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "272_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "272",
+          "_broken": false
+        },
+        {
+          "activity_id": "272_CA_3",
+          "activity_title": "Registrar — Submit views on Winding Up Petition to Tribunal — Within 60 days of receipt",
+          "obligation_text": "A copy of the petition made under this section shall also be filed with the Registrar and the Registrar shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty ",
+          "plain_language_summary": "After receiving a copy of a winding-up petition, the Registrar of Companies must review it and submit their views on the matter to the Tribunal. This ",
+          "specific_actions": [
+            "1. Receive and docket the copy of the winding-up petition.",
+            "2. Review the petition and the company's records.",
+            "3. Formulate and submit official views to the Tribunal within the 60-day deadline."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "272_CA_2"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "272",
+          "_broken": false
+        },
+        {
+          "activity_id": "274_CA_1",
+          "activity_title": "Company — File Objections and Statement of Affairs with Tribunal — Within 30 days of Tribunal order",
+          "obligation_text": "Where a petition for winding up is filed before the Tribunal by any person other than the company, the Tribunal shall, if satisfied that a prima facie case for winding up of the company is made out, b",
+          "plain_language_summary": "If someone other than the company files a winding-up petition and the Tribunal sees a valid initial case, the Tribunal will order the company to respo",
+          "specific_actions": [
+            "1. Receive the order from the Tribunal to file objections and a statement of affairs.",
+            "2. Prepare the company's formal objections to the winding-up petition.",
+            "3. Compile the statement of affairs in the prescribed format."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "274",
+          "_broken": false
+        },
+        {
+          "activity_id": "274_CA_2",
+          "activity_title": "Directors/Officers — Submit Audited Books of Account to Liquidator — Within 30 days of winding up order",
+          "obligation_text": "The directors and other officers of the company, in respect of which an order for winding up is passed by the Tribunal under clause (d) of sub-section (1) of section 273, shall, within a period of thi",
+          "plain_language_summary": "Once the Tribunal passes a final winding-up order, the company's directors and officers have 30 days to hand over the company's books of account to th",
+          "specific_actions": [
+            "1. Upon receiving the winding-up order, immediately arrange for the completion of all accounting entries.",
+            "2. Engage an auditor to audit the books of account up to the date of the winding-up order.",
+            "3. Submit the completed and audited books to the appointed liquidator within the 30-day deadline."
+          ],
+          "obligated_party": "director",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "274",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "275_CA_1",
+        "276_CA_1"
+      ],
+      "_sections_used": [
+        "272",
+        "274"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "27",
+      "rule_title": "Consideration of report by Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The consideration of the\n\nreport made by the Company Liquidator pursuant to section 281, shall\nbe placed before the Tribunal, and the Company Liquidator shall\npersonally or by authorised representative attend the consideration of\nthe said report and give the Tribunal any further information or\nexplanation with reference to the matters contained therein which the\nTribunal may require and on consideration of the aforesaid report, the\nTribunal may pass such orders and give such directions as it may\nthink fit.\nSETTLEMENT OF LIST OF CONTRIBUTORIES"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "281"
+        ],
+        "compliance_signals": [
+          "report made by the Company Liquidator pursuant to section 281, shall",
+          "be placed before the Tribunal, and the Company Liquidator shall"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "281_CA_1",
+          "activity_title": "Company Liquidator — Submit Report to Tribunal — Within 60 days of winding up order",
+          "obligation_text": "Where the Tribunal has made a winding up order or appointed a Company Liquidator, such liquidator shall, within sixty days from the order, submit to the Tribunal, a report containing the following par",
+          "plain_language_summary": "When a winding up order is made, the Company Liquidator must submit a detailed report to the Tribunal within 60 days. [6, 14, 17] This report must inc",
+          "specific_actions": [
+            "1. Note the date of the winding up order to track the 60-day deadline.",
+            "2. Appoint registered valuers to get the company's assets valued.",
+            "3. Compile all required particulars, including asset details, liabilities, list of contributories, and legal cases."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        },
+        {
+          "activity_id": "281_CA_2",
+          "activity_title": "Company Liquidator — Report on Fraud and Company Formation — Within 60 days of winding up order",
+          "obligation_text": "The Company Liquidator shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or form",
+          "plain_language_summary": "As part of the main report to the Tribunal, the Company Liquidator must also report on how the company was formed and promoted. [14, 18] Crucially, th",
+          "specific_actions": [
+            "1. Investigate the promotion and formation history of the company.",
+            "2. Review company records and conduct inquiries to assess for any fraudulent activities.",
+            "3. Formulate an opinion on the existence of fraud."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        },
+        {
+          "activity_id": "281_CA_3",
+          "activity_title": "Company Liquidator — Report on Business Viability — Within 60 days of winding up order",
+          "obligation_text": "The Company Liquidator shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+          "plain_language_summary": "The Company Liquidator must also report to the Tribunal on whether the company's business is viable or what steps should be taken to get the maximum p",
+          "specific_actions": [
+            "1. Assess the current state of the company's business operations.",
+            "2. Evaluate the potential for continuing the business or parts of it.",
+            "3. Identify strategies to maximize the value of the company's assets (e.g., sale as a going concern vs. piecemeal sale)."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "284_CA_1",
+        "283_CA_1",
+        "277_CA_1",
+        "277_CA_2",
+        "277_CA_3",
+        "277_CA_4",
+        "277_CA_5",
+        "291_CA_1",
+        "279_CA_1"
+      ],
+      "_sections_used": [
+        "281"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "28",
+      "rule_title": "Provisional list of contributories",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Unless the Tribunal\ndispenses with the settlement of a list of contributories, the Company\nLiquidator shall prepare and file in the Tribunal not later than twentyone days after the date of the winding up order a provisional list of\ncontributories of the company with their names and addresses, the\nnumber of shares or the extent of interest to be attributed to each\ncontributory, the amount called up and the amount paid up in respect\nof such shares or interest, and distinguishing in such list the several\nclasses of contributories."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The list shall consist of every person who was a member of the\ncompany at the commencement of the winding up or his\nrepresentative, and shall be divided into two parts, the first part\nconsisting of those who are contributories in their own right, and the\nsecond part, of those who are contributories as being representatives\nof, or liable for the debts of others, as required under sub-section (1) of\nsection 281, and the list shall be in Form WIN 17."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "281"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "Liquidator shall prepare and file in the Tribunal not later than twentyone days after the date of the winding up order a provisional list of",
+          "(2) The list shall consist of every person who was a member of the",
+          "representative, and shall be divided into two parts, the first part",
+          "section 281, and the list shall be in Form WIN 17."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "281_CA_1",
+          "activity_title": "Company Liquidator — Submit Report to Tribunal — Within 60 days of winding up order",
+          "obligation_text": "Where the Tribunal has made a winding up order or appointed a Company Liquidator, such liquidator shall, within sixty days from the order, submit to the Tribunal, a report containing the following par",
+          "plain_language_summary": "When a winding up order is made, the Company Liquidator must submit a detailed report to the Tribunal within 60 days. [6, 14, 17] This report must inc",
+          "specific_actions": [
+            "1. Note the date of the winding up order to track the 60-day deadline.",
+            "2. Appoint registered valuers to get the company's assets valued.",
+            "3. Compile all required particulars, including asset details, liabilities, list of contributories, and legal cases."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        },
+        {
+          "activity_id": "281_CA_2",
+          "activity_title": "Company Liquidator — Report on Fraud and Company Formation — Within 60 days of winding up order",
+          "obligation_text": "The Company Liquidator shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or form",
+          "plain_language_summary": "As part of the main report to the Tribunal, the Company Liquidator must also report on how the company was formed and promoted. [14, 18] Crucially, th",
+          "specific_actions": [
+            "1. Investigate the promotion and formation history of the company.",
+            "2. Review company records and conduct inquiries to assess for any fraudulent activities.",
+            "3. Formulate an opinion on the existence of fraud."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        },
+        {
+          "activity_id": "281_CA_3",
+          "activity_title": "Company Liquidator — Report on Business Viability — Within 60 days of winding up order",
+          "obligation_text": "The Company Liquidator shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+          "plain_language_summary": "The Company Liquidator must also report to the Tribunal on whether the company's business is viable or what steps should be taken to get the maximum p",
+          "specific_actions": [
+            "1. Assess the current state of the company's business operations.",
+            "2. Evaluate the potential for continuing the business or parts of it.",
+            "3. Identify strategies to maximize the value of the company's assets (e.g., sale as a going concern vs. piecemeal sale)."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "281",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "284_CA_1",
+        "283_CA_1",
+        "277_CA_1",
+        "277_CA_2",
+        "277_CA_3",
+        "277_CA_4",
+        "277_CA_5",
+        "291_CA_1",
+        "279_CA_1"
+      ],
+      "_sections_used": [
+        "281"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "29",
+      "rule_title": "Notice to be given of date of settlement",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Upon the filing of\nthe provisional list of contributories mentioned in rule 28, the\nCompany Liquidator shall obtain a date from the Tribunal for\nsettlement of the list of contributories and shall give notice of the date\nappointed to every person included in such list, stating in such notice\nin what character and for what number of shares or extent of interest\n\nsuch person is included in the list, the amount called up and the\namount paid up in respect of such shares or interest, and informing\nsuch person by such notice that if he intends to object to his being\nsettled as a contributory in such character and for such number of\nshares or interest as mentioned in the list, he should file in Tribunal\nhis affidavit in support of his contention and serve a copy of the same\non the Company Liquidator not less than two days before the date\nfixed for the settlement, and appear before Tribunal on the date\nappointed for the settlement in person or by authorised representative\nand such notice shall be in Form WIN 18 , and shall be sent in the\nmode set out in section 20 so that it reaches the contributories not less\nthan fourteen days before the date fixed for the settlement."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The person who posted the notice shall swear by an affidavit in\nForm WIN 19 relating to the dispatch thereof, and file the same in the\nTribunal not later than two days before the date fixed for the\nsettlement of the list."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "20"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "Company Liquidator shall obtain a date from the Tribunal for",
+          "settlement of the list of contributories and shall give notice of the date",
+          "and such notice shall be in Form WIN 18 , and shall be sent in the",
+          "(2) The person who posted the notice shall swear by an affidavit in"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "20_CA_1",
+          "activity_title": "Member - Pay Fees for Specific Document Delivery Mode - Event-based",
+          "obligation_text": "Provided that a member may request for delivery of any document through a particular mode, for which he shall pay such fees as may be determined by the company in its annual general meeting.",
+          "plain_language_summary": "If a member requests that the company send them documents using a specific method (e.g., a particular courier), that member must pay a fee for this sp",
+          "specific_actions": [
+            "1. Make a formal request to the company for document delivery via a specific mode.",
+            "2. Ascertain the fee determined by the company for this service.",
+            "3. Pay the required fee to the company."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "20",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "13_CA_1",
+        "13_CA_2",
+        "13_CA_3",
+        "13_CA_4",
+        "13_CA_5",
+        "13_CA_6",
+        "13_CA_7"
+      ],
+      "_sections_used": [
+        "20"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "30",
+      "rule_title": "Settlement of list",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "On the date appointed for the settlement of the\nlist referred to in rule 29, the Tribunal shall hear any person who\nobjects to being settled as a contributory or as a contributory in such\ncharacter or for such number of shares or extent of interest as is\nmentioned in the said list, and after such hearing, shall finally settle\nthe list in accordance with sub-section (1) of section 285 and the\naforesaid list when settled shall be certified by the Tribunal under its\nseal and shall be in Form WIN 20."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "285",
+          "20"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "list referred to in rule 29, the Tribunal shall hear any person who",
+          "mentioned in the said list, and after such hearing, shall finally settle",
+          "aforesaid list when settled shall be certified by the Tribunal under its",
+          "seal and shall be in Form WIN 20."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "20_CA_1",
+          "activity_title": "Member - Pay Fees for Specific Document Delivery Mode - Event-based",
+          "obligation_text": "Provided that a member may request for delivery of any document through a particular mode, for which he shall pay such fees as may be determined by the company in its annual general meeting.",
+          "plain_language_summary": "If a member requests that the company send them documents using a specific method (e.g., a particular courier), that member must pay a fee for this sp",
+          "specific_actions": [
+            "1. Make a formal request to the company for document delivery via a specific mode.",
+            "2. Ascertain the fee determined by the company for this service.",
+            "3. Pay the required fee to the company."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "20",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "287_CA_1",
+        "293_CA_1",
+        "13_CA_1",
+        "13_CA_2",
+        "13_CA_3",
+        "13_CA_4",
+        "13_CA_5",
+        "13_CA_6",
+        "13_CA_7",
+        "282_CA_1"
+      ],
+      "_sections_used": [
+        "285",
+        "20"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

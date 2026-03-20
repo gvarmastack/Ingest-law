@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R71",
+  "rule_no": "71",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_69",
+    "activity_title": "Individual — Lodge Proxy for Meeting — Not later than 48 hours before the meeting",
+    "action_type": "shall be lodged not later than 48 hours before the meeting at which it is to be used",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any person appointed as a proxy for a meeting in a winding up by the Tribunal.",
+    "deadline_text": "not later than 48 hours before the meeting at which it is to be used",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "date of the meeting",
+    "authority": "Company Liquidator",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A meeting is called in a winding up by the Tribunal and a person wishes to be represented by a proxy.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting must be called by the Company Liquidator in a winding up by the Tribunal, and a proxy must have been appointed. ENABLES: The valid lodging of the proxy allows the proxy holder to participate and vote in the specified meeting.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A proxy shall be lodged not later than 48 hours before the meeting at which it is to be used, with the Company Liquidator in a winding up by the Tribunal.",
+    "plain_language_summary": "In a court-ordered winding up, if you are appointed as a proxy for a meeting, you must submit the proxy document to the Company Liquidator at least 48 hours before the meeting is scheduled to start.",
+    "specific_actions": [
+      "1. Obtain the executed proxy instrument.",
+      "2. Identify the scheduled date and time of the meeting.",
+      "3. Calculate the deadline, which is exactly 48 hours prior to the meeting's start time.",
+      "4. Lodge the proxy instrument with the Company Liquidator before this deadline."
+    ],
+    "source": "rules",
+    "source_rule": "71",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "In a court-ordered winding up, if you are appointed as a proxy for a meeting, you must submit the proxy document to the Company Liquidator at least 48 hours before the meeting is scheduled to start."
+}

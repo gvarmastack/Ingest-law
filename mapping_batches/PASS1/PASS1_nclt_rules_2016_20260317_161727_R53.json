@@ -1,0 +1,50 @@
+{
+  "pass": 1,
+  "batch_id": "nclt_rules_2016_20260317_161727_R53",
+  "rule_no": "53",
+  "document": "The National Company Law Tribunal Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "53",
+    "rule_title": "Substitution of legal representatives",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The National Company Law Tribunal Rules, 2016",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(1) Where a party to a\nproceeding pending before a Bench dies or is adjudged insolvent or, in\nthe case of a company, being wound up, the proceeding shall not abate\nand may be continued by or against the executor, administrator or\nother legal representative of the parties or by or against the assignee,\nreceiver or liquidator, as the case may be.\n(2) In the case of death of a party during the pendency of the\nproceedings before the Tribunal, the legal representative of the\ndeceased party may apply within ninety days of the date of such death\nfor being brought on record.\n(3) Where no petition or application is received from the legal\nrepresentatives within the period specified in sub-rule (2), the\nproceedings shall abate:\nProvided that for good and sufficient reasons shown, the Tribunal may\nallow substitution of the legal representatives of the deceased at any\ntime before disposing the petition on merits.",
+    "compliance_signals": [
+      "the case of a company, being wound up, the proceeding shall not abate",
+      "proceedings shall abate:"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within ninety days",
+        "amount": "ninety",
+        "unit": "day",
+        "basis": "of the date of such death\nfor being brought on record."
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that for good and sufficient reasons shown, the Tribunal may allow substitution of the legal representatives of the deceased at any time before disposing the petition on merits."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

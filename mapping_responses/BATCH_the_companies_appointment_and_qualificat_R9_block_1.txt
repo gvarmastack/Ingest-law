@@ -1,0 +1,70 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R9",
+  "rule_no": "9",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "153_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 9 specifies the exact procedure and form (DIR-3) for an individual to apply for a Director Identification Number (DIN). Candidate activity 153_CA_1 is the obligation from the Act that states 'Every individual intending to be appointed as director... shall make an application for allotment of Director Identification Number... in such form and manner... as may be prescribed'. Rule 9 directly prescribes this form and manner, making it the specific and primary match.",
+      "enrichment": {
+        "form_no": "Form DIR-3",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [
+          "applicant",
+          "company secretary in full time employment",
+          "managing director"
+        ],
+        "attachments": [
+          "photograph",
+          "proof of identity",
+          "specimen signature duly verified"
+        ],
+        "procedure_steps": [
+          "1. Download Form DIR-3 from the portal on the website of the Ministry of Corporate Affairs.",
+          "2. Fill in the required particulars sought therein.",
+          "3. Verify and sign the form.",
+          "4. Attach scanned copies of photograph, proof of identity, and specimen signature.",
+          "5. Sign and submit Form DIR-3 electronically using the applicant's own Digital Signature Certificate.",
+          "6. Ensure the form is digitally verified by a company secretary in full time employment of the company or by the managing director."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Individual who intends to be appointed as director of an existing company",
+        "exemptions": [
+          "Provided that in case of proposed directors not having approved DIN, the particulars of maximum three directors shall be mentioned in Form No. INC-32 (SPICe) and DIN may be allotted to maximum three proposed directors through Form INC-32 (SPICe)]"
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

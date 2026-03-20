@@ -1,0 +1,65 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R22",
+  "rule_no": "22",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for companies maintaining cost records on a non-actual basis (e.g., standard costing) to follow specific procedures for recording and analyzing cost variances. None of the candidate activities, which relate to the appointment of a cost auditor, compliance with auditing standards, and submission of the audit report, cover this specific procedural requirement for maintaining cost records.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_10",
+    "activity_title": "Company — Indicate and Analyse Cost Variances in Cost Records — When maintaining records on a non-actual basis",
+    "action_type": "shall indicate the procedure followed by the company in working out the cost of the goods or services under such system",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "company maintains cost records on any basis other than actual such as standard costing",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Maintenance of cost records using a non-actual basis like standard costing.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to maintaining cost records under Section 148 and choose to maintain them on a basis other than actuals (e.g., standard costing). ENABLES: Proper maintenance of these records facilitates the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Where the company maintains cost records on any basis other than actual such as standard costing, the records shall indicate the procedure followed by the company in working out the cost of the goods or services under such system. The cost variances shall be shown against separate heads and analysed into material, labour, overheads and further segregated into quantity, price and efficiency variances. The method followed for adjusting the cost variances in determining the actual cost of the goods or services shall be indicated clearly in the cost records. The reasons for the variances shall be duly explained in the cost records and statements.",
+    "plain_language_summary": "If a company uses a method like standard costing instead of actual costs for its cost records, it must clearly document the procedure used. The company must also show and analyze any cost variances (material, labor, overheads) and explain the reasons for these variances in the cost records.",
+    "specific_actions": [
+      "1. Indicate the procedure followed for working out the cost of goods or services under the non-actual costing system (e.g., standard costing).",
+      "2. Show cost variances against separate heads in the cost records.",
+      "3. Analyse variances into material, labour, and overheads, and further segregate them into quantity, price, and efficiency variances.",
+      "4. Clearly indicate the method used for adjusting cost variances to determine the actual cost of goods or services.",
+      "5. Duly explain the reasons for all variances in the cost records and statements."
+    ],
+    "source": "rules",
+    "source_rule": "22",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a company uses a method like standard costing instead of actual costs for its cost records, it must clearly document the procedure used. The company must also show and analyze any cost variances (material, labor, overheads) and explain the reasons for these variances in the cost records."
+}

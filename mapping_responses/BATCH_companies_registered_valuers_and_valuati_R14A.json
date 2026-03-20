@@ -1,0 +1,63 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R14A",
+  "rule_no": "14A",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for a Registered Valuers Organisation (RVO) to intimate changes in its board/committees. None of the candidate activities relate to this specific action or obligated party; they concern the duties of an individual valuer during a valuation or government procedure.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_247_(VV_5",
+    "activity_title": "Registered Valuers Organisation — Intimate Changes in Board or Committees — After change occurs",
+    "action_type": "shall intimate the authority for change in composition of its governing board, or its committees or appellate panel, or other details",
+    "compliance_type": "event_based",
+    "obligated_party": "rvo",
+    "applicable_to": "A registered valuers organisation",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Change in composition of governing board, committees, or appellate panel",
+    "authority": "authority",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Change in composition of governing board, committees, appellate panel, or other details",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The entity must be a recognised Registered Valuers Organisation. ENABLES: This ensures the authority has up-to-date records on the RVO's governance structure.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "A registered valuers organisation shall intimate the authority for change in composition of its governing board, or its committees or appellate panel, or other details, after payment of fee as per the Table II in Annexure V.",
+    "plain_language_summary": "A Registered Valuers Organisation (RVO) must inform the authority whenever there is a change in the composition of its governing board, its committees, or its appellate panel. A fee as specified in Table II of Annexure V must be paid along with this intimation.",
+    "specific_actions": [
+      "1. Identify that a change has occurred in the composition of the governing board, committees, or appellate panel.",
+      "2. Determine the applicable fee by referring to Table II in Annexure V of the Rules.",
+      "3. Arrange for the payment of the prescribed fee.",
+      "4. Prepare the intimation to the authority detailing the changes.",
+      "5. Submit the intimation and proof of fee payment to the authority."
+    ],
+    "source": "rules",
+    "source_rule": "14A",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A Registered Valuers Organisation (RVO) must inform the authority whenever there is a change in the composition of its governing board, its committees, or its appellate panel. A fee as specified in Table II of Annexure V must be paid along with this intimation."
+}

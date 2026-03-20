@@ -1,0 +1,59 @@
+{
+  "batch_id": "the_companies_accounts_rules_2014_202603_R3",
+  "rule_no": "3",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "128_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 3 prescribes the specific manner and conditions for keeping books of account in electronic mode. This directly operationalises the candidate activity 128_CA_3, which states that a company 'may keep such books of account or other relevant papers in electronic mode in such manner as may be prescribed'. Rule 3 is the prescribed manner.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Ensure books of account and other relevant books and papers maintained in electronic mode remain accessible in India at all times.",
+          "2. For financial years starting on or after April 1, 2023, use only accounting software that has a feature for recording an audit trail of every transaction, creating an edit log of each change with the date, and ensuring the audit trail cannot be disabled.",
+          "3. Retain the books of account completely in the format in which they were originally generated, sent, or received, or in a format that accurately presents the information.",
+          "4. Ensure the information received from branch offices is not altered and is kept in a manner that depicts the original information.",
+          "5. Ensure there is a proper system for storage, retrieval, display, or printing of the electronic records.",
+          "6. Keep the back-up of the books of account and other books and papers maintained in electronic mode in servers physically located in India on a daily basis.",
+          "7. Intimate to the Registrar on an annual basis at the time of filing of financial statement the name of the service provider, their IP address, their location, the cloud address (if applicable), and the name and address of the person in control in India if the service provider is located outside India."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Every company which uses accounting software for maintaining its books of account",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "128_CA_1",
+    "128_CA_2",
+    "128_CA_4",
+    "128_CA_5",
+    "129_CA_1",
+    "129_CA_2",
+    "129_CA_3",
+    "129_CA_4",
+    "134_CA_1",
+    "134_CA_2",
+    "134_CA_3",
+    "134_CA_4",
+    "134_CA_5"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

@@ -1,0 +1,313 @@
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R14",
+  "rule_no": "14",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "sections_searched": [
+    "2",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "154",
+    "157",
+    "160",
+    "164",
+    "168",
+    "170",
+    "469"
+  ],
+  "total_candidates": 15,
+  "rule": {
+    "rule_no": "14",
+    "rule_title": "Disqualification of directors under sub-section (2) of section 164",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+    "authorising_sections": [
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "157",
+      "160",
+      "168",
+      "170",
+      "469"
+    ],
+    "full_text": "(1) Every director shall inform to the company concerned about his\ndisqualification under [sub-section (1) or] sub-section (2) of section\n164, if any, in Form DIR-8 before he is appointed or re-appointed.\n[(1A) Whenever a company receives the information in Form DIR-8,\ncompany shall, within thirty days of such receipt, file Form DIR-9 with\nthe Registrar.]\n(2) Whenever a company fails to file the financial statements or\nannual returns, or fails to repay any deposit, interest, dividend, or fails\nto redeem its debentures, as specified in sub-section (2) of section 164,\nthe company shall Immediately file Form DIR-9, to the Registrar\nfurnishing therein the names and addresses of all the directors of the\ncompany during the relevant financial years.\n(3) When a company fails to file the Form DIR-9",
+    "compliance_signals": [
+      "(1) Every director shall inform to the company concerned about his",
+      "company shall, within thirty days of such receipt, file Form DIR-9 with",
+      "the company shall Immediately file Form DIR-9, to the Registrar",
+      "clause (60) of section 2 of the Act shall be the officers in default.",
+      "shall immediately register the document and place it in the document",
+      "(5) Any application for removal of disqualification of directors shall be",
+      "15. Notice of resignation of director– The company shall within"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of such receipt, file Form DIR-9 with\nthe Registrar.]"
+      },
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within a period of\nthirty days",
+        "amount": "a period of\nthirty",
+        "unit": "day",
+        "basis": "of the failure that would attract the disqualification under\nsub-section (2) of "
+      },
+      {
+        "sub_rule_no": "5",
+        "deadline_text": "within\nthirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the date of receipt of notice of resignation from a\ndirector, intimate the "
+      }
+    ],
+    "form_references": [
+      "TO",
+      "DIR-8",
+      "DIR-9",
+      "DIR-10",
+      "DIR-12"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "2_CA_1",
+      "action_type": "shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause",
+      "obligated_party": "company",
+      "applicable_to": "a company or body corporate, existing on the commencement of this Act,",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of two years from such commencement",
+      "deadline_days": 730,
+      "form_reference": null,
+      "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause;",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "149_CA_1",
+      "action_type": "shall have a Board of Directors consisting of individuals as directors and shall have— (a) a minimum number of three directors in the case of a public company, two directors in the case of a private c",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every company shall have a Board of Directors\nconsisting of individuals as directors and shall have—\n(a) a minimum number of three directors in the case of a public company, two directors in the\ncase of a private company, and one director in the case",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "149_CA_2",
+      "action_type": "may appoint more than fifteen directors after passing a special resolution",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that a company may appoint more than fifteen directors after passing a special resolution:",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "149_CA_3",
+      "action_type": "shall have at least one\nwoman director.",
+      "obligated_party": "company",
+      "applicable_to": "such class or classes of companies as may be prescribed",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that such class or classes of companies as may be prescribed, shall have at least one\nwoman director.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "149_CA_4",
+      "action_type": "shall have at least one director who has stayed in India for a total period of not\nless than one hundred and eighty-two days in the previous calendar year.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every company shall have at least one director who has stayed in India for a total period of not\nless than one hundred and eighty-two days in the previous calendar year.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "149_CA_5",
+      "action_type": "shall have at least one-third of the total number of directors as\nindependent directors",
+      "obligated_party": "company",
+      "applicable_to": "Every listed public company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every listed public company shall have at least one-third of the total number of directors as\nindependent directors and the Central Government may prescribe the minimum number of independent\ndirectors in case of any class or classes of public compani",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "149_CA_6",
+      "action_type": "shall at the first meeting of the Board in which he participates as a\ndirector and thereafter at the first meeting of the Board in every financial year or whenever there is any\nchange in the circumsta",
+      "obligated_party": "director",
+      "applicable_to": "Every independent director",
+      "compliance_type": "periodic",
+      "deadline_text": "at the first meeting of the Board in which he participates as a director and thereafter at the first meeting of the Board in every financial year or whenever there is any change",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every independent director shall at the first meeting of the Board in which he participates as a\ndirector and thereafter at the first meeting of the Board in every financial year or whenever there is any\nchange in the circumstances which may affect h",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "149_CA_7",
+      "action_type": "shall abide by the provisions specified in Schedule IV.",
+      "obligated_party": "other",
+      "applicable_to": "The company and independent directors",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The company and independent directors shall abide by the provisions specified in Schedule IV.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "150_CA_1",
+      "action_type": "shall lie with the company making such appointment",
+      "obligated_party": "company",
+      "applicable_to": "responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an indepen",
+      "compliance_type": "one_time",
+      "deadline_text": "before selecting a person",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director shall lie with the company making such appointment.",
+      "depends_on": [],
+      "enables": [
+        "150_CA_2"
+      ]
+    },
+    {
+      "activity_id": "150_CA_2",
+      "action_type": "shall be approved by the company in general meeting as provided in sub-section (2) of section 152",
+      "obligated_party": "company",
+      "applicable_to": "The appointment of independent director",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The appointment of independent director shall be approved by the company in general meeting as provided in sub-section (2) of section 152 and the explanatory statement annexed to the notice of the general meeting called to consider the said appointme",
+      "depends_on": [
+        "150_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "152_CA_1",
+      "action_type": "shall furnish his Director Identification Number and a declaration that he is not disqualified to become a director under this Act.",
+      "obligated_party": "other",
+      "applicable_to": "Every person proposed to be appointed as a director by the company in general meeting or otherwise,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every person proposed to be appointed as a director by the company in general meeting or otherwise, shall furnish his Director Identification Number and a declaration that he is not disqualified to become a director under this Act.",
+      "depends_on": [
+        "153_CA_1"
+      ],
+      "enables": [
+        "152_CA_2"
+      ]
+    },
+    {
+      "activity_id": "152_CA_2",
+      "action_type": "he gives his consent to hold the office as director and such consent has been filed with the Registrar within thirty days of his appointment in such manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A person appointed as a director",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of his appointment",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A person appointed as a director shall not act as a director unless he gives his consent to hold the office as director and such consent has been filed with the Registrar within thirty days of his appointment in such manner as may be prescribed:",
+      "depends_on": [
+        "152_CA_1"
+      ],
+      "enables": [
+        "170_CA_2"
+      ]
+    },
+    {
+      "activity_id": "152_CA_3",
+      "action_type": "one-third of such of the directors for the time being as are liable to retire by rotation, or if their number is neither three nor a multiple of three, then, the number nearest to one-third, shall ret",
+      "obligated_party": "company",
+      "applicable_to": "a public company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "At the first annual general meeting of a public company held next after the date of the general meeting at which the first directors are appointed in accordance with clauses (a) and (b) and at every subsequent annual general meeting, one-third of suc",
+      "depends_on": [
+        "96_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "153_CA_1",
+      "action_type": "shall make an application for allotment of Director Identification Number to the Central Government in such form and manner and along with such fees as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "Every individual intending to be appointed as director of a company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every individual intending to be appointed as director of a company shall make an application for allotment of Director Identification Number to the Central Government in such form and manner and along with such fees as may be prescribed.",
+      "depends_on": [],
+      "enables": [
+        "152_CA_1"
+      ]
+    },
+    {
+      "activity_id": "154_CA_1",
+      "action_type": "shall, within one month from the receipt of the application under section 153, allot a Director Identification Number to an applicant in such manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "The Central Government",
+      "compliance_type": "one_time",
+      "deadline_text": "within one month",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Central Government shall, within one month from the receipt of the application under section 153, allot a Director Identification Number to an applicant in such manner as may be prescribed.",
+      "depends_on": [
+        "153_CA_1"
+      ],
+      "enables": [
+        "156_CA_1"
+      ]
+    }
+  ],
+  "estimated_tokens": 3199
+}

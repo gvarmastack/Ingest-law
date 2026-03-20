@@ -1,0 +1,472 @@
+{
+  "BATCH_ID": "RULE_BATCH_021",
+  "BATCH_NO": 21,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Winding Up) Rules, 2020",
+  "doc_stem": "companies-winding-up-rules-2020-20260317-161516",
+  "authorising_sections": [
+    "469"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "147",
+      "rule_title": "Procedure for contumacy",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "If a person examined before the\nperson or authority appointed by the Tribunal refuses to answer to the\nsatisfaction of such the person or authority any question which he\nmay put or allow to be put, such the person or authority shall\nforthwith report such refusal to the Tribunal and upon such report\nbeing made, the person in default shall be in the same position and be\ndealt with in the same manner as if he had made default in answering\nbefore the Tribunal."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The report shall be in writing and shall set forth the question or\nquestions put and the answer or answers given, if any, by the person\nexamined, and the person or authority shall notify the person\nexamined of the date when he should attend before the Tribunal, and\nthe report shall be in Form WIN 67 and upon receiving the report, the\nTribunal may take such action thereon as it may think fit."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "may put or allow to be put, such the person or authority shall",
+          "being made, the person in default shall be in the same position and be",
+          "(2) The report shall be in writing and shall set forth the question or",
+          "examined, and the person or authority shall notify the person",
+          "the report shall be in Form WIN 67 and upon receiving the report, the"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "148",
+      "rule_title": "Notes of examination",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The notes of every examination shall,\nafter being signed as required by sub-section (7) of section 300, form\npart of the records of winding up and the Company Liquidator, the\nperson examined or contributory of the company, shall be entitled to\nobtain a copy thereof from the Tribunal on payment of five rupees per\npage."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "300"
+        ],
+        "form_references": [
+          "PART"
+        ],
+        "compliance_signals": [
+          "The notes of every examination shall,",
+          "person examined or contributory of the company, shall be entitled to"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "300_CA_1",
+          "activity_title": "Person Examined — Answer Questions under Oath — During Tribunal Examination",
+          "obligation_text": "The person shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him.",
+          "plain_language_summary": "A person summoned for examination by the Tribunal regarding company fraud must answer all questions put to them under oath. This is a mandatory part o",
+          "specific_actions": [
+            "1. Attend the examination before the Tribunal on the appointed day.",
+            "2. Take an oath as required by the Tribunal.",
+            "3. Answer all questions asked by the Tribunal or those allowed by the Tribunal."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "300",
+          "_broken": false
+        },
+        {
+          "activity_id": "300_CA_2",
+          "activity_title": "Person Examined — Receive Copy of Liquidator's Report — Before Examination",
+          "obligation_text": "A person ordered to be examined under this section shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator; and",
+          "plain_language_summary": "Before being examined by the Tribunal, the person under examination must be provided with a copy of the Company Liquidator's report. The cost of obtai",
+          "specific_actions": [
+            "1. Request a copy of the Company Liquidator's report.",
+            "2. Pay the required cost for the copy.",
+            "3. Ensure the report is received before the scheduled examination date."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "300_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "300",
+          "_broken": false
+        },
+        {
+          "activity_id": "300_CA_3",
+          "activity_title": "Company Liquidator — Appear at Hearing for Exculpation — When person applies to Tribunal",
+          "obligation_text": "If any such person applies to the Tribunal to be exculpated from any charges made or suggested against him, it shall be the duty of the Company Liquidator to appear on the hearing of such application ",
+          "plain_language_summary": "If a person examined for fraud applies to the Tribunal to be cleared of charges, the Company Liquidator has a duty to attend the hearing. At the heari",
+          "specific_actions": [
+            "1. Monitor for any application for exculpation filed by the person examined.",
+            "2. Prepare all relevant materials and findings.",
+            "3. Appear before the Tribunal at the scheduled hearing of the application."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "300",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "304_CA_1",
+        "304_CA_2",
+        "305_CA_1",
+        "305_CA_2",
+        "309_CA_1",
+        "302_CA_1",
+        "302_CA_2"
+      ],
+      "_sections_used": [
+        "300"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "149",
+      "rule_title": "Application under sub-section (5) of section 300",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "An\napplication under sub-section (5) of section 300 by any person ordered\nto be examined to be exculpated from any charges made or suggested\n\nagainst him, shall be made upon notice to the Company Liquidator and\nto such other persons as the Tribunal may direct."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "300"
+        ],
+        "compliance_signals": [
+          "against him, shall be made upon notice to the Company Liquidator and"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "300_CA_1",
+          "activity_title": "Person Examined — Answer Questions under Oath — During Tribunal Examination",
+          "obligation_text": "The person shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him.",
+          "plain_language_summary": "A person summoned for examination by the Tribunal regarding company fraud must answer all questions put to them under oath. This is a mandatory part o",
+          "specific_actions": [
+            "1. Attend the examination before the Tribunal on the appointed day.",
+            "2. Take an oath as required by the Tribunal.",
+            "3. Answer all questions asked by the Tribunal or those allowed by the Tribunal."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "300",
+          "_broken": false
+        },
+        {
+          "activity_id": "300_CA_2",
+          "activity_title": "Person Examined — Receive Copy of Liquidator's Report — Before Examination",
+          "obligation_text": "A person ordered to be examined under this section shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator; and",
+          "plain_language_summary": "Before being examined by the Tribunal, the person under examination must be provided with a copy of the Company Liquidator's report. The cost of obtai",
+          "specific_actions": [
+            "1. Request a copy of the Company Liquidator's report.",
+            "2. Pay the required cost for the copy.",
+            "3. Ensure the report is received before the scheduled examination date."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "300_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "300",
+          "_broken": false
+        },
+        {
+          "activity_id": "300_CA_3",
+          "activity_title": "Company Liquidator — Appear at Hearing for Exculpation — When person applies to Tribunal",
+          "obligation_text": "If any such person applies to the Tribunal to be exculpated from any charges made or suggested against him, it shall be the duty of the Company Liquidator to appear on the hearing of such application ",
+          "plain_language_summary": "If a person examined for fraud applies to the Tribunal to be cleared of charges, the Company Liquidator has a duty to attend the hearing. At the heari",
+          "specific_actions": [
+            "1. Monitor for any application for exculpation filed by the person examined.",
+            "2. Prepare all relevant materials and findings.",
+            "3. Appear before the Tribunal at the scheduled hearing of the application."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "300",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "304_CA_1",
+        "304_CA_2",
+        "305_CA_1",
+        "305_CA_2",
+        "309_CA_1",
+        "302_CA_1",
+        "302_CA_2"
+      ],
+      "_sections_used": [
+        "300"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "150",
+      "rule_title": "Warrant of arrest of contributory",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "If the Tribunal is\nsatisfied as referred to in section 301 and that notice of the date and\nhour fixed for the examination was duly served on such contributory,\nthe Tribunal may, issue without any further notice, a warrant in Form\nWIN 68 for the arrest of the said contributory."
+        },
+        {
+          "subsection_no": "2",
+          "text": "Every warrant of arrest of the contributory issued under this rule\nshall remain in force until it is cancelled by the Tribunal which issued\nit or by the Appellate Tribunal to which appeals ordinarily lie from the\ndecisions of such Tribunal, or until it is executed."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "301"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "shall remain in force until it is cancelled by the Tribunal which issued"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "151",
+      "rule_title": "Prison to which contributory arrested on warrant is to be taken",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Where the Tribunal issues a warrant for the arrest of the\ncontributory as referred to in section 301, the prison in which such\ncontributory shall be detained, shall, unless the Tribunal otherwise\norders, be specified in the order of the Tribunal in the exercise of its\npowers under the Act, and the warrant for keeping the said\ncontributory in prison shall be in Form WIN 69 and the order of\nreleasing him on bail shall be in Form WIN 70."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "301"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "contributory shall be detained, shall, unless the Tribunal otherwise",
+          "contributory in prison shall be in Form WIN 69 and the order of",
+          "releasing him on bail shall be in Form WIN 70."
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "152",
+      "rule_title": "Execution of warrant of arrest outside jurisdiction of Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Where a warrant has been issued by the Tribunal\nunder these rules for the arrest of a contributory who is or is believed\nto be outside the jurisdiction of the Tribunal, the Tribunal issuing the\nwarrant may send the warrant of arrest for execution to the District\nCourt or, to the Court of Small Causes at Bombay, Calcutta or Madras\n(if the warrant has to be executed in any of these places) within the\nordinary jurisdiction of which such contributory shall then be or be\nbelieved to be, with a requisition in Form WIN 71 annexed thereto\nunder the seal of the Tribunal requesting execution of the warrant by\nthe Court to which it is sent and the last mentioned Court shall seal the\nwarrant with its seal and shall cause the arrest to be made by its own\n\nofficers or by a Court subordinate to it and the concerned police\nofficers shall aid and assist within their respective jurisdiction in the\nexecution of such warrant."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The Court making the arrest shall send the contributory arrested in\nproper custody to the Tribunal by which the warrant of arrest was\noriginally issued, unless he furnishes the required security to the\nsatisfaction of the Court for his appearance before the Tribunal, in\nwhich case the Court shall release him on such security and inform the\nTribunal by which the warrant of arrest was originally issued.\nAPPLICATION AGAINST DELINQUENT DIRECTORS,\nPROMOTERS AND OFFICERS OF THE COMPANY"
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN",
+          "THE"
+        ],
+        "compliance_signals": [
+          "ordinary jurisdiction of which such contributory shall then be or be",
+          "the Court to which it is sent and the last mentioned Court shall seal the",
+          "warrant with its seal and shall cause the arrest to be made by its own",
+          "officers shall aid and assist within their respective jurisdiction in the",
+          "(2) The Court making the arrest shall send the contributory arrested in",
+          "which case the Court shall release him on such security and inform the"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "153",
+      "rule_title": "Application under section 339 or section 340",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "An application\nunder sub-section (1) of section 339 or under sub-section (1) of section\n340, shall be made by a summons returnable in the first instance in\nchambers and the summons shall state the nature of the declaration or\norder for which the application is made, and the grounds of the\napplication, and shall be served on every person against whom an\norder is sought not less than seven days before the day named in the\nsummons for the hearing of the application, and it shall not be\nnecessary to file any affidavit or report before the return of the\nsummons and the summons shall be in Form WIN 72 or Form WIN 73\nwith such variations as may be necessary."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "339",
+          "340"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "340, shall be made by a summons returnable in the first instance in",
+          "chambers and the summons shall state the nature of the declaration or",
+          "application, and shall be served on every person against whom an",
+          "summons for the hearing of the application, and it shall not be",
+          "summons and the summons shall be in Form WIN 72 or Form WIN 73"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "154",
+      "rule_title": "Directions at preliminary hearing of summons",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "On the return\nof the summons, the Tribunal may give such directions as it shall think\nfit as to whether points of claim and defence are to be delivered, as to\nthe taking of evidence wholly or in part by affidavit or orally, as to the\ncross-examination, on the hearing, before the Tribunal or of any\ndeponents to affidavits in support of or in opposition to the\napplication, as to any report, the Tribunal may require the liquidator\nto make, and generally as to the procedure on the summons and for\nthe hearing thereof, and points of claim to be delivered shall be in\n\nForm WIN 74 or Form WIN 75 with such variations as may be\nnecessary."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "of the summons, the Tribunal may give such directions as it shall think",
+          "the hearing thereof, and points of claim to be delivered shall be in"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "155",
+      "rule_title": "Liberty to apply for further directions",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Where the Tribunal\nhas directed that points of claim and defense shall be delivered, it\nshall be open to either party who wishes to apply for any further\ndirection as to any interlocutory matter, to apply, by restoration of the\nsummons, before the summons has been set down for trial, for such\ndirection, upon giving two clear days’ notice in writing to the other\nparty stating the grounds of the application and a copy of the notice\nshall be filed with the Registry, two clear day‘s before the day fixed for\nthe hearing of the application.\nDISCLAIMER"
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "has directed that points of claim and defense shall be delivered, it",
+          "shall be open to either party who wishes to apply for any further",
+          "shall be filed with the Registry, two clear day‘s before the day fixed for"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "156",
+      "rule_title": "Application for disclaimer",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "An application for leave to\ndisclaim any part of the property of a company pursuant to subsection (1) of section 333 shall be made by an application supported by\nan affidavit setting out the full facts relating to the property, the\nparties interested, the nature of their interests, and stating whether\nthe company is solvent and whether any notice has been served on the\nliquidator by any person referred to in sub-section (4) of the said\nsection requiring him to elect whether or not he will disclaim."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The notice and application referred to in sub-rule (1) shall be in\nForms WIN 76 to 82 with such variations as may be necessary."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "333"
+        ],
+        "compliance_signals": [
+          "disclaim any part of the property of a company pursuant to subsection (1) of section 333 shall be made by an application supported by",
+          "(2) The notice and application referred to in sub-rule (1) shall be in"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "333_CA_1",
+          "activity_title": "Company Liquidator — Respond to disclaimer request — Within 28 days of application",
+          "obligation_text": "The Company Liquidator shall not be entitled to disclaim any property in any case where an application in writing has been made to him by any person interested in the property requiring him to decide ",
+          "plain_language_summary": "When a person interested in a company's property formally asks the Company Liquidator to decide on disclaiming it, the Liquidator must respond within ",
+          "specific_actions": [
+            "1. Receive the written application from the interested person.",
+            "2. Decide whether to disclaim the specified property or contract.",
+            "3. If deciding to disclaim, provide a formal notice to the applicant within 28 days, stating the intent to apply to the Tribunal for leave."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "333",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "344_CA_1",
+        "385_CA_1"
+      ],
+      "_sections_used": [
+        "333"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

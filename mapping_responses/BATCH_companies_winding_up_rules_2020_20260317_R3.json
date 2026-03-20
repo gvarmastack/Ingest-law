@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R3",
+  "rule_no": "3",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "272_CA_1",
+    "272_CA_2",
+    "272_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided candidate activities do not include the primary action of presenting a petition for winding up. 272_CA_1 is about the statement of affairs that must accompany a petition, not the petition itself. 272_CA_2 is about filing a copy with the Registrar, which is a subsequent step. 272_CA_3 is an obligation on the Registrar. 469_CA_1 is about laying rules before Parliament. Rule 3 creates a new, distinct obligation for the petitioner to present the petition in a specific form.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_272_(UR_2",
+    "activity_title": "Individual — Present Petition for Winding Up — When seeking to wind up a company",
+    "action_type": "shall be presented in Form WIN 1 or Form WIN 2",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A petitioner seeking to wind up a company under section 272.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 1 or Form WIN 2",
+      "filing_mode": null
+    },
+    "events": "Decision to petition for the winding up of a company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "272"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A ground for winding up under Section 272 must exist. ENABLES: The presentation of this petition initiates the winding-up proceedings before the Tribunal.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "For the purposes of sub-section (1) of section 272, a petition for winding up of a company shall be presented in Form WIN 1 or Form WIN 2, as the case may be, with such variations as the circumstances may require, and shall be presented in triplicate.",
+    "plain_language_summary": "To start the process of winding up a company, the petitioner must submit a formal petition to the Tribunal. This petition must be in either Form WIN 1 or Form WIN 2, submitted in triplicate, and verified by an affidavit in Form WIN 3.",
+    "specific_actions": [
+      "1. Determine the appropriate form for the petition (Form WIN 1 or Form WIN 2) based on the circumstances.",
+      "2. Prepare the petition for winding up in the selected form, in triplicate.",
+      "3. Prepare a verifying affidavit in Form WIN 3.",
+      "4. Have the affidavit verified by the petitioner (or by a director/secretary if the petitioner is a company).",
+      "5. Present the petition and the verifying affidavit to the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "272",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "To start the process of winding up a company, the petitioner must submit a formal petition to the Tribunal. This petition must be in either Form WIN 1 or Form WIN 2, submitted in triplicate, and verified by an affidavit in Form WIN 3."
+}

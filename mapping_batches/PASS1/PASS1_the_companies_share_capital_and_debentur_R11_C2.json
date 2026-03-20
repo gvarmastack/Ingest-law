@@ -1,0 +1,219 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R11_chunk2of3",
+  "rule_no": "11",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 2,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "11",
+    "rule_title": "Instrument of transfer",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) An instrument of transfer of securities held in physical form shall\nbe in Form No. SH.4 and every instrument of transfer with the date of\nits execution specified thereon shall be delivered to the company\nwithin sixty days from the date of such execution.\n(2) In the case of a company not having share capital, provisions of\nsub-rule (1) shall apply as if the references therein to securities were\nreferences instead to the interest of the member in the company.\n(3) A company shall not register a transfer of partly paid shares, unless\nthe company has given a notice in Form No. SH.5 to the transferee\nand the transferee has given no objection to the transfer within two\nweeks from the date of receipt of notice.",
+    "compliance_signals": [
+      "(1) An instrument of transfer of securities held in physical form shall",
+      "its execution specified thereon shall be delivered to the company",
+      "sub-rule (1) shall apply as if the references therein to securities were",
+      "(3) A company shall not register a transfer of partly paid shares, unless"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within sixty days",
+        "amount": "sixty",
+        "unit": "day",
+        "basis": "from the date of such execution."
+      }
+    ],
+    "form_references": [
+      "SHALL",
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "63_CA_3",
+      "action_type": "shall not be issued in lieu of dividend",
+      "obligated_party": "company",
+      "applicable_to": "The bonus shares",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The bonus shares shall not be issued in lieu of dividend."
+    },
+    {
+      "activity_id": "64_CA_1",
+      "action_type": "shall file a notice in the prescribed form with the Registrar within a period of thirty days of such alteration or increase or redemption, as the case may be, along with an altered memorandum.",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "the company shall file a notice in the prescribed form with the Registrar within a period of thirty days of such alteration or increase or redemption, as the case may be, along with an altered memoran"
+    },
+    {
+      "activity_id": "3_CA_1",
+      "action_type": "shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member of the company",
+      "obligated_party": "promoter",
+      "applicable_to": "the memorandum of One Person Company",
+      "compliance_type": "one_time",
+      "deadline_text": "at the time of incorporation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death"
+    },
+    {
+      "activity_id": "3_CA_2",
+      "action_type": "shall also be filed with the Registrar at the time of incorporation of the One Person Company along with its memorandum and articles",
+      "obligated_party": "promoter",
+      "applicable_to": "the written consent of such person",
+      "compliance_type": "one_time",
+      "deadline_text": "at the time of incorporation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death"
+    },
+    {
+      "activity_id": "3_CA_3",
+      "action_type": "to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "the member of One Person Company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such manner as may be prescribed",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum"
+    },
+    {
+      "activity_id": "3_CA_4",
+      "action_type": "shall intimate the Registrar any such change within such time and in such manner as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such manner as may be prescribed",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum"
+    },
+    {
+      "activity_id": "68_CA_1",
+      "action_type": "a special resolution has been passed at a general meeting of the company authorising the buyback",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "a special resolution has been passed at a general meeting of the company authorising the buyback:"
+    },
+    {
+      "activity_id": "68_CA_2",
+      "action_type": "shall be completed within a period of one year from the date of passing of the special resolution, or as the case may be, the resolution passed by the Board under clause (b) of subsection (2).",
+      "obligated_party": "company",
+      "applicable_to": "Every buy-back",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of one year",
+      "form_reference": null,
+      "obligation_text": "Every buy-back shall be completed within a period of one year from the date of passing of the special resolution, or as the case may be, the resolution passed by the Board under clause (b) of subsecti"
+    },
+    {
+      "activity_id": "68_CA_3",
+      "action_type": "it shall, before making such buy-back, file with the Registrar and the Securities and Exchange Board, a declaration of solvency signed by at least two directors of the company, one of whom shall be the managing director, if any, in such form as may be prescribed and verified by an affidavit",
+      "obligated_party": "company",
+      "applicable_to": "Where a company proposes to buy-back its own shares or other specified securities under this section",
+      "compliance_type": "one_time",
+      "deadline_text": "before making such buy-back",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company proposes to buy-back its own shares or other specified securities under this section in pursuance of a special resolution under clause (b) of sub-section (2) or a resolution under item"
+    },
+    {
+      "activity_id": "68_CA_4",
+      "action_type": "it shall extinguish and physically destroy the shares or securities so bought back within seven days of the last date of completion of buy-back.",
+      "obligated_party": "company",
+      "applicable_to": "Where a company buys back its own shares or other specified securities",
+      "compliance_type": "one_time",
+      "deadline_text": "within seven days of the last date of completion of buy-back",
+      "form_reference": null,
+      "obligation_text": "Where a company buys back its own shares or other specified securities, it shall extinguish and physically destroy the shares or securities so bought back within seven days of the last date of complet"
+    },
+    {
+      "activity_id": "68_CA_5",
+      "action_type": "it shall maintain a register of the shares or securities so bought, the consideration paid for the shares or securities bought back, the date of cancellation of shares or securities, the date of extinguishing and physically destroying the shares or securities and such other particulars as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Where a company buys back its shares or other specified securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company buys back its shares or other specified securities under this section, it shall maintain a register of the shares or securities so bought, the consideration paid for the shares or secu"
+    },
+    {
+      "activity_id": "68_CA_6",
+      "action_type": "shall, after the completion of the buy-back under this section, file with the Registrar and the Securities and Exchange Board a return containing such particulars relating to the buy-back within thirty days of such completion, as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of such completion",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall, after the completion of the buy-back under this section, file with the Registrar and the Securities and Exchange Board a return containing such particulars relating to the buy-back wi"
+    },
+    {
+      "activity_id": "71_CA_1",
+      "action_type": "shall be approved by a special resolution passed at a general meeting",
+      "obligated_party": "company",
+      "applicable_to": "the issue of debentures with an option to convert such debentures into shares, wholly or partly,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the issue of debentures with an option to convert such debentures into shares, wholly or partly, shall be approved by a special resolution passed at a general meeting."
+    },
+    {
+      "activity_id": "71_CA_2",
+      "action_type": "shall issue any debentures carrying any voting rights",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company shall issue any debentures carrying any voting rights."
+    }
+  ]
+}

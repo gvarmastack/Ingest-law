@@ -1,0 +1,144 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R190",
+  "rule_no": "190",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "349",
+    "361",
+    "363",
+    "469"
+  ],
+  "total_candidates": 6,
+  "rule": {
+    "rule_no": "190",
+    "rule_title": "Powers and functions of Official Liquidator",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(1) The Official\nLiquidator shall exercise the powers and perform the duties as\nspecified in the Act and these rules.\n(2) For the purpose of clause (ii) of sub-section (1) of section 361 ,\nthe class of companies shall be as under, based on the latest\naudited Balance Sheet:-\n    (a) the company which has taken deposit and total outstanding\ndeposits is not exceeding twenty five lakh rupees; or\n    (b) the company of which the total outstanding loan including\nsecured loan does not exceed fifty lakh rupees; or\n    (c) the company of which turnover is upto fifty crore rupees; or\n    (d) the company of which paid up capital does not exceed one\ncrore rupees.\n(3) The Official Liquidator shall maintain the Registers and books of\naccounts in the manner provided in rules 79 and 80.\n(4) For the purpose of filing and audit of the Official Liquidator‘s\naccounts, the procedure laid down in the preceding rules 91 to 99 shall\nbe followed with the modification that wherever the word Tribunal is\nmentioned, it shall be read as Central Government and with further\ndirections issued by the Central Government as may be necessary,\n\nfrom time to time. (5) The Official Liquidator shall dispose of all the\nassets in the manner as described in preceding rules 165 to 167 with\nthe modification that wherever the word Tribunal is mentioned, it\nshall be read as Central Government and with further directions\nissued by the Central Government as may be necessary, from time to\ntime.\n(6) The monies received by the Official Liquidator as referred to in\nsection 349 shall be paid by him into the public account of India in the\nReserve Bank of India as mentioned in that section not later than the\nnext working day of the said Bank.\n(7) For the purposes of section 363, the creditors of the company shall\nprove their claim in the manner as provided under rules 100 to 125,\nwith the modification and directions by Central Government as\nmentioned in sub-rule (4).\n(8) In the absence of any rules under this Part, on any",
+    "compliance_signals": [
+      "Liquidator shall exercise the powers and perform the duties as",
+      "the class of companies shall be as under, based on the latest",
+      "(3) The Official Liquidator shall maintain the Registers and books of",
+      "accounts, the procedure laid down in the preceding rules 91 to 99 shall",
+      "mentioned, it shall be read as Central Government and with further",
+      "from time to time. (5) The Official Liquidator shall dispose of all the",
+      "shall be read as Central Government and with further directions",
+      "section 349 shall be paid by him into the public account of India in the",
+      "(7) For the purposes of section 363, the creditors of the company shall",
+      "relevant rules in the other Parts of these rules shall be followed with"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "THE"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "349_CA_1",
+      "action_type": "shall, in such manner and at such times as may be prescribed, pay the monies received by him as Official Liquidator of any company, into the public account of India in the Reserve Bank of India.",
+      "obligated_party": "liquidator",
+      "applicable_to": "Every Official Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": "at such times as may be prescribed",
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every Official Liquidator shall, in such manner and at such times as may be prescribed, pay the monies received by him as Official Liquidator of any company, into the public account of India in the Reserve Bank of India.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "361_CA_1",
+      "action_type": "shall forthwith take into his custody or control all assets, effects and actionable claims to which the company is or appears to be entitled",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "forthwith",
+      "deadline_days": 0,
+      "form_reference": null,
+      "obligation_text": "The Official Liquidator shall forthwith take into his custody or control all assets, effects and actionable claims to which the company is or appears to be entitled.",
+      "depends_on": [],
+      "enables": [
+        "361_CA_2"
+      ]
+    },
+    {
+      "activity_id": "361_CA_2",
+      "action_type": "shall, within thirty days of his appointment, submit a report to the Central Government in such manner and form, as may be prescribed, including a report whether in his opinion, any fraud has been com",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of his appointment",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Official Liquidator shall, within thirty days of his appointment, submit a report to the Central Government in such manner and form, as may be prescribed, including a report whether in his opinion, any fraud has been committed in promotion, forma",
+      "depends_on": [
+        "361_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "363_CA_1",
+      "action_type": "within thirty days of his appointment shall call upon the creditors of the company to prove their claims in such manner as may be prescribed, within thirty days of the receipt of such call",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of his appointment",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Official Liquidator within thirty days of his appointment shall call upon the creditors of the company to prove their claims in such manner as may be prescribed, within thirty days of the receipt of such call.",
+      "depends_on": [],
+      "enables": [
+        "363_CA_2"
+      ]
+    },
+    {
+      "activity_id": "363_CA_2",
+      "action_type": "shall prepare a list of claims of creditors in such manner as may be prescribed and each creditor shall be communicated of the claims accepted or rejected along with reasons to be recorded in writing",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Official Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Official Liquidator shall prepare a list of claims of creditors in such manner as may be prescribed and each creditor shall be communicated of the claims accepted or rejected along with reasons to be recorded in writing.",
+      "depends_on": [
+        "363_CA_1"
+      ],
+      "enables": [
+        "364_CA_3"
+      ]
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1975
+}

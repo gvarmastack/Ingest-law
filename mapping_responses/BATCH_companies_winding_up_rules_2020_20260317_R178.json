@@ -1,0 +1,46 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R178",
+  "rule_no": "178",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "356_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 178 specifies the procedure for an application under section 356 and sets a 21-day deadline for the applicant to file the Tribunal's order. Candidate activity 356_CA_1 is the obligation to file this specific order. The rule operationalises this activity by providing a more specific deadline (21 days vs. the Act's 30 days) and clarifying the context of the application.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": 21,
+        "deadline_text": "not later than twenty-one days from the date of the order",
+        "deadline_basis": "from the date of the order",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "certified copy of the order"
+        ],
+        "procedure_steps": [
+          "1. Make an application under section 356 upon notice to the Central Government and the Registrar of Companies.",
+          "2. If the Tribunal declares the dissolution to have been void, obtain a certified copy of the order.",
+          "3. File the certified copy of the order with the Registrar of Companies not later than twenty-one days from the date of the order."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 356"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

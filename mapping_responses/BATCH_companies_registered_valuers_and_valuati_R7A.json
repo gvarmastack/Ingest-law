@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R7A",
+  "rule_no": "7A",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": "The candidate activities from Section 247 relate to the conduct of valuation (impartiality, due diligence, following rules, conflict of interest) and penalties. Rule 7A creates a new, distinct obligation for a registered valuer to report changes in their own details to the authority, which is not covered by any existing candidate activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_247_(VV_12",
+    "activity_title": "Registered Valuer — Intimate Changes in Personal or Entity Details — Upon change",
+    "action_type": "shall intimate the authority for change in the personal details, or any modification in the composition of partners or directors, or any modification in any clause of the partnership agreement or Memorandum of Association",
+    "compliance_type": "event_based",
+    "obligated_party": "registered_valuer",
+    "applicable_to": "A registered valuer",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Change in personal details, or modification in partners/directors, or modification in partnership agreement/MOA",
+    "authority": "the authority",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Change in personal details, modification in composition of partners or directors, or modification in partnership agreement or Memorandum of Association which may affect registration.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The valuer must be a 'registered valuer'. ENABLES: This ensures the valuer's registration details with the authority remain current, maintaining their good standing.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "A registered valuer shall intimate the authority for change in the personal details, or any modification in the composition of partners or directors, or any modification in any clause of the partnership agreement or Memorandum of Association, which may affect registration of registered valuer, after paying fee as per the Table -I in Annexure V.",
+    "plain_language_summary": "A registered valuer must inform the authority about any changes to their personal details, or changes in the composition of partners/directors, or modifications to their partnership agreement or MOA that could impact their registration status. A fee as specified in Table-I of Annexure V must be paid.",
+    "specific_actions": [
+      "1. Identify a change in personal details, composition of partners/directors, or a modification in the partnership agreement or Memorandum of Association that may affect registration.",
+      "2. Determine the applicable fee by referring to Table-I in Annexure V of the Rules.",
+      "3. Pay the prescribed fee to the authority.",
+      "4. Prepare and send an intimation to the authority detailing the specific changes."
+    ],
+    "source": "rules",
+    "source_rule": "7A",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A registered valuer must inform the authority about any changes to their personal details, or changes in the composition of partners/directors, or modifications to their partnership agreement or MOA that could impact their registration status. A fee as specified in Table-I of Annexure V must be paid."
+}

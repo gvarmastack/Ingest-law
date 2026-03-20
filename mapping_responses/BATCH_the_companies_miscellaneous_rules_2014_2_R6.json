@@ -1,0 +1,45 @@
+{
+  "batch_id": "the_companies_miscellaneous_rules_2014_2_R6",
+  "rule_no": "6",
+  "document": "The Companies (Miscellaneous) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "455_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 6 specifies the 'minimum number of directors' that a dormant company must have. This directly operationalizes the part of candidate activity 455_CA_1 which states a dormant company 'shall have such minimum number of directors...as may be prescribed'. The rule prescribes the exact numbers, making it a direct and specific match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Ensure a public dormant company has a minimum of three directors.",
+          "2. Ensure a private dormant company has a minimum of two directors.",
+          "3. Ensure a One Person Company (dormant) has a minimum of one director."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Dormant company",
+        "exemptions": [
+          "Provided that the provisions of the Act in relation to the rotation of auditors shall not apply on dormant companies."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "464_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

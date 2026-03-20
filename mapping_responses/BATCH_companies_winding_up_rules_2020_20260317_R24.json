@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R24",
+  "rule_no": "24",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "279_CA_1",
+    "281_CA_1",
+    "281_CA_2",
+    "281_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the company's restriction on proceedings (279_CA_1), the liquidator's reporting duties (281_CA_*), and parliamentary procedure (469_CA_1). Rule 24 creates a new, distinct obligation for a party *wishing to sue the company* to make a specific application for leave, which is not covered by any existing candidate.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_279_(UR_1",
+    "activity_title": "Individual — Apply for leave to commence or continue suit or proceeding — Before commencing or continuing legal action against a company in winding up",
+    "action_type": "shall be made in Form WIN 15 upon notice to the Company Liquidator and the parties to the suit or proceeding",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any party seeking to commence or continue a suit or other legal proceeding by or against a company under winding up.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Decision to commence or continue a suit or legal proceeding against the company.",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 15",
+      "filing_mode": null
+    },
+    "events": "A winding up order has been passed or a provisional liquidator has been appointed for a company, and a party wishes to initiate or continue legal action against it.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "279"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up order must have been passed or a provisional liquidator appointed under the Act. ENABLES: Obtaining leave from the Tribunal allows the commencement or continuation of a suit or legal proceeding that would otherwise be barred by Section 279.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An application under sub-section (1) of section 279 for\n\nleave of the Tribunal to commence or continue any suit or other legal\nproceeding by or against the company shall be made in Form WIN 15\nupon notice to the Company Liquidator and the parties to the suit or\nproceeding sought to be commenced or continued.",
+    "plain_language_summary": "If a company is being wound up, any person who wants to start or continue a lawsuit against that company must first get permission (leave) from the Tribunal. This is done by submitting an application in Form WIN 15 and notifying the Company Liquidator and other parties involved in the lawsuit.",
+    "specific_actions": [
+      "1. Prepare an application for leave of the Tribunal in Form WIN 15.",
+      "2. Serve a notice of the application to the Company Liquidator.",
+      "3. Serve a notice of the application to all other parties to the suit or proceeding.",
+      "4. File the application with the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "24",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "279",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a company is being wound up, any person who wants to start or continue a lawsuit against that company must first get permission (leave) from the Tribunal. This is done by submitting an application in Form WIN 15 and notifying the Company Liquidator and other parties involved in the lawsuit."
+}

@@ -1,0 +1,173 @@
+```json
+{
+  "batch_id": "BATCH_063",
+  "batch_no": 63,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "282",
+      "compliance_activities": [
+        {
+          "activity_id": "282_CA_1",
+          "activity_title": "Company Liquidator — File criminal complaint for fraud — As directed by Tribunal",
+          "action_type": "direct the Company Liquidator to file a criminal complaint against persons who were involved in the commission of fraud.",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "on consideration of the report of such investigation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "210_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Tribunal shall, without prejudice to the process of winding up, order for investigation under section 210, and on consideration of the report of such investigation it may pass order and give directions under sections 339 to 342 or direct the Company Liquidator to file a criminal complaint against persons who were involved in the commission of fraud.",
+          "plain_language_summary": "If the Tribunal, after reviewing an investigation report under Section 210 that reveals fraud, directs the Company Liquidator to do so, the liquidator must file a criminal complaint. This action is taken against the individuals identified as being involved in the fraud during the winding-up process.",
+          "specific_actions": [
+            "1. Await direction from the Tribunal following its review of a fraud investigation report.",
+            "2. Upon receiving a direction, identify the persons implicated in the fraud.",
+            "3. Prepare and file a formal criminal complaint against the specified individuals.",
+            "4. Follow up on the criminal proceedings as required."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must first order an investigation under Section 210 and then, based on that report, issue a specific direction to the Company Liquidator to file a complaint. ENABLES: Initiates criminal proceedings against individuals involved in company fraud."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "282_UE_1",
+          "trigger": "Tribunal directs filing of criminal complaint post-fraud investigation",
+          "category": "Fraud Discovery",
+          "urgency_level": "high",
+          "trigger_phrase": "on consideration of the report of such investigation it may pass order and give directions under sections 339 to 342 or direct the Company Liquidator to file a criminal complaint against persons who were involved in the commission of fraud.",
+          "linked_activity_id": "282_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "285",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "286",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "287",
+      "compliance_activities": [
+        {
+          "activity_id": "287_CA_1",
+          "activity_title": "Company Liquidator — Convene Creditor/Contributory Meeting — Within 30 days of winding up order",
+          "action_type": "shall convene a meeting of creditors and contributories, as ascertained from the books and documents, of the company within thirty days from the date of order of winding up for enabling the Tribunal to determine the persons who may be members of the advisory committee.",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": "within thirty days from the date of order of winding up",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "from the date of order of winding up",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall convene a meeting of creditors and contributories, as ascertained from the books and documents, of the company within thirty days from the date of order of winding up for enabling the Tribunal to determine the persons who may be members of the advisory committee.",
+          "plain_language_summary": "The Company Liquidator must call a meeting of the company's creditors and contributories within 30 days of the Tribunal issuing a winding-up order. The purpose of this meeting is to help the Tribunal decide who will be on the advisory committee that advises the liquidator.",
+          "specific_actions": [
+            "1. Identify the date of the Tribunal's winding-up order to start the 30-day countdown.",
+            "2. Ascertain the list of creditors and contributories from the company's books and documents.",
+            "3. Issue a notice to all identified creditors and contributories for a meeting to be held within the 30-day deadline.",
+            "4. Conduct the meeting to facilitate the selection of advisory committee members."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have passed a winding-up order for the company. ENABLES: The Tribunal can determine the composition of the advisory committee based on the outcome of this meeting."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "287_UE_1",
+          "trigger": "Tribunal passes a winding-up order",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of order of winding up",
+          "linked_activity_id": "287_CA_1",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "293",
+      "compliance_activities": [
+        {
+          "activity_id": "293_CA_1",
+          "activity_title": "Company Liquidator — Keep Proper Books of Proceedings — Ongoing during liquidation",
+          "action_type": "shall keep proper books in such manner, as may be prescribed, in which he shall cause entries or minutes to be made of proceedings at meetings and of such other matters as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall keep proper books in such manner, as may be prescribed, in which he shall cause entries or minutes to be made of proceedings at meetings and of such other matters as may be prescribed.",
+          "plain_language_summary": "The Company Liquidator is required to maintain proper books of accounts and records throughout the liquidation process. These books must include minutes of meetings and any other information as prescribed, ensuring a transparent record of all proceedings.",
+          "specific_actions": [
+            "1. Establish a set of books and records for the liquidation process as per prescribed manner.",
+            "2. Record minutes for every meeting held during the winding-up.",
+            "3. Make entries for all other prescribed matters related to the liquidation.",
+            "4. Ensure these books are available for inspection by creditors or contributories as permitted by the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment of the Company Liquidator. ENABLES: Provides transparency and a formal record of the liquidation process, which can be inspected by stakeholders."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "296",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

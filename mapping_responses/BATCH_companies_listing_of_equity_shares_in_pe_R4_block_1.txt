@@ -1,0 +1,102 @@
+```json
+{
+  "batch_id": "companies_listing_of_equity_shares_in_pe_R4",
+  "rule_no": "4",
+  "document": "Companies (Listing of equity shares in permissible jurisdictions) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 4 creates new, specific obligations for unlisted public companies listing in permissible jurisdictions. Sub-rule (4) mandates filing a prospectus in e-Form LEAP-1, and sub-rule (5) mandates compliance with Indian Accounting Standards post-listing. These are distinct, rules-based obligations not present in the provided candidate activities. 2_CA_1 is about aligning financial years for existing companies at the Act's commencement, which is unrelated. 469_CA_1 is a government obligation to lay rules before Parliament, not a private party compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": [
+    {
+      "activity_id": null,
+      "activity_title": "Company — File Prospectus with Registrar — After filing in permitted exchange",
+      "action_type": "shall file the prospectus in e-Form LEAP-1",
+      "compliance_type": "event_based",
+      "obligated_party": "company",
+      "applicable_to": "An unlisted public company listing equity shares on a stock exchange in a permissible jurisdiction",
+      "deadline_text": "within a period of seven days after the same has been finalised and filed in the permitted exchange",
+      "deadline_days": 7,
+      "frequency": "one_time",
+      "schedule_anchor": "Filing of prospectus in the permitted exchange",
+      "authority": "Registrar",
+      "form_reference": {
+        "form_no": "e-Form LEAP-1",
+        "filing_mode": "electronic"
+      },
+      "events": "Filing of a finalised prospectus with a permitted foreign stock exchange for listing purposes.",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "23"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: The company must have finalised and filed its prospectus with the permitted foreign stock exchange. ENABLES: This filing ensures compliance with Indian regulations following the foreign filing.",
+      "urgency_level": "medium",
+      "exceptions": [],
+      "obligation_text": "The unlisted public company shall file the prospectus in e-Form LEAP-1 specified in the Second Schedule along with the fees within a period of seven days after the same has been finalised and filed in the permitted exchange.",
+      "plain_language_summary": "An unlisted public company that has filed a prospectus with a permitted foreign stock exchange for listing must also file that prospectus with the Registrar in India using e-Form LEAP-1 within seven days of the foreign filing.",
+      "specific_actions": [
+        "1. Finalise the prospectus for listing on a permitted foreign stock exchange.",
+        "2. File the finalised prospectus with the permitted foreign stock exchange.",
+        "3. Prepare the prospectus in e-Form LEAP-1.",
+        "4. Pay the prescribed fees.",
+        "5. File e-Form LEAP-1 with the Registrar within 7 days of the foreign filing."
+      ],
+      "source": "rules",
+      "source_rule": "4",
+      "source_document": "Companies (Listing of equity shares in permissible jurisdictions) Rules,",
+      "authorising_section": "23",
+      "jurisdiction": "central",
+      "state_name": null
+    },
+    {
+      "activity_id": null,
+      "activity_title": "Company — Comply with Indian Accounting Standards — Post-listing in permissible jurisdiction",
+      "action_type": "shall comply with Indian Accounting Standards",
+      "compliance_type": "ongoing",
+      "obligated_party": "company",
+      "applicable_to": "A company after listing its equity shares on any of the stock exchanges in a permissible jurisdiction",
+      "deadline_text": null,
+      "deadline_days": null,
+      "frequency": "ongoing",
+      "schedule_anchor": "Post-listing on a permitted foreign stock exchange",
+      "authority": null,
+      "form_reference": {
+        "form_no": null,
+        "filing_mode": null
+      },
+      "events": "Listing of equity shares on a stock exchange in a permissible jurisdiction is completed.",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "23"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: Successful listing of the company's equity shares on a stock exchange in a permissible jurisdiction. ENABLES: Ensures financial statements are prepared according to Indian standards for domestic regulatory purposes.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "After the listing of the equity shares of a company on any of the stock exchanges in a permissible jurisdiction, the company shall comply with Indian Accounting Standards as specified in the Annexure to the Companies (Indian Accounting Standards) Rules, 2015 in preparation of their financial statements, in addition to any other accounting standard, which they may be required to comply for the preparation of the financial statements filed before the securities regulator concerned, or with the stock exchange concerned, as the case may be.",
+      "plain_language_summary": "After a company lists its shares on a permitted foreign stock exchange, it must prepare its financial statements in compliance with Indian Accounting Standards (Ind AS), in addition to any other accounting standards required by the foreign regulator or exchange.",
+      "specific_actions": [
+        "1. Confirm the date of listing on the permitted foreign stock exchange.",
+        "2. Prepare all subsequent financial statements in accordance with Indian Accounting Standards (Ind AS).",
+        "3. Ensure compliance with any other accounting standards required by the foreign securities regulator or stock exchange.",
+        "4. Maintain records demonstrating compliance with both sets of accounting standards."
+      ],
+      "source": "rules",
+      "source_rule": "4",
+      "source_document": "Companies (Listing of equity shares in permissible jurisdictions) Rules,",
+      "authorising_section": "23",
+      "jurisdiction": "central",
+      "state_name": null
+    }
+  ]
+}
+```

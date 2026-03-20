@@ -1,0 +1,41 @@
+```json
+{
+  "batch_id": "the_companies_issue_of_global_depository_R8",
+  "rule_no": "8",
+  "document": "The Companies (Issue of Global Depository Receipts) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "41_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 8 mandates that companies which have issued depository receipts must comply with these rules. Candidate activity 41_CA_1 is the Act-level obligation for a company to issue depository receipts subject to prescribed conditions. Rule 8 operationalises this by setting a compliance deadline for existing issues and mandating compliance for future issues, directly linking the Act's requirement to the specific procedures in these Rules.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": 180,
+        "deadline_text": "within six months of such commencement",
+        "deadline_basis": "of such commencement",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. For companies that issued depository receipts before these rules commenced, ensure all requirements of these rules are met within six months of commencement.",
+          "2. For any issue of depository receipts after six months from the commencement of these rules, ensure the issue is in accordance with the requirements of these rules."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "A company which has issued depository receipts prior to commencement of these rules",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

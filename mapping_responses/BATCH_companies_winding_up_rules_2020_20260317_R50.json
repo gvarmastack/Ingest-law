@@ -1,0 +1,55 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R50",
+  "rule_no": "50",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_58",
+    "activity_title": "Company Liquidator — Nominate Chairman of Meeting — Before the meeting",
+    "action_type": "shall be the Chairman of the meeting and the nomination shall be in Form WIN 32",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Convening of a meeting during winding up proceedings",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form WIN 32",
+      "filing_mode": null
+    },
+    "events": "A meeting is called during the winding up process.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting during the winding up process needs to be held. ENABLES: This nomination allows the meeting to be chaired and proceed.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator or some person nominated by him shall be the Chairman of the meeting and the nomination shall be in Form WIN 32.",
+    "plain_language_summary": "For any meeting held during the winding up process, the Company Liquidator must either act as the Chairman or nominate someone else to be the Chairman. This nomination must be made using Form WIN 32.",
+    "specific_actions": [
+      "1. Determine who will chair the meeting (the Company Liquidator or a nominee).",
+      "2. If nominating another person, prepare the nomination in Form WIN 32.",
+      "3. Ensure the nomination form is completed before the meeting commences."
+    ],
+    "source": "rules",
+    "source_rule": "50",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "For any meeting held during the winding up process, the Company Liquidator must either act as the Chairman or nominate someone else to be the Chairman. This nomination must be made using Form WIN 32."
+}

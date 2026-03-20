@@ -1,0 +1,60 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R45",
+  "rule_no": "45",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Summon Meetings of Creditors and Contributories — Before the meeting",
+    "action_type": "shall summon meetings of creditors and contributories by giving not less than fourteen days‘ notice",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "not less than fourteen days‘ notice",
+    "deadline_days": 14,
+    "frequency": "event_based",
+    "schedule_anchor": "before the date fixed for the meeting",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Forms WIN 25 to 29",
+      "filing_mode": null
+    },
+    "events": "Summoning a meeting of creditors or contributories during winding up proceedings.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_101"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Proof of debt from creditors as referred to in Rule 101 to determine the correct address for sending notices. ENABLES: Holding the meetings of creditors and contributories.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that where the number of creditors or contributories, as the case may be, exceeds five hundred, the Company Liquidator shall also give a fourteen days‘ notice of the time and place appointed for the meeting by advertisement in one daily newspaper in the English language and one daily newspaper in the principal regional language circulating in the State or Union territory concerned."
+    ],
+    "obligation_text": "The Company Liquidator shall summon meetings of creditors and contributories by giving not less than fourteen days‘ notice by sending individually to every creditor of the company a notice of the meeting of creditors, and to every contributory of the company a notice of the meeting of contributories, by sending notice by registered post or speed post or by electronic means so as to reach such person in not less than fourteen days before the date fixed for the meeting:",
+    "plain_language_summary": "The Company Liquidator must call meetings of creditors and contributories by giving at least 14 days' notice. The notice must be sent individually via registered post, speed post, or electronic means. The notice must be in the applicable format from Forms WIN 25 to 29. If there are more than 500 creditors or contributories, a public advertisement in two newspapers is also required.",
+    "specific_actions": [
+      "1. Determine the list of creditors and contributories to be summoned.",
+      "2. Prepare the notice of meeting in the applicable format from Forms WIN 25 to 29.",
+      "3. Send the notice to each creditor and contributory individually via registered post, speed post, or electronic means at least 14 days before the meeting date.",
+      "4. If the number of creditors or contributories exceeds 500, publish a notice of the meeting in one English and one regional language daily newspaper at least 14 days before the meeting.",
+      "5. Ensure notices are sent to the correct addresses as specified in the rule (e.g., from proof of debt, statement of affairs, or company books)."
+    ],
+    "source": "rules",
+    "source_rule": "45",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

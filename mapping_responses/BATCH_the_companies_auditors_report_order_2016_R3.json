@@ -1,0 +1,56 @@
+{
+  "batch_id": "the_companies_auditors_report_order_2016_R3",
+  "rule_no": "3",
+  "document": "The Companies (Auditor’s Report) Order, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "143_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 3 specifies the exact matters that 'shall' be included in the auditor's report. This directly operationalises the activity 143_CA_2, which states that 'The auditor shall make a report to the members of the company...'. Rule 3 defines the 'what' for the action mandated in 143_CA_2, making it the most specific and primary match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Include a statement on whether the company is maintaining proper records showing full particulars, including quantitative details and situation of fixed assets.",
+          "2. Include a statement on whether these fixed assets have been physically verified by the management at reasonable intervals; whether any material discrepancies were noticed on such verification and if so, whether the same have been properly dealt with in the books of account.",
+          "3. Include a statement on whether the title deeds of immovable properties are held in the name of the company. If not, provide the details thereof.",
+          "4. Include a statement on whether physical verification of inventory has been conducted at reasonable intervals by the management."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "143_CA_1",
+    "143_CA_3",
+    "143_CA_4"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

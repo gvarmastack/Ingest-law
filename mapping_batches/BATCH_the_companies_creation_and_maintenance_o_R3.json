@@ -1,0 +1,122 @@
+{
+  "batch_id": "the_companies_creation_and_maintenance_o_R3",
+  "rule_no": "3",
+  "document": "The Companies (Creation and Maintenance of databank of",
+  "sections_searched": [
+    "150",
+    "164",
+    "469"
+  ],
+  "total_candidates": 5,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Creation and maintenance of data bank",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Creation and Maintenance of databank of",
+    "authorising_sections": [
+      "150",
+      "469"
+    ],
+    "full_text": "(1) The institute shall\ncreate and maintain a databank of persons willing and eligible to be\n\nappointed as independent directors, and such databank shall be an\nonline databank which shall be placed on the website of the institute.\n(2) The data bank referred to in sub-rule (1) shall contain the following\ndetails in respect of each person included in the data bank to be\neligible and willing to be appointed as independent director—\n    (a) DIN (Director Identification Number), if applicable;\n    (b) Income Tax PAN;\n    (c) the name and surname in full;\n    (d) the father’s name;\n    (e) the date of Birth;\n    (f) gender;\n    (g) the nationality;\n    (h) the occupation;\n    (i) full Address with PIN Code (present and permanent);\n    (j) phone number;\n    (k) e-mail id;\n    (l) the educational and professional qualifications;\n    (m) experience or expertise, if any;\n    (n) any pending criminal proceedings as specified in clause (d) of\nsub-section (1) of section 164;\n    (o) the list of limited liability partnerships in which he is or was a\ndesignated partner along with—\n    (i) the name of the limited liability partnership;\n    (ii) the nature of industry; and\n    (p) the list of companies in which he is or was director along\nwith—\n    (i) the name of the company;\n    (ii) the nature of industry;\n    (iv) duration – with dates.\n(3) The information available in the data bank shall be provided only\nto companies required to appoint independent director after paying a\nreasonable fees to the institute.\n(4) A person whose name is included in the data bank, may restrict his\npersonal information to the institute, to be disclosed in the data bank.\n(5) Any individual whose name appears in the data bank, shall make\nchanges in his particulars within thirty days of such change through\nweb based framework made available by the institute for this purpose.\n(6) A disclaimer shall be conspicuously displayed on the website\nhosting the data bank that a company must carry out its own due\ndi",
+    "compliance_signals": [
+      "(1) The institute shall",
+      "appointed as independent directors, and such databank shall be an",
+      "online databank which shall be placed on the website of the institute.",
+      "(2) The data bank referred to in sub-rule (1) shall contain the following",
+      "(3) The information available in the data bank shall be provided only",
+      "(5) Any individual whose name appears in the data bank, shall make",
+      "(6) A disclaimer shall be conspicuously displayed on the website",
+      "(7) The institute, shall with the prior approval of the Central",
+      "institute shall allow such inclusion or renewal, as the case may be,",
+      "willing and eligible to be appointed as independent director” shall"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "5",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of such change through\nweb based framework made available by the institute for t"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "150_CA_1",
+      "action_type": "shall lie with the company making such appointment",
+      "obligated_party": "company",
+      "applicable_to": "responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an indepen",
+      "compliance_type": "one_time",
+      "deadline_text": "before selecting a person",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director shall lie with the company making such appointment.",
+      "depends_on": [],
+      "enables": [
+        "150_CA_2"
+      ]
+    },
+    {
+      "activity_id": "150_CA_2",
+      "action_type": "shall be approved by the company in general meeting as provided in sub-section (2) of section 152",
+      "obligated_party": "company",
+      "applicable_to": "The appointment of independent director",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The appointment of independent director shall be approved by the company in general meeting as provided in sub-section (2) of section 152 and the explanatory statement annexed to the notice of the general meeting called to consider the said appointme",
+      "depends_on": [
+        "150_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "164_CA_1",
+      "action_type": "shall not be eligible for appointment as a director of a company",
+      "obligated_party": "director",
+      "applicable_to": "A person",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "A person shall not be eligible for appointment as a director of a company, if —",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "164_CA_2",
+      "action_type": "shall be eligible to be re-appointed as a director of that company or appointed in other company for a period of five years from the date on which the said company fails to do so.",
+      "obligated_party": "director",
+      "applicable_to": "No person who is or has been a director of a company which—",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "No person who is or has been a director of a company which— (a) has not filed financial statements or annual returns for any continuous period of three financial years; or (b) has failed to repay the deposits accepted by it or pay interest thereon or",
+      "depends_on": [
+        "137_CA_1",
+        "92_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1691
+}

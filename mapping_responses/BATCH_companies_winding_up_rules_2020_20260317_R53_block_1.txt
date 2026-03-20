@@ -1,0 +1,54 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R53",
+  "rule_no": "53",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate activity 469_CA_1 is about laying rules before Parliament, which is a government obligation. Rule 53 imposes a filing obligation on the Company Liquidator, a private party. There is no match.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — File Certified Copy of Resolution with Tribunal — After every creditors or contributories meeting",
+    "action_type": "shall file in the Tribunal a copy certified by him of every resolution passed at a meeting of the creditors or contributories",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "The Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Meeting of creditors or contributories",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Resolution passed at a meeting of creditors or contributories",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A resolution must be passed at a meeting of creditors or contributories. ENABLES: Ensures the Tribunal has a formal record of all resolutions passed during the winding-up process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall file in the Tribunal a copy certified by him of every resolution passed at a meeting of the creditors or contributories and the Registry shall keep in each case a file of such resolution.",
+    "plain_language_summary": "After every meeting of creditors or contributories where a resolution is passed, the Company Liquidator must file a self-certified copy of that resolution with the Tribunal to ensure it is officially recorded.",
+    "specific_actions": [
+      "1. Obtain a copy of the resolution passed at the meeting of creditors or contributories.",
+      "2. Certify the copy of the resolution.",
+      "3. File the certified copy with the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "53",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

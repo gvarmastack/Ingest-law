@@ -1,0 +1,70 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R3",
+  "rule_no": "3",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "Rule 3 establishes eligibility criteria for incorporating an OPC and acting as a nominee, and places restrictions on membership. These are foundational conditions, not procedural actions that operationalise any of the candidate activities, which relate to the procedural steps of nomination (3_CA_1, 3_CA_2, 3_CA_3, 3_CA_4) or incorporation filings (7_CA_1). Therefore, this rule creates new, distinct obligations.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Maintain Eligibility for One Person Company Membership — Ongoing",
+    "action_type": "shall not be member of more than a One Person Company at any point of time",
+    "compliance_type": "ongoing",
+    "obligated_party": "individual",
+    "applicable_to": "A natural person who is a member of a One Person Company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Being a member of a One Person Company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "3"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with the eligibility criteria for being a member of an OPC as laid out in Section 3 of the Act. ENABLES: This ongoing compliance allows the individual to legally remain the sole member of a One Person Company.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A natural person shall not be member of more than a One Person Company at any point of time and the said person shall not be a nominee of more than a One Person Company.",
+    "plain_language_summary": "An individual cannot be a member of more than one OPC at the same time, nor can they be a nominee in more than one OPC. This is a continuous obligation to ensure the 'one person' principle of an OPC is maintained.",
+    "specific_actions": [
+      "1. Continuously monitor personal status to ensure membership is held in only one One Person Company at any given time.",
+      "2. Continuously monitor personal status to ensure nomination is held in only one One Person Company at any given time.",
+      "3. If a situation arises that would lead to becoming a member of a second OPC (e.g., through succession), take corrective action within the prescribed 180-day period to meet the eligibility criteria again."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "3",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

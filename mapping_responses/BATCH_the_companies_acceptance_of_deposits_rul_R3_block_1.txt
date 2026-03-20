@@ -1,0 +1,93 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R3",
+  "rule_no": "3",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "73_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 3 sets out the specific 'terms and conditions' for accepting deposits, which directly operationalises the activity in Section 73(2) (73_CA_2) that allows a company to accept deposits 'subject to such rules as may be prescribed'. The rule defines the minimum and maximum tenure of deposits, sets limits on the amount based on company type, and mandates obtaining a credit rating, all of which are the prescribed conditions for the action in 73_CA_2.",
+      "enrichment": {
+        "form_no": "DPT-3",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "repayable on demand or upon receiving a notice within a period of less than six months or more than thirty-six months",
+        "deadline_basis": "date of acceptance or renewal of such deposit",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "copy of the credit rating"
+        ],
+        "procedure_steps": [
+          "1. Ensure the deposit is not repayable on demand or within a period of less than six months or more than thirty-six months from the date of acceptance or renewal, subject to provisos for short-term fund requirements.",
+          "2. For companies under Section 73(2), ensure deposits accepted from members do not exceed the prescribed percentage of paid-up share capital, free reserves, and securities premium account.",
+          "3. For eligible companies, ensure deposits from members do not exceed ten per cent and other deposits do not exceed twenty-five per cent of the aggregate of paid-up share capital, free reserves, and securities premium account.",
+          "4. For eligible Government companies, ensure deposits do not exceed thirty-five per cent of the aggregate of paid-up share capital, free reserves, and securities premium account.",
+          "5. Obtain a credit rating at least once a year from a recognised credit rating agency.",
+          "6. File a copy of the rating with the Registrar of Companies along with the return of deposits in Form DPT-3.",
+          "7. Do not reserve the right to alter terms and conditions of the deposit to the prejudice of the depositor."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "a company may, for the purpose of meeting any of its short-term requirements of funds, accept or renew such deposits for repayment earlier than six months from the date of deposit or renewal, as the case may be, subject to the condition that- (a) such deposits shall not exceed ten per cent. of the aggregate of the [paid-up share capital, free reserves and securities premium account] of the company, and (b) such deposits are repayable not earlier than three months from the date of such deposits or renewal thereof.",
+          "a Specified IFSC Public company and a private company may accept from its members monies not exceeding one hundred per cent. of aggregate of the paid up share capital, free reserves and securities premium account and such company shall file the details of monies so accepted to the Registrar in Form DPT-3.",
+          "the maximum limit in respect of deposits to be accepted from members shall not apply to following classes of private companies, namely:— (i) a private company which is a start-up, for [ten years] from the date of its incorporation; (ii) a private company which fulfils all of the following conditions, namely:— (a) which is not an associate or a subsidiary company of any other company; (b) the borrowings of such a company from banks or"
+        ],
+        "dependencies_revealed": [
+          "section 73",
+          "section 76"
+        ],
+        "creates_variant": true
+      }
+    },
+    {
+      "activity_id": "76_CA_1",
+      "confidence": "high",
+      "match_reason": "Sub-rule (8)(a) of Rule 3 explicitly requires every eligible company to obtain a credit rating at least once a year. This directly operationalises the requirement in Section 76 (76_CA_1) for such companies to obtain a rating. The rule specifies the frequency ('at least once in a year') and the action to be taken with the rating (file with Registrar).",
+      "enrichment": {
+        "form_no": "DPT-3",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "at least once in a year",
+        "deadline_basis": "for deposits accepted by it",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "copy of the rating"
+        ],
+        "procedure_steps": [
+          "1. Obtain a credit rating for deposits accepted by the company at least once a year.",
+          "2. Ensure the credit rating is not below the minimum rating specified by the credit rating agency for deposits.",
+          "3. File a copy of the rating with the Registrar along with the return of deposits in Form DPT-3."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Every eligible company",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

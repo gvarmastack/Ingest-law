@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R48",
+  "rule_no": "48",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_56",
+    "activity_title": "Individual — File Affidavit as Proof of Sending Notice — After sending a notice",
+    "action_type": "shall be filed in the Tribunal in Form WIN 31",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any person who sent the notice",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 31",
+      "filing_mode": "physical"
+    },
+    "events": "Sending a notice under The Companies (Winding Up) Rules, 2020",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A notice must have been sent by the person. ENABLES: This affidavit serves as sufficient evidence that the notice was duly sent.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "An affidavit by any person who sent the notice, that such notice has been duly sent, shall be sufficient evidence of the notice having been sent to the person to whom the same was addressed and the affidavit shall be filed in the Tribunal in Form WIN 31.",
+    "plain_language_summary": "Any person who has sent a notice as required under the winding-up rules must file an affidavit in Form WIN 31 with the Tribunal to serve as official proof that the notice was sent.",
+    "specific_actions": [
+      "1. Send the required notice to the intended recipient.",
+      "2. Prepare an affidavit confirming that the notice has been duly sent.",
+      "3. Complete the affidavit in the format of Form WIN 31.",
+      "4. File the completed Form WIN 31 with the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "48",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Any person who has sent a notice as required under the winding-up rules must file an affidavit in Form WIN 31 with the Tribunal to serve as official proof that the notice was sent."
+}

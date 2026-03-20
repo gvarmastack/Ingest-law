@@ -1,0 +1,63 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R11",
+  "rule_no": "11",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_1",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule specifies documents to be annexed to a prospectus issued by a foreign company. None of the candidate activities relate to the content or attachments of a prospectus. The candidates are about initial registration (380_CA_1), alteration of documents (380_CA_2), annual financial filings (381_CA_1, 381_CA_2), or payment of fees (385_CA_1). This rule creates a new, distinct obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_389_(FC_1",
+    "activity_title": "Company — Annex required documents to prospectus — Before issuing prospectus",
+    "action_type": "shall be annexed to the prospectus",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Foreign company issuing a prospectus",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Issuance of prospectus",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Issuance of a prospectus by a foreign company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision to issue a prospectus. ENABLES: The legal issuance of the prospectus to the public or other intended recipients.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The following documents shall be annexed to the prospectus, namely:-\n    (a) any consent to the issue of the prospectus required from any\nperson as an expert;\n    (b) a copy of contracts for appointment of managing director or\nmanager and in case of a contract not reduced into writing, a\nmemorandum giving full particulars thereof;\n    (c) a copy of any other material contracts, not entered in the\nordinary course of business, but entered within preceding two\nyears;\n    (d) a copy of underwriting agreement; and\n    (e) a copy of power of attorney, if prospectus is signed through\nduly authorized agent of directors.",
+    "plain_language_summary": "Before a foreign company issues a prospectus, it must attach several key documents. These include expert consents, contracts for managing directors, material contracts from the last two years, underwriting agreements, and any power of attorney used for signing the prospectus.",
+    "specific_actions": [
+      "1. Gather any required consent from experts for the issue of the prospectus.",
+      "2. Obtain a copy of contracts for the appointment of the managing director or manager. If the contract is not in writing, prepare a memorandum with full particulars.",
+      "3. Collect copies of all other material contracts not in the ordinary course of business that were entered into within the preceding two years.",
+      "4. Secure a copy of the underwriting agreement.",
+      "5. If the prospectus is signed by an agent of the directors, obtain a copy of the power of attorney.",
+      "6. Annex all collected documents to the prospectus before its issuance."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_section": "389",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before a foreign company issues a prospectus, it must attach several key documents. These include expert consents, contracts for managing directors, material contracts from the last two years, underwriting agreements, and any power of attorney used for signing the prospectus."
+}

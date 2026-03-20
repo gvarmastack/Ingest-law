@@ -1,0 +1,212 @@
+{
+  "batch_id": "BATCH_080",
+  "batch_no": 80,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "414",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "415",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "416",
+      "compliance_activities": [
+        {
+          "activity_id": "416_CA_1",
+          "activity_title": "NCLT/NCLAT Member — Continue in office after resignation — Until successor appointed or 3 months",
+          "action_type": "shall continue to hold office until the expiry of three months from the date of receipt of such notice by the Central Government or until a person duly appointed as his successor enters upon his office or until the expiry of his term of office, whichever is earliest",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the President, the Chairperson, or the Member",
+          "deadline_text": "until the expiry of three months from the date of receipt of such notice by the Central Government or until a person duly appointed as his successor enters upon his office or until the expiry of his term of office, whichever is earliest",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "resign from his office",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that the President, the Chairperson, or the Member shall continue to hold office until the expiry of three months from the date of receipt of such notice by the Central Government or until a person duly appointed as his successor enters upon his office or until the expiry of his term of office, whichever is earliest.",
+          "plain_language_summary": "When the President, Chairperson, or a Member of the NCLT or NCLAT resigns by sending a notice to the Central Government, they must continue to serve in their role. This obligation lasts for up to three months from the date the government receives the notice, or until a successor is appointed, or until their original term expires, whichever happens first.",
+          "specific_actions": [
+            "1. Submit a written resignation notice to the Central Government.",
+            "2. Continue to perform all duties of the office after submitting the resignation.",
+            "3. Track the 3-month period from the date the Central Government receives the notice.",
+            "4. Hand over charge to the newly appointed successor or vacate office upon the expiry of the term or 3 months, whichever is earliest."
+          ],
+          "dependency_explanation": "REQUIRES: The President, Chairperson, or Member must have submitted a notice of resignation to the Central Government. ENABLES: Ensures continuity of the Tribunal's functions until a replacement is in place."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "416_UE_1",
+          "trigger": "Resignation of NCLT/NCLAT President, Chairperson, or Member",
+          "category": "Resignation",
+          "urgency_level": "high",
+          "trigger_phrase": "resign from his office",
+          "linked_activity_id": "416_CA_1",
+          "response_window": "until the expiry of three months from the date of receipt of such notice by the Central Government or until a person duly appointed as his successor enters upon his office or until the expiry of his term of office, whichever is earliest"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "417",
+      "compliance_activities": [
+        {
+          "activity_id": "417_CA_1",
+          "activity_title": "Central Government — Provide opportunity of being heard before removal — Prior to removal of NCLT/NCLAT Member",
+          "action_type": "shall not be removed on any of the grounds specified in clauses (b) to (e) without giving him a reasonable opportunity of being heard",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The President, the Chairperson or the Member",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "removal on any of the grounds specified in clauses (b) to (e)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that the President, the Chairperson or the Member shall not be removed on any of the grounds specified in clauses (b) to (e) without giving him a reasonable opportunity of being heard.",
+          "plain_language_summary": "Before the Central Government can remove the President, Chairperson, or a Member of the NCLT/NCLAT for reasons like conviction, incapacity, financial conflict, or abuse of position, it must provide that individual with a reasonable opportunity to be heard and present their case.",
+          "specific_actions": [
+            "1. Receive notice of proposed removal from the Central Government specifying the grounds.",
+            "2. Prepare a response and defense against the specified charges.",
+            "3. Participate in the hearing provided by the Central Government.",
+            "4. Await the final decision on removal after the hearing is concluded."
+          ],
+          "dependency_explanation": "REQUIRES: The Central Government must be considering the removal of a Member on grounds (b) to (e). ENABLES: The Member's right to natural justice before a removal order is passed."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "418",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "419",
+      "compliance_activities": [
+        {
+          "activity_id": "419_CA_1",
+          "activity_title": "NCLT President — Constitute Special Benches for specific cases — As required",
+          "action_type": "shall, for the disposal of any case relating to rehabilitation, restructuring, reviving 1***, of companies, constitute one or more Special Benches consisting of three or more Members, majority necessarily being of Judicial Members",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The President",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "disposal of any case relating to rehabilitation, restructuring, reviving 1***, of companies",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The President shall, for the disposal of any case relating to rehabilitation, restructuring, reviving 1***, of companies, constitute one or more Special Benches consisting of three or more Members, majority necessarily being of Judicial Members.",
+          "plain_language_summary": "The President of the NCLT is required to create Special Benches to handle cases concerning the rehabilitation, restructuring, or revival of companies. These special benches must have at least three members, with a majority of them being Judicial Members.",
+          "specific_actions": [
+            "1. Identify cases related to corporate rehabilitation, restructuring, or revival.",
+            "2. Select at least three Members to form a Special Bench.",
+            "3. Ensure that the majority of the selected members for the bench are Judicial Members.",
+            "4. Formally constitute the Special Bench and assign the relevant cases to it."
+          ],
+          "dependency_explanation": "REQUIRES: A case involving rehabilitation, restructuring, or revival of a company must be before the Tribunal. ENABLES: The proper adjudication of complex corporate restructuring matters by a specially constituted bench."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "420",
+      "compliance_activities": [
+        {
+          "activity_id": "420_CA_1",
+          "activity_title": "NCLT — Send copy of order to all parties — After passing order",
+          "action_type": "shall send a copy of every order passed under this section to all the parties concerned",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Tribunal",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "every order passed under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Tribunal shall send a copy of every order passed under this section to all the parties concerned.",
+          "plain_language_summary": "After the National Company Law Tribunal passes any order in a proceeding, it is required to send a copy of that order to all parties involved in the case. This ensures all concerned parties are formally notified of the Tribunal's decision.",
+          "specific_actions": [
+            "1. Finalize and pass an order in a proceeding.",
+            "2. Identify all parties concerned with the proceeding.",
+            "3. Dispatch a copy of the finalized order to each identified party.",
+            "4. Maintain a record of the dispatch of the order copies."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have passed an order under this section. ENABLES: Informs all parties of the outcome, allowing them to take necessary next steps, such as compliance or appeal."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "420_UE_1",
+          "trigger": "NCLT passes an order",
+          "category": "Court Order",
+          "urgency_level": "medium",
+          "trigger_phrase": "every order passed under this section",
+          "linked_activity_id": "420_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "423",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

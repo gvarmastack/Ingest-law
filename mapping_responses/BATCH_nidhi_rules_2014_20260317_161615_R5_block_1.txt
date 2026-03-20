@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R5",
+  "rule_no": "5",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": "No candidate activities were provided to match against.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Nidhi Company — Ensure Minimum Membership and Financial Status — Within one year of incorporation",
+    "action_type": "shall, within a period of one year from the date of its incorporation, ensure that it has (a) not less than two hundred members; (b) Net Owned Funds of ten lakh rupees or more; (c) unencumbered term deposits of not less than ten per cent of the outstanding deposits as specified in rule 14; and (d) ratio of Net Owned Funds to deposits of not more than 1:20.",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every Nidhi",
+    "deadline_text": "within a period of one year from the date of its incorporation",
+    "deadline_days": 365,
+    "frequency": "one_time",
+    "schedule_anchor": "date of incorporation",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Completion of the first year of operations for a Nidhi company.",
+    "event_type": "scheduled",
+    "depends_on_rules": [
+      "rule_14"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with the calculation of unencumbered term deposits as specified in Rule 14. ENABLES: Continued operation and acceptance of deposits beyond the second financial year.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Every Nidhi shall, within a period of one year [from the date of its incorporation], ensure that it has—\n    (a) not less than two hundred members;\n    (b) Net Owned Funds of ten lakh rupees or more;\n    (c) unencumbered term deposits of not less than ten per cent of the outstanding deposits as specified in rule 14; and\n    (d) ratio of Net Owned Funds to deposits of not more than 1:20.",
+    "plain_language_summary": "Within its first year, a Nidhi company must achieve four key financial and membership milestones: have at least 200 members, maintain Net Owned Funds of at least Rs 10 lakh, hold unencumbered term deposits equal to 10% of outstanding deposits, and ensure its Net Owned Funds to deposits ratio does not exceed 1:20.",
+    "specific_actions": [
+      "1. Within one year of incorporation, ensure membership reaches at least 200 individuals.",
+      "2. Ensure Net Owned Funds are at least ten lakh rupees.",
+      "3. Calculate and maintain unencumbered term deposits of not less than 10% of outstanding deposits, as per Rule 14.",
+      "4. Monitor and maintain the ratio of Net Owned Funds to total deposits to be not more than 1:20."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

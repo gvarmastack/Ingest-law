@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R11",
+  "rule_no": "11",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "272_CA_1",
+    "272_CA_2",
+    "272_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_272_(UR_1",
+    "activity_title": "Objector — File Affidavit-in-objection to Winding Up Petition — Within 30 days of order",
+    "action_type": "shall be filed within thirty days from the date of order",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any party filing an affidavit in objection to a winding up petition under section 272(1)",
+    "deadline_text": "within thirty days from the date of order",
+    "deadline_days": 30,
+    "frequency": null,
+    "schedule_anchor": "date of order for winding up petition",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "An order is made regarding a winding up petition under section 272(1) and a party wishes to object.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "272"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up petition must have been presented to the Tribunal under section 272 and an order made. ENABLES: This filing allows an objector's arguments to be formally considered by the Tribunal in the winding up proceedings.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Any affidavit in objection to the petition under sub-section (1) of section 272 shall be filed within thirty days from the date of order, and a copy of the affidavit shall be served on the petitioner or his authorised representative forthwith and copies of the affidavit shall also be given to any contributory appearing in support of the petition who may require the same on payment of five rupees per page within three working days.",
+    "plain_language_summary": "If a party objects to a winding up petition filed under section 272, they must file an affidavit detailing their objection with the Tribunal. This must be done within 30 days of the Tribunal's order. A copy must be immediately served to the petitioner, and also provided to any supporting contributory who requests it, for a fee of five rupees per page.",
+    "specific_actions": [
+      "1. Prepare an affidavit detailing the objection to the winding up petition.",
+      "2. File the affidavit with the Tribunal within 30 days from the date of the relevant order.",
+      "3. Serve a copy of the affidavit to the petitioner or their authorised representative immediately after filing.",
+      "4. Provide copies of the affidavit to any contributory supporting the petition who requests one, within three working days of the request.",
+      "5. Collect a fee of five rupees per page from the contributory for the copy provided."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "272",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a party objects to a winding up petition filed under section 272, they must file an affidavit detailing their objection with the Tribunal. This must be done within 30 days of the Tribunal's order. A copy must be immediately served to the petitioner, and also provided to any supporting contributory who requests it, for a fee of five rupees per page."
+}

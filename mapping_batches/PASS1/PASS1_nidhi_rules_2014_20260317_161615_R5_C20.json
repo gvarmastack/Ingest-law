@@ -1,0 +1,199 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R5_chunk20of48",
+  "rule_no": "5",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 20,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Requirements for minimum number of members, net owned fund etc",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) Every Nidhi shall, within a period of one year [from the\ndate of its incorporation], ensure that it has—\n  (a) not less than two hundred members;\n  (b) Net Owned Funds of ten lakh rupees or more;\n  (c) unencumbered term deposits of not less than ten per cent of\nthe outstanding deposits as specified in rule 14; and\n  (d) ratio of Net Owned Funds to deposits of not more than 1:20.\n(2) Within ninety days from the close of the first financial year after its\nincorporation and where applicable, the second financial year, Nidhi\nshall file a return of statutory compliances in Form NDH-1 along with\nsuch fee as provided in Companies (Registration Offices and Fees)\nRules, 2014 with the Registrar duly certified by a company secretary in\npractice or a chartered accountant in practice or a cost accountant in\npractice.\n(3) If a Nidhi is not complying with clauses (a) or (d) of sub-rule (1)\nabove, it shall within thirty days from the close of the first financial\nyear, apply to the Regional Director in Form NDH-2 along with fee\nspecified in Companies (Registration Offices and Fees) Rules, 2014 for\nextension of time and the Regional Director may consider the\napplication and pass orders within thirty days of receipt of the\napplication.\n[Provided that the Regional Director may extend the period upto one\nyear from the date of receipt of application.]\nExplanation.—For the purpose of this rule “Regional Director” means\nthe person appointed by the Central Government in the Ministry of\nCorporate ",
+    "compliance_signals": [
+      "(1) Every Nidhi shall, within a period of one year [from the",
+      "shall file a return of statutory compliances in Form NDH-1 along with",
+      "above, it shall within thirty days from the close of the first financial",
+      "beyond the second financial year, Nidhi shall not accept any further",
+      "[(5) The provisions of this rule shall not be applicable for the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of one year",
+        "amount": "a period of one",
+        "unit": "year",
+        "basis": "[from the\ndate of its incorporation], ensure that it has—"
+      },
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "Within ninety days",
+        "amount": "ninety",
+        "unit": "day",
+        "basis": "from the close of the first financial year after its\nincorporation and where app"
+      },
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the close of the first financial\nyear, apply to the Regional Director in Fo"
+      }
+    ],
+    "form_references": [
+      "NDH-1",
+      "NDH-2"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the Regional Director may extend the period upto one year from the date of receipt of application.] Explanation.—For the purpose of this rule “Regional Director” means the person appointed by the Central Government in the Ministry of Corporate Affairs as a Regional Director;"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "146_CA_1",
+      "action_type": "shall be forwarded to the auditor of the company",
+      "obligated_party": "company",
+      "applicable_to": "All notices of, and other communications relating to, any general meeting",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "All notices of, and other communications relating to, any general meeting shall be forwarded to the auditor of the company, and the auditor shall, unless otherwise exempted by the company, attend eith"
+    },
+    {
+      "activity_id": "146_CA_2",
+      "action_type": "shall, unless otherwise exempted by the company, attend either by himself or through his authorised representative, who shall also be qualified to be an auditor, any general meeting and shall have right to be heard at such meeting on any part of the business which concerns him as the auditor",
+      "obligated_party": "auditor",
+      "applicable_to": "the auditor",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the auditor shall, unless otherwise exempted by the company, attend either by himself or through his authorised representative, who shall also be qualified to be an auditor, any general meeting and sh"
+    },
+    {
+      "activity_id": "147_CA_1",
+      "action_type": "refund the remuneration received by him to the company",
+      "obligated_party": "auditor",
+      "applicable_to": "an auditor has been convicted under sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "refund the remuneration received by him to the company; and"
+    },
+    {
+      "activity_id": "147_CA_2",
+      "action_type": "pay for damages to the company, statutory bodies or authorities or to any other persons for loss arising out of incorrect or misleading statements of particulars made in his audit report",
+      "obligated_party": "auditor",
+      "applicable_to": "an auditor has been convicted under sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "pay for damages to the company, statutory bodies or authorities or to any other persons for loss arising out of incorrect or misleading statements of particulars made in his audit report."
+    },
+    {
+      "activity_id": "148_CA_1",
+      "action_type": "shall be conducted by a Cost Accountant in practice who shall be appointed by the Board",
+      "obligated_party": "board",
+      "applicable_to": "the Board",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may b"
+    },
+    {
+      "activity_id": "148_CA_2",
+      "action_type": "shall comply with the cost auditing standards",
+      "obligated_party": "auditor",
+      "applicable_to": "the auditor conducting the cost audit",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards."
+    },
+    {
+      "activity_id": "148_CA_3",
+      "action_type": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:"
+    },
+    {
+      "activity_id": "148_CA_4",
+      "action_type": "shall be submitted by the cost accountant in practice to the Board of Directors of the company",
+      "obligated_party": "auditor",
+      "applicable_to": "the cost accountant in practice",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company."
+    },
+    {
+      "activity_id": "148_CA_5",
+      "action_type": "shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along with full information and explanation on every reservation or qualification contained therein",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor"
+    },
+    {
+      "activity_id": "148_CA_6",
+      "action_type": "shall furnish the same within such time as may be specified by that Government",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time as may be specified by that Government",
+      "form_reference": null,
+      "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion "
+    },
+    {
+      "activity_id": "149_CA_1",
+      "action_type": "shall have a Board of Directors consisting of individuals as directors and shall have— (a) a minimum number of three directors in the case of a public company, two directors in the case of a private company, and one director in the case of a One Person Company; and (b) a maximum of fifteen directors:",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every company shall have a Board of Directors\nconsisting of individuals as directors and shall have—\n(a) a minimum number of three directors in the case of a public company, two directors in the\ncase "
+    },
+    {
+      "activity_id": "149_CA_2",
+      "action_type": "may appoint more than fifteen directors after passing a special resolution",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that a company may appoint more than fifteen directors after passing a special resolution:"
+    },
+    {
+      "activity_id": "149_CA_3",
+      "action_type": "shall have at least one\nwoman director.",
+      "obligated_party": "company",
+      "applicable_to": "such class or classes of companies as may be prescribed",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that such class or classes of companies as may be prescribed, shall have at least one\nwoman director."
+    }
+  ]
+}

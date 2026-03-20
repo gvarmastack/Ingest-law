@@ -1,0 +1,178 @@
+```json
+{
+  "batch_id": "BATCH_070",
+  "batch_no": 70,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "333",
+      "compliance_activities": [
+        {
+          "activity_id": "333_CA_1",
+          "activity_title": "Company Liquidator — Respond to disclaimer request — Within 28 days of application",
+          "action_type": "give notice to the applicant that he intends to apply to the Tribunal for leave to disclaim",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": "within a period of twenty-eight days after the receipt of the application or such extended period as may be allowed by the Tribunal",
+          "deadline_days": 28,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "where an application in writing has been made to him by any person interested in the property requiring him to decide whether he will or will not disclaim",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall not be entitled to disclaim any property in any case where an application in writing has been made to him by any person interested in the property requiring him to decide whether he will or will not disclaim and the Company Liquidator has not, within a period of twenty-eight days after the receipt of the application or such extended period as may be allowed by the Tribunal, give notice to the applicant that he intends to apply to the Tribunal for leave to disclaim, and in case the property is under a contract, if the Company Liquidator after such an application as aforesaid does not within the said period or extended period disclaim the contract, he shall be deemed to have adopted it.",
+          "plain_language_summary": "When a person interested in a company's property formally asks the Company Liquidator to decide on disclaiming it, the Liquidator must respond within 28 days. The response must state the intention to seek the Tribunal's permission to disclaim. If the Liquidator fails to give this notice within the timeframe for a property under contract, the contract is automatically considered adopted by the Liquidator.",
+          "specific_actions": [
+            "1. Receive the written application from the interested person.",
+            "2. Decide whether to disclaim the specified property or contract.",
+            "3. If deciding to disclaim, provide a formal notice to the applicant within 28 days, stating the intent to apply to the Tribunal for leave.",
+            "4. If no notice is given for a contract within the period, treat the contract as adopted and perform the obligations."
+          ],
+          "dependency_explanation": "REQUIRES: A written application from a person interested in a specific property of the company in liquidation. ENABLES: The formal process of applying to the Tribunal for leave to disclaim the property."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "333_UE_1",
+          "trigger": "Application received to decide on property disclaimer",
+          "category": "Application Received",
+          "urgency_level": "high",
+          "trigger_phrase": "where an application in writing has been made to him by any person interested in the property requiring him to decide whether he will or will not disclaim",
+          "linked_activity_id": "333_CA_1",
+          "response_window": "within a period of twenty-eight days after the receipt of the application or such extended period as may be allowed by the Tribunal"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "340",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "344",
+      "compliance_activities": [
+        {
+          "activity_id": "344_CA_1",
+          "activity_title": "Company/Liquidator — Include liquidation statement on documents — During winding up",
+          "action_type": "shall contain a statement that the company is being wound up",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "every invoice, order for goods or business letter issued by or on behalf of the company or a Company Liquidator of the company, or a receiver or manager of the property of the company, being a document on or in which the name of the company appears,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where a company is being wound up, whether by the Tribunal or voluntarily",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where a company is being wound up, whether by the Tribunal or voluntarily, every invoice, order for goods or business letter issued by or on behalf of the company or a Company Liquidator of the company, or a receiver or manager of the property of the company, being a document on or in which the name of the company appears, shall contain a statement that the company is being wound up.",
+          "plain_language_summary": "Once a company enters winding up (either by Tribunal order or voluntarily), all its official business documents must clearly state that the company is in liquidation. This applies to every invoice, order for goods, and business letter that bears the company's name. The obligation extends to the company, its liquidator, and any receiver or manager.",
+          "specific_actions": [
+            "1. Identify all official documents where the company's name appears (invoices, letters, orders).",
+            "2. Add the specific statement 'the company is being wound up' to the template for all such documents.",
+            "3. Ensure all outgoing communications issued by the company, liquidator, or receiver include this statement.",
+            "4. Continue this practice for the entire duration of the winding-up process."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be in the process of winding up. ENABLES: Provides transparency to all stakeholders and third parties dealing with the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "344_UE_1",
+          "trigger": "Commencement of company winding up",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "Where a company is being wound up, whether by the Tribunal or voluntarily",
+          "linked_activity_id": "344_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "344_PEN_1",
+          "related_activity_id": "344_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of sub-section (1), the company, and every officer of the company, the Company Liquidator and any receiver or manager, who wilfully authorises or permits the non-compliance, shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to three lakh rupees.",
+          "penalty_summary": "Failure to include the liquidation statement results in a penalty for the company and responsible officers, liquidator, or manager of not less than ₹50,000, which may extend to ₹3,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "385",
+      "compliance_activities": [
+        {
+          "activity_id": "385_CA_1",
+          "activity_title": "Foreign Company — Pay fees for document registration — Upon filing",
+          "action_type": "shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "There",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "registering any document required by the provisions of this Chapter to be registered",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "There shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed.",
+          "plain_language_summary": "A foreign company must pay the prescribed fee to the Registrar of Companies whenever it registers any document as required under Chapter XXII of the Companies Act. This is a mandatory payment for the filing to be accepted.",
+          "specific_actions": [
+            "1. Identify the document required to be filed under Chapter XXII (Companies Incorporated Outside India).",
+            "2. Determine the prescribed fee applicable for that specific document registration.",
+            "3. Make the payment to the Registrar at the time of filing the document."
+          ],
+          "dependency_explanation": "REQUIRES: A document needs to be registered by a foreign company under Chapter XXII. ENABLES: The successful registration of the required document with the Registrar."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "385_UE_1",
+          "trigger": "Registration of a document by a foreign company",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "registering any document required by the provisions of this Chapter to be registered",
+          "linked_activity_id": "385_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

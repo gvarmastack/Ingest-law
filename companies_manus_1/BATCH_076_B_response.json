@@ -1,0 +1,88 @@
+{
+  "batch_id": "BATCH_076_B",
+  "batch_no": 76.2,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "388",
+      "compliance_activities": [
+        {
+          "activity_id": "388_CA_1",
+          "activity_title": "Any Person — Prohibition on issuing foreign company prospectus without expert's consent — Ongoing",
+          "action_type": "shall issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India... if, where the prospectus includes a statement purporting to be made by an expert, he has not given, or has before delivery of the prospectus for registration withdrawn, his written consent to the issue of the prospectus with the statement included in the form and context in which it is included, or there does not appear in the prospectus a statement that he has given and has not withdrawn his consent as aforesaid",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No person shall issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India, whether the company has or has not been established, or when formed will or will not establish, a place of business in India,— if, where the prospectus includes a statement purporting to be made by an expert, he has not given, or has before delivery of the prospectus for registration withdrawn, his written consent to the issue of the prospectus with the statement included in the form and context in which it is included, or there does not appear in the prospectus a statement that he has given and has not withdrawn his consent as aforesaid; or",
+          "plain_language_summary": "A person is prohibited from issuing a prospectus in India for a foreign company's securities if it includes an expert's statement unless that expert has given written consent and has not withdrawn it before the prospectus is registered. The prospectus must also contain a statement confirming this consent has been given and not withdrawn.",
+          "specific_actions": [
+            "1. Before issuing a prospectus containing an expert statement, obtain written consent from the expert.",
+            "2. Ensure the expert has not withdrawn their consent prior to the delivery of the prospectus for registration.",
+            "3. Include a statement in the prospectus confirming that the expert has given and has not withdrawn their consent.",
+            "4. Do not issue, circulate, or distribute the prospectus if these conditions are not met."
+          ],
+          "dependency_explanation": "REQUIRES: If an expert statement is included, their unwithdrawn written consent is a prerequisite. ENABLES: Lawful issuance of the foreign company's prospectus in India."
+        },
+        {
+          "activity_id": "388_CA_2",
+          "activity_title": "Any Person — Ensure foreign company prospectus complies with Sections 33 and 40 — Ongoing",
+          "action_type": "shall issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India... if the prospectus does not have the effect, where an application is made in pursuance thereof, of rendering all persons concerned bound by all the provisions of sections 33 and 40, so far as applicable.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "33_CA_1",
+            "40_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No person shall issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India, whether the company has or has not been established, or when formed will or will not establish, a place of business in India,— if the prospectus does not have the effect, where an application is made in pursuance thereof, of rendering all persons concerned bound by all the provisions of sections 33 and 40, so far as applicable.",
+          "plain_language_summary": "A person is prohibited from issuing a prospectus in India for a foreign company's securities if the prospectus does not legally bind all involved parties to the provisions of Sections 33 (related to allotment) and 40 (related to securities to be dealt with on stock exchange), as applicable.",
+          "specific_actions": [
+            "1. Before issuing the prospectus, verify its terms and conditions.",
+            "2. Ensure the prospectus legally incorporates and makes binding the applicable provisions of Section 33 and Section 40 of the Companies Act, 2013.",
+            "3. Confirm that any application made based on the prospectus will subject the concerned persons to these sections.",
+            "4. Do not issue the prospectus if it fails to create this binding effect."
+          ],
+          "dependency_explanation": "REQUIRES: The prospectus must be drafted in a way that legally incorporates the obligations of Section 33 (allotment) and Section 40 (listing on stock exchange). ENABLES: Lawful issuance of the foreign company's prospectus in India."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "388_UE_1",
+          "trigger": "Issuance of foreign company prospectus in India",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "issue, circulate or distribute in India any prospectus offering for subscription in securities of a company incorporated or to be incorporated outside India",
+          "linked_activity_id": "388_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "the_companies_prospectus_and_allotment_o_R11",
+  "rule_no": "11",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "39_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 11 directly operationalises the obligation in 39_CA_2. The Act (39_CA_2) states that if the minimum subscription is not received, the application money 'shall be returned within such time and manner as may be prescribed'. Rule 11 is that prescription, specifying the deadline as 'fifteen days from the closure of the issue' and the manner as crediting the original bank account. This is a direct and specific match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": 15,
+        "deadline_text": "within a period of fifteen days from the closure of the issue",
+        "deadline_basis": "from the closure of the issue",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Repay the application money within fifteen days from the closure of the issue.",
+          "2. Credit the refund only to the bank account from which the subscription was remitted."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "26_CA_1",
+    "26_CA_2",
+    "26_CA_3",
+    "26_CA_4",
+    "27_CA_1",
+    "27_CA_2",
+    "27_CA_3",
+    "27_CA_4",
+    "28_CA_1",
+    "29_CA_1",
+    "31_CA_1",
+    "31_CA_2",
+    "39_CA_1",
+    "39_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

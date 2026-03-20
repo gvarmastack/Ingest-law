@@ -1,0 +1,1719 @@
+{
+  "BATCH_ID": "RULE_BATCH_123",
+  "BATCH_NO": 123,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Registration Offices and Fees) Rules, 2014",
+  "doc_stem": "the-companies-registration-offices-and-fees-rules-2014-20260317-161605",
+  "authorising_sections": [
+    "396",
+    "469"
+  ],
+  "rule_count": 6,
+  "rules": [
+    {
+      "rule_no": "11",
+      "rule_title": "Vacation or removal of directors",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "In the event of vacation or removal of directors before approving\nor invalidating Form No DIR-12, the Registrar shall verify the\ndocuments as to correctness of contents and whether adequate\nsupporting documents namely, copy of board resolution, copy of\nnotices sent for calling board meeting or copy of minutes of board of\ndirectors reflecting voted for or against."
+        },
+        {
+          "subsection_no": "2",
+          "text": "If the Registrar on verification of documents further finds that the\ncompany has violated any of the provisions of the Act or rules, he shall\nrefer the matter to the Regional Director concerned, who shall enquire\nthe matter by giving an opportunity to the person who has been\nremoved or vacated as director and convey the decision of the matter\nto the Registrar within ninety days from the date of reference to him\nby the Registrar."
+        }
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "2",
+            "deadline_text": "within ninety days",
+            "amount": "ninety",
+            "unit": "day",
+            "basis": "from the date of reference to him\nby the Registrar."
+          }
+        ],
+        "form_references": [
+          "NO"
+        ],
+        "compliance_signals": [
+          "or invalidating Form No DIR-12, the Registrar shall verify the",
+          "company has violated any of the provisions of the Act or rules, he shall",
+          "refer the matter to the Regional Director concerned, who shall enquire"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "12",
+      "rule_title": "Fees",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The documents required to be submitted, filed, registered or\nrecorded or any fact or information required or authorised to be\nregistered under the Act shall be submitted, filed, registered or\nrecorded on payment of the fee or on payment of such additional fee\nas applicable, as mentioned in Table annexed to these rules."
+        },
+        {
+          "subsection_no": "2",
+          "text": "For the purpose of filing the documents or applications for which\nno e-form is prescribed under the various rules prescribed under the\nAct, the document or application shall be filed through Form No.\nGNL.1 or GNL.2 along with fee as applicable and in case a single form\nis prescribed for multiple purposes, the fee shall be paid for each of\nthe purposes contained in the single form."
+        },
+        {
+          "subsection_no": "3",
+          "text": "For the purpose of filing information to sub-clause (60) of section 2\n\nof the Act, such information shall be filed in Form No. GNL.3 along\nwith fee as applicable."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "2"
+        ],
+        "form_references": [
+          "IS",
+          "NO"
+        ],
+        "compliance_signals": [
+          "registered under the Act shall be submitted, filed, registered or",
+          "Act, the document or application shall be filed through Form No.",
+          "is prescribed for multiple purposes, the fee shall be paid for each of",
+          "of the Act, such information shall be filed in Form No. GNL.3 along"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "2"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "13",
+      "rule_title": "Mode of Payment",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The fees, charges or other sums payable for\nfiling any application, form, return or any other document in\npursuance of the Act or any rule made thereunder shall be paid by\nmeans of credit card; or internet banking; or remittance at the counter\nof the authorised banks or any other mode as approved by the Central\nGovernment."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "pursuance of the Act or any rule made thereunder shall be paid by"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "14",
+      "rule_title": "Inspection, production and evidence of documents kept by Registrar",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The inspection of the documents maintained in the\nelectronic registry so set up in pursuance of rule 9 and which are\notherwise available for inspection under the Act or rules made\nthereunder, shall be made by any person in electronic form."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "thereunder, shall be made by any person in electronic form."
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "15",
+      "rule_title": "Inspection of documents",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The above table prescribed for small companies (as defined under\nsection 2(85) of the Act) and one person companies defined under Rule\nrelated to Chapter II read with section 2(62) of the Act shall be\napplicable provided the said company shall remain as said class of\ncompany for a period not less than one year from its incorporation."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The above table of fee shall be applicable for any such intimation to\nbe furnished to the Registrar or any other officer or authority under\nsection 159 of the Act, filing of notice of appointment of auditors or\nSecretarial Auditor or Cost Auditor."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The above table of fee and calculation of fee as applicable for\nincrease in authorised capital shall be applicable for revised capital in\naccordance with sub-section (11) of 233 of the Act, (after setting off fee\npaid by the transferor company on its authorised capital prior to its\nmerger or amalgamation with the transferee company)."
+        },
+        {
+          "subsection_no": "4",
+          "text": "The above table of fee shall be applicable for filing revised\nfinancial statement or board report under section 130 and 131 of the\nAct.]\n12 13\n[ [B. Following Table of additional fee and higher additional fee\n(in certain cases) shall be applicable for delay in filing of forms\nother than for increase in Nominal share capital or forms under\nsection 92/137 of the Act or forms for filing charges.\nTABLE\nSl. Period of delays Additional fee as a Higher additional\nNo. multiple of normal fees fee as a multiple\nof normal fees\n(for certain cases)\n(1) (2) (3) (4)\n1. Upto 15 days (sections 139 One time of normal fees –\nand 157)\n\n2. More than 15 days and 2 times of normal filing 3 times of normal\nupto 30 days (Section 139 fees filing fees\nand 157) and upto 30 days\nin remaining forms.\n3. More than 30 days and 4 times of normal filing 6 times of normal\nupto 60 days fees filing fees\n4. More than 60 days and 6 times of normal filing 9 times of normal\nupto 90 days fees filing fees\n5. More than 90 days and 10 times of normal filing 15 times of normal\nupto 180 days fees filing fees\n6. Beyond 180 days 12 times of normal filing 18 times of normal\nfees filing fees\nNote 1: Higher additional fees shall be payable, if there is a delay in\nfiling e-form INC-22, or e-form PAS-3, as the case may be, on two or\nmore occasions, within a period of three hundred and sixty five days\nfrom the date of filing of the last such belated e-form for which\nadditional fee or higher additional fee, as the case may be, was\npayable.\nNote 2: Wherever higher additional fee is payable, additional fee shall\nnot be charged.\nNote 3: E-form INC-22, or e-form PAS-3, as the case may be, filed prior\nto the commencement of the Companies (Registration Offices and\nFees) Amendment Rules, 2022 shall not be reckoned for the purposes\nof determining higher additional fee.]]\nC. For increase in authorised capital, the additional fees shall be\napplicable at the following rates:-\nDelay upto 6 months Delay beyond 6 months\nslab 2.5 % per month on the fees payable 3% per month on the fees payable\nunder para I.3 or II.12 of Table A above under para I.3 or II.12 of Table A\nas the case may be. above as the case may be.\n(1) The above fee table shall also be applicable for delay in filing\napplication with Registrar under sub-section (11) of section 233 of the\n\nAct.\n[D. For Forms under section 92 or 137:- (i) In case the period within\nwhich a document required to be submitted under section 92 or 137 of\nthe Act expires after 30/06/2018, the additional fee mentioned in\nTable shall be payable:-\nTABLE\nSl. Period of delay Additional fee payable (in Rs.)\nNo.\n01 Delay beyond period provided under One Hundred per day\nSection 92(4) of the Act\n02 Delay beyond period provided under One Hundred per day\nSection 137(1) of the Act",
+          "clauses": [
+            {
+              "clause_no": "ii",
+              "text": "In all other cases where the belated annual returns or balance\nsheet/financial statement which were due to be filed whether in the\nCompanies Act, 1956 or the Companies Act, 2013 the following\nadditional fee mentioned in Table shall be payable:-\nTABLE\nSl. Period of delay Additional fee payable (in Rs.) up to 30/06/2018\nNo.\n01 Up to 30 days 2 times of normal plus Rs. 100 per day with effect from 01/07/2018\nfiling fees\n02 More than 30 days and 4 times of normal\nup to 60 days filing fees\n03 More than 60 days and 6 times of normal\nup to 90 days filing fees\n04 More than 90 days and 10 times of normal\nup to 180 days filing fees\n05 Beyond 180 days 12 times of normal\nfiling fees\nNote: (1) The additional fee shall also be applicable to revised\nfinancial statement or board’s report under section 130 and 131 of the\nAct and secretarial audit report filed by the company secretary in\npractice under section 204 of the Act.\n(2) The belated filing of documents/forms (including increasing in\nnominal capital and delay caused thereon) which were due to be filed\nwhether in Companies Act, 1956 Act or the Companies Act, 2013 Act i.e\ndue for filing prior to notification of these fee rules, the fee payable at\nthe time of actual filing shall be applicable.]\n[E. Fees for filing charge documents."
+            },
+            {
+              "clause_no": "a",
+              "text": "charges created or modified before the 2nd November, 2018, and\nallowed to be filed within a period of three hundred days of such\ncreation or six months from the 2nd November, 2018, as the case may\nbe, the following additional fees shall be payable:-\nSl.No. Period of delay Additional\nFee\napplicable\n1 Up to 30 days 2 times of\nnormal\nfees\n2 More than 30 days 4 times of\nand up to 60 days normal\nfees\n3 More than 60 days 6 times of\nand up to 90 days normal\nfees\n4 More than 90 days 10 times of\nand up to 180 days normal\nfees\n5 More than 180 days 12 times of\nnormal\nfees"
+            },
+            {
+              "clause_no": "b",
+              "text": "For the charges created or modified on or after the 2nd November,\n2018:-\n(A) The following additional fees or advalorem fees, as the case\nmay be, shall be payable up to 31st July, 2019, by all companies:-\nSl. Period of delay Additional/Advalorem Fees\nNo. applicable\n1 Up to 30 days 2 times of normal fees\n2 More than 30 days and up 4 times of normal fees\nto 60 days\n3 More than 60 days and up 6 times of normal fees\nto 90 days\n(B) the following additional fees or advalorem fees as the case\n\nmay be, shall be payable with effect from 1st August, 2019:-\nSl. Period of delay Small Companies and One Other than Small\nNo. Person Company Companies and One\nPerson Company\n1 Up to 30 days 3 times of normal fees 6 times of normal fees\n2 More than 30 days 3 times of normal fees plus an 6 times of normal fees,\nand up to 90 days ad valorem fee of 0.025 per plus an ad valorem fee\ncent. of the amount secured by of 0.05 per cent. of the\nthe charge, subject to the amount secured by\nmaximum of one lakh rupees. the charge, subject to\nthe maximum of five\nlakh rupees.]\nII. FEE ON APPLICATIONS (including Appeal) made to Central\nGovernment under sub-section (2) of Section 459 of the Companies\nAct, 2013.\n1 For Application made Other than OPC and\nOPCs and Sm al l\nSmal l Companies\nCompanies"
+            },
+            {
+              "clause_no": "i",
+              "text": "By a company having an authorized share capital of:\na) Upto Rs. 25,00,000 2,000 1,000\nb) More thanRs.25,00,000 and upto 5,000 2500\nRs.50,00,000\nc) More than 50,00,000 and upto Rs. 5,00,00,000 10,000 —\nd) More than Rs. 5,00,00,000 and upto Rs. 10 15,000 —\ncrores\ne) More than Rs. 10 crores 20,000 —"
+            },
+            {
+              "clause_no": "ii",
+              "text": "By a company limited by guarantee but not 2,000 —\nhaving a\nshare capital",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "By an Association or proposed company for issue 2,000 —\nof\nlicense under section 8 of the Act"
+                }
+              ]
+            },
+            {
+              "clause_no": "iv",
+              "text": "By a company having a valid license issued under 2,000 —\nsection\n8 of the Act"
+            },
+            {
+              "clause_no": "v",
+              "text": "By a foreign company 5,000 —"
+            },
+            {
+              "clause_no": "vi",
+              "text": "[For allotment of Director Identification Number 500 500\n(DIN) under section 153 of the Act",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "vii",
+                  "text": "For surrender of Director Identification Number 1000 1000]\nunder rule 11(f) of the Companies (Appointment\nand Qualification of Directors) Rules 2014\n(1) Every application to the Registrar of Companies filed by any person\nfor reservation of name under sub-section (4) of section 4 of the\nCompanies Act, 2013 shall be accompanied with the fee of Rs. 1,000.\n(2) For every application made to Regional Director (including appeal)\nor Registrar of Companies (except specifically stated elsewhere), Table\nof fees as above shall be applicable.\nNote: The separate fee schedule shall be prescribed under sub-section\n(2) of section 459 of the Act for applications to be filed before Tribunal.\nIII. Annual Fee payable by a dormant company under sub-section"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subsection_no": "5",
+          "text": "of section 455 of the Companies Act, 2013.\n1 For Application made Other than OPC and\nOPCs and Small\nSmall Companies\nCompanies",
+          "clauses": [
+            {
+              "clause_no": "i",
+              "text": "By a company having an authorized share capital of:\na) Upto Rs. 25,00,000 2,000 1,000\n\nb) More than Rs. 25,00,000 and upto Rs.50,00,000 5,000 2500\nc) More than 50,00,000 and upto Rs. 5,00,00,000 10,000 —\nd) More than Rs. 5,00,00,000 and upto Rs. 10 15,000 —\ncrores\ne) More than Rs. 10 crores 20,000 —"
+            },
+            {
+              "clause_no": "ii",
+              "text": "By a company limited by guarantee but not 2,000 —\nhaving a\nshare capital\nIV. Fee for Inspection and providing certified copies of documents\nkept by the Registrar under section 399 of the Act."
+            },
+            {
+              "clause_no": "i",
+              "text": "Under clause (a) of sub-section (1) of section 399 of the Act – Rs.100"
+            },
+            {
+              "clause_no": "ii",
+              "text": "Under clause (b) of sub-section (1) of section 399 of the Act"
+            },
+            {
+              "clause_no": "a",
+              "text": "For copy of Certificate of Incorporation – Rs.100"
+            },
+            {
+              "clause_no": "b",
+              "text": "For copy or extract of other documents including hard copy of\nsuch document on computer readable media – Rs. 25 per page.\nV. Fee for registration of documents under section 385 of the Act.\nRs. 6000 for each document.\nVI. Fees for Removal of Names of Companies from the Registrar of\nCompanies under section 248 (2) of the Act.\nRs. 5000.\n17 18\n[ [VII. FEE FOR FILING e- Form DIR-3 KYC or DIR-3 KYC-WEB\nunder rule 12A of the Companies (Appointment and Qualification\nof Directors) Rules, 2014."
+            },
+            {
+              "clause_no": "i",
+              "text": "Subject to serial number (iii) below, fee —-\npayable till the 3 0 th September of every\nfinancial year in respect of e-form DIR-3 KYC or\nDIR-3 KYC- WEB through web service, as the\ncase may be, for the immediate previous\nfinancial year.\n[Note: For the financial year ended on 31st\nMarch, 2019, no fee shall be payable in respect\nof e-form DIR-3 KYC or DIR-3 KYC-WEB through\nweb service till 14th October, 2019.]"
+            },
+            {
+              "clause_no": "ii",
+              "text": "Fee payable (in delayed case). Rs. 5000",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "Fee payable if the individual failed to file e- Rs. 5000]]\nform DIR-3 KYC or DIR-3 KYC-WEB through web\nservice, as the case may be, for the immediate\nprevious financial year (in delayed case).\n[VIII. FEE FOR FILING e-Form ACTIVE under rule 25A of the\nCompanies (Incorporation) Rules, 2014.\n[(i) Fee payable till 15.06.2019 on e - ——\nform ACTIVE]"
+                }
+              ]
+            },
+            {
+              "clause_no": "ii",
+              "text": "Fee payable (in delayed case). Rs. 10,000]\n[F. No. 01/16/2013 CL-V]\nRENUKA KUMAR, Jt. Secy.\nINSTRUCTIONS\n1.Payment of fees – Except as otherwise provided elsewhere, the table\nof fees annexed to the Companies (Registration Offices and Fees), Rules\n2014, shall be payable in the following head.\n(1) fees payable to the Registrar in pursuance of the Act or any rule or\nregulation made or notification issued thereunder shall be paid to the\nRegistrar on any authorized bank by the Ministry of Corporate Affairs\nand acting as the agent of the Reserve Bank of India for credit under\nthe following head, namely: –\n\nMajor Alphanumeric code Account Code Serial Code Source\nHead description category\ncheck digit\n1475 Other general Economic 147500105 14750006 113\nservice Regulation of joint\nstock companies"
+            },
+            {
+              "clause_no": "a",
+              "text": "Registration fees 14750010599 14750032 114"
+            },
+            {
+              "clause_no": "b",
+              "text": "Filing fees 14750010598 14750033 117"
+            },
+            {
+              "clause_no": "c",
+              "text": "inspection and copying 14750010597 14750034 112\nfee"
+            },
+            {
+              "clause_no": "d",
+              "text": "other fees 14750010596 14750035 119\n(2) Where application is filed through electronic media or through any\nother computer readable media, the user may choose any one of the\nfollowing payment options namely, (i) Credit Card; or (ii) Internet\nBanking; or (iii) Remittance at the Bank Counter or (iv) any other\nmode as approved by the Central Government. The requisite fee as\nspecified in Companies (Registration Offices and Fees), Rules 2014\nshall be payable through any of the accredited branches of the\nfollowing Banks."
+            },
+            {
+              "clause_no": "a",
+              "text": "Punjab National Bank"
+            },
+            {
+              "clause_no": "b",
+              "text": "State Bank of India"
+            },
+            {
+              "clause_no": "c",
+              "text": "Indian Bank"
+            },
+            {
+              "clause_no": "d",
+              "text": "ICICI Bank"
+            },
+            {
+              "clause_no": "e",
+              "text": "HDFC Bank"
+            },
+            {
+              "clause_no": "f",
+              "text": "Union Bank of India”\n(3) The fees payable to the Registrars may be paid bank drafts payable\nat drawn on banks, located at the same city or town as the office of the\nRegistrar:\n(4) Where a fee payable to the Registrar is paid through bank drafts as,\naforesaid it shall not be deemed to have been paid unless and until the\nrelevant drafts are cashed and the amount credited.\n\nAccess complete Bare Act here. To research Section and sub-section\nwise judgments, visit here.\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\nSubscribe Now\nCorporate Plan\nDashboard/OnePage\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\n\nWeekly Bulletins\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\nFacebook\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\nSubscribe Daily Email Newsletter\nReferences:\n\nAmendment Rules, 2014 vide Notification No. G.S.R. 297(E)\ndated 28th April, 2014, w.e.f. 28.04.2014.[↩]\n\nSecond Amendment Rules, 2016 vide Notification No. G.S.R.\n1049(E) dated 7th November, 2016, w.e.f. 07.11.2016, for the\nsub-clause “(iv) AOC-4- certification by a Chartered Accountant\nin whole-time practice“.[↩]\n\nAmendment Rules, 2023 vide Notification No. G.S.R. 45(E) dated\n\n20th January, 2023, w.e.f. 23.01.2023.[↩]\n\nAmendment Rules, 2014 vide Notification No. G.S.R. 297(E)\ndated 28th April, 2014, w.e.f. 28.04.2014, for the sub-rule “(1)\nThe Central Government shall set up and maintain a secure\nelectronic registry in which all the applications, financial\nstatement, prospectus, return, register, memorandum, articles,\nparticulars of charges, or any particulars or returns or any other\ndocuments filed under the Act to be electronically stored.“[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 48(E) dated\n20th January, 2018, w.e.f. 26.01.2018.[↩]\n\nSecond Amendment Rules, 2018 vide Notification No. G.S.R.\n435(E) dated 7th May, 2018, 07.05.2018, for the proviso\n“Provided that no re-submission of the application is allowed in\nthe case of reservation of a name through web service –\nRUN.“.[↩]\n\nAmendment Rules, 2015 vide Notification No. G.S.R. 122(E)\ndated 24th February, 2015, w.e.f. 24.02.2015.[↩]\n\nAmendment Rules, 2024 vide Notification No. G.S.R. 107(E)\nth\ndated 14 February, 2024, w.e.f. 16.02.2024.[↩]\n\nSecond Amendment Rules, 2015 vide Notification No. G.S.R.\n438(E) dated 29th May, 2015, w.e.f. 29.05.2015.[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 48(E) dated\n20th January, 2018, w.e.f. 26.01.2018, the below table:\n“A. TABLE OF FEES TO BE PAID TO THE REGISTRAR\n\n(I) In respect of a company having a share capital Other than *OPC and\n: OPCs and Small\nSmall Companies\nCompanies\n1. (a) For OPC and small companies whose nominal — 20\nshare capital does not exceeds Rs. 10,00,000."
+            },
+            {
+              "clause_no": "b",
+              "text": "For every Rs. 10,000 of nominal share capital or — 200\npart of Rs. 10,000 after the first Rs. 10,00,000 and\nupto Rs. 50,00,000"
+            },
+            {
+              "clause_no": "c",
+              "text": "For registration of a company whose nominal 5000 —\nshare capital does not exceeds Rs. 1,00,000."
+            }
+          ]
+        }
+      ],
+      "provisos": [
+        "Provided that no person shall be entitled under section 399 to inspect or obtain copies of resolutions referred to in clause (g) of subsection (3) of Section of the Act.] Annexure Table of Fees",
+        "Provided further that where the additional fees, regulated according to the amount of the nominal capital of a company, exceed a sum of rupees two crore and fifty lakh, the total amount of additional fees payable for the registration of such company shall not, in any case, exceed rupees two crore and fifty lakhs. 3.For filing a notice of any increase in the nominal share capital of a company, the difference between the fees payable on the increased share capital on the date of filing the notice for the registration of a company and the fees payable on existing authorized capital, at the rates prevailing on the date of filing the notice: (a) For OPC and small companies whose nominal – 2000 share capital does not exceed Rs. 10,00,000. (b) For OPC and small companies, for every Rs. – 200 10,000 of nominal share capital or part of Rs. 10,000 after the first Rs. 10,00,000 and upto Rs. 50,00,000. Other than OPC and small companies 5000 (c) For increase in nominal capital of a company whose nominal share capital does not exceed Rs. 1,00,000. (d) For increase in nominal capital of a company whose nominal share capital exceed Rs. 1,00,000, the above fee of Rs. 5,000 with the following additional fees regulated according to the amount of nominal capital : (i) for every Rs. 10,000 of nominal share capital or 400 _ part of Rs. 10,000 after the first Rs. 1,00,000 upto Rs. 5,00,000. (ii) for every Rs. 10,000 of nominal share capital 300 _ or part of Rs 10,000 after the first Rs. 5,00,000 upto Rs. 50,00,000. (iii) for every Rs. 10,000 of nominal share capital or 100 _ part of Rs. 10,000 after the first Rs. 50,00,000 upto Rs. one crore. (iv) for every Rs. 10,000 of nominal share capital or 75 _ part of Rs. 10,000 after the first Rs. 1 crore.",
+        "Provided further that where the additional fees, regulated according to the amount of the nominal capital of a company, exceed a sum of rupees two crore and fifty lakh, the total amount of additional fees payable for the registration of such company shall not, in any case, exceed rupees two crore and fifty lakhs. 4. For registration of any existing company, except such companies as are by this Act exempted from payment of fees in respect of registration under this Act, the same fee is charged for registering a new company. 5. For submitting, filing, registering or recording any document by this Act required or authorised to be submitted, filed, registered or recorded: (a) in respect of a company having a nominal 200 share capital of less than Rs. 1,00,000. (b) in respect of a company having a nominal 300 share capital of Rs. 1,00,000 or more but less than Rs.5,00,000. (c) in respect of a company having a nominal 400 share capital of Rs. 5,00,000 or more but less than Rs.25,00,000. (d) in respect of a company having a nominal 500 share capital of Rs.25,00,000 or more but less than Rs. 1 crore or more. (e) in respect of a company having a nominal 600 share capital of Rs. 1 crore or more. Provided that in case of companies to be incorporated with effect from 26.01.2018 with a nominal capital which does not exceed rupees ten lakhs fee shall not be payable. 6. For making a record of or registering any fact by this Act required or authorised to be recorded or registered by the Registrar: (a) in respect of a company having a nominal 200 share capital of less than Rs. 1,00,000. (b) in respect of a company having a nominal 300 share capital of Rs. 1,00,000 or more but less than Rs.5,00,000. (c) in respect of a company having a nominal 400 share capital of Rs. 5,00,000 or more but less than Rs.25,00,000.",
+        "Provided that no company shall be liable to pay on the whole a greater fee than Rs. 10,000 in respect of its number of members, taking into account the fee paid on the first registration of the company. 12. For registration of any existing company except such companies as are by this Act exempted from payment of fees in respect of registration under this Act, the same fee as is charged for registering a new company. 13. For filing or registering any document by this Act 200 required or authorized to be filed or registered with the Registrar.",
+        "Provided that in case of companies to be incorporated with effect from 26.01.2018 whose number of members as stated in the articles of association, does not exceed 20, fee shall not be payable. 14. For making a record of or registering any fact by 200 this Act required or authorised to be recorded or registered by the Registrar.]",
+        "Provided that no re-submission of the application is allowed in the case of reservation of a name through web service – RUN.“.[↩]"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "399",
+          "403",
+          "2",
+          "159",
+          "130",
+          "131",
+          "139",
+          "157",
+          "233",
+          "92",
+          "137",
+          "204",
+          "459",
+          "8",
+          "153",
+          "4",
+          "455",
+          "385",
+          "248"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "4",
+            "deadline_text": "within a period of three hundred and sixty five days",
+            "amount": "a period of three hundred and sixty five",
+            "unit": "day",
+            "basis": "from the date of filing of the last such belated e-form for which\nadditional fee"
+          },
+          {
+            "sub_rule_no": "4",
+            "deadline_text": "within a period of three hundred days",
+            "amount": "a period of three hundred",
+            "unit": "day",
+            "basis": "of such\ncreation or six months from the 2nd November, 2018, as the case may\nbe, "
+          }
+        ],
+        "form_references": [
+          "INC-22",
+          "PAS-3",
+          "FOR",
+          "DIR-3",
+          "ACTIVE"
+        ],
+        "fee_schedule": [
+          {
+            "amount_text": "4",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "5",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "6",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "02",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "03",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "04",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "05",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "2",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "3",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "0",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "14750010599",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "14750010598",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "14750010596",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          }
+        ],
+        "compliance_signals": [
+          "[Provided that no person shall be entitled under section 399 to",
+          "authorized to be registered under the Act, shall be submitted filed,",
+          "payable for the registration of such company shall not,",
+          "payable for the registration of such company shall not,",
+          "not exceed rupees ten lakhs fee shall not be",
+          "20, fee shall not be payable.",
+          "related to Chapter II read with section 2(62) of the Act shall be",
+          "applicable provided the said company shall remain as said class of",
+          "(2) The above table of fee shall be applicable for any such intimation to",
+          "increase in authorised capital shall be applicable for revised capital in",
+          "(4) The above table of fee shall be applicable for filing revised",
+          "(in certain cases) shall be applicable for delay in filing of forms",
+          "Note 1: Higher additional fees shall be payable, if there is a delay in",
+          "Note 2: Wherever higher additional fee is payable, additional fee shall",
+          "Fees) Amendment Rules, 2022 shall not be reckoned for the purposes",
+          "C. For increase in authorised capital, the additional fees shall be",
+          "(1) The above fee table shall also be applicable for delay in filing",
+          "Table shall be payable:-",
+          "additional fee mentioned in Table shall be payable:-",
+          "Note: (1) The additional fee shall also be applicable to revised",
+          "the time of actual filing shall be applicable.]",
+          "be, the following additional fees shall be payable:-",
+          "may be, shall be payable up to 31st July, 2019, by all companies:-",
+          "may be, shall be payable with effect from 1st August, 2019:-",
+          "Companies Act, 2013 shall be accompanied with the fee of Rs. 1,000.",
+          "of fees as above shall be applicable.",
+          "Note: The separate fee schedule shall be prescribed under sub-section",
+          "March, 2019, no fee shall be payable in respect",
+          "2014, shall be payable in the following head.",
+          "regulation made or notification issued thereunder shall be paid to the",
+          "shall be payable through any of the accredited branches of the",
+          "aforesaid it shall not be deemed to have been paid unless and until the",
+          "The Central Government shall set up and maintain a secure"
+        ],
+        "penalties": [
+          "Provided that no company shall be liable to pay on the"
+        ],
+        "provisos": [
+          "Provided that no person shall be entitled under section 399 to inspect or obtain copies of resolutions referred to in clause (g) of subsection (3) of Section of the Act.] Annexure Table of Fees",
+          "Provided further that where the additional fees, regulated according to the amount of the nominal capital of a company, exceed a sum of rupees two crore and fifty lakh, the total amount of additional fees payable for the registration of such company shall not, in any case, exceed rupees two crore and fifty lakhs. 3.For filing a notice of any increase in the nominal share capital of a company, the difference between the fees payable on the increased share capital on the date of filing the notice for the registration of a company and the fees payable on existing authorized capital, at the rates prevailing on the date of filing the notice: (a) For OPC and small companies whose nominal – 2000 share capital does not exceed Rs. 10,00,000. (b) For OPC and small companies, for every Rs. – 200 10,000 of nominal share capital or part of Rs. 10,000 after the first Rs. 10,00,000 and upto Rs. 50,00,000. Other than OPC and small companies 5000 (c) For increase in nominal capital of a company whose nominal share capital does not exceed Rs. 1,00,000. (d) For increase in nominal capital of a company whose nominal share capital exceed Rs. 1,00,000, the above fee of Rs. 5,000 with the following additional fees regulated according to the amount of nominal capital : (i) for every Rs. 10,000 of nominal share capital or 400 _ part of Rs. 10,000 after the first Rs. 1,00,000 upto Rs. 5,00,000. (ii) for every Rs. 10,000 of nominal share capital 300 _ or part of Rs 10,000 after the first Rs. 5,00,000 upto Rs. 50,00,000. (iii) for every Rs. 10,000 of nominal share capital or 100 _ part of Rs. 10,000 after the first Rs. 50,00,000 upto Rs. one crore. (iv) for every Rs. 10,000 of nominal share capital or 75 _ part of Rs. 10,000 after the first Rs. 1 crore.",
+          "Provided further that where the additional fees, regulated according to the amount of the nominal capital of a company, exceed a sum of rupees two crore and fifty lakh, the total amount of additional fees payable for the registration of such company shall not, in any case, exceed rupees two crore and fifty lakhs. 4. For registration of any existing company, except such companies as are by this Act exempted from payment of fees in respect of registration under this Act, the same fee is charged for registering a new company. 5. For submitting, filing, registering or recording any document by this Act required or authorised to be submitted, filed, registered or recorded: (a) in respect of a company having a nominal 200 share capital of less than Rs. 1,00,000. (b) in respect of a company having a nominal 300 share capital of Rs. 1,00,000 or more but less than Rs.5,00,000. (c) in respect of a company having a nominal 400 share capital of Rs. 5,00,000 or more but less than Rs.25,00,000. (d) in respect of a company having a nominal 500 share capital of Rs.25,00,000 or more but less than Rs. 1 crore or more. (e) in respect of a company having a nominal 600 share capital of Rs. 1 crore or more. Provided that in case of companies to be incorporated with effect from 26.01.2018 with a nominal capital which does not exceed rupees ten lakhs fee shall not be payable. 6. For making a record of or registering any fact by this Act required or authorised to be recorded or registered by the Registrar: (a) in respect of a company having a nominal 200 share capital of less than Rs. 1,00,000. (b) in respect of a company having a nominal 300 share capital of Rs. 1,00,000 or more but less than Rs.5,00,000. (c) in respect of a company having a nominal 400 share capital of Rs. 5,00,000 or more but less than Rs.25,00,000.",
+          "Provided that no company shall be liable to pay on the whole a greater fee than Rs. 10,000 in respect of its number of members, taking into account the fee paid on the first registration of the company. 12. For registration of any existing company except such companies as are by this Act exempted from payment of fees in respect of registration under this Act, the same fee as is charged for registering a new company. 13. For filing or registering any document by this Act 200 required or authorized to be filed or registered with the Registrar.",
+          "Provided that in case of companies to be incorporated with effect from 26.01.2018 whose number of members as stated in the articles of association, does not exceed 20, fee shall not be payable. 14. For making a record of or registering any fact by 200 this Act required or authorised to be recorded or registered by the Registrar.]",
+          "Provided that no re-submission of the application is allowed in the case of reservation of a name through web service – RUN.“.[↩]"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "403_CA_1",
+          "activity_title": "Company — Submit/File/Register Documents with Fee — Within specified time",
+          "obligation_text": "Any document, required to be submitted, filed, registered or recorded, or any fact or information required or authorised to be registered under this Act, shall be submitted, filed, registered or recor",
+          "plain_language_summary": "All documents, facts, or information required to be filed or registered under the Companies Act must be submitted within the specific timeframe mandat",
+          "specific_actions": [
+            "1. Identify the specific provision requiring a document to be filed or registered.",
+            "2. Determine the deadline for filing as specified in that provision.",
+            "3. Prepare and submit the document along with the prescribed fee before the deadline."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "403",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "130_CA_1",
+          "activity_title": "Company — Prohibition on Re-opening Accounts or Recasting Financials — Ongoing",
+          "obligation_text": "A company shall not re-open its books of account and not recast its financial statements, unless an application in this regard is made by the Central Government, the Income-tax authorities, the Securi",
+          "plain_language_summary": "A company is strictly prohibited from reopening its books of account or recasting its financial statements. This can only be done if specific authorit",
+          "specific_actions": [
+            "1. Treat all finalized and adopted financial statements as final.",
+            "2. Do not alter or re-open books of account for any past period.",
+            "3. Only consider reopening accounts upon receiving a formal order from a competent court or the NCLT."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "130",
+          "_broken": false
+        },
+        {
+          "activity_id": "131_CA_1",
+          "activity_title": "Company — File Tribunal Order for Voluntary Revision with Registrar — Event-based",
+          "obligation_text": "If it appears to the directors of a company that— (a) the financial statement of the company; or (b) the report of the Board, do not comply with the provisions of section 129 or section 134 they may p",
+          "plain_language_summary": "If a company's directors decide to voluntarily revise financial statements or the Board's report from the last three years due to non-compliance, they",
+          "specific_actions": [
+            "1. Identify non-compliance in financial statements (Sec 129) or Board's report (Sec 134) for a prior year.",
+            "2. Apply to the NCLT for approval to revise the documents.",
+            "3. Upon receiving the approval order from the NCLT, file a copy of this order with the Registrar."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "131",
+          "_broken": false
+        },
+        {
+          "activity_id": "131_CA_2",
+          "activity_title": "Board — Disclose Reasons for Revision in Board's Report — Yearly",
+          "obligation_text": "Provided also that the detailed reasons for revision of such financial statement or report shall also be disclosed in the Board's report in the relevant financial year in which such revision is being ",
+          "plain_language_summary": "When a company revises a previous financial statement or Board's report, the directors must include the detailed reasons for that revision in the Boar",
+          "specific_actions": [
+            "1. Prepare the revised financial statement or report as per the Tribunal's order.",
+            "2. Draft a section for the current year's Board's report explaining in detail why the revision was necessary.",
+            "3. Ensure this disclosure is included in the final Board's report that is approved and circulated."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "131_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "131",
+          "_broken": false
+        },
+        {
+          "activity_id": "233_CA_1",
+          "activity_title": "Companies — Issue Notice of Proposed Merger Scheme — Within 30 days for objections",
+          "obligation_text": "a notice of the proposed scheme inviting objections or suggestions, if any, from the Registrar and Official Liquidators where registered office of the respective companies are situated or persons affe",
+          "plain_language_summary": "Before proceeding with a fast-track merger, both the transferring and acquiring companies must issue a notice of the proposed scheme. This notice invi",
+          "specific_actions": [
+            "1. Finalize the proposed scheme of merger or amalgamation.",
+            "2. Draft a notice inviting objections and suggestions on the scheme.",
+            "3. Issue the notice to the Registrar of Companies and Official Liquidator for both companies."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "233_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "233",
+          "_broken": false
+        },
+        {
+          "activity_id": "233_CA_2",
+          "activity_title": "Companies — Consider Objections and Approve Scheme in General Meeting — By 90% of members",
+          "obligation_text": "the objections and suggestions received are considered by the companies in their respective general meetings and the scheme is approved by the respective members or class of members at a general meeti",
+          "plain_language_summary": "After the objection period, each company involved in the merger must hold a general meeting to consider any feedback received. The scheme must then be",
+          "specific_actions": [
+            "1. Convene a general meeting after the 30-day objection period from issuing the notice.",
+            "2. Present all received objections and suggestions to the members.",
+            "3. Conduct a vote on the resolution to approve the merger scheme."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "233_CA_1"
+          ],
+          "enables": [
+            "233_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "233",
+          "_broken": false
+        },
+        {
+          "activity_id": "233_CA_3",
+          "activity_title": "Companies — File Declaration of Solvency with Registrar — Before scheme approval",
+          "obligation_text": "each of the companies involved in the merger files a declaration of solvency, in the prescribed form, with the Registrar of the place where the registered office of the company is situated; and",
+          "plain_language_summary": "Each company participating in the fast-track merger must file a formal declaration of solvency with its respective Registrar of Companies. This declar",
+          "specific_actions": [
+            "1. Prepare the declaration of solvency in the prescribed format.",
+            "2. Have the declaration verified and signed by the appropriate authorities within the company.",
+            "3. File the signed declaration with the Registrar of Companies where the company's registered office is located."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "233_CA_5"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "233",
+          "_broken": false
+        },
+        {
+          "activity_id": "233_CA_4",
+          "activity_title": "Companies — Obtain Creditor Approval for Scheme — By nine-tenths in value",
+          "obligation_text": "the scheme is approved by majority representing nine-tenths in value of the creditors or class of creditors of respective companies indicated in a meeting convened by the company by giving a notice of",
+          "plain_language_summary": "Each company must secure approval for the merger scheme from its creditors. This can be done either by holding a meeting with 21 days' notice or by ob",
+          "specific_actions": [
+            "1. Identify all creditors and their respective values.",
+            "2. Choose the approval method: a formal meeting or written consent.",
+            "3. If holding a meeting, issue a notice at least 21 days in advance, including a copy of the scheme."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "233_CA_5"
+          ],
+          "form_reference": null,
+          "section_no": "233",
+          "_broken": false
+        },
+        {
+          "activity_id": "233_CA_5",
+          "activity_title": "Transferee Company — File Approved Scheme with Authorities — After all approvals",
+          "obligation_text": "The transferee company shall file a copy of the scheme so approved in the manner as may be prescribed, with the Central Government, Registrar and the Official Liquidator where the registered office of",
+          "plain_language_summary": "Once the merger scheme has been approved by members and creditors of all companies, the acquiring (transferee) company must file a copy of the approve",
+          "specific_actions": [
+            "1. Collate all approval documents: member resolutions, creditor approvals, and declarations of solvency.",
+            "2. Prepare the filing in the prescribed manner.",
+            "3. File the complete package with the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "233_CA_2",
+            "233_CA_3",
+            "233_CA_4"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "233",
+          "_broken": false
+        },
+        {
+          "activity_id": "233_CA_6",
+          "activity_title": "Transferee Company — Cancel or Extinguish Own Shares — Upon merger",
+          "obligation_text": "A transferee company shall not on merger or amalgamation, hold any shares in its own name or in the name of any trust either on its behalf or on behalf of any of its subsidiary or associate company an",
+          "plain_language_summary": "Upon a merger, the acquiring (transferee) company is prohibited from holding any of its own shares, either directly or through a trust. Any such share",
+          "specific_actions": [
+            "1. Identify any shares of the transferee company held by the transferor company prior to the merger.",
+            "2. Upon the merger becoming effective, ensure these shares are not recorded as assets.",
+            "3. Take necessary corporate action to formally cancel or extinguish these shares."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "233",
+          "_broken": false
+        },
+        {
+          "activity_id": "233_CA_7",
+          "activity_title": "Transferee Company — File for Revised Authorised Capital — After scheme registration",
+          "obligation_text": "The transferee company shall file an application with the Registrar along with the scheme registered, indicating the revised authorised capital and pay the prescribed fees due on revised capital:",
+          "plain_language_summary": "After the merger scheme is registered, the acquiring (transferee) company must file an application with the Registrar to update its authorised capital",
+          "specific_actions": [
+            "1. Obtain the registered scheme from the Central Government.",
+            "2. Calculate the new total authorised capital of the merged entity.",
+            "3. Calculate the fees payable, taking credit for fees already paid by the transferor company."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "233",
+          "_broken": false
+        },
+        {
+          "activity_id": "92_CA_1",
+          "activity_title": "Company — Prepare Annual Return — Yearly",
+          "obligation_text": "Every company shall prepare a return (hereinafter referred to as the annual return) in the prescribed form containing the particulars as they stood on the close of the financial year regarding—",
+          "plain_language_summary": "Every company is required to prepare an annual return each year in the prescribed format. This return must contain specific details about the company'",
+          "specific_actions": [
+            "1. Gather all required particulars as listed in Section 92(1) (a) through (k) as of the financial year-end.",
+            "2. Draft the annual return in the prescribed form (e.g., MGT-7).",
+            "3. Ensure the return is signed by a director and the company secretary (or a PCS), or by a director for OPC/small companies if no CS is present."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "92_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "92",
+          "_broken": false
+        },
+        {
+          "activity_id": "92_CA_2",
+          "activity_title": "Listed/Prescribed Company — Certify Annual Return by PCS — Yearly",
+          "obligation_text": "The annual return, filed by a listed company or, by a company having such paid-up capital and turnover as may be prescribed, shall be certified by a company secretary in practice in the prescribed for",
+          "plain_language_summary": "For listed companies and other companies meeting certain capital and turnover thresholds, the annual return must be certified by a practicing Company ",
+          "specific_actions": [
+            "1. After preparing the annual return (92_CA_1), provide it to a Company Secretary in Practice.",
+            "2. Obtain the certification from the PCS in the prescribed form.",
+            "3. Attach the certification to the annual return before filing."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "92_CA_1"
+          ],
+          "enables": [
+            "92_CA_4"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "92",
+          "_broken": false
+        },
+        {
+          "activity_id": "92_CA_3",
+          "activity_title": "Company — Include Extract of Annual Return in Board's Report — Yearly",
+          "obligation_text": "An extract of the annual return in such form as may be prescribed shall form part of the Board‘s report.",
+          "plain_language_summary": "Every company must include an extract of its annual return, in the format prescribed, as part of its Board's Report. This ensures that key information",
+          "specific_actions": [
+            "1. Prepare the annual return (92_CA_1).",
+            "2. Prepare an extract of the annual return in the prescribed format (e.g., MGT-9, though now omitted by rules, the Act's requirement stands).",
+            "3. Attach this extract as an annexure to the Board's Report prepared under Section 134."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [
+            "92_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "92",
+          "_broken": false
+        },
+        {
+          "activity_id": "92_CA_4",
+          "activity_title": "Company — File Annual Return with Registrar — Within 60 days of AGM",
+          "obligation_text": "Every company shall file with the Registrar a copy of the annual return, within sixty days from the date on which the annual general meeting is held or where no annual general meeting is held in any y",
+          "plain_language_summary": "Every company must file its annual return with the Registrar of Companies within 60 days of its Annual General Meeting (AGM). If no AGM is held, the f",
+          "specific_actions": [
+            "1. Note the date of the AGM, as the 60-day countdown starts from here.",
+            "2. Ensure the annual return is prepared (92_CA_1) and certified if required (92_CA_2).",
+            "3. If no AGM was held, prepare a statement explaining the reasons."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "92_CA_1",
+            "96_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "92",
+          "_broken": false
+        },
+        {
+          "activity_id": "204_CA_1",
+          "activity_title": "Company — Annex Secretarial Audit Report to Board's Report — Annually",
+          "obligation_text": "Every listed company and a company belonging\nto other class of companies as may be prescribed shall annex with its Board‘s report made in terms of\nsub-section (3) of section 134, a secretarial audit r",
+          "plain_language_summary": "Every listed company and other prescribed classes of companies must attach a secretarial audit report to their annual Board's report. This audit must ",
+          "specific_actions": [
+            "1. Appoint a Company Secretary in Practice to conduct the secretarial audit for the financial year.",
+            "2. Provide all necessary assistance and records to the auditor (as per 204_CA_2).",
+            "3. Obtain the signed secretarial audit report from the Company Secretary in Practice."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "204",
+          "_broken": false
+        },
+        {
+          "activity_id": "204_CA_2",
+          "activity_title": "Company — Provide Assistance to Secretarial Auditor — During Audit",
+          "obligation_text": "It shall be the duty of the company to give all assistance and facilities to the company secretary in\npractice, for auditing the secretarial and related records of the company.",
+          "plain_language_summary": "It is the company's duty to provide the practicing Company Secretary with all necessary help, facilities, and access to records required to conduct th",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the secretarial auditor.",
+            "2. Provide timely access to statutory registers, minute books, filings, and other requested documents.",
+            "3. Make relevant officers and directors available for explanations and clarifications."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "204_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "204",
+          "_broken": false
+        },
+        {
+          "activity_id": "204_CA_3",
+          "activity_title": "Board — Explain Qualifications in Secretarial Audit Report — In Board's Report",
+          "obligation_text": "The Board of Directors, in their report made in terms of sub-section (3) of section 134, shall\nexplain in full any qualification or observation or other remarks made by the company secretary in\npracti",
+          "plain_language_summary": "If the secretarial audit report contains any qualifications, negative observations, or other remarks, the Board of Directors must provide a full expla",
+          "specific_actions": [
+            "1. Review the secretarial audit report for any qualifications, observations, or adverse remarks.",
+            "2. Discuss the remarks at a Board meeting and formulate a response.",
+            "3. Draft a detailed explanation for each remark."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "204_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "204",
+          "_broken": false
+        },
+        {
+          "activity_id": "459_CA_1",
+          "activity_title": "Applicant — Pay prescribed fees with application — On making application",
+          "obligation_text": "Save as otherwise provided in this Act, every application which may be, or is required to be, made to the Central Government or the Tribunal under any provision of this Act— shall be accompanied by su",
+          "plain_language_summary": "Any application made to the Central Government or the National Company Law Tribunal (NCLT) under the Companies Act must include the payment of the fee",
+          "specific_actions": [
+            "1. Identify the specific provision of the Act under which an application is being made.",
+            "2. Determine the prescribed fee for that application, considering the company's class.",
+            "3. Ensure the application is submitted along with the correct fee payment."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "459",
+          "_broken": false
+        },
+        {
+          "activity_id": "8_CA_1",
+          "activity_title": "Section 8 Company — Obtain Central Government Approval for Alteration of MoA/AoA — Prior to alteration",
+          "obligation_text": "A company registered under this section shall not alter the provisions of its memorandum or articles except with the previous approval of the Central Government.",
+          "plain_language_summary": "A company registered under Section 8 (for charitable objects) is prohibited from altering its Memorandum or Articles of Association without first obta",
+          "specific_actions": [
+            "1. Before attempting to alter the Memorandum or Articles, prepare an application for the Central Government's approval.",
+            "2. Submit the application and await the grant of previous approval.",
+            "3. Only after receiving approval, proceed with the procedural steps for alteration (e.g., passing a special resolution)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "8",
+          "_broken": false
+        },
+        {
+          "activity_id": "8_CA_2",
+          "activity_title": "Section 8 Company — Comply with Prescribed Conditions for Conversion — Before converting to another class of company",
+          "obligation_text": "A company registered under this section may convert itself into company of any other kind only after complying with such conditions as may be prescribed.",
+          "plain_language_summary": "A company registered under Section 8 can convert into a different type of company (e.g., a standard private or public company) only after it has fulfi",
+          "specific_actions": [
+            "1. Identify the prescribed rules and conditions for converting a Section 8 company.",
+            "2. Fulfill all procedural and substantive requirements as laid out in the rules.",
+            "3. Prepare and file the necessary forms and applications for conversion."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "8",
+          "_broken": false
+        },
+        {
+          "activity_id": "8_CA_3",
+          "activity_title": "Section 8 Company — Amalgamate Only with another Section 8 Company — During amalgamation",
+          "obligation_text": "A company registered under this section shall amalgamate only with another company registered under this section and having similar objects.",
+          "plain_language_summary": "This rule places a strict limitation on mergers for Section 8 companies. Such a company is only permitted to amalgamate with another company that is a",
+          "specific_actions": [
+            "1. When considering amalgamation, verify that the target company is also registered under Section 8 of the Companies Act, 2013.",
+            "2. Confirm that the objects of the other company are similar to your own.",
+            "3. Do not enter into any scheme of amalgamation with a company that does not meet these two criteria."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "8",
+          "_broken": false
+        },
+        {
+          "activity_id": "153_CA_1",
+          "activity_title": "Individual — Apply for Director Identification Number (DIN) — Before appointment as director",
+          "obligation_text": "Every individual intending to be appointed as director of a company shall make an application for allotment of Director Identification Number to the Central Government in such form and manner and alon",
+          "plain_language_summary": "Any person who wants to become a director of a company must first apply to the Central Government to get a Director Identification Number (DIN). The a",
+          "specific_actions": [
+            "1. Obtain the prescribed application form for DIN allotment.",
+            "2. Fill out the application with all required personal details and documentation.",
+            "3. Pay the prescribed application fees."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "152_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "153",
+          "_broken": false
+        },
+        {
+          "activity_id": "4_CA_1",
+          "activity_title": "Company — State Required Information in Memorandum — At incorporation",
+          "obligation_text": "The memorandum of a company shall state—",
+          "plain_language_summary": "A company's Memorandum of Association is a foundational document that must state several key details at the time of incorporation. This includes the c",
+          "specific_actions": [
+            "1. Draft the Memorandum of Association.",
+            "2. Ensure it includes the company's full name, registered office state, and business objects.",
+            "3. Clearly define member liability and the authorized share capital."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "4",
+          "_broken": false
+        },
+        {
+          "activity_id": "4_CA_2",
+          "activity_title": "Company — Avoid Prohibited Names in Memorandum — At incorporation",
+          "obligation_text": "The name stated in the memorandum shall not—",
+          "plain_language_summary": "A company is prohibited from using a name in its memorandum that is identical or too similar to an existing company's name. Furthermore, the name cann",
+          "specific_actions": [
+            "1. Before finalizing a name, search the MCA database for existing company names.",
+            "2. Avoid names that are phonetically or visually similar to established brands or companies.",
+            "3. Do not choose a name that is offensive, illegal, or otherwise prohibited."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "4",
+          "_broken": false
+        },
+        {
+          "activity_id": "4_CA_3",
+          "activity_title": "Company — Avoid Restricted Words in Name without CG Approval — At incorporation",
+          "obligation_text": "Without prejudice to the provisions of sub-section (2), a company shall not be registered with a name which contains—",
+          "plain_language_summary": "A company cannot be registered with a name that suggests a connection to or patronage from any government body (Central, State, or local) or contains ",
+          "specific_actions": [
+            "1. Review the proposed company name for any words implying government connection (e.g., 'National', 'Union', 'Rashtrapati').",
+            "2. Check the prescribed list of restricted words and expressions.",
+            "3. If such a word is essential, apply to the Central Government for prior approval before attempting to register the name."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "4",
+          "_broken": false
+        },
+        {
+          "activity_id": "4_CA_4",
+          "activity_title": "Company — Use Prescribed Form for Memorandum — At incorporation",
+          "obligation_text": "The memorandum of a company shall be in respective forms specified in Tables A, B, C, D and E in Schedule I as may be applicable to such company.",
+          "plain_language_summary": "The Memorandum of Association for any company must be prepared in the specific format prescribed in Schedule I of the Companies Act. The correct forma",
+          "specific_actions": [
+            "1. Determine the type of company being incorporated (e.g., limited by shares, limited by guarantee).",
+            "2. Locate the corresponding table (A, B, C, D, or E) in Schedule I of the Companies Act, 2013.",
+            "3. Draft the Memorandum of Association strictly following the structure and clauses provided in the applicable table."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "4",
+          "_broken": false
+        },
+        {
+          "activity_id": "455_CA_1",
+          "activity_title": "Dormant Company — Maintain Compliance — Annually",
+          "obligation_text": "A dormant company shall have such minimum number of directors, file such documents and pay such annual fee as may be prescribed to the Registrar to retain its dormant status in the register and may be",
+          "plain_language_summary": "To maintain its status, a dormant company must comply with prescribed requirements, including having a minimum number of directors, filing specific do",
+          "specific_actions": [
+            "1. Ensure the company maintains the minimum number of directors as prescribed.",
+            "2. Prepare and file the necessary documents with the Registrar as required.",
+            "3. Pay the prescribed annual fee to the Registrar to retain dormant status."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "455",
+          "_broken": false
+        },
+        {
+          "activity_id": "385_CA_1",
+          "activity_title": "Foreign Company — Pay fees for document registration — Upon filing",
+          "obligation_text": "There shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed.",
+          "plain_language_summary": "A foreign company must pay the prescribed fee to the Registrar of Companies whenever it registers any document as required under Chapter XXII of the C",
+          "specific_actions": [
+            "1. Identify the document required to be filed under Chapter XXII (Companies Incorporated Outside India).",
+            "2. Determine the prescribed fee applicable for that specific document registration.",
+            "3. Make the payment to the Registrar at the time of filing the document."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "385",
+          "_broken": false
+        },
+        {
+          "activity_id": "248_CA_1",
+          "activity_title": "Company — File Application for Name Removal — After extinguishing liabilities",
+          "obligation_text": "Without prejudice to the provisions of sub-section (1), a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up",
+          "plain_language_summary": "A company can voluntarily apply to the Registrar to have its name removed from the register of companies. Before applying, the company must extinguish",
+          "specific_actions": [
+            "1. Extinguish all existing liabilities of the company.",
+            "2. Pass a special resolution or obtain consent from 75% of members (by paid-up share capital) to approve the name removal.",
+            "3. If regulated by a special Act (e.g., banking, insurance), obtain approval from the specific regulatory body."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "248",
+          "_broken": false
+        },
+        {
+          "activity_id": "248_CA_2",
+          "activity_title": "Company (Regulated) — Obtain Regulatory Approval for Name Removal — Before filing application",
+          "obligation_text": "Provided that in the case of a company regulated under a special Act, approval of the regulatory body constituted or established under that Act shall also be obtained and enclosed with the application",
+          "plain_language_summary": "If a company is regulated under a special law (like banking or insurance), it must get approval from its specific regulatory body before applying to t",
+          "specific_actions": [
+            "1. Identify the specific regulatory body governing the company (e.g., RBI, IRDAI).",
+            "2. Apply to the regulatory body for approval to strike off the company's name.",
+            "3. Obtain the written approval from the regulatory body."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "248_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "248",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "196_CA_1",
+        "196_CA_2",
+        "196_CA_3",
+        "196_CA_4",
+        "196_CA_5",
+        "196_CA_6",
+        "462_CA_1",
+        "462_CA_2",
+        "146_CA_1",
+        "146_CA_2",
+        "125_CA_1",
+        "125_CA_2",
+        "125_CA_3",
+        "125_CA_4",
+        "464_CA_1",
+        "454_CA_1",
+        "91_CA_1",
+        "344_CA_1",
+        "470_CA_1",
+        "458_CA_1",
+        "333_CA_1",
+        "14_CA_1",
+        "14_CA_2",
+        "14_CA_3",
+        "96_CA_1",
+        "96_CA_2",
+        "198_CA_1",
+        "461_CA_1",
+        "252_CA_1",
+        "132_CA_1",
+        "132_CA_2",
+        "238_CA_1",
+        "238_CA_2",
+        "238_CA_3",
+        "3_CA_1",
+        "3_CA_2",
+        "3_CA_3",
+        "3_CA_4",
+        "404_CA_1",
+        "94_CA_1",
+        "94_CA_2",
+        "30_CA_1",
+        "256_CA_1",
+        "463_CA_1",
+        "150_CA_1",
+        "150_CA_2",
+        "18_CA_1",
+        "18_CA_2"
+      ],
+      "_sections_used": [
+        "399",
+        "403",
+        "2",
+        "159",
+        "130",
+        "131",
+        "139",
+        "157",
+        "233",
+        "92",
+        "137",
+        "204",
+        "459",
+        "8",
+        "153",
+        "4",
+        "455",
+        "385",
+        "248"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "2",
+      "rule_title": "For registration of a company whose nominal share capital exceeds Rs",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The above table prescribed for small companies [as defined\nunder section 2(85) of the Act] and one person companies\ndefined under Rule related to Chapter II r/w 2(62) of the Act\nshall be applicable provided the said company shall remain as\nsaid class of company for a period not less than one year from\nits incorporation."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The above table of fee shall be applicable for any such\nintimation to be furnished to the Registrar or any other officer\nor authority under section 159 of the Act, filing of notice of\nappointment of auditors or Secretarial Auditor or Cost Auditor."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The above table of fee and calculation of fee as applicable\nfor increase in authorised capital shall be applicable for revised\ncapital in accordance with sub-section (11) of 233 of the Act,\n(after setting off fee paid by the transferor company on its\nauthorised capital prior to its merger or amalgamation with the\ntransferee company)."
+        },
+        {
+          "subsection_no": "4",
+          "text": "The above table of fee shall be applicable for filing revised\nfinancial statement or board report under section 130 and 131\nof the Act.”[↩]\n\nSecond Amendment Rules, 2018 vide Notification No. G.S.R.\n435(E) dated 7th May, 2018, 07.05.2018, for:\n“B. Following table of additional fees shall be applicable for\ndelays in filing of the forms other than for increase in\nNominal Share Capital\nSl no Period of delays Forms including charge\ndocuments\n01 up to 15 days (sections 93,139 and One time\n157)\n02 More than 15 days and up to 30 days 2 times of normal filing fees\n(Sections 93, 139\nand 157) and up to 30 days in\nremaining forms.\n03 More than 30 days and up to 60 days 4 times of normal filing fees\n04 More than 60 days and up to 90 days 6 times of normal filing fees\n05 More than 90 days and up to 180 days 10 times of normal filing fees\n\n06 More than 180 days and up to 270 12 times of normal filing fees\ndays\nNote:- (1) The additional fee shall also applicable to revised\nfinancial statement or board’s report under sections 130 and\n131 of the Act and secretarial audit report filed by the company\nsecretary in practice under section 204 of the Act.\n(2) The belated filing of documents/forms (including increasing\nin nominal capital and delay caused thereon) which were due\nto be filed whether in Companies Act, 1956 Act or the\nCompanies Act, 2013 Act i.e due for filing prior to notification of\nthese fee rules , the fee applicable at the time of actual filing\nshall be applicable.\n(3) Delay beyond 270 days, the second proviso to sub-section (1)\nof section 403 of the Act may be referred.“.[↩]\n\nAmendment Rules, 2022 vide Notification No. G.S.R. 12(E) dated\n11th January, 2022, w.e.f. 01.07.2022, for:\n“B. Following Table of additional fee shall be applicable for\ndelay in filing of forms other than for increase in Nominal\nShare Capital or forms under section 92/137 of the Act.\nTABLE\nSl. No. Period of delays *[Forms excluding charge documents]\n01 upto 15 days (sections 139 and 157) One time\n02 More than 15 days and upto 30 days 2 times of normal filing fees\n(Sections 139 and 157) and upto 30 days in\nremaining forms.\n03 More than 30 days and upto 60 days 4 times of normal filing fees\n04 More than 60 days and upto 90 days 6 times of normal filing fees\n05 More than 90 days and upto 180 days 10 times of normal filing fees\n06 Beyond 180 days 12 times of normal filing fees\nNote.- The belated filing of documents/forms (including\nincreasing in nominal capital and delay caused thereon) which\nwere due to be filed whether in Companies Act, 1956 Act or the\nCompanies Act, 2013 Act i.e due for filing prior to notification of\n\nthese fee rules , the fee payable at the time of actual filing shall\nbe applicable.\n*Substituted by the Companies (Registration Offices and Fees)\nThird Amendment Rules, 2019 vide Notification No. G.S.R.\n340(E) dated 30th April, 2019, w.e.f. 30.04.2019, for the heading\n“Forms including charge documents“.”[↩]\n\nSecond Amendment Rules, 2018 vide Notification No. G.S.R.\n435(E) dated 7th May, 2018, 07.05.2018.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 340(E)\ndated 30th April, 2019, w.e.f. 30.04.2019.[↩]\n\nSecond Amendment Rules, 2016 vide Notification No. G.S.R.\n1049(E) dated 7th November, 2016, w.e.f. 07.11.2016, for the\nwords “Application for allotment of Director Identification\nNumber (DIN) under section 153 of the Act“.[↩]\n\nAmendment Rules, 2018 vide Notification No. G.S.R. 616(E)\ndated 5th July, 2018 , w.e.f. 10.07.2018.[↩]\n\nFourth Amendment Rules, 2019 vide Notification No. G.S.R.\n527(E) dated 25th July, 2019, w.e.f. 25.07.2019, for the item VII:\n“VII. FEE FOR FILING e- Form DIR-3 KYC under rule 12A of\nthe Companies (Appointment and Qualification of\nDirectors) Rules, 2014.\ni) Fee payable till the 30th April of every ——\nfinancial year in respect of e-form DIR-3\nKYC as at the 31st March of immediate\nprevious year.\nii) Fee payable (in delayed case). Rs. 5000\n1 2\nNote : [ [During the financial year (2018-2019), fee of rupees\nfive hundred shall be payable from 21.09.2018 to 05.10.2018\nand fee of rupees five thousand shall be payable on or after\n\n06.10.2018.]]”\nReference:\n\nFees) Fourth Amendment Rules, 2018 vide Notification No.\nG.S.R. 797(E) dated 21st August, 2018, w.e.f. 21.08.2018, for\nwords “For the current financial (2018-2019), no fee shall be\nchargeable till the 31st August, 2018 and fee of Rs.5000 shall\nbe payable on or after the 1st September, 2018.“.\n\nFees) Fifth Amendment Rules, 2018 vide Notification No.\nG.S.R. 905(E) dated 20th September, 2018, w.e.f. 20.09.2018,\nfor the words “For the current financial (2018-2019), no fee\nshall be chargeable till the 15th September, 2018 and fee of\nRs.5000 shall be payable on or after the 16th September,\n2018.“.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R.-749(E)\ndated 30th September, 2019, w.e.f. 30.09.2019.[↩]\n\nAmendment Rules, 2019 vide Notification No. G.S.R. 143(E)\ndated 21st February, 2019, w.e.f. 25.02.2019.[↩]\n\nSecond Amendment Rules, 2019 vide Notification No. G.S.R.\n329(E) dated 25th April, 2019, w.e.f. 25.04.2019, for the words\n“(i) Fee payable till 25.04.2019 on e -form ACTIVE”.[↩]"
+        }
+      ],
+      "provisos": [
+        "Provided that where the additional fees, regulated according to the amount of the nominal capital of a company, exceeds a sum of rupees two crore and fifty lakh, the total amount of additional fees payable for the registration of such company shall not, in any case, exceed rupees two crore and fifty lakhs. 3. For filing a notice of any increase in the nominal share capital of a company, the difference between the fees payable on the increased share capital on the date of filing the notice for the registration of a company and the fees payable on existing authorized capital, at the rates prevailing on the date of filing the notice.",
+        "Provided that no company shall be liable to pay on the whole a greater fee than Rs. 10,000 in respect of its number of members, taking into account the fee paid on the first registration of the company. 12. For registration of any existing company except such companies as are by this Act exempted from payment of fees in respect of registration under this Act, the same fee as is charged for registering a new company. 13. For filing or registering any document by this Act 200 required or authorized to be filed or registered with the Registrar. 14. For making a record of or registering any fact by 200 this Act required or authorized to be recorded or registered by the Registrar. (1) The above table prescribed for small companies [as defined under section 2(85) of the Act] and one person companies defined under Rule related to Chapter II r/w 2(62) of the Act shall be applicable provided the said company shall remain as said class of company for a period not less than one year from its incorporation."
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "2",
+          "159",
+          "130",
+          "131",
+          "93",
+          "204",
+          "403",
+          "139",
+          "157",
+          "153"
+        ],
+        "form_references": [
+          "DIR-3",
+          "ACTIVE"
+        ],
+        "fee_schedule": [
+          {
+            "amount_text": "04",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "05",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          },
+          {
+            "amount_text": "06",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          }
+        ],
+        "compliance_signals": [
+          "payable for the registration of such company shall",
+          "shall be applicable provided the said company shall remain as",
+          "(2) The above table of fee shall be applicable for any such",
+          "for increase in authorised capital shall be applicable for revised",
+          "(4) The above table of fee shall be applicable for filing revised",
+          "“B. Following table of additional fees shall be applicable for",
+          "Note:- (1) The additional fee shall also applicable to revised",
+          "“B. Following Table of additional fee shall be applicable for",
+          "these fee rules , the fee payable at the time of actual filing shall",
+          "five hundred shall be payable from 21.09.2018 to 05.10.2018",
+          "and fee of rupees five thousand shall be payable on or after",
+          "words “For the current financial (2018-2019), no fee shall be",
+          "chargeable till the 31st August, 2018 and fee of Rs.5000 shall",
+          "shall be chargeable till the 15th September, 2018 and fee of",
+          "Rs.5000 shall be payable on or after the 16th September,"
+        ],
+        "penalties": [
+          "Provided that no company shall be liable to pay on"
+        ],
+        "provisos": [
+          "Provided that where the additional fees, regulated according to the amount of the nominal capital of a company, exceeds a sum of rupees two crore and fifty lakh, the total amount of additional fees payable for the registration of such company shall not, in any case, exceed rupees two crore and fifty lakhs. 3. For filing a notice of any increase in the nominal share capital of a company, the difference between the fees payable on the increased share capital on the date of filing the notice for the registration of a company and the fees payable on existing authorized capital, at the rates prevailing on the date of filing the notice.",
+          "Provided that no company shall be liable to pay on the whole a greater fee than Rs. 10,000 in respect of its number of members, taking into account the fee paid on the first registration of the company. 12. For registration of any existing company except such companies as are by this Act exempted from payment of fees in respect of registration under this Act, the same fee as is charged for registering a new company. 13. For filing or registering any document by this Act 200 required or authorized to be filed or registered with the Registrar. 14. For making a record of or registering any fact by 200 this Act required or authorized to be recorded or registered by the Registrar. (1) The above table prescribed for small companies [as defined under section 2(85) of the Act] and one person companies defined under Rule related to Chapter II r/w 2(62) of the Act shall be applicable provided the said company shall remain as said class of company for a period not less than one year from its incorporation."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "2_CA_1",
+          "activity_title": "Holding Company — Comply with prescribed limits on layers of subsidiaries — Ongoing",
+          "obligation_text": "Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.",
+          "plain_language_summary": "Prescribed classes of holding companies are prohibited from having more layers of subsidiaries than the number specified in the rules. This is a conti",
+          "specific_actions": [
+            "1. Identify if the company is a holding company of a class specified in the rules.",
+            "2. Determine the number of subsidiary layers the company currently has.",
+            "3. Ensure the number of layers does not exceed the maximum number prescribed by the Central Government."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "2_CA_2",
+          "activity_title": "Company — Align financial year to March 31st — Within two years of Act's commencement",
+          "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions ",
+          "plain_language_summary": "Any company or body corporate that existed when the Companies Act, 2013 came into force was required to align its financial year to end on March 31st.",
+          "specific_actions": [
+            "1. Determine the company's financial year-end date at the time the Companies Act, 2013 commenced.",
+            "2. If the financial year did not end on March 31st, take necessary steps to change it.",
+            "3. Ensure this change was completed within the two-year transition period allowed by the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "2",
+          "_broken": false
+        },
+        {
+          "activity_id": "130_CA_1",
+          "activity_title": "Company — Prohibition on Re-opening Accounts or Recasting Financials — Ongoing",
+          "obligation_text": "A company shall not re-open its books of account and not recast its financial statements, unless an application in this regard is made by the Central Government, the Income-tax authorities, the Securi",
+          "plain_language_summary": "A company is strictly prohibited from reopening its books of account or recasting its financial statements. This can only be done if specific authorit",
+          "specific_actions": [
+            "1. Treat all finalized and adopted financial statements as final.",
+            "2. Do not alter or re-open books of account for any past period.",
+            "3. Only consider reopening accounts upon receiving a formal order from a competent court or the NCLT."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "130",
+          "_broken": false
+        },
+        {
+          "activity_id": "131_CA_1",
+          "activity_title": "Company — File Tribunal Order for Voluntary Revision with Registrar — Event-based",
+          "obligation_text": "If it appears to the directors of a company that— (a) the financial statement of the company; or (b) the report of the Board, do not comply with the provisions of section 129 or section 134 they may p",
+          "plain_language_summary": "If a company's directors decide to voluntarily revise financial statements or the Board's report from the last three years due to non-compliance, they",
+          "specific_actions": [
+            "1. Identify non-compliance in financial statements (Sec 129) or Board's report (Sec 134) for a prior year.",
+            "2. Apply to the NCLT for approval to revise the documents.",
+            "3. Upon receiving the approval order from the NCLT, file a copy of this order with the Registrar."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "131",
+          "_broken": false
+        },
+        {
+          "activity_id": "131_CA_2",
+          "activity_title": "Board — Disclose Reasons for Revision in Board's Report — Yearly",
+          "obligation_text": "Provided also that the detailed reasons for revision of such financial statement or report shall also be disclosed in the Board's report in the relevant financial year in which such revision is being ",
+          "plain_language_summary": "When a company revises a previous financial statement or Board's report, the directors must include the detailed reasons for that revision in the Boar",
+          "specific_actions": [
+            "1. Prepare the revised financial statement or report as per the Tribunal's order.",
+            "2. Draft a section for the current year's Board's report explaining in detail why the revision was necessary.",
+            "3. Ensure this disclosure is included in the final Board's report that is approved and circulated."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "131_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "131",
+          "_broken": false
+        },
+        {
+          "activity_id": "93_CA_1",
+          "activity_title": "Listed Company — File Return on Change in Promoter/Top 10 Shareholder Stake — Within 15 days",
+          "obligation_text": "Every listed company shall file a return in the prescribed form with the Registrar with respect to change in the number of shares held by promoters and top ten shareholders of such company, within fif",
+          "plain_language_summary": "Every listed company must file a return with the Registrar of Companies whenever there is a change in the shareholding of its promoters or its top ten",
+          "specific_actions": [
+            "1. Monitor changes in the shareholding of promoters and the top ten shareholders.",
+            "2. Upon detecting a change, note the date of the change.",
+            "3. Prepare the specified return in the prescribed form detailing the change."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "93",
+          "_broken": false
+        },
+        {
+          "activity_id": "204_CA_1",
+          "activity_title": "Company — Annex Secretarial Audit Report to Board's Report — Annually",
+          "obligation_text": "Every listed company and a company belonging\nto other class of companies as may be prescribed shall annex with its Board‘s report made in terms of\nsub-section (3) of section 134, a secretarial audit r",
+          "plain_language_summary": "Every listed company and other prescribed classes of companies must attach a secretarial audit report to their annual Board's report. This audit must ",
+          "specific_actions": [
+            "1. Appoint a Company Secretary in Practice to conduct the secretarial audit for the financial year.",
+            "2. Provide all necessary assistance and records to the auditor (as per 204_CA_2).",
+            "3. Obtain the signed secretarial audit report from the Company Secretary in Practice."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "204",
+          "_broken": false
+        },
+        {
+          "activity_id": "204_CA_2",
+          "activity_title": "Company — Provide Assistance to Secretarial Auditor — During Audit",
+          "obligation_text": "It shall be the duty of the company to give all assistance and facilities to the company secretary in\npractice, for auditing the secretarial and related records of the company.",
+          "plain_language_summary": "It is the company's duty to provide the practicing Company Secretary with all necessary help, facilities, and access to records required to conduct th",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the secretarial auditor.",
+            "2. Provide timely access to statutory registers, minute books, filings, and other requested documents.",
+            "3. Make relevant officers and directors available for explanations and clarifications."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "204_CA_1"
+          ],
+          "form_reference": null,
+          "section_no": "204",
+          "_broken": false
+        },
+        {
+          "activity_id": "204_CA_3",
+          "activity_title": "Board — Explain Qualifications in Secretarial Audit Report — In Board's Report",
+          "obligation_text": "The Board of Directors, in their report made in terms of sub-section (3) of section 134, shall\nexplain in full any qualification or observation or other remarks made by the company secretary in\npracti",
+          "plain_language_summary": "If the secretarial audit report contains any qualifications, negative observations, or other remarks, the Board of Directors must provide a full expla",
+          "specific_actions": [
+            "1. Review the secretarial audit report for any qualifications, observations, or adverse remarks.",
+            "2. Discuss the remarks at a Board meeting and formulate a response.",
+            "3. Draft a detailed explanation for each remark."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "periodic",
+          "frequency": "yearly",
+          "event_type": "scheduled",
+          "depends_on": [
+            "204_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "204",
+          "_broken": false
+        },
+        {
+          "activity_id": "403_CA_1",
+          "activity_title": "Company — Submit/File/Register Documents with Fee — Within specified time",
+          "obligation_text": "Any document, required to be submitted, filed, registered or recorded, or any fact or information required or authorised to be registered under this Act, shall be submitted, filed, registered or recor",
+          "plain_language_summary": "All documents, facts, or information required to be filed or registered under the Companies Act must be submitted within the specific timeframe mandat",
+          "specific_actions": [
+            "1. Identify the specific provision requiring a document to be filed or registered.",
+            "2. Determine the deadline for filing as specified in that provision.",
+            "3. Prepare and submit the document along with the prescribed fee before the deadline."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "403",
+          "_broken": false
+        },
+        {
+          "activity_id": "153_CA_1",
+          "activity_title": "Individual — Apply for Director Identification Number (DIN) — Before appointment as director",
+          "obligation_text": "Every individual intending to be appointed as director of a company shall make an application for allotment of Director Identification Number to the Central Government in such form and manner and alon",
+          "plain_language_summary": "Any person who wants to become a director of a company must first apply to the Central Government to get a Director Identification Number (DIN). The a",
+          "specific_actions": [
+            "1. Obtain the prescribed application form for DIN allotment.",
+            "2. Fill out the application with all required personal details and documentation.",
+            "3. Pay the prescribed application fees."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "152_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "153",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "196_CA_1",
+        "196_CA_2",
+        "196_CA_3",
+        "196_CA_4",
+        "196_CA_5",
+        "196_CA_6",
+        "61_CA_1",
+        "146_CA_1",
+        "146_CA_2",
+        "125_CA_1",
+        "125_CA_2",
+        "125_CA_3",
+        "125_CA_4",
+        "65_CA_1",
+        "65_CA_2",
+        "63_CA_1",
+        "63_CA_2",
+        "63_CA_3",
+        "198_CA_1",
+        "132_CA_1",
+        "132_CA_2",
+        "404_CA_1",
+        "58_CA_1",
+        "58_CA_2",
+        "150_CA_1",
+        "150_CA_2"
+      ],
+      "_sections_used": [
+        "2",
+        "159",
+        "130",
+        "131",
+        "93",
+        "204",
+        "403",
+        "139",
+        "157",
+        "153"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

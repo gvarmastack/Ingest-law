@@ -1,0 +1,57 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R145",
+  "rule_no": "145",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Give Notice of Examination — At least 7 days before examination date",
+    "action_type": "shall give notice thereof to the creditors and contributories of the company by advertisement in Form WIN 65",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator in a winding up process where an examination is ordered by the Tribunal.",
+    "deadline_text": "Not less than seven clear days before the date fixed for the examination",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "date fixed for the examination",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 65",
+      "filing_mode": null
+    },
+    "events": "Tribunal fixes a date for an examination during winding up proceedings.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Tribunal must have first made an order directing an examination and fixed a date for it. ENABLES: This notice informs creditors, contributories, and the person to be examined, allowing the examination to proceed as scheduled.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Where the examination is adjourned, it shall not be necessary to advertise the adjournment or serve notice thereof unless otherwise ordered by the Tribunal."
+    ],
+    "obligation_text": "Not less than seven clear days before the date fixed for the examination, the Company Liquidator shall give notice thereof to the creditors and contributories of the company by advertisement in Form WIN 65 in such newspapers as the Tribunal shall direct, and shall within the same period, serve, either personally or by registered post or by speed post, on the person or persons to be examined, a notice in Form WIN 66 of the date and hour fixed for the examination and the officer before whom it is to be held, together with a copy of the order directing the examination...",
+    "plain_language_summary": "At least 7 days before a scheduled examination, the Company Liquidator must notify creditors and contributories by advertising in Form WIN 65 in a newspaper directed by the Tribunal. Within the same timeframe, the Liquidator must also serve a notice in Form WIN 66 to the person being examined, including the examination details and a copy of the Tribunal's order.",
+    "specific_actions": [
+      "1. Identify the date fixed by the Tribunal for the examination.",
+      "2. At least 7 days before the examination date, publish an advertisement in Form WIN 65 in the newspaper(s) directed by the Tribunal to notify creditors and contributories.",
+      "3. Within the same 7-day pre-examination period, prepare a notice in Form WIN 66 for the person(s) to be examined.",
+      "4. Serve the Form WIN 66 notice, along with a copy of the Tribunal's order for examination, to the person(s) either personally, by registered post, or by speed post."
+    ],
+    "source": "rules",
+    "source_rule": "145",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

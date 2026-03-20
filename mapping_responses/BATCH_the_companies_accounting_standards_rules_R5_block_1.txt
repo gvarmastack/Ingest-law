@@ -1,0 +1,66 @@
+```json
+{
+  "batch_id": "the_companies_accounting_standards_rules_R5",
+  "rule_no": "5",
+  "document": "The Companies (Accounting Standards) Rules, 2021",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Disclose SMC Status and Compliance in Financial Statements — Annually",
+    "action_type": "shall disclose (by way of a note to its financial statements) the fact that it is an SMC and has complied with the Accounting Standards insofar as they are applicable to an SMC",
+    "compliance_type": "periodic",
+    "obligated_party": "company",
+    "applicable_to": "A Small and Medium Sized Company (SMC) which does not disclose certain information pursuant to the exemptions or relaxations given to it.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "annual",
+    "schedule_anchor": "Preparation of financial statements",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company qualifies as an SMC and avails exemptions or relaxations in Accounting Standards.",
+    "event_type": "scheduled",
+    "depends_on_rules": [
+      "rule_3"
+    ],
+    "depends_on_act_sections": [
+      "133"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must first qualify as a Small and Medium Sized Company (SMC) as defined in the rules and be applying Accounting Standards under Section 133. ENABLES: This disclosure justifies the application of exemptions or relaxations available to an SMC in the financial statements.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "If an SMC opts not to avail of the exemptions or relaxations available to an SMC in respect of any but not all of the Accounting Standards, it shall disclose the standard(s) in respect of which it has availed the exemption or relaxation."
+    ],
+    "obligation_text": "the SMC which does not disclose certain information pursuant to the exemptions or relaxations given to it shall disclose (by way of a note to its financial statements) the fact that it is an SMC and has complied with the Accounting Standards insofar as they are applicable to an SMC on the following lines:\n“The Company is a Small and Medium Sized Company (SMC) as defined in the Companies (Accounting Standards) Rules, 2021 notified under the Companies Act, 2013. Accordingly, the Company has complied with the Accounting Standards as applicable to a Small and Medium Sized Company.”",
+    "plain_language_summary": "If a company is a Small and Medium Sized Company (SMC) and takes advantage of accounting standard exemptions, it must add a note to its financial statements declaring its SMC status and confirming it has followed the applicable standards for SMCs.",
+    "specific_actions": [
+      "1. Determine if the company qualifies as a Small and Medium Sized Company (SMC) under the rules.",
+      "2. Identify any exemptions or relaxations from Accounting Standards being availed of due to SMC status.",
+      "3. Draft a note for inclusion in the financial statements stating that the company is an SMC and has complied with the applicable Accounting Standards.",
+      "4. If only partial exemptions are used, disclose which specific standards have had exemptions or relaxations applied.",
+      "5. Include the drafted note within the notes to the annual financial statements."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Companies (Accounting Standards) Rules, 2021",
+    "authorising_section": "133",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

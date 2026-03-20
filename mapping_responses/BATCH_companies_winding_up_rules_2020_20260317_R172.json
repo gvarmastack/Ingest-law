@@ -1,0 +1,57 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R172",
+  "rule_no": "172",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_40",
+    "activity_title": "Company Liquidator — Send Notice of Return to Contributories — When authorised to make a return",
+    "action_type": "shall send a notice of return to each contributory by registered or speed post and electronic mode if any in Form WIN 93",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator authorised to make a return to contributories",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Tribunal order authorising return to contributories",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 93",
+      "filing_mode": "both"
+    },
+    "events": "Tribunal authorises the Company Liquidator to make a return to contributories.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A Tribunal order authorising the Company Liquidator to make a return to contributories. The liquidator must also have prepared a schedule of contributories in Form WIN 92. ENABLES: This notice informs contributories that a return of capital is being made.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "the Company Liquidator shall send a notice of return to each contributory by registered or speed post and electronic mode if any in Form WIN 93.",
+    "plain_language_summary": "When a Tribunal authorises a Company Liquidator to return capital to contributories, the Liquidator must send a notice of this return to each contributory. This notice must be in Form WIN 93 and sent via registered/speed post and electronically if possible.",
+    "specific_actions": [
+      "1. Obtain the Tribunal order authorising the return of capital to contributories.",
+      "2. Prepare the schedule of contributories in Form WIN 92 as an appendix to the order.",
+      "3. Prepare the notice of return for each contributory using Form WIN 93.",
+      "4. Send the Form WIN 93 notice to each contributory via registered or speed post.",
+      "5. Send the Form WIN 93 notice to each contributory via electronic mode, if available."
+    ],
+    "source": "rules",
+    "source_rule": "172",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a Tribunal authorises a Company Liquidator to return capital to contributories, the Liquidator must send a notice of this return to each contributory. This notice must be in Form WIN 93 and sent via registered/speed post and electronically if possible."
+}

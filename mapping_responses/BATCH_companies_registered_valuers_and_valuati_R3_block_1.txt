@@ -1,0 +1,76 @@
+```json
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R3",
+  "rule_no": "3",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Meet Eligibility Criteria for Registration as a Valuer — Before applying for registration",
+    "action_type": "shall be eligible to be a registered valuer if he- (a) is a valuer member of a registered valuers organisation; (b) is recommended by the registered valuers organisation... (c) has passed the valuation examination... (d) possesses the qualifications and experience...",
+    "compliance_type": "ongoing",
+    "obligated_party": "individual",
+    "applicable_to": "A person seeking to be a registered valuer",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Maintaining eligibility to act as a registered valuer or applying for registration.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_4",
+      "rule_5",
+      "rule_6"
+    ],
+    "depends_on_act_sections": [
+      "271J"
+    ],
+    "enables_rules": [
+      "rule_6"
+    ],
+    "dependency_explanation": "REQUIRES: Possession of qualifications and experience (Rule 4) and passing the valuation examination (Rule 5). ENABLES: This eligibility is a prerequisite for making an application for registration under Rule 6.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that if a person has been convicted of any offence and sentenced in respect thereof to imprisonment for a period of seven years or more, he shall not be eligible to be registered;",
+      "Provided that it shall not be a member of more than one such registered valuers organisation at a given point of time:",
+      "Provided further that the partnership entity or company, already registered as valuers, on the date of commencement of the Companies (Registered Valuers and Valuation) Amendment Rules, 2022, shall comply within six months of such commencement with the conditions specified under this clause.]"
+    ],
+    "obligation_text": "(1) A person shall be eligible to be a registered valuer if he-\n    (a) is a valuer member of a registered valuers organisation;\n    (b) is recommended by the registered valuers organisation of which he is a valuer member for registration as a valuer;\n    (c) has passed the valuation examination under rule 5 within three years preceding the date of making an application for registration under rule 6;\n    (d) possesses the qualifications and experience as specified in rule 4;\n    (e) is not a minor;\n    (f) has not been declared to be of unsound mind;\n    (g) is not an undischarged bankrupt, or has not applied to be adjudicated as a bankrupt;\n    (h) is a person resident in India;\n    (i) has not been convicted by any competent court for an offence punishable with imprisonment for a term exceeding six months or for an offence involving moral turpitude, and a period of five years has not elapsed from the date of expiry of the sentence:\n    (j) has not been levied a penalty under section 271J of Income-tax Act, 1961 (43 of 1961) and time limit for filing appeal before Commissioner of Income-tax (Appeals) or Income-tax Appellate Tribunal, as the case may be has expired, or such penalty has been confirmed by Income-tax Appellate Tribunal, and five years have not elapsed after levy of such penalty; and\n    (k) is a fit and proper person",
+    "plain_language_summary": "To be eligible for registration as a valuer, an individual must meet several conditions. These include being a member of a Registered Valuers Organisation (RVO), being recommended by that RVO, passing the valuation exam (Rule 5) within the last three years, and having the required qualifications (Rule 4). The person must also be a resident of India, mentally sound, not bankrupt, and have a clean legal record regarding specific criminal convictions and income tax penalties.",
+    "specific_actions": [
+      "1. Become a valuer member of a Registered Valuers Organisation (RVO).",
+      "2. Obtain a recommendation from the RVO for registration.",
+      "3. Pass the valuation examination as specified under Rule 5 within three years before applying for registration.",
+      "4. Ensure possession of the qualifications and experience specified in Rule 4.",
+      "5. Confirm status as a person resident in India.",
+      "6. Verify absence of disqualifications such as being a minor, of unsound mind, an undischarged bankrupt, or having certain criminal convictions or income tax penalties."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,518 @@
+```json
+{
+  "batch_id": "BATCH_026_A",
+  "batch_no": 26.1,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "128",
+      "compliance_activities": [
+        {
+          "activity_id": "128_CA_1",
+          "activity_title": "Company — Prepare and Keep Books of Account — Every financial year",
+          "action_type": "shall prepare and keep at its registered office books of account and other relevant books and papers and financial statement for every financial year which give a true and fair view of the state of the affairs of the company, including that of its branch office or offices, if any, and explain the transactions effected both at the registered office and its branches and such books shall be kept on accrual basis and according to the double entry system of accounting",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "every financial year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "134_CA_1",
+            "128_CA_4"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every company shall prepare and keep at its registered office books of account and other relevant books and papers and financial statement for every financial year which give a true and fair view of the state of the affairs of the company, including that of its branch office or offices, if any, and explain the transactions effected both at the registered office and its branches and such books shall be kept on accrual basis and according to the double entry system of accounting:",
+          "plain_language_summary": "Every company is required to prepare and maintain its books of account, other relevant records, and financial statements for each financial year. These records must provide a true and fair view of the company's financial state, be kept on an accrual basis using the double-entry system, and are to be maintained at the company's registered office.",
+          "specific_actions": [
+            "1. Ensure all financial transactions for the year are recorded.",
+            "2. Prepare books of account and financial statements that give a true and fair view.",
+            "3. Maintain these records on an accrual basis and using the double-entry accounting system.",
+            "4. Keep the prepared books and records at the company's registered office unless the Board decides otherwise."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the financial year. ENABLES: This activity is a foundational step for preparing the Board's Report (Section 134) and making the books available for director inspection (128_CA_4)."
+        },
+        {
+          "activity_id": "128_CA_2",
+          "activity_title": "Company — File Notice of Alternate Location for Books of Account — Within 7 days of Board decision",
+          "action_type": "shall, within seven days thereof, file with the Registrar a notice in writing giving the full address of that other place",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within seven days thereof",
+          "deadline_days": 7,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "where such a decision is taken",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that all or any of the books of account aforesaid and other relevant papers may be kept at such other place in India as the Board of Directors may decide and where such a decision is taken, the company shall, within seven days thereof, file with the Registrar a notice in writing giving the full address of that other place:",
+          "plain_language_summary": "If the Board of Directors decides to keep the company's books of account at a location other than the registered office, the company must inform the Registrar of Companies. This notification must be filed in writing within seven days of the Board's decision and must include the full address of the new location.",
+          "specific_actions": [
+            "1. Document the Board of Directors' resolution to keep books of account at an alternate address.",
+            "2. Within 7 days of the resolution, prepare a notice for the Registrar.",
+            "3. File the notice with the Registrar, providing the complete address of the alternate location."
+          ],
+          "dependency_explanation": "REQUIRES: A formal decision by the Board of Directors to maintain accounting records at a location other than the registered office. ENABLES: Legal maintenance of books at an alternate location."
+        },
+        {
+          "activity_id": "128_CA_3",
+          "activity_title": "Company — Keep Books of Account in Electronic Mode — As prescribed",
+          "action_type": "may keep such books of account or other relevant papers in electronic mode in such manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "Provided further that the company may keep such books of account or other relevant papers in electronic mode in such manner as may be prescribed.",
+          "plain_language_summary": "A company has the option to maintain its books of account and other relevant documents in an electronic format. If it chooses to do so, it must follow the specific manner and procedures prescribed by the rules.",
+          "specific_actions": [
+            "1. Decide whether to maintain books in electronic form.",
+            "2. If yes, identify and implement the systems and procedures required by the prescribed rules.",
+            "3. Ensure the electronic records are secure, accessible, and maintained as required."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "128_CA_4",
+          "activity_title": "Company — Make Books of Account Open for Director Inspection — During business hours",
+          "action_type": "shall be open for inspection at the registered office of the company or at such other place in India by any director during business hours",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The books of account and other books and papers maintained by the company within India",
+          "deadline_text": "during business hours",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "128_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the inspection in respect of any subsidiary of the company shall be done only by the person authorised in this behalf by a resolution of the Board of Directors."
+          ],
+          "obligation_text": "The books of account and other books and papers maintained by the company within India shall be open for inspection at the registered office of the company or at such other place in India by any director during business hours, and in the case of financial information, if any, maintained outside the country, copies of such financial information shall be maintained and produced for inspection by any director subject to such conditions as may be prescribed:",
+          "plain_language_summary": "A company must make its books of account and other records available for inspection by any of its directors. This inspection must be permitted during business hours at the location where the books are kept. For financial information maintained abroad, copies must be made available for inspection in India.",
+          "specific_actions": [
+            "1. Ensure books of account are accessible at the registered office or other notified location.",
+            "2. Establish a process to facilitate director requests for inspection during business hours.",
+            "3. If financial data is held overseas, ensure copies are available in India for director inspection.",
+            "4. For subsidiary inspection, ensure the inspecting person is authorized by a Board resolution."
+          ],
+          "dependency_explanation": "REQUIRES: The books of account must be prepared and kept (128_CA_1). ENABLES: Directors to fulfill their fiduciary duties by examining the company's financial records."
+        },
+        {
+          "activity_id": "128_CA_5",
+          "activity_title": "Company — Preserve Books of Account — For at least 8 preceding financial years",
+          "action_type": "shall be kept in good order",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The books of account of every company relating to a period of not less than eight financial years immediately preceding a financial year, or where the company had been in existence for a period less than eight years, in respect of all the preceding years together with the vouchers relevant to any entry in such books of account",
+          "deadline_text": "not less than eight financial years",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that where an investigation has been ordered in respect of the company under Chapter XIV, the Central Government may direct that the books of account may be kept for such longer period as it may deem fit."
+          ],
+          "obligation_text": "The books of account of every company relating to a period of not less than eight financial years immediately preceding a financial year, or where the company had been in existence for a period less than eight years, in respect of all the preceding years together with the vouchers relevant to any entry in such books of account shall be kept in good order:",
+          "plain_language_summary": "Every company must preserve its books of account and related vouchers in good condition for a minimum of eight financial years. If the company has existed for less than eight years, it must keep records for all its preceding years. This period can be extended by the Central Government if an investigation is ordered.",
+          "specific_actions": [
+            "1. At the end of each financial year, ensure the records for the past eight years are complete and in good order.",
+            "2. Implement a record retention policy to preserve books and vouchers for the mandated period.",
+            "3. If an investigation is ordered, comply with any Central Government direction to retain records for a longer period."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 1,
+          "activity_id": "128_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "128_SE_1",
+          "event_name": "Financial Year End",
+          "category": "Financial Year Close",
+          "calendar_anchor": "Close of every financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "for every financial year",
+          "linked_activity_id": "128_CA_1"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "128_UE_1",
+          "trigger": "Board decision to change location of books of account",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "where such a decision is taken",
+          "linked_activity_id": "128_CA_2",
+          "response_window": "within seven days thereof"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "128_PEN_1",
+          "related_activity_id": "128_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If the managing director, the whole-time director in charge of finance, the Chief Financial Officer or any other person of a company charged by the Board with the duty of complying with the provisions of this section, contravenes such provisions, such managing director, whole-time director in charge of finance, Chief Financial officer or such other person of the company shall be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees or with both.",
+          "penalty_summary": "The responsible personnel (MD, WTD-Finance, CFO, or other charged person) face imprisonment up to 1 year, a fine between ₹50,000 and ₹5,00,000, or both for non-compliance."
+        }
+      ]
+    },
+    {
+      "section_no": "135",
+      "compliance_activities": [
+        {
+          "activity_id": "135_CA_1",
+          "activity_title": "Company — Constitute a Corporate Social Responsibility Committee — Upon meeting financial thresholds",
+          "action_type": "shall constitute a Corporate Social Responsibility Committee of the Board consisting of three or more directors, out of which at least one director shall be an independent director",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every company having net worth of rupees five hundred crore or more, or turnover of rupees one thousand crore or more or a net profit of rupees five crore or more during any financial year",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "during any financial year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "135_CA_2",
+            "135_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company having net worth of rupees five hundred crore or more, or turnover of rupees one thousand crore or more or a net profit of rupees five crore or more during any financial year shall constitute a Corporate Social Responsibility Committee of the Board consisting of three or more directors, out of which at least one director shall be an independent director.",
+          "plain_language_summary": "Companies meeting specific financial thresholds (net worth ≥ ₹500 Cr, turnover ≥ ₹1000 Cr, or net profit ≥ ₹5 Cr in any financial year) must form a Corporate Social Responsibility (CSR) Committee. This committee must consist of at least three directors, with at least one being an independent director.",
+          "specific_actions": [
+            "1. Monitor net worth, turnover, and net profit at the end of each financial year.",
+            "2. If any threshold is met, the Board must pass a resolution to constitute a CSR Committee.",
+            "3. Appoint at least three directors to the committee, ensuring at least one is an independent director.",
+            "4. Document the constitution of the committee in the Board minutes."
+          ],
+          "dependency_explanation": "REQUIRES: The company's financials must meet one of the specified thresholds in a given financial year. ENABLES: The CSR Committee can then be formed to formulate policy (135_CA_3) and the Board can disclose its composition (135_CA_2)."
+        },
+        {
+          "activity_id": "135_CA_2",
+          "activity_title": "Board — Disclose CSR Committee Composition in Board's Report — Yearly",
+          "action_type": "shall disclose the composition of the Corporate Social Responsibility Committee",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Board's report under sub-section (3) of section 134",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "135_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Board's report under sub-section (3) of section 134 shall disclose the composition of the Corporate Social Responsibility Committee.",
+          "plain_language_summary": "The Board of Directors is required to include details about the composition of its Corporate Social Responsibility (CSR) Committee in the annual Board's Report. This disclosure is mandatory for all companies that are required to have a CSR committee.",
+          "specific_actions": [
+            "1. When preparing the annual Board's Report, create a section detailing the CSR Committee.",
+            "2. List the names and designations of all members of the CSR Committee.",
+            "3. Ensure this disclosure is included in the final Board's Report that is approved and circulated."
+          ],
+          "dependency_explanation": "REQUIRES: A CSR Committee must have been constituted (135_CA_1) and the Board's Report must be under preparation (134_CA_1). ENABLES: Fulfills a key disclosure requirement for the annual report."
+        },
+        {
+          "activity_id": "135_CA_3",
+          "activity_title": "CSR Committee — Formulate and Recommend CSR Policy — As required",
+          "action_type": "shall,— formulate and recommend to the Board, a Corporate Social Responsibility Policy which shall indicate the activities to be undertaken by the company as specified in Schedule VII;",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Corporate Social Responsibility Committee",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "135_CA_1"
+          ],
+          "enables": [
+            "135_CA_5"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Corporate Social Responsibility Committee shall,— formulate and recommend to the Board, a Corporate Social Responsibility Policy which shall indicate the activities to be undertaken by the company as specified in Schedule VII;",
+          "plain_language_summary": "The Corporate Social Responsibility (CSR) Committee must create a CSR Policy. This policy should detail the specific activities the company will undertake, based on the list provided in Schedule VII of the Act, and then recommend this policy to the Board of Directors for approval.",
+          "specific_actions": [
+            "1. Review the activities listed in Schedule VII of the Companies Act.",
+            "2. Draft a CSR Policy that outlines the specific projects and activities the company will pursue.",
+            "3. Formally recommend the drafted CSR Policy to the Board for its consideration and approval."
+          ],
+          "dependency_explanation": "REQUIRES: The CSR Committee must be constituted (135_CA_1). ENABLES: The Board can then approve the policy and ensure its implementation (135_CA_5)."
+        },
+        {
+          "activity_id": "135_CA_4",
+          "activity_title": "CSR Committee — Recommend CSR Expenditure Amount — As required",
+          "action_type": "recommend the amount of expenditure to be incurred on the activities referred to in clause (a);",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Corporate Social Responsibility Committee",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "135_CA_3"
+          ],
+          "enables": [
+            "135_CA_7"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "recommend the amount of expenditure to be incurred on the activities referred to in clause (a); and",
+          "plain_language_summary": "The Corporate Social Responsibility (CSR) Committee is responsible for recommending to the Board the specific amount of money that should be spent on the CSR activities outlined in the company's CSR Policy.",
+          "specific_actions": [
+            "1. Calculate the company's average net profit for the last three financial years.",
+            "2. Determine the recommended expenditure, which should be at least 2% of this average profit.",
+            "3. Present this recommended budget to the Board of Directors for approval."
+          ],
+          "dependency_explanation": "REQUIRES: A CSR Policy with defined activities must have been formulated (135_CA_3). ENABLES: The Board can then approve the budget and ensure the company spends the required amount (135_CA_7)."
+        },
+        {
+          "activity_id": "135_CA_5",
+          "activity_title": "Board — Approve and Disclose CSR Policy — Yearly",
+          "action_type": "shall,— after taking into account the recommendations made by the Corporate Social Responsibility Committee, approve the Corporate Social Responsibility Policy for the company and disclose contents of such Policy in its report and also place it on the company's website, if any, in such manner as may be prescribed; and",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Board of every company referred to in sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "135_CA_3"
+          ],
+          "enables": [
+            "135_CA_6"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board of every company referred to in sub-section (1) shall,— after taking into account the recommendations made by the Corporate Social Responsibility Committee, approve the Corporate Social Responsibility Policy for the company and disclose contents of such Policy in its report and also place it on the company's website, if any, in such manner as may be prescribed; and",
+          "plain_language_summary": "The Board of Directors must review the CSR Policy recommended by the CSR Committee and approve it. After approval, the Board must disclose the contents of this policy in its annual report and also publish it on the company's website, if one exists.",
+          "specific_actions": [
+            "1. Convene a Board meeting to consider the CSR Policy recommended by the CSR Committee.",
+            "2. Pass a resolution to formally approve the CSR Policy.",
+            "3. Include the full contents of the CSR Policy in the annual Board's Report.",
+            "4. Upload and publish the approved CSR Policy on the company's official website."
+          ],
+          "dependency_explanation": "REQUIRES: The CSR Committee must have formulated and recommended a CSR Policy (135_CA_3). ENABLES: The Board can then ensure the activities in the approved policy are undertaken (135_CA_6)."
+        },
+        {
+          "activity_id": "135_CA_6",
+          "activity_title": "Board — Ensure CSR Activities are Undertaken — Ongoing",
+          "action_type": "ensure that the activities as are included in Corporate Social Responsibility Policy of the company are undertaken by the company.",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Board of every company referred to in sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "135_CA_5"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "ensure that the activities as are included in Corporate Social Responsibility Policy of the company are undertaken by the company.",
+          "plain_language_summary": "The Board of Directors has an ongoing responsibility to make sure that the company actually carries out the social responsibility activities that are listed in its approved CSR Policy.",
+          "specific_actions": [
+            "1. Allocate necessary resources (funds, personnel) for the CSR activities.",
+            "2. Monitor the progress of the CSR projects throughout the year.",
+            "3. Review reports from the implementation team or CSR committee on the status of activities."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have approved a CSR Policy (135_CA_5). ENABLES: Fulfills the core execution requirement of the company's CSR obligations."
+        },
+        {
+          "activity_id": "135_CA_7",
+          "activity_title": "Board — Ensure Company Spends 2% of Average Net Profit on CSR — Every financial year",
+          "action_type": "shall ensure that the company spends, in every financial year, at least two per cent. of the average net profits of the company made during the three immediately preceding financial years, in pursuance of its Corporate Social Responsibility Policy",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Board of every company referred to in sub-section (1)",
+          "deadline_text": "in every financial year",
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "every financial year",
+          "event_type": "scheduled",
+          "depends_on": [
+            "135_CA_4"
+          ],
+          "enables": [
+            "135_CA_8"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the company shall give preference to the local area and areas around it where it operates, for spending the amount earmarked for Corporate Social Responsibility activities:",
+            "Provided further that if the company fails to spend such amount, the Board shall, in its report made under clause (o) of sub-section (3) of section 134, specify the reasons for not spending the amount."
+          ],
+          "obligation_text": "The Board of every company referred to in sub-section (1), shall ensure that the company spends, in every financial year, at least two per cent. of the average net profits of the company made during the three immediately preceding financial years, in pursuance of its Corporate Social Responsibility Policy:",
+          "plain_language_summary": "Each financial year, the Board must ensure the company spends at least 2% of its average net profits from the last three years on CSR activities. If the company fails to spend this amount, the Board must explain the reasons in its annual report. Preference in spending should be given to the local areas where the company operates.",
+          "specific_actions": [
+            "1. Calculate the average net profit for the three immediately preceding financial years as per Section 198.",
+            "2. Determine the mandatory 2% CSR spend for the current financial year.",
+            "3. Ensure the company spends this amount on activities defined in the CSR policy.",
+            "4. If spending falls short, prepare a detailed explanation for inclusion in the Board's Report."
+          ],
+          "dependency_explanation": "REQUIRES: The CSR committee must have recommended the expenditure amount (135_CA_4). ENABLES: If the company fails to spend the amount, it triggers the obligation to report the reasons (135_CA_8)."
+        },
+        {
+          "activity_id": "135_CA_8",
+          "activity_title": "Board — Specify Reasons for Not Spending CSR Amount in Board's Report — If applicable",
+          "action_type": "shall, in its report made under clause (o) of sub-section (3) of section 134, specify the reasons for not spending the amount",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the Board",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "if the company fails to spend such amount",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "135_CA_7",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that if the company fails to spend such amount, the Board shall, in its report made under clause (o) of sub-section (3) of section 134, specify the reasons for not spending the amount.",
+          "plain_language_summary": "If a company does not spend the required 2% of its average net profits on CSR activities in a financial year, the Board of Directors must provide a specific explanation for this failure. This explanation must be included in the annual Board's Report.",
+          "specific_actions": [
+            "1. Determine if there is a shortfall in the mandatory CSR spending for the financial year.",
+            "2. If there is a shortfall, draft a clear and detailed justification explaining the reasons.",
+            "3. Incorporate this justification into the designated section of the annual Board's Report."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have failed to meet its CSR spending target (linked to 135_CA_7) and the Board's Report must be under preparation (134_CA_1). ENABLES: Fulfills the 'comply or explain' principle for CSR spending."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "135_SE_1",
+          "event_name": "CSR Financial Threshold Met",
+          "category": "Financial Year Close",
+          "calendar_anchor": "Close of any financial year",
+          "recurrence_rule": "Annually, if thresholds are met",
+          "trigger_phrase": "during any financial year",
+          "linked_activity_id": "135_CA_1"
+        },
+        {
+          "event_id": "135_SE_2",
+          "event_name": "Annual CSR Spending Requirement",
+          "category": "Financial Year Close",
+          "calendar_anchor": "Close of every financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "in every financial year",
+          "linked_activity_id": "135_CA_7"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "135_UE_1",
+          "trigger": "Failure to spend the required CSR amount",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "if the company fails to spend such amount",
+          "linked_activity_id": "135_CA_8",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

@@ -1,0 +1,51 @@
+{
+  "batch_id": "the_companies_auditors_report_order_2015_R2",
+  "rule_no": "2",
+  "document": "The Companies (Auditor’s Report) Order, 2015",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "143_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 2 explicitly states that 'Every report made by the auditor under section 143...shall contain the matters specified in paragraphs 3 and 4'. This directly operationalises the auditor's duty to make a report under section 143, which is captured by candidate activity 143_CA_2. The rule prescribes the specific content (matters in paragraphs 3 and 4) for the report mentioned in the Act.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the auditor's report on the accounts of the company.",
+          "2. Ensure the report contains the matters specified in paragraphs 3 and 4 of The Companies (Auditor’s Report) Order, 2015."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Companies to which this Order applies for the financial year commencing on or after 1st April, 2014",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "143_CA_1",
+    "143_CA_3",
+    "143_CA_4",
+    "143_CA_5",
+    "143_CA_6",
+    "143_CA_7",
+    "143_CA_8"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

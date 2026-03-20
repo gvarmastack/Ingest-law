@@ -1,0 +1,61 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R138",
+  "rule_no": "138",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "300_CA_1",
+    "300_CA_2",
+    "300_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_24",
+    "activity_title": "Company Liquidator — Apply to Tribunal for order of payment from contributory — When money is due",
+    "action_type": "may make an application to the Tribunal supported by an affidavit for an order against such contributory for the payment of such moneys",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "notice of the application shall be given to such contributory by registered post or speed post not less than seven days prior to the date fixed for the hearing of the application",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "date fixed for the hearing of the application",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Money is due to the company from a contributory (other than calls made subsequent to winding up)",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A situation where a contributory owes money to the company (excluding post-winding up calls). ENABLES: A Tribunal hearing to order the contributory to pay the due amount.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "When any money is due to the company from a contributory or from the estate of the person whom he represents, other than moneys due on calls made subsequent to the winding up but including moneys due on calls made prior to the winding up the Company Liquidator may make an application to the Tribunal supported by an affidavit for an order against such contributory for the payment of such moneys and the notice of the application shall be given to such contributory by registered post or speed post not less than seven days prior to the date fixed for the hearing of the application.",
+    "plain_language_summary": "If a contributory owes money to the company (for reasons other than calls made after winding up has started), the Company Liquidator can apply to the Tribunal to get an order forcing the contributory to pay. This application must be supported by an affidavit, and the contributory must be notified of the hearing at least seven days in advance via registered or speed post.",
+    "specific_actions": [
+      "1. Identify that money is due from a contributory (excluding calls made after winding up began).",
+      "2. Prepare an application to the Tribunal for an order of payment.",
+      "3. Prepare a supporting affidavit for the application.",
+      "4. File the application and affidavit with the Tribunal.",
+      "5. Send a notice of the application to the contributory via registered post or speed post.",
+      "6. Ensure the notice is sent at least seven days before the scheduled hearing date."
+    ],
+    "source": "rules",
+    "source_rule": "138",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a contributory owes money to the company (for reasons other than calls made after winding up has started), the Company Liquidator can apply to the Tribunal to get an order forcing the contributory to pay. This application must be supported by an affidavit, and the contributory must be notified of the hearing at least seven days in advance via registered or speed post."
+}

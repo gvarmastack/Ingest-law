@@ -1,0 +1,321 @@
+{
+  "batch_id": "BATCH_041",
+  "batch_no": 41,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "185",
+      "compliance_activities": [
+        {
+          "activity_id": "185_CA_1",
+          "activity_title": "Company — Prohibition on Loans to Directors — Ongoing",
+          "action_type": "shall, directly or indirectly, advance any loan, including any loan represented by a book debt, to any of its directors or to any other person in whom the director is interested or give any guarantee or provide any security in connection with any loan taken by him or such other person",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "no company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that nothing contained in this sub-section shall apply to— (a) the giving of any loan to a managing or whole-time director— (i) as a part of the conditions of service extended by the company to all its employees; or (ii) pursuant to any scheme approved by the members by a special resolution; or (b) a company which in the ordinary course of its business provides loans or gives guarantees or securities for the due repayment of any loan and in respect of such loans an interest is charged at a rate not less than the bank rate declared by the Reserve Bank of India; [(c) any loan made by a holding company to its wholly owned subsidiary company or any guarantee given or security provided by a holding company in respect of any loan made to its wholly owned subsidiary company; or (d) any guarantee given or security provided by a holding company in respect of loan made by any bank or financial institution to its subsidiary company:",
+            "Provided that the loans made under clauses (c) and (d) are utilised by the subsidiary company for its principal business activities.] 1. Ins. by Act 21 of 2015, s. 15 (w.e.f. 29-5-2015)."
+          ],
+          "obligation_text": "Save as otherwise provided in this Act, no company shall, directly\nor indirectly, advance any loan, including any loan represented by a book debt, to any of its directors or to\nany other person in whom the director is interested or give any guarantee or provide any security in\nconnection with any loan taken by him or such other person:",
+          "plain_language_summary": "A company is prohibited from giving any loan, guarantee, or security to its directors or any person in whom a director is interested. This is a strict prohibition, with penalties for both the company and the director involved. Certain exceptions apply, such as for managing directors under specific schemes, for lending companies in their ordinary course of business, and for loans between holding and subsidiary companies for principal business activities.",
+          "specific_actions": [
+            "1. Before advancing any loan or providing a guarantee/security, verify if the recipient is a director or a person in whom a director is interested as defined by the Act.",
+            "2. If the recipient is a director, confirm that the transaction is not a loan, guarantee, or security, or that it falls under one of the specific exceptions listed in the provisos.",
+            "3. For loans to managing directors, ensure it is either part of a service condition applicable to all employees or approved by a special resolution of members.",
+            "4. For loans between holding and subsidiary companies, ensure the funds are used for the subsidiary's principal business activities."
+          ],
+          "dependency_explanation": "REQUIRES: If an exception for a loan to a managing director is being claimed under a scheme, it requires prior approval from members via a special resolution. ENABLES: Adherence to this rule prevents penalties and potential imprisonment for the director."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "185_PEN_1",
+          "related_activity_id": "185_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 500000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "the company shall be punishable with fine which shall not be less than five\nlakh rupees but which may extend to twenty-five lakh rupees",
+          "penalty_summary": "The company is liable for a fine of not less than ₹5,00,000, which may extend to ₹25,00,000."
+        },
+        {
+          "penalty_id": "185_PEN_2",
+          "related_activity_id": "185_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 500000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "or with both",
+          "cross_batch": false,
+          "penalty_text": "and the director or the other person to\nwhom any loan is advanced or guarantee or security is given or provided in connection with any loan\ntaken by him or the other person, shall be punishable with imprisonment which may extend to six months\nor with fine which shall not be less than five lakh rupees but which may extend to twenty-five lakh\nrupees, or with both.",
+          "penalty_summary": "The director or other person receiving the loan is punishable with imprisonment up to 6 months, or a fine from ₹5,00,000 to ₹25,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "187",
+      "compliance_activities": [
+        {
+          "activity_id": "187_CA_1",
+          "activity_title": "Company — Hold All Investments in Own Name — Ongoing",
+          "action_type": "shall be made and held by it in its own name",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "All investments made or held by a company in any property, security or other asset",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that the company may hold any shares in its subsidiary company in the name of any nominee or nominees of the company, if it is necessary to do so, to ensure that the number of members of the subsidiary company is not reduced below the statutory limit."
+          ],
+          "obligation_text": "All investments made or held by a\ncompany in any property, security or other asset shall be made and held by it in its own name:",
+          "plain_language_summary": "A company must hold all of its investments, including property and securities, in its own name. An exception allows holding shares of a subsidiary in a nominee's name if necessary to meet the minimum number of members required by law. Failure to comply results in fines for the company and potential imprisonment for defaulting officers.",
+          "specific_actions": [
+            "1. Ensure all new investments in property, securities, or other assets are acquired and registered in the company's legal name.",
+            "2. Review all existing investments to confirm they are held in the company's name.",
+            "3. If holding subsidiary shares in a nominee's name, document the necessity to maintain the statutory minimum number of members.",
+            "4. Correct any investments not held in the company's name, unless a specific exception applies."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "187_CA_2",
+          "activity_title": "Company — Re-transfer Securities from Banker — After 6 months of no transfer",
+          "action_type": "shall, as soon as practicable after the expiry of that period, have the shares or securities retransferred to it from the State Bank of India or the scheduled bank or, as the case may be, again hold the shares or securities in its own name",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "as soon as practicable after the expiry of that period",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "if within a period of six months from the date on which the shares or securities are transferred by the company to, or are first held by the company in the name of, the State Bank of India or a scheduled bank as aforesaid, no transfer of such shares or securities takes place",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that if within a period of six months from the date on which the shares or securities are transferred by the company to, or are first held by the company in the name of, the State Bank of India or a scheduled bank as aforesaid, no transfer of such shares or securities takes place, the\ncompany shall, as soon as practicable after the expiry of that period, have the shares or securities retransferred to it from the State Bank of India or the scheduled bank or, as the case may be, again hold\nthe shares or securities in its own name; or",
+          "plain_language_summary": "If a company deposits shares with its banker (SBI or a scheduled bank) to facilitate a transfer, and no transfer occurs within six months, the company must take action. As soon as possible after the six-month period ends, the company must have the shares re-transferred back into its own name.",
+          "specific_actions": [
+            "1. Track the date when shares or securities are deposited with a banker for transfer facilitation.",
+            "2. Monitor if a transfer of these securities occurs within the six-month window.",
+            "3. If no transfer happens after six months, instruct the banker to re-transfer the securities back to the company's name.",
+            "4. Ensure the securities are reflected as being held in the company's own name again."
+          ],
+          "dependency_explanation": "REQUIRES: Securities must have been previously deposited with a banker for transfer purposes. ENABLES: Compliance with the primary rule of holding investments in the company's own name (187_CA_1)."
+        },
+        {
+          "activity_id": "187_CA_3",
+          "activity_title": "Company — Maintain Register of Investments Not in Own Name — Ongoing",
+          "action_type": "shall maintain a register which shall contain such particulars as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where in pursuance of clause (d) of sub-section (2), any shares or securities in which investments have been made by a company are not held by it in its own name",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "187_CA_4"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where in pursuance of clause (d) of sub-section (2), any shares or securities in which investments\nhave been made by a company are not held by it in its own name, the company shall maintain a register\nwhich shall contain such particulars as may be prescribed and such register shall be open to inspection by\nany member or debenture-holder of the company without any charge during business hours subject to\nsuch reasonable restrictions as the company may by its articles or in general meeting impose.",
+          "plain_language_summary": "If a company holds investments in the name of a depository (as a beneficial owner), it must maintain a special register. This register must contain prescribed details about these investments and be available for inspection by members and debenture-holders.",
+          "specific_actions": [
+            "1. Identify all investments held in the name of a depository where the company is the beneficial owner.",
+            "2. Create and maintain a register with the prescribed particulars for these investments.",
+            "3. Ensure the register is kept at the company's registered office.",
+            "4. Make the register available for inspection as required by the Act."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be holding investments as a beneficial owner in the name of a depository. ENABLES: This register allows for inspection by members and debenture-holders (187_CA_4)."
+        },
+        {
+          "activity_id": "187_CA_4",
+          "activity_title": "Company — Allow Inspection of Investment Register — During business hours",
+          "action_type": "such register shall be open to inspection by any member or debenture-holder of the company without any charge during business hours subject to such reasonable restrictions as the company may by its articles or in general meeting impose",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "such register",
+          "deadline_text": "during business hours",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "187_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "such register shall be open to inspection by\nany member or debenture-holder of the company without any charge during business hours subject to\nsuch reasonable restrictions as the company may by its articles or in general meeting impose.",
+          "plain_language_summary": "The register of investments held in a depository's name must be made available for inspection. Any member or debenture-holder can inspect it for free during business hours, subject to any reasonable restrictions set by the company's articles or a general meeting.",
+          "specific_actions": [
+            "1. Establish a process for handling inspection requests from members and debenture-holders.",
+            "2. Ensure the register is accessible at the registered office during business hours.",
+            "3. Do not charge any fee for this inspection.",
+            "4. If imposing restrictions, ensure they are authorized by the Articles of Association or a general meeting resolution."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have created and be maintaining the register of investments not held in its own name (187_CA_3). ENABLES: Provides transparency to members and debenture-holders regarding the company's investments."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "187_UE_1",
+          "trigger": "Securities held with banker not transferred",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "if within a period of six months from the date on which the shares or securities are transferred by the company to, or are first held by the company in the name of, the State Bank of India or a scheduled bank as aforesaid, no transfer of such shares or securities takes place",
+          "linked_activity_id": "187_CA_2",
+          "response_window": "as soon as practicable after the expiry of that period"
+        },
+        {
+          "event_id": "187_UE_2",
+          "trigger": "Holding investments in name of a depository",
+          "category": "Asset Acquisition",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where in pursuance of clause (d) of sub-section (2), any shares or securities in which investments have been made by a company are not held by it in its own name",
+          "linked_activity_id": "187_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "187_PEN_1",
+          "related_activity_id": "187_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the company shall be punishable with fine\nwhich shall not be less than twenty-five thousand rupees but which may extend to twenty-five lakh rupees",
+          "penalty_summary": "The company is liable for a fine of not less than ₹25,000, which may extend to ₹25,00,000."
+        },
+        {
+          "penalty_id": "187_PEN_2",
+          "related_activity_id": "187_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": "or with both",
+          "cross_batch": false,
+          "penalty_text": "and every officer of the company who is in default shall be punishable with imprisonment for a term\nwhich may extend to six months or with fine which shall not be less than twenty-five thousand rupees but\nwhich may extend to one lakh rupees, or with both.",
+          "penalty_summary": "Every officer in default is punishable with imprisonment up to 6 months, or a fine from ₹25,000 to ₹1,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "191",
+      "compliance_activities": [
+        {
+          "activity_id": "191_CA_1",
+          "activity_title": "Company — Disclose and Approve Director Compensation for Loss of Office — Before payment",
+          "action_type": "unless particulars as may be prescribed with respect to the payment proposed to be made by such transferee or person, including the amount thereof, have been disclosed to the members of the company and the proposal has been approved by the company in general meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "in connection with— (a) the transfer of the whole or any part of any undertaking or property of the company; or (b) the transfer to any person of all or any of the shares in a company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No director of a company shall, in connection with— (a) the transfer of the whole or any part of any undertaking or property of the company; or (b) the transfer to any person of all or any of the shares in a company being a transfer resulting from— (i) an offer made to the general body of shareholders; (ii) an offer made by or on behalf of some other body corporate with a view to a company becoming a subsidiary company of such body corporate or a subsidiary company of its holding company; (iii) an offer made by or on behalf of an individual with a view to his obtaining the right to exercise, or control the exercise of, not less than one-third of the total voting power at any general meeting of the company; or (iv) any other offer which is conditional on acceptance to a given extent, receive any payment by way of compensation for loss of office or as consideration for retirement from office, or in connection with such loss or retirement from such company or from the transferee of such undertaking or property, or from the transferees of shares or from any other person, not being such company, unless particulars as may be prescribed with respect to the payment proposed to be made by such transferee or person, including the amount thereof, have been disclosed to the members of the company and the proposal has been approved by the company in general meeting.",
+          "plain_language_summary": "A director cannot receive compensation for loss of office related to the transfer of the company's property or shares unless specific conditions are met. The details of the proposed payment must be disclosed to the company's members, and the proposal must be approved by them in a general meeting. Any payment received without this approval is deemed to be held in trust for the company.",
+          "specific_actions": [
+            "1. Before making any payment to a director for loss of office during a transfer, prepare the particulars of the proposed payment in the prescribed manner.",
+            "2. Include these particulars in the notice for a general meeting.",
+            "3. Convene a general meeting and present the proposal to the members for approval.",
+            "4. Ensure the proposal is approved by the members before any payment is made to the director."
+          ],
+          "dependency_explanation": "REQUIRES: A transfer of the company's undertaking, property, or a significant block of shares must be in progress. ENABLES: The legal payment of compensation to a director for loss of office."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "191_UE_1",
+          "trigger": "Transfer of company undertaking, property, or shares",
+          "category": "Share Transfer",
+          "urgency_level": "high",
+          "trigger_phrase": "in connection with— (a) the transfer of the whole or any part of any undertaking or property of the company; or (b) the transfer to any person of all or any of the shares in a company",
+          "linked_activity_id": "191_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "191_PEN_1",
+          "related_activity_id": "191_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a director of the company contravenes the provisions of this section, such director shall be\npunishable with fine which shall not be less than twenty-five thousand rupees but which may extend to\none lakh rupees.",
+          "penalty_summary": "A director who contravenes this section is liable for a fine of not less than ₹25,000, which may extend to ₹1,00,000."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

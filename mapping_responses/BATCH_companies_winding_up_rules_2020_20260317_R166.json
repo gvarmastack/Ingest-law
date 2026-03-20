@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R166",
+  "rule_no": "166",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 166 imposes an obligation on the Company Liquidator regarding the procedure for conducting a sale of assets. The candidate activity 469_CA_1 is about the Central Government's duty to lay rules before Parliament, which is an entirely different action and obligated party. Therefore, there is no match.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_35",
+    "activity_title": "Company Liquidator — Conduct Sale of Assets — As directed by the Tribunal",
+    "action_type": "shall be held by the Company Liquidator, or, if the Tribunal shall so direct, by an agent or an auctioneer approved by the Tribunal",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator conducting a sale of assets during winding up",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Direction from the Tribunal for sale of assets",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Sale of company assets during winding up proceedings",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision by the Tribunal to wind up the company and an order directing the sale of assets. ENABLES: The realization of assets for distribution to creditors and stakeholders.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Every sale shall be held by the Company Liquidator, or, if the Tribunal shall so direct, by an agent or an auctioneer approved by the Tribunal, and subject to such terms and conditions, if any, as may be approved by the Tribunal and all sales shall be made by public auction or by inviting sealed tenders or by electronic bidding or in such manners as the Tribunal may direct.",
+    "plain_language_summary": "The Company Liquidator must conduct any sale of the company's assets. The sale must follow the method directed by the Tribunal, which can be public auction, sealed tenders, e-bidding, or another specified manner. The Tribunal may also direct the sale to be handled by an approved agent or auctioneer and may set specific terms and conditions.",
+    "specific_actions": [
+      "1. Receive direction from the Tribunal regarding the sale of assets.",
+      "2. Determine if the sale is to be conducted by the Company Liquidator directly or by a Tribunal-approved agent/auctioneer.",
+      "3. Adhere to any terms and conditions approved by the Tribunal for the sale.",
+      "4. Conduct the sale using the method directed by the Tribunal (e.g., public auction, sealed tenders, electronic bidding)."
+    ],
+    "source": "rules",
+    "source_rule": "166",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Company Liquidator must conduct any sale of the company's assets. The sale must follow the method directed by the Tribunal, which can be public auction, sealed tenders, e-bidding, or another specified manner. The Tribunal may also direct the sale to be handled by an approved agent or auctioneer and may set specific terms and conditions."
+}

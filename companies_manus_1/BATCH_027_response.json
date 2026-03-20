@@ -1,0 +1,415 @@
+{
+  "batch_id": "BATCH_027",
+  "batch_no": 27,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "129",
+      "compliance_activities": [
+        {
+          "activity_id": "129_CA_1",
+          "activity_title": "Company — Prepare True and Fair Financial Statements — Annually",
+          "action_type": "shall give a true and fair view of the state of affairs of the company or companies, comply with the accounting standards notified under section 133 and shall be in the form or forms as may be provided for different class or classes of companies in Schedule III",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The financial statements",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "close of financial year",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "close of the financial year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "129_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided further that nothing contained in this sub-section shall apply to any insurance or banking company or any company engaged in the generation or supply of electricity, or to any other class of company for which a form of financial statement has been specified in or under the Act governing such class of company:",
+            "Provided also that the financial statements shall not be treated as not disclosing a true and fair view of the state of affairs of the company, merely by reason of the fact that they do not disclose—"
+          ],
+          "obligation_text": "The financial statements shall give a true and fair view of the state of affairs of the company or companies, comply with the accounting standards notified under section 133 and shall be in the form or forms as may be provided for different class or classes of companies in Schedule III:",
+          "plain_language_summary": "At the end of each financial year, every company must prepare financial statements that provide a true and fair view of its financial position. These statements must adhere to the accounting standards under Section 133 and follow the format specified in Schedule III. Failure to comply can lead to imprisonment and significant fines for the company's management.",
+          "specific_actions": [
+            "1. Ensure all financial transactions for the year are recorded accurately.",
+            "2. Prepare the Balance Sheet, Profit and Loss Account, and other required statements as per Schedule III.",
+            "3. Verify that the statements comply with all mandatory Accounting Standards notified under Section 133.",
+            "4. If there are any deviations from accounting standards, prepare a disclosure note explaining the deviation, the reasons, and the financial impact as required by Section 129(5)."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the financial year. ENABLES: The prepared financial statements can be laid before the Board of Directors for approval and then presented at the Annual General Meeting (AGM)."
+        },
+        {
+          "activity_id": "129_CA_2",
+          "activity_title": "Board of Directors — Lay Financial Statements before AGM — Annually",
+          "action_type": "shall lay before such meeting financial statements for the financial year",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "the Board of Directors of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": null,
+          "form_reference": null,
+          "events": "At every annual general meeting of a company",
+          "event_type": "scheduled",
+          "depends_on": [
+            "129_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [
+            "137_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "At every annual general meeting of a company, the Board of Directors of the company shall lay before such meeting financial statements for the financial year.",
+          "plain_language_summary": "The Board of Directors is required to present the company's annual financial statements to the members at every Annual General Meeting (AGM). For companies with subsidiaries, consolidated financial statements must also be presented.",
+          "specific_actions": [
+            "1. Convene the Annual General Meeting as per Section 96.",
+            "2. Place the approved financial statements for the relevant financial year on the agenda for the AGM.",
+            "3. Formally present the financial statements to the members for their consideration and adoption during the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The financial statements must first be prepared (129_CA_1) and approved by the Board (134_CA_1). ENABLES: This action allows for the formal adoption of accounts by the members and triggers the requirement to file the statements with the Registrar of Companies (137_CA_1)."
+        },
+        {
+          "activity_id": "129_CA_3",
+          "activity_title": "Company with Subsidiaries — Prepare and Lay Consolidated Financial Statements — Annually",
+          "action_type": "shall, in addition to financial statements provided under sub-section (2), prepare a consolidated financial statement of the company and of all the subsidiaries in the same form and manner as that of its own which shall also be laid before the annual general meeting of the company along with the laying of its financial statement under sub-section (2)",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a company has one or more subsidiaries",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": null,
+          "form_reference": null,
+          "events": "annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [
+            "137_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the company shall also attach along with its financial statement, a separate statement containing the salient features of the financial statement of its subsidiary or subsidiaries in such form as may be prescribed:",
+            "Provided further that the Central Government may provide for the consolidation of accounts of companies in such manner as may be prescribed."
+          ],
+          "obligation_text": "Where a company has one or more subsidiaries, it shall, in addition to financial statements provided under sub-section (2), prepare a consolidated financial statement of the company and of all the subsidiaries in the same form and manner as that of its own which shall also be laid before the annual general meeting of the company along with the laying of its financial statement under sub-section (2):",
+          "plain_language_summary": "If a company has subsidiaries, it must prepare a Consolidated Financial Statement (CFS) covering the entire group. This CFS must be presented at the AGM alongside the standalone financial statements. A separate statement highlighting the key features of the subsidiaries' financials is also required.",
+          "specific_actions": [
+            "1. Collect the financial statements from all subsidiary, associate, and joint venture companies.",
+            "2. Prepare the Consolidated Financial Statement in the same form and manner as the standalone statements.",
+            "3. Prepare a separate statement in the prescribed form (AOC-1) containing the salient features of the subsidiaries' financials.",
+            "4. The Board shall lay both the CFS and the standalone statements before the AGM."
+          ],
+          "dependency_explanation": "REQUIRES: The standalone financial statements must be prepared first (129_CA_1). ENABLES: Allows for the filing of consolidated accounts with the Registrar (137_CA_1)."
+        },
+        {
+          "activity_id": "129_CA_4",
+          "activity_title": "Company — Disclose Deviations from Accounting Standards — As required",
+          "action_type": "shall disclose in its financial statements, the deviation from the accounting standards, the reasons for such deviation and the financial effects, if any, arising out of such deviation",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the financial statements of a company do not comply with the accounting standards referred to in sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "financial statements of a company do not comply with the accounting standards",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Without prejudice to sub-section (1), where the financial statements of a company do not comply with the accounting standards referred to in sub-section (1), the company shall disclose in its financial statements, the deviation from the accounting standards, the reasons for such deviation and the financial effects, if any, arising out of such deviation.",
+          "plain_language_summary": "If a company's financial statements do not comply with the mandatory accounting standards, the company must explicitly disclose this fact. The disclosure must include details of the deviation, the reasons for it, and any financial impact it has.",
+          "specific_actions": [
+            "1. Identify any non-compliance with accounting standards during the preparation of financial statements.",
+            "2. Draft a note to be included in the financial statements.",
+            "3. The note must specify which standard was not complied with, explain why, and quantify the financial effect of the deviation."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "129_SE_1",
+          "event_name": "Annual General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "At every annual general meeting",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "At every annual general meeting of a company",
+          "linked_activity_id": "129_CA_2"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "129_UE_1",
+          "trigger": "Non-compliance with Accounting Standards",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "where the financial statements of a company do not comply with the accounting standards referred to in sub-section (1)",
+          "linked_activity_id": "129_CA_4",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "129_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "director",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the managing director, the whole-time director in charge of finance, the Chief Financial Officer or any other person charged by the Board with the duty of complying with the requirements of this section and in the absence of any of the officers mentioned above, all the directors shall be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "Responsible management (MD, WTD-Finance, CFO, or all directors) faces imprisonment up to 1 year, a fine between ₹50,000 and ₹5,00,000, or both for non-compliance."
+        }
+      ]
+    },
+    {
+      "section_no": "137",
+      "compliance_activities": [
+        {
+          "activity_id": "137_CA_1",
+          "activity_title": "Company — File Financial Statements with Registrar — Within 30 days of AGM",
+          "action_type": "shall be filed with the Registrar within thirty days of the date of annual general meeting in such manner, with such fees or additional fees as may be prescribed within the time specified under section 403",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "A copy of the financial statements, including consolidated financial statement, if any, along with all the documents which are required to be or attached to such financial statements under this Act, duly adopted at the annual general meeting of the company",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "AOC-4",
+            "filing_mode": "electronic"
+          },
+          "events": "date of annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "96_CA_1",
+            "129_CA_2"
+          ],
+          "enables": [
+            "92_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that where the financial statements under sub-section (1) are not adopted at annual general meeting or adjourned annual general meeting, such unadopted financial statements along with the required documents under sub-section (1) shall be filed with the Registrar within thirty days of the date of annual general meeting and the Registrar shall take them in his records as provisional till the financial statements are filed with him after their adoption in the adjourned annual general meeting for that purpose:",
+            "Provided further that financial statements adopted in the adjourned annual general meeting shall be filed with the Registrar within thirty days of the date of such adjourned annual general meeting with such fees or such additional fees as may be prescribed within the time specified under section 403:",
+            "Provided also that a One Person Company shall file a copy of the financial statements duly adopted by its member, along with all the documents which are required to be attached to such financial statements, within one hundred eighty days from the closure of the financial year:",
+            "Provided also that a company shall, along with its financial statements to be filed with the Registrar, attach the accounts of its subsidiary or subsidiaries which have been incorporated outside India and which have not established their place of business in India."
+          ],
+          "obligation_text": "A copy of the financial statements, including consolidated financial statement, if any, along with all the documents which are required to be or attached to such financial statements under this Act, duly adopted at the annual general meeting of the company, shall be filed with the Registrar within thirty days of the date of annual general meeting in such manner, with such fees or additional fees as may be prescribed within the time specified under section 403:",
+          "plain_language_summary": "A company must file its adopted financial statements (including consolidated statements, if any) with the Registrar of Companies within 30 days of its Annual General Meeting. Failure to file results in a daily penalty for the company and potential imprisonment or fines for the directors.",
+          "specific_actions": [
+            "1. Note the date of the Annual General Meeting.",
+            "2. Prepare the complete set of financial statements and attachments (like Board's Report, Auditor's Report) that were adopted at the AGM.",
+            "3. File Form AOC-4 with the Registrar of Companies via the MCA portal within 30 days of the AGM date.",
+            "4. If accounts are not adopted, file the unadopted accounts provisionally within 30 days of the original AGM date."
+          ],
+          "dependency_explanation": "REQUIRES: The Annual General Meeting must have been held (96_CA_1) and the financial statements laid before it (129_CA_2). ENABLES: This filing is a critical part of the annual compliance cycle and is a prerequisite for the filing of the Annual Return (92_CA_2)."
+        },
+        {
+          "activity_id": "137_CA_2",
+          "activity_title": "Company — File Financials if AGM Not Held — Within 30 days of last due date",
+          "action_type": "shall be filed with the Registrar within thirty days of the last date before which the annual general meeting should have been held",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Where the annual general meeting of a company for any year has not been held",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "AOC-4",
+            "filing_mode": "electronic"
+          },
+          "events": "annual general meeting of a company for any year has not been held",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where the annual general meeting of a company for any year has not been held, the financial statements along with the documents required to be attached under sub-section (1), duly signed along with the statement of facts and reasons for not holding the annual general meeting shall be filed with the Registrar within thirty days of the last date before which the annual general meeting should have been held and in such manner, with such fees or additional fees as may be prescribed within the time specified, under section 403.",
+          "plain_language_summary": "If a company fails to hold its AGM for any year, it must still file its financial statements with the Registrar. This filing must be done within 30 days of the last possible date the AGM should have been held, and must include a statement explaining why the AGM was not conducted.",
+          "specific_actions": [
+            "1. Determine the last statutory date by which the AGM should have been held.",
+            "2. Prepare the financial statements and all required attachments, duly signed.",
+            "3. Draft a statement of facts and reasons explaining the failure to hold the AGM.",
+            "4. File the financial statements and the explanatory statement with the Registrar within 30 days of the AGM's last due date."
+          ],
+          "dependency_explanation": "Standalone obligation triggered by the failure to hold an AGM."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 7,
+          "activity_id": "137_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "137_SE_1",
+          "event_name": "Annual General Meeting Held",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Date of Annual General Meeting",
+          "recurrence_rule": "Annually, within 30 days of AGM",
+          "trigger_phrase": "date of annual general meeting",
+          "linked_activity_id": "137_CA_1"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "137_UE_1",
+          "trigger": "Failure to hold Annual General Meeting",
+          "category": "Annual General Meeting",
+          "urgency_level": "high",
+          "trigger_phrase": "Where the annual general meeting of a company for any year has not been held",
+          "linked_activity_id": "137_CA_2",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "137_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 1000000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to file the copy of the financial statements under sub-section (1) or sub-section (2), as the case may be, before the expiry of the period specified in section 403, the company shall be punishable with fine of one thousand rupees for every day during which the failure continues but which shall not be more than ten lakh rupees",
+          "penalty_summary": "The company faces a penalty of ₹1,000 for each day of delay in filing, up to a maximum of ₹10,00,000."
+        },
+        {
+          "penalty_id": "137_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "director",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "and the managing director and the Chief Financial Officer of the company, if any, and, in the absence of the managing director and the Chief Financial Officer, any other director who is charged by the Board with the responsibility of complying with the provisions of this section, and, in the absence of any such director, all the directors of the company, shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "The MD, CFO, and/or all directors face imprisonment up to 6 months, a fine between ₹1,00,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "142",
+      "compliance_activities": [
+        {
+          "activity_id": "142_CA_1",
+          "activity_title": "Company — Fix Auditor's Remuneration in General Meeting — Annually",
+          "action_type": "shall be fixed in its general meeting or in such manner as may be determined therein",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The remuneration of the auditor of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "139_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that the Board may fix remuneration of the first auditor appointed by it."
+          ],
+          "obligation_text": "The remuneration of the auditor of a company shall be fixed in its general meeting or in such manner as may be determined therein:",
+          "plain_language_summary": "The remuneration for the company's auditor must be decided by the members in a general meeting. However, the Board of Directors has the authority to set the remuneration for the very first auditor appointed by the company.",
+          "specific_actions": [
+            "1. Propose the auditor's remuneration as an agenda item for the general meeting where the auditor is appointed or re-appointed.",
+            "2. Obtain the approval of the members for the proposed remuneration.",
+            "3. For the first auditor, the Board of Directors can fix the remuneration via a Board resolution."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment of an auditor under Section 139. ENABLES: Formalizes the financial terms of the auditor's engagement."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "142_SE_1",
+          "event_name": "General Meeting for Auditor Appointment",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "general meeting",
+          "recurrence_rule": "At the time of auditor appointment/re-appointment",
+          "trigger_phrase": "in its general meeting",
+          "linked_activity_id": "142_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "155",
+      "compliance_activities": [
+        {
+          "activity_id": "155_CA_1",
+          "activity_title": "Individual Director — Do Not Obtain More Than One DIN — Ongoing",
+          "action_type": "shall apply for, obtain or possess another Director Identification Number",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "No individual, who has already been allotted a Director Identification Number under section 154",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "153_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No individual, who has already been allotted a Director Identification Number under section 154, shall apply for, obtain or possess another Director Identification Number.",
+          "plain_language_summary": "An individual who has already been assigned a Director Identification Number (DIN) is strictly prohibited from applying for, obtaining, or holding a second DIN. This is a continuous obligation for all directors.",
+          "specific_actions": [
+            "1. Before applying for a DIN, verify that you have not been allotted one previously.",
+            "2. Do not submit a new application for a DIN if one has already been allotted to you.",
+            "3. If you have multiple DINs, take steps to surrender the duplicate ones as per prescribed procedures."
+          ],
+          "dependency_explanation": "REQUIRES: An individual must have first been allotted a DIN under Section 153/154. ENABLES: Ensures the principle of a single, unique identifier for each director."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

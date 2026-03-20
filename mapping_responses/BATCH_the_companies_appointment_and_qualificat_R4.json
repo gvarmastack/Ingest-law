@@ -1,0 +1,62 @@
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R4",
+  "rule_no": "4",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "149_CA_5",
+      "confidence": "high",
+      "match_reason": "Rule 4 specifies the classes of unlisted public companies that must appoint at least two independent directors based on capital or turnover thresholds. This directly operationalises the provision in Section 149(4) (represented by 149_CA_5) which states 'the Central Government may prescribe the minimum number of independent directors in case of any class or classes of public companies'. Rule 4 is that prescription.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": "at the earliest but not later than immediate next Board meeting or three months from the date of such vacancy, whichever is later",
+        "deadline_basis": "from the date of an intermittent vacancy of an independent director",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Determine if the company is a Public Company with paid-up share capital of ten crore rupees or more.",
+          "2. Determine if the company is a Public Company with a turnover of one hundred crore rupees or more.",
+          "3. If either condition is met, ensure the company has at least two independent directors.",
+          "4. In case of an intermittent vacancy of an independent director, the Board must fill the vacancy at the earliest, but no later than the immediate next Board meeting or three months from the date of the vacancy, whichever is later."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Public Companies having Paid up share capital of ten crore rupees or more; or Public Companies having turnover of one hundred crore rupees or more",
+        "exemptions": [
+          "Provided that in case a company covered under this rule is required to appoint a higher number of independent directors due to composition of its audit committee, such higher number of independent directors shall be applicable to it:",
+          "Provided also that where a company ceases to fulfil any of three conditions laid down in sub-rule (1) for three consecutive years, it shall not be required to comply with these provisions until such time as it meets any of such conditions;",
+          "The following classes of unlisted public company shall not be covered under sub-rule (1), namely:- (a) a joint venture; (b) a wholly owned subsidiary; and (c) a dormant company as defined under section 455 of the Act."
+        ],
+        "dependencies_revealed": [
+          "section 455"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

@@ -1,0 +1,196 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13_chunk3of45",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 3,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Deposits",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) The fixed deposits shall be accepted for a minimum\nperiod of six months and a maximum period of sixty months.\n(2) Recurring deposits shall be accepted for a minimum period of\ntwelve months and a maximum period of sixty months.\n(3) In case of recurring deposits relating to mortgage loans, the\nmaximum period of recurring deposits shall correspond to the\nrepayment period of such loans granted by Nidhi.\n(4) The maximum balance in a savings deposit account at any given\ntime qualifying for interest shall not exceed one lakh rupees at any\npoint of time and the rate of interest shall not exceed two per cent\nabove the rate of interest payable on savings bank account by\nnationalised banks.\n(5) A Nidhi may offer interest on fixed and recurring deposits at a rate\nnot exceeding the maximum rate of interest prescribed by the Reserve\nBank of India which the Non-Banking Financial Companies can pay on\ntheir public deposits.\n(6) A fixed deposit account or a recurring deposit account shall be\nforeclosed by the depositor subject to the following conditions,\nnamely:—\n  (a) a Nidhi shall not repay any deposit within a period of three\nmonths from the date of its acceptance;\n  (b) where at the request of the depositor, a Nidhi repays any\n\ndeposit after a period of three months, the depositor shall not be\nentitled to any interest up to six months from the date of deposit;\n  (c) where at the request of the depositor, a Nidhi makes\nrepayment of a deposit before the expiry of the period for which\nsu",
+    "compliance_signals": [
+      "(1) The fixed deposits shall be accepted for a minimum",
+      "(2) Recurring deposits shall be accepted for a minimum period of",
+      "maximum period of recurring deposits shall correspond to the",
+      "time qualifying for interest shall not exceed one lakh rupees at any",
+      "point of time and the rate of interest shall not exceed two per cent",
+      "(6) A fixed deposit account or a recurring deposit account shall be",
+      "(a) a Nidhi shall not repay any deposit within a period of three",
+      "deposit after a period of three months, the depositor shall not be",
+      "by Nidhi on such deposit shall be reduced by two per cent from"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within a period of three\nmonths",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of its acceptance;"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "13_CA_4",
+      "action_type": "shall, in relation to any alteration of its memorandum, file with the Registrar— (a) the special resolution passed by the company under sub-section (1); (b) the approval of the Central Government under sub-section (2), if the alteration involves any change in the name of the company.",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Save as provided in section 64, a company shall, in relation to any alteration of its memorandum, file with the Registrar—\n(a) the special resolution passed by the company under sub-section (1);\n(b) t"
+    },
+    {
+      "activity_id": "13_CA_5",
+      "action_type": "shall be filed by the company with the Registrar of each of the States within such time and in such manner as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such manner as may be prescribed",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where an alteration of the memorandum results in the transfer of the registered office of a company from one State to another, a certified copy of the order of the Central Government approving the alt"
+    },
+    {
+      "activity_id": "13_CA_6",
+      "action_type": "shall also be published in the newspapers (one in English and one in vernacular language) which is in circulation at the place where the registered office of the company is situated and shall also be placed on the website of the company, if any, indicating therein the justification for such change",
+      "obligated_party": "company",
+      "applicable_to": "A company, which has raised money from public through prospectus and still has any unutilised amount out of the money so raised",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the details, as may be prescribed, in respect of such resolution shall also be published in the newspapers (one in English and one in vernacular language) which is in circulation at the place where th"
+    },
+    {
+      "activity_id": "13_CA_7",
+      "action_type": "the dissenting shareholders shall be given an opportunity to exit by the promoters and shareholders having control in accordance with regulations to be specified by the Securities and Exchange Board.",
+      "obligated_party": "promoter",
+      "applicable_to": "the promoters and shareholders having control",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the dissenting shareholders shall be given an opportunity to exit by the promoters and shareholders having control in accordance with regulations to be specified by the Securities and Exchange Board."
+    },
+    {
+      "activity_id": "14_CA_1",
+      "action_type": "may, by a special resolution, alter its articles including alterations having the effect of conversion of—",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Subject to the provisions of this Act and the conditions contained in its memorandum, if any, a company may, by a special resolution, alter its articles including alterations having the effect of conv"
+    },
+    {
+      "activity_id": "14_CA_2",
+      "action_type": "shall not take effect except with the approval of the Tribunal which shall make such order as it may deem fit",
+      "obligated_party": "company",
+      "applicable_to": "any alteration having the effect of conversion of a public company into a private company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that any alteration having the effect of conversion of a public company into a private company shall not take effect except with the approval of the Tribunal which shall make such ord"
+    },
+    {
+      "activity_id": "14_CA_3",
+      "action_type": "shall be filed with the Registrar, together with a printed copy of the altered articles, within a period of fifteen days in such manner as may be prescribed, who shall register the same",
+      "obligated_party": "company",
+      "applicable_to": "Every alteration of the articles under this section and a copy of the order of the Tribunal approving the alteration as per sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of fifteen days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every alteration of the articles under this section and a copy of the order of the Tribunal approving the alteration as per sub-section (1) shall be filed with the Registrar, together with a printed c"
+    },
+    {
+      "activity_id": "15_CA_1",
+      "action_type": "shall be noted in every copy of the memorandum or articles, as the case may be",
+      "obligated_party": "company",
+      "applicable_to": "Every alteration made in the memorandum or articles of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every alteration made in the memorandum or articles of a company shall be noted in every copy of the memorandum or articles, as the case may be."
+    },
+    {
+      "activity_id": "16_CA_1",
+      "action_type": "shall change\nits name or new name, as the case may be, within a period of three months from the issue of such\ndirection, after adopting an ordinary resolution for the purpose;",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of three months from the issue of such\ndirection",
+      "form_reference": null,
+      "obligation_text": "the company shall change\nits name or new name, as the case may be, within a period of three months from the issue of such\ndirection, after adopting an ordinary resolution for the purpose;"
+    },
+    {
+      "activity_id": "16_CA_2",
+      "action_type": "shall change its name or new name, as the case may be,\nwithin a period of six months from the issue of such direction, after adopting an ordinary resolution\nfor the purpose.",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of six months from the issue of such direction",
+      "form_reference": null,
+      "obligation_text": "the company shall change its name or new name, as the case may be,\nwithin a period of six months from the issue of such direction, after adopting an ordinary resolution\nfor the purpose."
+    },
+    {
+      "activity_id": "16_CA_3",
+      "action_type": "it shall within a\nperiod of fifteen days from the date of such change, give notice of the change to the Registrar along with\nthe order of the Central Government, who shall carry out necessary changes in the certificate of\nincorporation and the memorandum.",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a\nperiod of fifteen days from the date of such change",
+      "form_reference": null,
+      "obligation_text": "Where a company changes its name or obtains a new name under sub-section (1), it shall within a\nperiod of fifteen days from the date of such change, give notice of the change to the Registrar along wi"
+    },
+    {
+      "activity_id": "17_CA_1",
+      "action_type": "shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents, namely:—",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within seven days of the request",
+      "form_reference": null,
+      "obligation_text": "A company shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents"
+    },
+    {
+      "activity_id": "18_CA_1",
+      "action_type": "may convert itself as a company of other class under this Act by alteration of memorandum and articles of the company in accordance with the provisions of this Chapter",
+      "obligated_party": "company",
+      "applicable_to": "A company of any class registered under this Act",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company of any class registered under this Act may convert itself as a company of other class under this Act by alteration of memorandum and articles of the company in accordance with the provisions"
+    },
+    {
+      "activity_id": "18_CA_2",
+      "action_type": "the Registrar shall on an application made by the company, after satisfying himself that the provisions of this Chapter applicable for registration of companies have been complied with, close the former registration of the company and after registering the documents referred to in sub-section (1), issue a certificate of incorporation in the same manner as its first registration",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where the conversion is required to be done under this section, the Registrar shall on an application made by the company, after satisfying himself that the provisions of this Chapter applicable for r"
+    }
+  ]
+}

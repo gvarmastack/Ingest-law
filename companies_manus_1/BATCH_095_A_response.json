@@ -1,0 +1,269 @@
+{
+  "batch_id": "BATCH_095_A",
+  "batch_no": 95,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "III",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_III_CA_1",
+          "activity_title": "Company — Modify Financial Statement Disclosures — As required by Act/AS",
+          "action_type": "shall be made and the requirements of this Schedule shall stand modified accordingly.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Where compliance with the requirements of the Act including Accounting Standards as applicable to the companies require any change in treatment or disclosure including addition, amendment, substitution or deletion in the head or sub-head or any changes, inter se, in the financial statements or statements forming part thereof",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where compliance with the requirements of the Act including Accounting Standards as applicable to the companies require any change in treatment or disclosure",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where compliance with the requirements of the Act including Accounting Standards as applicable\nto the companies require any change in treatment or disclosure including addition, amendment,\nsubstitution or deletion in the head or sub-head or any changes, inter se, in the financial statements or\nstatements forming part thereof, the same shall be made and the requirements of this Schedule shall stand\nmodified accordingly.",
+          "plain_language_summary": "If the Companies Act or applicable Accounting Standards require a change in how financial information is treated or disclosed, the company must make that change. This includes any additions, amendments, or deletions to the line items in the financial statements, and the standard format of this Schedule is considered modified to that extent.",
+          "specific_actions": [
+            "1. Identify any disclosure or treatment requirement from the Companies Act or Accounting Standards that conflicts with or adds to Schedule III format.",
+            "2. Amend the financial statements (Balance Sheet, P&L, Notes) to incorporate the required change.",
+            "3. Ensure the final financial statements correctly reflect the modification.",
+            "4. Document the reason for the deviation from the standard Schedule III format in the notes to accounts if necessary."
+          ],
+          "dependency_explanation": "REQUIRES: This obligation is triggered when preparing financial statements that must comply with Section 129 of the Act (129_CA_1). ENABLES: Ensures the financial statements are legally compliant and accurately reflect the company's financial position as per all applicable laws and standards."
+        },
+        {
+          "activity_id": "SCH_III_CA_2",
+          "activity_title": "Company — Provide Additional Disclosures from AS — In Notes to Accounts",
+          "action_type": "shall be made in the notes to accounts or by way of additional statement unless required to be disclosed on the face of the Financial Statements.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Additional disclosures specified in the Accounting Standards",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Additional disclosures specified in the Accounting Standards shall be made in the notes to accounts\nor by way of additional statement unless required to be disclosed on the face of the Financial Statements.",
+          "plain_language_summary": "Companies must include any extra disclosures required by the Accounting Standards within the 'notes to accounts' section of their financial statements. These disclosures should not be on the main Balance Sheet or P&L statement unless the Accounting Standard specifically requires it.",
+          "specific_actions": [
+            "1. Review all applicable Accounting Standards for the reporting period.",
+            "2. Identify all disclosure requirements specified in those standards.",
+            "3. Draft the required disclosures and include them in the 'notes to accounts'.",
+            "4. If an AS requires disclosure on the face of the financial statements, ensure it is presented there."
+          ],
+          "dependency_explanation": "REQUIRES: This is part of the overall duty to prepare compliant financial statements under Section 129 (129_CA_1). ENABLES: Provides stakeholders with complete information as mandated by accounting principles, ensuring transparency."
+        },
+        {
+          "activity_id": "SCH_III_CA_3",
+          "activity_title": "Company — Provide Additional Disclosures from Companies Act — In Notes to Accounts",
+          "action_type": "shall be made in the notes to accounts in\naddition to the requirements set out in this Schedule.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "all other disclosures as required by the Companies Act",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Similarly, all other disclosures as required by the Companies Act shall be made in the notes to accounts in\naddition to the requirements set out in this Schedule.",
+          "plain_language_summary": "In addition to the format specified in Schedule III and disclosures required by Accounting Standards, any other disclosure mandated by the Companies Act must also be included in the 'notes to accounts' section of the financial statements.",
+          "specific_actions": [
+            "1. Review the Companies Act, 2013 for all disclosure requirements applicable to the company.",
+            "2. Compile all such required information (e.g., related party transactions, CSR spending).",
+            "3. Add this information to the 'notes to accounts' section of the annual financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: This action is a core part of preparing financial statements that comply with Section 129 (129_CA_1). ENABLES: Fulfills all statutory disclosure obligations under the Companies Act, ensuring comprehensive and compliant financial reporting."
+        },
+        {
+          "activity_id": "SCH_III_CA_4",
+          "activity_title": "Company — Cross-Reference Financial Statement Items — To Notes to Accounts",
+          "action_type": "shall be crossreferenced to any related information in the notes to accounts.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Each item on the face of the Balance Sheet and Statement of Profit and Loss",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "Each item on the face of the Balance Sheet and Statement of Profit and Loss shall be crossreferenced to any related information in the notes to accounts.",
+          "plain_language_summary": "Every line item appearing on the Balance Sheet and the Statement of Profit and Loss must be linked to the relevant detailed explanation in the 'notes to accounts'. This helps users of the financial statements find more information about each specific item.",
+          "specific_actions": [
+            "1. For every line item on the Balance Sheet (e.g., 'Tangible Assets'), assign a note number.",
+            "2. For every line item on the P&L Statement (e.g., 'Revenue from Operations'), assign a note number.",
+            "3. Ensure the corresponding note in the 'notes to accounts' provides the detailed breakdown or explanation for that item."
+          ],
+          "dependency_explanation": "REQUIRES: This is a fundamental step in preparing clear and usable financial statements under Section 129 (129_CA_1). ENABLES: Improves the readability and transparency of the financial statements for all stakeholders."
+        },
+        {
+          "activity_id": "SCH_III_CA_5",
+          "activity_title": "Company — Maintain Uniform Unit of Measurement — In Financial Statements",
+          "action_type": "it shall be used uniformly in the Financial Statements.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Once a unit of measurement is used",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "Once a unit of measurement is used, it shall be used uniformly in the Financial Statements.",
+          "plain_language_summary": "Once a company decides on a unit for presenting figures in its financial statements (e.g., rounding to the nearest lakh or million), that same unit must be used consistently across the entire set of financial statements for that year.",
+          "specific_actions": [
+            "1. Determine the appropriate rounding-off unit based on the company's turnover.",
+            "2. Apply this unit of measurement consistently to all figures in the Balance Sheet, P&L Statement, and Notes to Accounts.",
+            "3. Verify that no different units are used in different parts of the financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: This rule applies during the preparation of financial statements as per Section 129 (129_CA_1). ENABLES: Ensures consistency and prevents confusion for anyone reading the financial statements."
+        },
+        {
+          "activity_id": "SCH_III_CA_6",
+          "activity_title": "Company — Provide Comparative Figures — For Preceding Reporting Period",
+          "action_type": "the corresponding amounts (comparatives) for the immediately preceding reporting period\nfor all items shown in the Financial Statements including notes shall also be given.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "all items shown in the Financial Statements including notes",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Except in the case of the first Financial Statements laid before the Company (after its\nincorporation) the corresponding amounts (comparatives) for the immediately preceding reporting period\nfor all items shown in the Financial Statements including notes shall also be given.",
+          "plain_language_summary": "For every figure presented in the current year's financial statements, the company must also show the corresponding figure from the previous year. This applies to all items on the Balance Sheet, P&L, and in the notes. This requirement does not apply to a company's very first financial statements after incorporation.",
+          "specific_actions": [
+            "1. When preparing the current year's financial statements, retrieve the audited financials from the previous year.",
+            "2. For each line item in the current year's statements, place the previous year's amount in the 'comparatives' column.",
+            "3. Ensure that comparative figures are provided for all items, including those in the notes to accounts."
+          ],
+          "dependency_explanation": "REQUIRES: This is a mandatory part of financial statement preparation under Section 129 (129_CA_1). ENABLES: Allows for year-on-year comparison and trend analysis by investors, regulators, and other stakeholders."
+        },
+        {
+          "activity_id": "SCH_III_CA_7",
+          "activity_title": "Company — Classify Non-Current Assets — Based on specific criteria",
+          "action_type": "All other assets shall be classified as non-current.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "All other assets",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "All other assets shall be classified as non-current.",
+          "plain_language_summary": "Any asset that does not meet the criteria to be classified as a 'current asset' must be categorized as a 'non-current asset' on the Balance Sheet. Current assets are generally those expected to be converted to cash or used up within the company's operating cycle or twelve months.",
+          "specific_actions": [
+            "1. Review each asset on the company's books.",
+            "2. Determine if the asset meets any of the four criteria for a 'current asset' (e.g., realizable within 12 months).",
+            "3. If the asset does not meet any of the 'current' criteria, classify it as 'non-current' in the Balance Sheet."
+          ],
+          "dependency_explanation": "REQUIRES: Proper asset classification is a key requirement for preparing financial statements under Section 129 (129_CA_1). ENABLES: Provides a clear picture of the company's long-term investments and operational capacity."
+        },
+        {
+          "activity_id": "SCH_III_CA_8",
+          "activity_title": "Company — Classify Non-Current Liabilities — Based on specific criteria",
+          "action_type": "All other liabilities shall be classified as non-current.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "All other liabilities",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "All other liabilities shall be classified as non-current.",
+          "plain_language_summary": "Any liability that does not meet the criteria for a 'current liability' must be categorized as a 'non-current liability' on the Balance Sheet. Current liabilities are generally those due to be settled within the company's operating cycle or twelve months.",
+          "specific_actions": [
+            "1. Review every liability of the company.",
+            "2. Check if the liability meets any of the criteria for a 'current liability' (e.g., due for settlement within 12 months).",
+            "3. If the liability does not meet any 'current' criteria, classify it as 'non-current' in the Balance Sheet."
+          ],
+          "dependency_explanation": "REQUIRES: Correct liability classification is mandatory for preparing financial statements under Section 129 (129_CA_1). ENABLES: Accurately reflects the company's long-term financial obligations and solvency."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_III_UE_1",
+          "trigger": "Change in accounting treatment or disclosure required by Act/AS",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where compliance with the requirements of the Act including Accounting Standards as applicable to the companies require any change in treatment or disclosure",
+          "linked_activity_id": "SCH_III_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}

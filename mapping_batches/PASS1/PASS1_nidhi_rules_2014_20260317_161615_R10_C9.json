@@ -1,0 +1,208 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R10_chunk9of45",
+  "rule_no": "10",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "board",
+  "chunk_no": 9,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "10",
+    "rule_title": "Branches",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi may open branches, only if it has earned\n\nnet profits after tax continuously during the preceding three financial\nyears.\n(2) Subject to the provisions contained in sub-rule (1), a Nidhi may\nopen up to three branches within the district.\n(3) If a Nidhi proposes to open more than three branches within the\ndistrict or any branch outside the district, it shall obtain the prior\npermission of the Regional Director [by applying in Form NDH-2\nalong with fee specified in the Companies (the Registration Offices and\nFees) Rules, 2014] and an intimation is to be given to the Registrar\nabout opening of every branch within thirty days of such opening.\n(4) No Nidhi shall open branches [**] outside the State where its\nregistered office is situated.\n(5) No Nidhi shall open branches [**] unless financial statement and\nannual return (up to date) are filed with the Registrar.\n[(6) (a) A Nidhi shall not close any branch, unless, –\n  (i) the proposal to close the branch along with the plan as to how\nthe existing deposits have been or shall be paid off and how the\nexisting loan shall be recovered is duly approved by the Board at\nits meeting; and\n  (ii) it has obtained the prior approval of the Regional Director by\napplying in Form NDH-2 along with fee as specified in the\nCompanies (the Registration Offices and Fees) Rules, 2014 at least\nsixty days prior to such closure.\nProvided that the Regional director shall consider such\napplication and pass orders within a period of thirty days of\n",
+    "compliance_signals": [
+      "district or any branch outside the district, it shall obtain the prior",
+      "(4) No Nidhi shall open branches [**] outside the State where its",
+      "(5) No Nidhi shall open branches [**] unless financial statement and",
+      "[(6) (a) A Nidhi shall not close any branch, unless, –",
+      "the existing deposits have been or shall be paid off and how the",
+      "existing loan shall be recovered is duly approved by the Board at",
+      "Provided that the Regional director shall consider such",
+      "Nidhi carries on its operation shall be closed within a period of six",
+      "Rules, 2022 and intimation shall be sent to the Registrar in this regard"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of such opening."
+      },
+      {
+        "sub_rule_no": "5",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "of\nreceipt of such application."
+      }
+    ],
+    "form_references": [
+      "NDH-2"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the Regional director shall consider such application and pass orders within a period of thirty days of receipt of such application. (b) After obtaining approval from the Regional Director, the Nidhi"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "71_CA_2",
+      "action_type": "shall issue any debentures carrying any voting rights",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company shall issue any debentures carrying any voting rights."
+    },
+    {
+      "activity_id": "71_CA_3",
+      "action_type": "shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where debentures are issued by a company under this section, the company shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend and the"
+    },
+    {
+      "activity_id": "71_CA_4",
+      "action_type": "shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": "before such issue or offer",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No company shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such is"
+    },
+    {
+      "activity_id": "71_CA_5",
+      "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A debenture trustee",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed."
+    },
+    {
+      "activity_id": "71_CA_6",
+      "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": "in accordance with the terms and conditions of their issue",
+      "form_reference": null,
+      "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue."
+    },
+    {
+      "activity_id": "73_CA_1",
+      "action_type": "shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter",
+      "obligated_party": "company",
+      "applicable_to": "no company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:"
+    },
+    {
+      "activity_id": "73_CA_2",
+      "action_type": "accept deposits from its members on such terms and conditions, including the provision of security, if any, or for the repayment of such deposits with interest, as may be agreed upon between the company and its members, subject to the fulfilment of the following conditions, namely:—",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members"
+    },
+    {
+      "activity_id": "73_CA_3",
+      "action_type": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards deposits in respect of any previous deposits accepted by the company and such other particulars in such form and in such manner as may be prescribed;",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards"
+    },
+    {
+      "activity_id": "73_CA_4",
+      "action_type": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days before the date of issue of the circular",
+      "form_reference": null,
+      "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;"
+    },
+    {
+      "activity_id": "73_CA_5",
+      "action_type": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in a separate bank account to be called as deposit repayment reserve account;",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in"
+    },
+    {
+      "activity_id": "73_CA_6",
+      "action_type": "shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+      "obligated_party": "company",
+      "applicable_to": "Every deposit accepted by a company under sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section."
+    },
+    {
+      "activity_id": "73_CA_7",
+      "action_type": "shall not be used by the company for any purpose other than repayment of deposits.",
+      "obligated_party": "company",
+      "applicable_to": "The deposit repayment reserve account referred to in clause (c) of sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits."
+    },
+    {
+      "activity_id": "74_CA_1",
+      "action_type": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remaining unpaid on such amount with the interest payable thereon along with the arrangements made for such repayment, notwithstanding anything contained in any other law for the time being in force or under the terms and conditions subject to which the deposit was accepted or any scheme framed under any law; and",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of three months from such commencement or from the date on which such payments, are due",
+      "form_reference": null,
+      "obligation_text": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remai"
+    },
+    {
+      "activity_id": "74_CA_2",
+      "action_type": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": "within one year from such commencement or from the date on which such payments are due, whichever is earlier",
+      "form_reference": null,
+      "obligation_text": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier."
+    }
+  ]
+}

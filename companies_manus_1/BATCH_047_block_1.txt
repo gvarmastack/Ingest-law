@@ -1,0 +1,220 @@
+```json
+{
+  "batch_id": "BATCH_047",
+  "batch_no": 47,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "206",
+      "compliance_activities": [
+        {
+          "activity_id": "206_CA_1",
+          "activity_title": "Company & Officers — Furnish information/documents to Registrar — Upon receiving notice",
+          "action_type": "to furnish in writing such information or explanation; or to produce such documents, within such reasonable time, as may be specified in the notice.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within such reasonable time, as may be specified in the notice",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "on a scrutiny of any document filed by a company or on any information received by him, the Registrar is of the opinion that any further information or explanation or any further documents relating to the company is necessary",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where on a scrutiny of any document filed by a company or on any information received by him, the Registrar is of the opinion that any further information or explanation or any further documents relating to the company is necessary, he may by a written notice require the company— (a) to furnish in writing such information or explanation; or (b) to produce such documents, within such reasonable time, as may be specified in the notice.",
+          "plain_language_summary": "If the Registrar, after reviewing a company's documents or receiving information, believes more details are needed, they can issue a written notice. The company is then obligated to provide the requested written information, explanations, or documents within the reasonable time specified in that notice.",
+          "specific_actions": [
+            "1. Receive and review the written notice from the Registrar to understand the specific information or documents required.",
+            "2. Gather the requested information, explanations, or documents.",
+            "3. Prepare a formal written response containing the required details.",
+            "4. Submit the response and any accompanying documents to the Registrar within the deadline mentioned in the notice."
+          ],
+          "dependency_explanation": "REQUIRES: A written notice must be issued by the Registrar. ENABLES: Satisfies the Registrar's initial inquiry and avoids further action under this section."
+        },
+        {
+          "activity_id": "206_CA_2",
+          "activity_title": "Company & Officers — Furnish information and produce documents to Registrar — Upon notice",
+          "action_type": "it shall be the duty of the company and of its officers concerned to furnish such information or explanation to the best of their knowledge and power and to produce the documents to the Registrar within the time specified or extended by the Registrar",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company and of its officers concerned",
+          "deadline_text": "within the time specified or extended by the Registrar",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "On the receipt of a notice under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "206_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that where such information or explanation relates to any past period, the officers who had been in the employment of the company for such period, if so called upon by the Registrar through a notice served on them in writing, shall also furnish such information or explanation to the best of their knowledge."
+          ],
+          "obligation_text": "On the receipt of a notice under sub-section (1), it shall be the duty of the company and of its officers concerned to furnish such information or explanation to the best of their knowledge and power and to produce the documents to the Registrar within the time specified or extended by the Registrar:",
+          "plain_language_summary": "Upon receiving a notice from the Registrar for information, it is the duty of the company and its officers to provide the requested information or explanation and produce the required documents. This must be done within the timeframe specified by the Registrar, who may also grant an extension.",
+          "specific_actions": [
+            "1. Acknowledge receipt of the notice from the Registrar.",
+            "2. Ensure all concerned officers are aware of the request and their duty to respond.",
+            "3. Compile the information and documents as requested.",
+            "4. Formally submit the information and documents to the Registrar by the specified deadline."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have received a notice for information from the Registrar as per sub-section (1). ENABLES: Compliance with the Registrar's inquiry, preventing penalties for non-cooperation."
+        },
+        {
+          "activity_id": "206_CA_3",
+          "activity_title": "Past Officers — Furnish information for past periods — If called upon by Registrar",
+          "action_type": "shall also furnish such information or explanation to the best of their knowledge.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the officers who had been in the employment of the company for such period",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "if so called upon by the Registrar through a notice served on them in writing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that where such information or explanation relates to any past period, the officers who had been in the employment of the company for such period, if so called upon by the Registrar through a notice served on them in writing, shall also furnish such information or explanation to the best of their knowledge.",
+          "plain_language_summary": "If the Registrar requires information about a past period, they can serve a notice on former officers of the company. Those former officers are then obligated to provide the requested information or explanation to the best of their ability.",
+          "specific_actions": [
+            "1. Receive a written notice from the Registrar regarding a past period of employment.",
+            "2. Recall or research the requested information to the best of personal knowledge.",
+            "3. Provide the information or explanation directly to the Registrar as instructed in the notice."
+          ],
+          "dependency_explanation": "REQUIRES: A specific written notice must be served by the Registrar on a former officer. ENABLES: Assists the Registrar in completing an inquiry into the company's past affairs."
+        },
+        {
+          "activity_id": "206_CA_4",
+          "activity_title": "Company — Furnish information on allegations of fraud/non-compliance — Upon written order",
+          "action_type": "call on the company to furnish in writing any information or explanation on matters specified in the order within such time as he may specify therein and carry out such inquiry as he deems fit after providing the company a reasonable opportunity of being heard",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within such time as he may specify therein",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "the Registrar is satisfied on the basis of information available with or furnished to him or on a representation made to him by any person that the business of a company is being carried on for a fraudulent or unlawful purpose or not in compliance with the provisions of this Act or if the grievances of investors are not being addressed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that the Central Government may, if it is satisfied that the circumstances so warrant, direct the Registrar or an inspector appointed by it for the purpose to carry out the inquiry under this subsection:",
+            "Provided further that where business of a company has been or is being carried on for a fraudulent or unlawful purpose, every officer of the company who is in default shall be punishable for fraud in the manner as provided in section 447."
+          ],
+          "obligation_text": "If the Registrar is satisfied on the basis of information available with or furnished to him or on a representation made to him by any person that the business of a company is being carried on for a fraudulent or unlawful purpose or not in compliance with the provisions of this Act or if the grievances of investors are not being addressed, the Registrar may, after informing the company of the allegations made against it by a written order, call on the company to furnish in writing any information or explanation on matters specified in the order within such time as he may specify therein and carry out such inquiry as he deems fit after providing the company a reasonable opportunity of being heard:",
+          "plain_language_summary": "If the Registrar suspects a company's business is fraudulent, unlawful, non-compliant, or ignoring investor grievances, they will inform the company of the allegations. The Registrar will then issue a written order requiring the company to provide a written explanation within a specified time and will provide an opportunity to be heard.",
+          "specific_actions": [
+            "1. Receive a written order from the Registrar detailing allegations of misconduct.",
+            "2. Prepare a detailed written explanation addressing all matters specified in the order.",
+            "3. Submit the explanation to the Registrar within the given deadline.",
+            "4. Prepare for and attend a hearing to provide the company's perspective on the allegations."
+          ],
+          "dependency_explanation": "REQUIRES: The Registrar must be satisfied that there are grounds for inquiry and must issue a written order to the company. ENABLES: The company's response to serious allegations, which may influence the outcome of the Registrar's inquiry."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "206_UE_1",
+          "trigger": "Registrar requires further information after document scrutiny",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "Where on a scrutiny of any document filed by a company or on any information received by him, the Registrar is of the opinion that any further information or explanation or any further documents relating to the company is necessary",
+          "linked_activity_id": "206_CA_1",
+          "response_window": "within such reasonable time, as may be specified in the notice"
+        },
+        {
+          "event_id": "206_UE_2",
+          "trigger": "Receipt of notice for information from Registrar",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "On the receipt of a notice under sub-section (1)",
+          "linked_activity_id": "206_CA_2",
+          "response_window": "within the time specified or extended by the Registrar"
+        },
+        {
+          "event_id": "206_UE_3",
+          "trigger": "Registrar suspects fraudulent activity or non-compliance",
+          "category": "Fraud Discovery",
+          "urgency_level": "critical",
+          "trigger_phrase": "If the Registrar is satisfied on the basis of information available with or furnished to him or on a representation made to him by any person that the business of a company is being carried on for a fraudulent or unlawful purpose or not in compliance with the provisions of this Act or if the grievances of investors are not being addressed",
+          "linked_activity_id": "206_CA_4",
+          "response_window": "within such time as he may specify therein"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "206_PEN_1",
+          "related_activity_id": "206_CA_2",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": 500,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to furnish any information or explanation or produce any document required under this section, the company and every officer of the company, who is in default shall be punishable with a fine which may extend to one lakh rupees and in the case of a continuing failure, with an additional fine which may extend to five hundred rupees for every day after the first during which the failure continues.",
+          "penalty_summary": "The company and every officer in default face a fine up to ₹1,00,000 for failure to provide information, plus a continuing fine up to ₹500 per day."
+        },
+        {
+          "penalty_id": "206_PEN_2",
+          "related_activity_id": "206_CA_4",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "punishable for fraud in the manner as provided in section 447",
+          "cross_batch": true,
+          "penalty_text": "Provided further that where business of a company has been or is being carried on for a fraudulent or unlawful purpose, every officer of the company who is in default shall be punishable for fraud in the manner as provided in section 447.",
+          "penalty_summary": "If business is conducted for a fraudulent purpose, every officer in default will be punished for fraud as per Section 447."
+        }
+      ]
+    },
+    {
+      "section_no": "211",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "216",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "227",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

@@ -1,0 +1,72 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R29",
+  "rule_no": "29",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_238_(_2",
+    "activity_title": "Individual — File Appeal Against Registrar's Refusal to Register Circular — Upon refusal by Registrar",
+    "action_type": "may file an appeal against the order of the Registrar of Companies refusing to register any circular under sub-section (2) of section 238 of the Act",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any aggrieved party",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": "Order of the Registrar of Companies refusing to register any circular",
+    "authority": "National Company Law Tribunal",
+    "form_reference": {
+      "form_no": "Form No. NCLT. 9",
+      "filing_mode": null
+    },
+    "events": "Receipt of an order from the Registrar of Companies refusing to register a circular under section 238(2).",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "238"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order from the Registrar of Companies refusing to register a circular under section 238(2) must have been issued. ENABLES: This action allows an aggrieved party to seek redress from the National Company Law Tribunal against the Registrar's decision.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Any aggrieved party may file an appeal against the order of the Registrar of Companies refusing to register any circular under sub-section (2) of section 238 of the Act and the said appeal shall be in the Form No. NCLT. 9 (appended in the National Company Law Tribunal Rules, 2016) supported with an affidavit in the Form No. NCLT. 6 (appended in the National Company Law Tribunal Rules, 2016).",
+    "plain_language_summary": "If the Registrar of Companies refuses to register a circular related to a compromise or arrangement, any aggrieved party can appeal this decision to the National Company Law Tribunal. The appeal must be filed using Form NCLT. 9 and be supported by an affidavit in Form NCLT. 6.",
+    "specific_actions": [
+      "1. Obtain the order from the Registrar of Companies refusing to register the circular.",
+      "2. Prepare the appeal in Form No. NCLT. 9 as per the National Company Law Tribunal Rules, 2016.",
+      "3. Prepare a supporting affidavit in Form No. NCLT. 6.",
+      "4. File the appeal (Form NCLT. 9) and the affidavit (Form NCLT. 6) with the National Company Law Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "29",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2016",
+    "authorising_section": "238",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If the Registrar of Companies refuses to register a circular related to a compromise or arrangement, any aggrieved party can appeal this decision to the National Company Law Tribunal. The appeal must be filed using Form NCLT. 9 and be supported by an affidavit in Form NCLT. 6."
+}

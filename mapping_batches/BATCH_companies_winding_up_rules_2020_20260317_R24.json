@@ -1,0 +1,103 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R24",
+  "rule_no": "24",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "279",
+    "281",
+    "469"
+  ],
+  "total_candidates": 5,
+  "rule": {
+    "rule_no": "24",
+    "rule_title": "Application for leave to commence or continue suit or proceeding",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(None) An application under sub-section (1) of section 279 for\n\nleave of the Tribunal to commence or continue any suit or other legal\nproceeding by or against the company shall be made in Form WIN 15\nupon notice to the Company Liquidator and the parties to the suit or\nproceeding sought to be commenced or continued.\nREPORTS BY COMPANY LIQUIDATOR UNDER SECTION 281",
+    "compliance_signals": [
+      "proceeding by or against the company shall be made in Form WIN 15"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "279_CA_1",
+      "action_type": "no suit or other legal proceeding shall be commenced, or if pending at the date of the winding up order, shall be proceeded with, by or against the company, except with the leave of the Tribunal",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "When a winding up order has been passed or a provisional liquidator has been appointed, no suit or other legal proceeding shall be commenced, or if pending at the date of the winding up order, shall be proceeded with, by or against the company, excep",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "281_CA_1",
+      "action_type": "shall, within sixty days from the order, submit to the Tribunal, a report containing the following particulars, namely:—",
+      "obligated_party": "liquidator",
+      "applicable_to": "such liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within sixty days from the order",
+      "deadline_days": 60,
+      "form_reference": null,
+      "obligation_text": "Where the Tribunal has made a winding up order or appointed a Company Liquidator, such liquidator shall, within sixty days from the order, submit to the Tribunal, a report containing the following particulars, namely:—",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "281_CA_2",
+      "action_type": "shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or formation or by any officer",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or formation or by any officer of the company in relation",
+      "depends_on": [
+        "281_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "281_CA_3",
+      "action_type": "shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+      "depends_on": [
+        "281_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1144
+}

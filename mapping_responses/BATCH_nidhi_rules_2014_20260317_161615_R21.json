@@ -1,0 +1,57 @@
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R21",
+  "rule_no": "21",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": "No candidate activities were provided for matching.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_406_ND3_11",
+    "activity_title": "Company — File Half Yearly Return in Form NDH-3 — Within 30 days of conclusion of each half year",
+    "action_type": "shall file half yearly return with the Registrar in Form NDH-3",
+    "compliance_type": "periodic",
+    "obligated_party": "company",
+    "applicable_to": "Every company covered under rule 2",
+    "deadline_text": "within thirty days from the conclusion of each half year",
+    "deadline_days": 30,
+    "frequency": "half_yearly",
+    "schedule_anchor": "conclusion of each half year",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form NDH-3",
+      "filing_mode": "electronic"
+    },
+    "events": "Conclusion of each half year period for a Nidhi company",
+    "event_type": "scheduled",
+    "depends_on_rules": [
+      "rule_2"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be a Nidhi company as defined under Rule 2. ENABLES: This filing demonstrates ongoing compliance with Nidhi regulations for the specified half-year period.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every company covered under rule 2 shall file half yearly return with the Registrar in Form NDH-3 along with such fee as provided in Companies (Registration Offices and Fees) Rules, 2014 within thirty days from the conclusion of each half year duly certified by a company secretary in practice or chartered accountant in practice or cost accountant in practice.",
+    "plain_language_summary": "Every Nidhi company must file a half-yearly return with the Registrar using Form NDH-3. This filing must be completed within 30 days after the end of each half-year and must be certified by a practicing Company Secretary, Chartered Accountant, or Cost Accountant. The required fee is as per the Companies (Registration Offices and Fees) Rules, 2014.",
+    "specific_actions": [
+      "1. Prepare the half yearly return in Form NDH-3.",
+      "2. Obtain a certification for the return from a company secretary in practice, a chartered accountant in practice, or a cost accountant in practice.",
+      "3. Determine the applicable fee as specified in the Companies (Registration Offices and Fees) Rules, 2014.",
+      "4. File Form NDH-3 with the Registrar within 30 days from the conclusion of the relevant half year.",
+      "5. Pay the required filing fee."
+    ],
+    "source": "rules",
+    "source_rule": "21",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Every Nidhi company must file a half-yearly return with the Registrar using Form NDH-3. This filing must be completed within 30 days after the end of each half-year and must be certified by a practicing Company Secretary, Chartered Accountant, or Cost Accountant. The required fee is as per the Companies (Registration Offices and Fees) Rules, 2014."
+}

@@ -1,0 +1,68 @@
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R5",
+  "rule_no": "5",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "56_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 5 specifies the procedural requirements for issuing a share certificate, including the need for a Board resolution, the format (Form SH.1), signing requirements, and entry into the Register of Members. This directly operationalizes the obligation in 56_CA_3 and 56_CA_4 to 'deliver the certificates of all securities'. The rule provides the 'how' for the 'what' described in the Act. While multiple candidates exist for delivering certificates (56_CA_3, 56_CA_4, 56_CA_5), this rule provides the general procedure for all of them. 56_CA_3 is chosen as a representative match for the general obligation to deliver certificates post-incorporation, which is the most fundamental issuance event.",
+      "enrichment": {
+        "form_no": "Form No. SH.1",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [
+          "two directors",
+          "a director and the company secretary"
+        ],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Pass a resolution by the Board to issue the share certificate.",
+          "2. Obtain the surrender of the letter of allotment or fractional coupons, if applicable.",
+          "3. Prepare the certificate in Form No. SH.1 or a similar format.",
+          "4. Specify the name(s) of the person(s), the shares to which it relates, and the amount paid-up.",
+          "5. Ensure the certificate is signed by two directors or by a director and the company secretary.",
+          "6. If the company has a common seal, affix it in the presence of the persons required to sign.",
+          "7. Enter the particulars of the share certificate into the Register of Members maintained under section 88."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "if the letter of allotment is lost or destroyed, the Board may impose such reasonable terms, if any, as to seek supporting evidence and indemnity and the payment of out-ofpocket expenses incurred by the company in investigating evidence, as it may think fit.",
+          "in case of an One Person Company, it shall be sufficient if the certificate is signed by a director and the company secretary or any other person authorised by the Board for the purpose.",
+          "in case the company has a common seal it shall be affixed in the presence of persons required to sign the certificate."
+        ],
+        "dependencies_revealed": [
+          "section 88"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

@@ -1,0 +1,71 @@
+{
+  "batch_id": "the_companies_prospectus_and_allotment_o_R6",
+  "rule_no": "6",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "26_CA_1",
+    "26_CA_2",
+    "26_CA_3",
+    "26_CA_4",
+    "27_CA_1",
+    "27_CA_2",
+    "27_CA_3",
+    "27_CA_4",
+    "28_CA_1",
+    "29_CA_1",
+    "31_CA_1",
+    "31_CA_2",
+    "39_CA_1",
+    "39_CA_2",
+    "39_CA_3"
+  ],
+  "no_match_reason": "This rule creates a new obligation for companies making a private placement, which is distinct from the public offer and prospectus-related activities listed in the candidates. The candidates (from sections 26, 27, 28, 29, 31, 39) all pertain to public offers, prospectuses, and shelf prospectuses, not private placements under Section 42.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_42_(AS_1",
+    "activity_title": "Company — Obtain Shareholder Approval for Private Placement — Before making the offer",
+    "action_type": "shall not make a private placement of its securities unless the proposed offer of securities or invitation to subscribe securities has been previously approved by the shareholders of the company, by a Special Resolution",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company making a private placement of its securities",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": null,
+    "events": "Company proposes to make a private placement of securities",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "42"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision by the company to undertake a private placement of securities under Section 42. ENABLES: The company to proceed with making the private placement offer to identified persons.",
+    "urgency_level": "high",
+    "exceptions": [
+      "in case of offer or invitation for non-convertible debentures, it shall be sufficient if the company passes a previous special resolution only once in a year for all the offers or invitation for such debentures during the year."
+    ],
+    "obligation_text": "A company shall not make a private placement of its securities unless – (a) the proposed offer of securities or invitation to subscribe securities has been previously approved by the shareholders of the company, by a Special Resolution, for each of the Offers or Invitations:",
+    "plain_language_summary": "Before a company can make a private placement of its securities, it must get prior approval from its shareholders through a Special Resolution for each specific offer. The notice for the shareholder meeting must explain the basis for the offer price. For non-convertible debentures, a single special resolution per year is sufficient for all offers made during that year.",
+    "specific_actions": [
+      "1. Convene a general meeting of shareholders.",
+      "2. Prepare a notice for the general meeting, including an explanatory statement disclosing the basis or justification for the price of the securities being offered.",
+      "3. Pass a Special Resolution to approve the proposed offer of securities or invitation to subscribe.",
+      "4. Ensure the resolution is passed before making the private placement offer."
+    ],
+    "source": "rules",
+    "source_rule": "6",
+    "source_document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+    "authorising_section": "42",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before a company can make a private placement of its securities, it must get prior approval from its shareholders through a Special Resolution for each specific offer. The notice for the shareholder meeting must explain the basis for the offer price. For non-convertible debentures, a single special resolution per year is sufficient for all offers made during that year."
+}

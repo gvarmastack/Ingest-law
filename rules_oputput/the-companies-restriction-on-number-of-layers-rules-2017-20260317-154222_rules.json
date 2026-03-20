@@ -1,0 +1,103 @@
+[
+  {
+    "rule_no": "1",
+    "rule_title": "Short title and Commencement.",
+    "activities": [],
+    "referenced_sections": [],
+    "exemptions": [],
+    "special_conditions": [
+      "These rules may be called the Companies (Restriction on number of layers) Rules, 2017.",
+      "They shall come into force on the date of their publication in the Official Gazette."
+    ],
+    "penalty": "",
+    "penalty_type": "",
+    "prerequisites": [],
+    "prerequisite_sections": [],
+    "prerequisite_forms": []
+  },
+  {
+    "rule_no": "2",
+    "rule_title": "Restriction on number of layers for certain classes of holding companies.",
+    "activities": [
+      {
+        "activity_id": "RULE_2_ACT_1",
+        "action_type": "restrict",
+        "description": "No company shall have more than two layers of subsidiaries.",
+        "obligated_party": "Company",
+        "applicable_to": "All companies other than those specified in sub-rule (2)",
+        "form_reference": null,
+        "authority": null,
+        "deadline_days": null,
+        "deadline_basis": "On and from the date of commencement of these rules",
+        "compliance_type": "continuous"
+      },
+      {
+        "activity_id": "RULE_2_ACT_2",
+        "action_type": "file",
+        "description": "Existing companies with excess layers of subsidiaries shall file a return in Form CRL-1 disclosing the details.",
+        "obligated_party": "Company",
+        "applicable_to": "Every company existing on or before the commencement of these rules with more layers of subsidiaries than specified in sub-rule (1), other than companies referred to in sub-rule (2).",
+        "form_reference": "CRL-1",
+        "authority": "Registrar",
+        "deadline_days": 150,
+        "deadline_basis": "from the date of publication of these rules in the Official Gazette",
+        "compliance_type": "one-time"
+      },
+      {
+        "activity_id": "RULE_2_ACT_3",
+        "action_type": "prohibit",
+        "description": "Existing companies with excess layers shall not have any additional layer of subsidiaries over and above the layers existing on the date of commencement of these rules.",
+        "obligated_party": "Company",
+        "applicable_to": "Every company existing on or before the commencement of these rules with more layers of subsidiaries than specified in sub-rule (1), other than companies referred to in sub-rule (2).",
+        "form_reference": null,
+        "authority": null,
+        "deadline_days": null,
+        "deadline_basis": "after the date of commencement of these rules",
+        "compliance_type": "continuous"
+      },
+      {
+        "activity_id": "RULE_2_ACT_4",
+        "action_type": "prohibit",
+        "description": "An existing company that reduces its layers shall not increase the number of layers beyond the reduced number or the maximum allowed, whichever is more.",
+        "obligated_party": "Company",
+        "applicable_to": "Every company existing on or before the commencement of these rules with more layers of subsidiaries than specified in sub-rule (1), other than companies referred to in sub-rule (2).",
+        "form_reference": null,
+        "authority": null,
+        "deadline_days": null,
+        "deadline_basis": "subsequent to the commencement of these rules",
+        "compliance_type": "continuous"
+      },
+      {
+        "activity_id": "RULE_2_ACT_5",
+        "action_type": "penalty",
+        "description": "Penalty for contravention of any provision of these rules.",
+        "obligated_party": "Company and every officer of the company who is in default",
+        "applicable_to": "Any company contravening any provision of these rules",
+        "form_reference": null,
+        "authority": null,
+        "deadline_days": null,
+        "deadline_basis": null,
+        "compliance_type": "event-based"
+      }
+    ],
+    "referenced_sections": [
+      "186"
+    ],
+    "exemptions": [
+      "a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949);",
+      "a non-banking financial company as defined in clause (f) of Section 45-I of the Reserve Bank of India Act, 1934 (2 of 1934) which is registered with the Reserve Bank of India and considered as systematically important non-banking financial company by the Reserve Bank of India;",
+      "an insurance company being a company which carries on the business of insurance in accordance with provisions of the Insurance Act, 1938 (4 of 1938) and the Insurance Regulatory Development Authority Act, 1999 (41 of 1999);",
+      "a Government company referred to in clause (45) of section 2 of the Act."
+    ],
+    "special_conditions": [
+      "Provided that the provisions of this sub-rule shall not affect a company from acquiring a company incorporated outside India with subsidiaries beyond two layers as per the laws of such country:",
+      "Provided further that for computing the number of layers under this rule, one layer which consists of one or more wholly owned subsidiary or subsidiaries shall not be taken into account.",
+      "The provisions of this rule shall not be in derogation of the proviso to sub-section (1) of section 186 of the Act."
+    ],
+    "penalty": "If any company contravenes any provision of these rules the company and every officer of the company who is in default shall be punishable with fine which may extend to ten thousand rupees and where the contravention is a continuing one, with a further fine which may extend to one thousand rupees for every day after the first during which such contravention continues.",
+    "penalty_type": "continuing",
+    "prerequisites": [],
+    "prerequisite_sections": [],
+    "prerequisite_forms": []
+  }
+]

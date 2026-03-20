@@ -1,0 +1,69 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R1",
+  "rule_no": "1",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided candidate activities relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 1, however, does not address the audit process itself. Instead, it creates a new, distinct obligation for the company to maintain detailed records of material costs according to specific valuation principles. This is a prerequisite for any cost audit but is not the audit activity itself.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Proper Records of Material Costs — Ongoing",
+    "action_type": "shall maintain proper records of material costs",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under Section 148",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing for companies required to maintain cost records.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be one to which Section 148 applies, mandating the maintenance of cost records. ENABLES: Proper maintenance of these material cost records is a foundational step for the eventual conduct of a cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records shall be maintained showing separately all receipts, issues and balances both in quantities and cost of each item of raw material required for the production of goods or rendering of services under reference.",
+    "plain_language_summary": "A company required to keep cost records must maintain detailed records for each item of raw material. These records must track all receipts, issues, and balances in both quantity and cost, and follow specific valuation rules for purchases, self-manufactured materials, and other cost components.",
+    "specific_actions": [
+      "1. Maintain records showing all receipts, issues, and balances for each raw material item, including both quantity and cost.",
+      "2. Value material receipts at purchase price plus all directly attributable procurement costs, net of refundable taxes and discounts.",
+      "3. Exclude finance costs from material cost.",
+      "4. Value self-manufactured materials based on direct costs, factory overheads, and a share of production-related administrative overheads.",
+      "5. Classify spare parts as either property, plant, and equipment or inventory, and account for them accordingly.",
+      "6. Absorb normal material losses into the cost of remaining materials.",
+      "7. Convert the foreign exchange component of imported materials at the transaction date rate, ignoring subsequent rate changes.",
+      "8. Exclude any subsidy, grant, or incentive receivable from the material cost.",
+      "9. Value material issues using an appropriate and consistent accounting method.",
+      "10. Exclude any abnormal costs from the material cost."
+    ],
+    "source": "rules",
+    "source_rule": "1",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

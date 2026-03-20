@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R117",
+  "rule_no": "117",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — File Proof and Rejection Order with Registry — Upon receiving notice of appeal",
+    "action_type": "shall, upon receiving notice of the appeal against a decision rejecting a proof wholly or in part, file with the Registry such proof with the order containing the grounds of rejection.",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "The Company Liquidator",
+    "deadline_text": "upon receiving notice of the appeal",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Receiving notice of appeal against a decision rejecting a proof",
+    "authority": "Tribunal Registry",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A creditor appeals a decision by the Company Liquidator to reject a proof of debt.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The liquidator must have previously made a decision to reject a proof of debt, and a creditor must have filed a notice of appeal against that decision. ENABLES: This filing allows the Tribunal to hear the appeal, and for other creditors or contributories to potentially intervene.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall, upon receiving notice of the appeal against a decision rejecting a proof wholly or in part, file with the Registry such proof with the order containing the grounds of rejection.",
+    "plain_language_summary": "If a creditor appeals the liquidator's decision to reject their claim, the liquidator must file the original proof of debt and the written rejection order with the Tribunal's Registry.",
+    "specific_actions": [
+      "1. Receive a formal notice of appeal from a creditor regarding a rejected proof of debt.",
+      "2. Collate the original proof of debt document filed by the creditor.",
+      "3. Collate the liquidator's order that contains the grounds for rejecting the proof.",
+      "4. File both documents (the proof and the rejection order) with the Registry of the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "117",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

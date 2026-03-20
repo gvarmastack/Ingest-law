@@ -1,0 +1,74 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R17",
+  "rule_no": "17",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 17 details the procedure for members (requisitionists) to convene an EGM if the Board fails to do so under Section 100. The candidate activities relate to the Board's duty to call the meeting (100_CA_1) or the company's duty to reimburse expenses (100_CA_2). This rule imposes obligations on the requisitionists themselves (giving notice, specifying details), which is a distinct compliance action not covered by the existing candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Members — Convene an Extraordinary General Meeting — When the Board fails to convene",
+    "action_type": "shall give notice of the meeting by speed post or registered post or through electronic mode",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Requisitionists, where the Board fails to convene an EGM under Section 100(4)",
+    "deadline_text": "at least clear twenty-one days prior to the proposed date of such extraordinary general meeting",
+    "deadline_days": 21,
+    "frequency": "one_time",
+    "schedule_anchor": "date of proposed EGM",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "electronic"
+    },
+    "events": "Board fails to proceed to call a meeting within 21 days of a valid requisition, or fails to hold the meeting within 45 days from the date of requisition.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "100"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A valid requisition must have been made to the Board under Section 100, and the Board must have failed to convene the meeting within the statutory timelines. ENABLES: Allows members to hold the EGM to transact the business specified in their requisition.",
+    "urgency_level": "high",
+    "exceptions": [
+      "The accidental omission to give notice to, or the non-receipt of such notice by, any member shall not invalidate the proceedings of the meeting."
+    ],
+    "obligation_text": "The notice of the meeting shall be given by speed post or registered post or through electronic mode.",
+    "plain_language_summary": "If the Board fails to call an Extraordinary General Meeting (EGM) after receiving a valid request from members (requisitionists), the requisitionists themselves can convene the meeting. They must send a notice at least 21 clear days before the EGM, specifying the place, date, time, and agenda. The notice must be signed by all requisitionists and sent via post or electronic mode.",
+    "specific_actions": [
+      "1. Provide the requisition in writing or through electronic mode at least 21 clear days prior to the proposed EGM date.",
+      "2. If the Board fails to convene the meeting, prepare a notice specifying the place (Registered office or same city/town), date, day, hour, and the business to be transacted.",
+      "3. Ensure the notice is signed by all requisitionists or by a requisitionist duly authorised in writing by all other requisitionists on their behalf.",
+      "4. Send the notice of the meeting by speed post, registered post, or through electronic mode to all members whose names appear in the Register of members of the company within three days of the requisitionists depositing a valid requisition.",
+      "5. If a special resolution is proposed, ensure the notice complies with the requirements of section 114(2)."
+    ],
+    "source": "rules",
+    "source_rule": "17",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "100",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

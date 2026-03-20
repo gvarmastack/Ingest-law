@@ -1,0 +1,61 @@
+{
+  "batch_id": "the_companies_prospectus_and_allotment_o_R12",
+  "rule_no": "12",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "39_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 12 directly operationalises the obligation in Section 39(4) to file a return of allotment. Candidate activity 39_CA_3 states the company 'shall file with the Registrar a return of allotment in such manner as may be prescribed.' Rule 12 is precisely that prescribed manner, specifying Form PAS-3, a 30-day deadline, and required attachments. This is the most specific and direct match.",
+      "enrichment": {
+        "form_no": "Form PAS-3",
+        "filing_mode": "electronic",
+        "deadline_days": 30,
+        "deadline_text": "within thirty days thereafter",
+        "deadline_basis": "making any allotment of securities",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "List of allottees stating their names, address, occupation, if any, and number of securities allotted",
+          "Copy of the contract (for securities allotted for consideration other than cash)",
+          "Valuation report from a registered valuer (for securities allotted for consideration other than cash without a written contract)"
+        ],
+        "procedure_steps": [
+          "1. Whenever the company makes an allotment of securities, prepare a return of allotment in Form PAS-3.",
+          "2. Attach a list of allottees, certified by the signatory of Form PAS-3 as complete and correct.",
+          "3. If securities (not bonus shares) are allotted for consideration other than cash, attach a copy of the contract.",
+          "4. File Form PAS-3 with the Registrar within thirty days of the allotment.",
+          "5. Pay the fee as specified in the Companies (Registration Offices and Fees) Rules, 2014."
+        ],
+        "fee_amount": null,
+        "fee_payer": "company",
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "26_CA_1",
+    "26_CA_2",
+    "26_CA_3",
+    "26_CA_4",
+    "27_CA_1",
+    "27_CA_2",
+    "27_CA_3",
+    "27_CA_4",
+    "28_CA_1",
+    "29_CA_1",
+    "31_CA_1",
+    "31_CA_2",
+    "39_CA_1",
+    "39_CA_2"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

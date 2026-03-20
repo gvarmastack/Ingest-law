@@ -1,0 +1,336 @@
+```json
+{
+  "batch_id": "BATCH_051",
+  "batch_no": 51,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "230",
+      "compliance_activities": [
+        {
+          "activity_id": "230_CA_1",
+          "activity_title": "Applicant — Disclose Material Facts to Tribunal — On making an application for compromise/arrangement",
+          "action_type": "shall disclose to the Tribunal by affidavit— all material facts relating to the company, such as the latest financial position of the company, the latest auditor‘s report on the accounts of the company and the pendency of any investigation or proceedings against the company; reduction of share capital of the company, if any, included in the compromise or arrangement; any scheme of corporate debt restructuring consented to by not less than seventy-five per cent. of the secured creditors in value, including— a creditor‘s responsibility statement in the prescribed form; safeguards for the protection of other secured and unsecured creditors; report by the auditor that the fund requirements of the company after the corporate debt restructuring as approved shall conform to the liquidity test based upon the estimates provided to them by the Board; where the company proposes to adopt the corporate debt restructuring guidelines specified by the Reserve Bank of India, a statement to that effect; and a valuation report in respect of the shares and the property and all assets, tangible and intangible, movable and immovable, of the company by a registered valuer.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The company or any other person, by whom an application is made under subsection (1),",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "on the application of the company or of any creditor or member of the company, or in the case of a company which is being wound up, of the liquidator",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "230_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The company or any other person, by whom an application is made under subsection (1), shall disclose to the Tribunal by affidavit—\n(a) all material facts relating to the company, such as the latest financial position of the company, the latest auditor‘s report on the accounts of the company and the pendency of any investigation or proceedings against the company;\n(b) reduction of share capital of the company, if any, included in the compromise or arrangement;\n(c) any scheme of corporate debt restructuring consented to by not less than seventy-five per cent. of the secured creditors in value, including—\n(i) a creditor‘s responsibility statement in the prescribed form;\n(ii) safeguards for the protection of other secured and unsecured creditors;\n(iii) report by the auditor that the fund requirements of the company after the corporate debt restructuring as approved shall conform to the liquidity test based upon the estimates provided to them by the Board;\n(iv) where the company proposes to adopt the corporate debt restructuring guidelines specified by the Reserve Bank of India, a statement to that effect; and\n(v) a valuation report in respect of the shares and the property and all assets, tangible and intangible, movable and immovable, of the company by a registered valuer.",
+          "plain_language_summary": "When a company, creditor, member, or liquidator applies to the Tribunal for a compromise or arrangement, they must submit an affidavit disclosing all material facts. This includes the company's latest financial position, auditor's report, details of any share capital reduction, corporate debt restructuring schemes, and a valuation report. This disclosure is a mandatory first step in the process.",
+          "specific_actions": [
+            "1. Prepare an application to the Tribunal for a compromise or arrangement.",
+            "2. Compile all material facts, including the latest financial statements, auditor's report, and details of any pending investigations.",
+            "3. If applicable, include details of any corporate debt restructuring scheme and a valuation report.",
+            "4. Consolidate all information into an affidavit.",
+            "5. Submit the affidavit to the Tribunal along with the application."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to propose a compromise or arrangement. ENABLES: The Tribunal to consider the application and order a meeting of creditors/members (230_CA_2)."
+        },
+        {
+          "activity_id": "230_CA_2",
+          "activity_title": "Company — Send Notice of Meeting for Compromise/Arrangement — Before the meeting date",
+          "action_type": "shall be sent to all the creditors or class of creditors and to all the members or class of members and the debenture-holders of the company, individually at the address registered with the company which shall be accompanied by a statement disclosing the details of the compromise or arrangement, a copy of the valuation report, if any, and explaining their effect on creditors, key managerial personnel, promoters and non-promoter members, and the debenture-holders and the effect of the compromise or arrangement on any material interests of the directors of the company or the debenture trustees, and such other matters as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a notice of such meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where a meeting is proposed to be called in pursuance of an order of the Tribunal under subsection (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "230_CA_3",
+            "230_CA_4",
+            "230_CA_5"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that such notice and other documents shall also be placed on the website of the company, if any, and in case of a listed company, these documents shall be sent to the Securities and Exchange Board and stock exchange where the securities of the companies are listed, for placing on their website and shall also be published in newspapers in such manner as may be prescribed:",
+            "Provided further that where the notice for the meeting is also issued by way of an advertisement, it shall indicate the time within which copies of the compromise or arrangement shall be made available to the concerned persons free of charge from the registered office of the company."
+          ],
+          "obligation_text": "Where a meeting is proposed to be called in pursuance of an order of the Tribunal under subsection (1), a notice of such meeting shall be sent to all the creditors or class of creditors and to all the members or class of members and the debenture-holders of the company, individually at the address registered with the company which shall be accompanied by a statement disclosing the details of the compromise or arrangement, a copy of the valuation report, if any, and explaining their effect on creditors, key managerial personnel, promoters and non-promoter members, and the debenture-holders and the effect of the compromise or arrangement on any material interests of the directors of the company or the debenture trustees, and such other matters as may be prescribed:",
+          "plain_language_summary": "Once the Tribunal orders a meeting for a compromise or arrangement, the company must send a notice to all creditors, members, and debenture-holders. This notice must include a detailed statement about the scheme, a valuation report, and an explanation of its impact on various stakeholders. This ensures all affected parties are fully informed before the meeting.",
+          "specific_actions": [
+            "1. Receive the order from the Tribunal to call a meeting.",
+            "2. Prepare the notice of the meeting.",
+            "3. Attach the statement detailing the compromise, the valuation report, and the explanation of effects.",
+            "4. Send the notice and accompanying documents individually to all members, creditors, and debenture-holders at their registered addresses."
+          ],
+          "dependency_explanation": "REQUIRES: An order from the Tribunal to call a meeting. ENABLES: Placing the notice on the company website (230_CA_3), sending the notice to regulatory authorities (230_CA_5), and allowing members/creditors to vote (230_CA_4)."
+        },
+        {
+          "activity_id": "230_CA_3",
+          "activity_title": "Company — Place Notice on Website and Publish in Newspapers — After preparing meeting notice",
+          "action_type": "shall also be placed on the website of the company, if any, and in case of a listed company, these documents shall be sent to the Securities and Exchange Board and stock exchange where the securities of the companies are listed, for placing on their website and shall also be published in newspapers in such manner as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "such notice and other documents",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Securities and Exchange Board",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where a meeting is proposed to be called in pursuance of an order of the Tribunal under subsection (1)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "230_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that such notice and other documents shall also be placed on the website of the company, if any, and in case of a listed company, these documents shall be sent to the Securities and Exchange Board and stock exchange where the securities of the companies are listed, for placing on their website and shall also be published in newspapers in such manner as may be prescribed:",
+          "plain_language_summary": "The notice for the compromise/arrangement meeting, along with related documents, must be placed on the company's website. For listed companies, these documents must also be sent to SEBI and the relevant stock exchanges for publication on their websites, and published in newspapers as prescribed. This ensures wider dissemination of information.",
+          "specific_actions": [
+            "1. After preparing the meeting notice (230_CA_2), upload the notice and all accompanying documents to the company's website.",
+            "2. If the company is listed, send the same documents to SEBI and the stock exchanges where it is listed.",
+            "3. Arrange for the publication of the notice in newspapers according to prescribed rules."
+          ],
+          "dependency_explanation": "REQUIRES: The notice of the meeting must have been prepared (230_CA_2). ENABLES: Wider public awareness of the proposed compromise or arrangement."
+        },
+        {
+          "activity_id": "230_CA_4",
+          "activity_title": "Company — Provide Voting Options in Meeting Notice — When sending notice",
+          "action_type": "shall provide that the persons to whom the notice is sent may vote in the meeting either themselves or through proxies or by postal ballot to the adoption of the compromise or arrangement within one month from the date of receipt of such notice",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "A notice under sub-section (3)",
+          "deadline_text": "within one month from the date of receipt of such notice",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "A notice under sub-section (3)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "230_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that any objection to the compromise or arrangement shall be made only by persons holding not less than ten per cent. of the shareholding or having outstanding debt amounting to not less than five per cent. of the total outstanding debt as per the latest audited financial statement."
+          ],
+          "obligation_text": "A notice under sub-section (3) shall provide that the persons to whom the notice is sent may vote in the meeting either themselves or through proxies or by postal ballot to the adoption of the compromise or arrangement within one month from the date of receipt of such notice:",
+          "plain_language_summary": "The meeting notice sent to members and creditors must state that they can vote on the proposed compromise or arrangement either in person, through a proxy, or by postal ballot. The voting must be completed within one month of receiving the notice. This ensures all eligible persons have a clear opportunity to cast their vote.",
+          "specific_actions": [
+            "1. Ensure the text of the meeting notice explicitly includes options for voting in person, by proxy, and by postal ballot.",
+            "2. Clearly state the deadline for voting is one month from the date the recipient gets the notice.",
+            "3. Include instructions on how to use each voting method."
+          ],
+          "dependency_explanation": "REQUIRES: The notice of the meeting must be sent (230_CA_2). ENABLES: The formal voting process on the proposed scheme."
+        },
+        {
+          "activity_id": "230_CA_5",
+          "activity_title": "Company — Send Notice to Government Authorities — Along with notice to members/creditors",
+          "action_type": "shall also be sent to the Central Government, the income-tax authorities, the Reserve Bank of India, the Securities and Exchange Board, the Registrar, the respective stock exchanges, the Official Liquidator, the Competition Commission of India established under sub-section (1) of section 7 of the Competition Act, 2002 (12 of 2003), if necessary, and such other sectoral regulators or authorities which are likely to be affected by the compromise or arrangement and shall require that representations, if any, to be made by them shall be made within a period of thirty days from the date of receipt of such notice, failing which, it shall be presumed that they have no representations to make on the proposals.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "A notice under sub-section (3) along with all the documents in such form as may be prescribed",
+          "deadline_text": "within a period of thirty days from the date of receipt of such notice",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "A notice under sub-section (3)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "230_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A notice under sub-section (3) along with all the documents in such form as may be prescribed shall also be sent to the Central Government, the income-tax authorities, the Reserve Bank of India, the Securities and Exchange Board, the Registrar, the respective stock exchanges, the Official Liquidator, the Competition Commission of India established under sub-section (1) of section 7 of the Competition Act, 2002 (12 of 2003), if necessary, and such other sectoral regulators or authorities which are likely to be affected by the compromise or arrangement and shall require that representations, if any, to be made by them shall be made within a period of thirty days from the date of receipt of such notice, failing which, it shall be presumed that they have no representations to make on the proposals.",
+          "plain_language_summary": "The company must send the meeting notice and all related documents to various government and regulatory bodies, including the Central Government, tax authorities, RBI, SEBI, and the Registrar. These authorities are given 30 days to make any representations. If they don't respond within 30 days, it's assumed they have no objections.",
+          "specific_actions": [
+            "1. Identify all applicable regulatory authorities that need to be notified.",
+            "2. Send the complete set of documents (notice, scheme details, valuation report) to each authority.",
+            "3. Ensure the notice specifies that they have 30 days to respond.",
+            "4. Track responses received from the authorities."
+          ],
+          "dependency_explanation": "REQUIRES: The notice of the meeting must be prepared and ready for dispatch (230_CA_2). ENABLES: Regulatory oversight and the opportunity for government bodies to raise objections before the Tribunal sanctions the scheme."
+        },
+        {
+          "activity_id": "230_CA_6",
+          "activity_title": "Auditor — File Certificate with Tribunal on Accounting Treatment — Before scheme sanction",
+          "action_type": "shall be sanctioned by the Tribunal unless a certificate by the company's auditor has been filed with the Tribunal to the effect that the accounting treatment, if any, proposed in the scheme of compromise or arrangement is in conformity with the accounting standards prescribed under section 133.",
+          "compliance_type": "one_time",
+          "obligated_party": "auditor",
+          "applicable_to": "a certificate by the company's auditor",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "no compromise or arrangement shall be sanctioned by the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that no compromise or arrangement shall be sanctioned by the Tribunal unless a certificate by the company's auditor has been filed with the Tribunal to the effect that the accounting treatment, if any, proposed in the scheme of compromise or arrangement is in conformity with the accounting standards prescribed under section 133.",
+          "plain_language_summary": "The company's auditor must issue and file a certificate with the Tribunal confirming that the accounting treatment proposed in the compromise or arrangement scheme complies with the accounting standards under Section 133. The Tribunal cannot sanction the scheme without this certificate.",
+          "specific_actions": [
+            "1. Review the proposed accounting treatment within the draft scheme of compromise or arrangement.",
+            "2. Verify its conformity with accounting standards prescribed under Section 133.",
+            "3. Prepare and sign a formal certificate stating this conformity.",
+            "4. Ensure the certificate is filed with the Tribunal before the final hearing for sanctioning the scheme."
+          ],
+          "dependency_explanation": "REQUIRES: A finalized scheme of compromise or arrangement. ENABLES: The Tribunal to legally sanction the scheme."
+        },
+        {
+          "activity_id": "230_CA_7",
+          "activity_title": "Company — File Tribunal Order with Registrar — Within 30 days of receipt",
+          "action_type": "shall be filed with the Registrar by the company within a period of thirty days of the receipt of the order.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The order of the Tribunal",
+          "deadline_text": "within a period of thirty days of the receipt of the order",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "receipt of the order",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The order of the Tribunal shall be filed with the Registrar by the company within a period of thirty days of the receipt of the order.",
+          "plain_language_summary": "After the Tribunal sanctions the compromise or arrangement, the company must file a copy of the Tribunal's order with the Registrar of Companies. This filing must be completed within 30 days of receiving the order, making the sanctioned scheme legally effective and part of the public record.",
+          "specific_actions": [
+            "1. Receive the certified copy of the sanction order from the Tribunal.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. Prepare the necessary filing form for the Registrar.",
+            "4. File the order with the Registrar of Companies within the 30-day period."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have sanctioned the scheme and issued an order. ENABLES: The sanctioned scheme becomes legally binding and is recorded in the company's public file with the Registrar."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_8",
+          "chain_name": "Merger/Amalgamation NCLT",
+          "step_no": 1,
+          "activity_id": "230_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "230_UE_1",
+          "trigger": "Application for compromise or arrangement",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "on the application of the company or of any creditor or member of the company, or in the case of a company which is being wound up, of the liquidator",
+          "linked_activity_id": "230_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "230_UE_2",
+          "trigger": "Tribunal orders a meeting for compromise/arrangement",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "Where a meeting is proposed to be called in pursuance of an order of the Tribunal under subsection (1)",
+          "linked_activity_id": "230_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "230_UE_3",
+          "trigger": "Receipt of Tribunal sanction order",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "receipt of the order",
+          "linked_activity_id": "230_CA_7",
+          "response_window": "within a period of thirty days of the receipt of the order"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "239",
+      "compliance_activities": [
+        {
+          "activity_id": "239_CA_1",
+          "activity_title": "Company — Do Not Dispose of Books and Papers Without CG Permission — After amalgamation/acquisition",
+          "action_type": "shall not be disposed of without the prior permission of the Central Government",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The books and papers of a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The books and papers of a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter shall not be disposed of without the prior permission of the Central Government and before granting such permission, that Government may appoint a person to examine the books and papers or any of them for the purpose of ascertaining whether they contain any evidence of the commission of an offence in connection with the promotion or formation, or the management of the affairs, of the transferor company or its amalgamation or the acquisition of its shares.",
+          "plain_language_summary": "After a company is amalgamated or its shares are acquired by another company, its books and papers cannot be destroyed or disposed of. The company must obtain prior permission from the Central Government before doing so. This is to allow the government to examine the records for any evidence of offenses related to the company's affairs.",
+          "specific_actions": [
+            "1. Securely preserve all books and papers of the amalgamated or acquired company.",
+            "2. Do not dispose of, destroy, or alter any of these records.",
+            "3. If disposal is required, file an application with the Central Government seeking prior permission.",
+            "4. Cooperate with any person appointed by the government to examine the books and papers."
+          ],
+          "dependency_explanation": "REQUIRES: An amalgamation or acquisition must have been completed under Chapter XV. ENABLES: Potential investigation by the Central Government into the past affairs of the transferor company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "239_UE_1",
+          "trigger": "Company amalgamation or share acquisition",
+          "category": "Asset Acquisition",
+          "urgency_level": "high",
+          "trigger_phrase": "a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter",
+          "linked_activity_id": "239_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

@@ -1,0 +1,74 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R13",
+  "rule_no": "13",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Chairperson — Report Result of Meeting to Tribunal — After conclusion of meeting",
+    "action_type": "shall prepare a report of the result of the meeting in Form No. CAA. 4",
+    "compliance_type": "event_based",
+    "obligated_party": "other",
+    "applicable_to": "The Chairperson of a meeting held in pursuance of the directions of the Tribunal under Rule 5",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Conclusion of meeting held under Rule 5",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form No. CAA. 4",
+      "filing_mode": null
+    },
+    "events": "Conclusion of a meeting held for a compromise or arrangement as directed by the Tribunal.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_5"
+    ],
+    "depends_on_act_sections": [
+      "230"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting must first be held as per the directions of the Tribunal under Rule 5. ENABLES: This report provides the Tribunal with the voting results needed to decide whether to sanction the compromise or arrangement.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The report of the result of the meeting under sub-rule (1) shall be in Form No. CAA. 4 and shall state accurately the number of creditors or class of creditors or the number of members or class of members, as the case may be, who were present and who voted at the meeting either in person or by proxy, and where applicable, who voted through electronic means, their individual values and the way they voted.",
+    "plain_language_summary": "The Chairperson of a court-convened meeting for a compromise or arrangement must prepare a report of the voting results in Form CAA.4. This report details who attended, how they voted (in person, proxy, electronic), and the value of their votes, and is submitted to the Tribunal.",
+    "specific_actions": [
+      "1. Conduct voting at the meeting by poll or electronic means as directed by the Tribunal.",
+      "2. After the meeting, prepare a report of the voting results using Form No. CAA. 4.",
+      "3. The report must accurately state the number of creditors/members present and voting.",
+      "4. The report must detail votes cast in person, by proxy, or electronically, including their individual values and how they voted.",
+      "5. Submit the completed Form No. CAA. 4 to the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

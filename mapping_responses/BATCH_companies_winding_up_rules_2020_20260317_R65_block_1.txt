@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R65",
+  "rule_no": "65",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Report Result of Meeting to Tribunal — Within 7 days of conclusion of meeting",
+    "action_type": "shall, within seven days of the conclusion of the meeting, report the result thereof to the Tribunal in Form No. WIN 34",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "within seven days of the conclusion of the meeting",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "conclusion of the meeting",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form No. WIN 34",
+      "filing_mode": null
+    },
+    "events": "Conclusion of a meeting of creditors and contributories",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting of creditors and/or contributories must have been concluded by the Company Liquidator. ENABLES: This report informs the Tribunal of the meeting's outcome, allowing the winding-up process to proceed.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall, within seven days of the conclusion of the meeting, report the result thereof to the Tribunal in Form No. WIN 34.",
+    "plain_language_summary": "Following the conclusion of a meeting with creditors or contributories, the Company Liquidator must report the results of that meeting to the Tribunal. This report must be submitted in Form No. WIN 34 within seven days.",
+    "specific_actions": [
+      "1. Conclude the meeting of creditors and/or contributories.",
+      "2. Prepare the report of the meeting's result in Form No. WIN 34.",
+      "3. Submit the completed Form No. WIN 34 to the Tribunal.",
+      "4. Ensure the submission is made within seven days from the date the meeting concluded."
+    ],
+    "source": "rules",
+    "source_rule": "65",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

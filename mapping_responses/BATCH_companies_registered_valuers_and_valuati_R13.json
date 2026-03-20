@@ -1,0 +1,68 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R13",
+  "rule_no": "13",
+  "document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": "Rule 13 creates an obligation for an 'eligible organisation' to apply for recognition as a Registered Valuers Organisation (RVO). None of the candidate activities relate to the recognition of an RVO. The candidates focus on the duties of an individual valuer (247_CA_1 to 247_CA_6) or parliamentary procedure (458_CA_1). Therefore, this is a new, rules-only obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_247_(VV_3",
+    "activity_title": "RVO — Apply for Recognition as a Registered Valuers Organisation — Before seeking recognition",
+    "action_type": "shall make an application for recognition as a registered valuers organisation for asset class or classes to the authority in Form-D of the Annexure-II along with a non-refundable application fee of rupees one lakh",
+    "compliance_type": "one_time",
+    "obligated_party": "rvo",
+    "applicable_to": "An eligible organisation which meets the conditions specified in rule 12",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "IBBI",
+    "form_reference": {
+      "form_no": "Form-D",
+      "filing_mode": "physical"
+    },
+    "events": "An eligible organisation seeking recognition as a Registered Valuers Organisation.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_12"
+    ],
+    "depends_on_act_sections": [
+      "247",
+      "458"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The organisation must first be an 'eligible organisation' meeting the conditions specified in Rule 12. ENABLES: This application, if successful, leads to the grant of a certificate of recognition in Form-E, officially establishing the entity as a Registered Valuers Organisation.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An eligible organisation which meets the conditions specified in rule 12 may make an application for recognition as a registered valuers organisation for asset class or classes to the authority in Form-D of the Annexure-II along with a non-refundable application fee of rupees one lakh in favour of the authority.",
+    "plain_language_summary": "An organisation that meets the eligibility criteria of Rule 12 must apply to the authority (IBBI) to be recognized as a Registered Valuers Organisation. The application must be made in Form-D, accompanied by a non-refundable fee of one lakh rupees.",
+    "specific_actions": [
+      "1. Ensure the organisation meets all eligibility conditions specified in Rule 12.",
+      "2. Complete the application for recognition in Form-D as provided in Annexure-II of the Rules.",
+      "3. Arrange for the payment of the non-refundable application fee of one lakh rupees, payable to the authority.",
+      "4. Submit the completed Form-D and the application fee to the authority.",
+      "5. Respond to any requests for deficiency removal, additional documents, or clarifications from the authority within the specified timelines (e.g., 21 days)."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "An organisation that meets the eligibility criteria of Rule 12 must apply to the authority (IBBI) to be recognized as a Registered Valuers Organisation. The application must be made in Form-D, accompanied by a non-refundable fee of one lakh rupees."
+}

@@ -1,0 +1,50 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R6",
+  "rule_no": "6",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "381_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 6 explicitly operationalises the activity described in 381_CA_2. The Act (381_CA_2) requires a foreign company to send a list of all places of business in a 'prescribed form'. Rule 6 is that prescription, specifying that the list must be filed in Form FC.3 along with the financial statement. This is a direct and specific match.",
+      "enrichment": {
+        "form_no": "Form FC.3",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "along with the financial statement",
+        "deadline_basis": "Filing of the financial statement",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "financial statement"
+        ],
+        "procedure_steps": [
+          "1. Prepare a list of all the places of business established by the foreign company in India as on the date of the balance sheet.",
+          "2. Prepare Form FC.3.",
+          "3. File Form FC.3, containing the list of places of business, with the Registrar.",
+          "4. The filing must be done along with the financial statement.",
+          "5. Pay the fee as provided under the Companies (Registration Offices and Fees) Rules, 2014."
+        ],
+        "fee_amount": null,
+        "fee_payer": "company",
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_1",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

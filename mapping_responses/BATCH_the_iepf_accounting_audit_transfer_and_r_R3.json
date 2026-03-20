@@ -1,0 +1,66 @@
+{
+  "batch_id": "the_iepf_accounting_audit_transfer_and_r_R3",
+  "rule_no": "3",
+  "document": "The Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2019",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "96_CA_1",
+    "96_CA_2",
+    "125_CA_1",
+    "125_CA_2",
+    "125_CA_3",
+    "125_CA_4",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to holding AGMs (S.96), general administration and reporting by the IEPF Authority (S.125), or laying rules before Parliament (S.469). Rule 3 imposes a specific filing obligation on companies to submit a statement of transfer (Form IEPF-1) to the Authority after depositing amounts into the fund. This action is not covered by any of the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_124_IEP_2",
+    "activity_title": "Company — Furnish Statement of Transfer to IEPF Authority — Within 30 days of challan submission",
+    "action_type": "shall, along with the copy of the challan as required under sub-rule (3), furnish a Statement in Form No. IEPF 1 containing details of such transfer to the Authority within thirty days of submission of challan",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every company transferring an amount to the Investor Education and Protection Fund",
+    "deadline_text": "within thirty days of submission of challan",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "Submission of challan for deposit to the Fund",
+    "authority": "Investor Education and Protection Fund Authority",
+    "form_reference": {
+      "form_no": "Form No. IEPF 1",
+      "filing_mode": "electronic"
+    },
+    "events": "Transfer of any amount to the Investor Education and Protection Fund as required under the Act.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "124",
+      "125"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A company must have first deposited an amount into the IEPF and obtained a challan as proof of deposit. ENABLES: This filing serves as the official record to the Authority that the company has completed its transfer obligation for a specific amount.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The company shall, along with the copy of the challan as required under sub-rule (3), furnish a Statement in Form No. IEPF 1 containing details of such transfer to the Authority within thirty days of submission of challan.",
+    "plain_language_summary": "After a company deposits money into the IEPF, it must submit a statement in Form IEPF-1 to the IEPF Authority. This statement, which details the transfer, must be filed within 30 days of submitting the payment challan.",
+    "specific_actions": [
+      "1. Deposit the required amount to the Investor Education and Protection Fund and obtain a challan.",
+      "2. Prepare a statement detailing the transfer in Form No. IEPF 1.",
+      "3. File a copy of the challan with the Authority, including full particulars of the amount tendered.",
+      "4. Furnish the completed Form No. IEPF 1 to the Authority.",
+      "5. Ensure the statement is submitted within 30 days of the challan submission."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2019",
+    "authorising_section": "124",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "After a company deposits money into the IEPF, it must submit a statement in Form IEPF-1 to the IEPF Authority. This statement, which details the transfer, must be filed within 30 days of submitting the payment challan."
+}

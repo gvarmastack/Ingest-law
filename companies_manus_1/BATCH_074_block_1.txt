@@ -1,0 +1,454 @@
+```json
+{
+  "batch_id": "BATCH_074",
+  "batch_no": 74,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "358",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "359",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "360",
+      "compliance_activities": [
+        {
+          "activity_id": "360_CA_1",
+          "activity_title": "Official Liquidator — Exercise powers and perform duties — As prescribed by Central Government",
+          "action_type": "shall exercise such powers and perform such duties as the Central Government may prescribe",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall exercise such powers and perform such duties as the Central Government may prescribe.",
+          "plain_language_summary": "The Official Liquidator is required to exercise the powers and carry out the duties that are prescribed by the Central Government. This is a general obligation defining the scope of the liquidator's role during the winding-up process.",
+          "specific_actions": [
+            "1. Identify all powers and duties prescribed by the Central Government for an Official Liquidator.",
+            "2. Perform all prescribed duties throughout the winding-up process.",
+            "3. Exercise prescribed powers as necessary to manage the company's affairs and assets."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as Official Liquidator. ENABLES: Execution of specific liquidation tasks outlined in other sections."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "361",
+      "compliance_activities": [
+        {
+          "activity_id": "361_CA_1",
+          "activity_title": "Official Liquidator — Take custody of company assets — Forthwith on appointment",
+          "action_type": "shall forthwith take into his custody or control all assets, effects and actionable claims to which the company is or appears to be entitled",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": "forthwith",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "361_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall forthwith take into his custody or control all assets, effects and actionable claims to which the company is or appears to be entitled.",
+          "plain_language_summary": "Immediately upon being appointed for a summary liquidation, the Official Liquidator must take custody and control of all company assets, effects, and actionable claims. This is the first crucial step to secure the company's property for the liquidation process.",
+          "specific_actions": [
+            "1. Upon appointment, immediately identify all assets, effects, and actionable claims of the company.",
+            "2. Take physical or legal control of all identified properties.",
+            "3. Secure the assets to prevent loss or unauthorized transfer."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as Official Liquidator by the Central Government under summary procedure. ENABLES: The preparation of the initial report to the Central Government (361_CA_2)."
+        },
+        {
+          "activity_id": "361_CA_2",
+          "activity_title": "Official Liquidator — Submit fraud report to Central Government — Within 30 days of appointment",
+          "action_type": "shall, within thirty days of his appointment, submit a report to the Central Government in such manner and form, as may be prescribed, including a report whether in his opinion, any fraud has been committed in promotion, formation or management of the affairs of the company or not",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": "within thirty days of his appointment",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "appointment",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "361_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall, within thirty days of his appointment, submit a report to the Central Government in such manner and form, as may be prescribed, including a report whether in his opinion, any fraud has been committed in promotion, formation or management of the affairs of the company or not.",
+          "plain_language_summary": "Within 30 days of being appointed, the Official Liquidator must submit a report to the Central Government. This report, in the prescribed format, must state whether, in the liquidator's opinion, any fraud occurred in the company's promotion, formation, or management.",
+          "specific_actions": [
+            "1. Conduct a preliminary review of the company's affairs to assess for potential fraud.",
+            "2. Prepare a report in the prescribed form, including an opinion on the existence of fraud.",
+            "3. Submit the completed report to the Central Government within the 30-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: The Official Liquidator must have been appointed and taken control of the company's assets (361_CA_1). ENABLES: The Central Government's decision on whether to order a further investigation."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "361_UE_1",
+          "trigger": "Official Liquidator appointed for summary liquidation",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "his appointment",
+          "linked_activity_id": "361_CA_1",
+          "response_window": "forthwith"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "362",
+      "compliance_activities": [
+        {
+          "activity_id": "362_CA_1",
+          "activity_title": "Official Liquidator — Dispose of all assets — Within 60 days of appointment",
+          "action_type": "shall expeditiously dispose of all the assets whether movable or immovable within sixty days of his appointment",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": "within sixty days of his appointment",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall expeditiously dispose of all the assets whether movable or immovable within sixty days of his appointment.",
+          "plain_language_summary": "The Official Liquidator must sell or otherwise dispose of all company assets, both movable and immovable, within 60 days of being appointed. This action is to be done expeditiously to convert assets into cash for settling claims.",
+          "specific_actions": [
+            "1. Identify and value all movable and immovable assets of the company.",
+            "2. Develop a plan for the expeditious sale or disposal of the assets.",
+            "3. Execute the disposal of all assets within the 60-day timeframe."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as Official Liquidator. ENABLES: Generation of funds to be deposited as per Section 349."
+        },
+        {
+          "activity_id": "362_CA_2",
+          "activity_title": "Official Liquidator — Serve notice to debtors/contributories — Within 30 days of appointment",
+          "action_type": "shall serve a notice within thirty days of his appointment calling upon the debtors of the company or the contributories, as the case may be, to deposit within thirty days with him the amount payable to the company",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": "within thirty days of his appointment",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall serve a notice within thirty days of his appointment calling upon the debtors of the company or the contributories, as the case may be, to deposit within thirty days with him the amount payable to the company.",
+          "plain_language_summary": "Within 30 days of appointment, the Official Liquidator must send a formal notice to all debtors and contributories of the company. This notice demands that they pay the amounts they owe to the company within 30 days of receiving the notice.",
+          "specific_actions": [
+            "1. Identify all debtors and contributories and the amounts they owe.",
+            "2. Draft and serve a formal notice demanding payment within 30 days.",
+            "3. Complete the service of all notices within 30 days of appointment."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as Official Liquidator. ENABLES: Collection of debts due to the company."
+        },
+        {
+          "activity_id": "362_CA_3",
+          "activity_title": "Official Liquidator — Deposit recovered amounts — In accordance with Section 349",
+          "action_type": "shall be deposited in accordance with the provisions of section 349",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The amount recovered under this section by the Official Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "amount recovered",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "349_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The amount recovered under this section by the Official Liquidator shall be deposited in accordance with the provisions of section 349.",
+          "plain_language_summary": "Any money recovered by the Official Liquidator from the sale of assets or collection of debts must be deposited as required by Section 349 of the Companies Act. This ensures funds are held in a proper account during liquidation.",
+          "specific_actions": [
+            "1. Upon recovery of any amount, identify the deposit requirements under Section 349.",
+            "2. Deposit the funds into the specified bank account.",
+            "3. Maintain records of all deposits made."
+          ],
+          "dependency_explanation": "REQUIRES: Recovery of funds from asset sales or debt collection. The specific deposit rules are defined in Section 349 (349_CA_1). ENABLES: Proper management and safeguarding of liquidation funds."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "362_UE_1",
+          "trigger": "Official Liquidator appointed",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "of his appointment",
+          "linked_activity_id": "362_CA_1",
+          "response_window": "within sixty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "363",
+      "compliance_activities": [
+        {
+          "activity_id": "363_CA_1",
+          "activity_title": "Official Liquidator — Call creditors to prove claims — Within 30 days of appointment",
+          "action_type": "within thirty days of his appointment shall call upon the creditors of the company to prove their claims in such manner as may be prescribed, within thirty days of the receipt of such call",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": "within thirty days of his appointment",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "363_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator within thirty days of his appointment shall call upon the creditors of the company to prove their claims in such manner as may be prescribed, within thirty days of the receipt of such call.",
+          "plain_language_summary": "Within 30 days of appointment, the Official Liquidator must formally ask all company creditors to submit proof of their claims. The creditors then have 30 days from receiving this call to submit their claims in the prescribed manner.",
+          "specific_actions": [
+            "1. Identify all known or potential creditors of the company.",
+            "2. Issue a formal call to all creditors to prove their claims, following the prescribed procedure.",
+            "3. Ensure this call is made within 30 days of being appointed as liquidator."
+          ],
+          "dependency_explanation": "REQUIRES: Appointment as Official Liquidator. ENABLES: The process of receiving and adjudicating creditor claims (363_CA_2)."
+        },
+        {
+          "activity_id": "363_CA_2",
+          "activity_title": "Official Liquidator — Prepare and communicate list of creditor claims — After receiving claims",
+          "action_type": "shall prepare a list of claims of creditors in such manner as may be prescribed and each creditor shall be communicated of the claims accepted or rejected along with reasons to be recorded in writing",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of claims",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "363_CA_1"
+          ],
+          "enables": [
+            "364_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall prepare a list of claims of creditors in such manner as may be prescribed and each creditor shall be communicated of the claims accepted or rejected along with reasons to be recorded in writing.",
+          "plain_language_summary": "After the deadline for submitting claims passes, the Official Liquidator must create a formal list of all creditor claims received. The liquidator must then inform each creditor whether their claim has been accepted or rejected, providing written reasons for the decision.",
+          "specific_actions": [
+            "1. Adjudicate each claim submitted by creditors.",
+            "2. Prepare a list of all claims in the prescribed format, noting which are accepted and rejected.",
+            "3. Send a written communication to every creditor informing them of the decision on their specific claim, including the reasons."
+          ],
+          "dependency_explanation": "REQUIRES: The period for creditors to submit their claims must have concluded (363_CA_1). ENABLES: Creditors to appeal the decision if aggrieved, and enables the liquidator to make payments on accepted claims (364_CA_3)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "363_UE_1",
+          "trigger": "Official Liquidator appointed",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "within thirty days of his appointment",
+          "linked_activity_id": "363_CA_1",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "364",
+      "compliance_activities": [
+        {
+          "activity_id": "364_CA_1",
+          "activity_title": "Official Liquidator — Make payment to creditors with accepted claims — After claim settlement",
+          "action_type": "shall make payment to the creditors whose claims have been accepted",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "claims have been accepted",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "363_CA_2"
+          ],
+          "enables": [
+            "365_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall make payment to the creditors whose claims have been accepted.",
+          "plain_language_summary": "Once the process of adjudicating claims is complete (including any appeals), the Official Liquidator must pay the creditors whose claims have been officially accepted. This is a key step in distributing the company's assets.",
+          "specific_actions": [
+            "1. Finalize the list of creditors whose claims are accepted after the appeal period.",
+            "2. Determine the amount available for distribution.",
+            "3. Make payments to the accepted creditors from the liquidation funds."
+          ],
+          "dependency_explanation": "REQUIRES: The adjudication of creditor claims must be complete (363_CA_2), and any appeals settled. ENABLES: The final winding up of the company's affairs, leading to the submission of the final report (365_CA_1)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "365",
+      "compliance_activities": [
+        {
+          "activity_id": "365_CA_1",
+          "activity_title": "Official Liquidator — Submit final report for dissolution — When company is finally wound up",
+          "action_type": "shall, if he is satisfied that the company is finally wound up, submit a final report to— (i) the Central Government, in case no reference was made to the Tribunal under sub-section (4) of section 364; and (ii) in any other case, the Central Government and the Tribunal",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Official Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "company is finally wound up",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "364_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The Official Liquidator shall, if he is satisfied that the company is finally wound up, submit a final report to—\n(i) the Central Government, in case no reference was made to the Tribunal under sub-section (4) of section 364; and\n(ii) in any other case, the Central Government and the Tribunal.",
+          "plain_language_summary": "When the Official Liquidator is satisfied that the liquidation process is complete, they must submit a final report. This report goes to the Central Government, and also to the Tribunal if the Tribunal was involved in the claim settlement process. This report triggers the final dissolution of the company.",
+          "specific_actions": [
+            "1. Confirm that all assets have been disposed of and all accepted creditor claims have been paid.",
+            "2. Prepare a final report detailing the completion of the winding-up process.",
+            "3. Submit the report to the Central Government and, if applicable, the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: All liquidation activities, including payment to creditors (364_CA_1), must be completed. ENABLES: The Central Government or Tribunal to issue an order for the company's dissolution."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "365_UE_1",
+          "trigger": "Company is finally wound up",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "if he is satisfied that the company is finally wound up",
+          "linked_activity_id": "365_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "368",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "370",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "371",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

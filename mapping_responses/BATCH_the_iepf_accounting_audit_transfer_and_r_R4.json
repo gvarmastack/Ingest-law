@@ -1,0 +1,60 @@
+{
+  "batch_id": "the_iepf_accounting_audit_transfer_and_r_R4",
+  "rule_no": "4",
+  "document": "The Investor Education and Protection Fund Authority",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activity 469_CA_1 is about laying rules before Parliament, which is a government obligation. The provided rule text imposes several obligations on a private party (the company), such as verifying claimant genuineness, retaining original documents, submitting an e-verification report, and taking a special contingency insurance policy. These actions are not related to laying rules before Parliament.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_124_IEP_3",
+    "activity_title": "Company — Verify Claimant Genuineness and Submit E-Verification Report — Upon receiving a claim",
+    "action_type": "shall be responsible for verifying the genuineness and entitlement of the claimant",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Company which has received a claim for which an e-verification report must be submitted to the Authority.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Receipt of a claim under Form IEPF-5",
+    "authority": "IEPF Authority",
+    "form_reference": {
+      "form_no": "IEPF-5",
+      "filing_mode": "electronic"
+    },
+    "events": "Receipt of a claim for funds or securities transferred to the IEPF.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_7"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A claim to have been filed by a claimant using Form IEPF-5. The verification report is submitted under sub-rule (3) of rule 7. ENABLES: The Authority to process and dispose of the claim based on the company's verification.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The company shall be responsible for verifying the genuineness and entitlement of the claimant by doing the necessary verification through Aadhar Card, PAN Card, Passport, any other Government ID proof, matching of signature and photo etc. The company shall verify such documents as may be required and enumerated in Form IEPF-5 and retain the originals submitted by the claimant. The company shall be responsible to verify the amount and shares involved in the claim according to the e-filings made by it to the Authority. The company shall submit e-verification report to the Authority. [The company shall take special contingency insurance policy from the insurance company towards the risk arising out of such claim in respect of verification report under sub-rule (3) of rule 7 or the revised verification report under the second proviso of sub-rule (7) of the said rule, as the case may be].",
+    "plain_language_summary": "When a claim is made, the company must verify the claimant's identity and entitlement using documents like Aadhar, PAN, and Passport. The company must also verify the claim amount against its own records, retain the original documents submitted by the claimant, submit an e-verification report to the IEPF Authority, and take out a special contingency insurance policy to cover risks from the verification.",
+    "specific_actions": [
+      "1. Verify the genuineness and entitlement of the claimant using Aadhar Card, PAN Card, Passport, or other Government ID, including matching signature and photo.",
+      "2. Verify all documents required by Form IEPF-5.",
+      "3. Retain the original documents submitted by the claimant.",
+      "4. Verify the amount and shares in the claim against the company's e-filings to the Authority.",
+      "5. Submit an e-verification report to the Authority.",
+      "6. Take a special contingency insurance policy to cover risks arising from the verification report."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Investor Education and Protection Fund Authority",
+    "authorising_section": "124",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a claim is made, the company must verify the claimant's identity and entitlement using documents like Aadhar, PAN, and Passport. The company must also verify the claim amount against its own records, retain the original documents submitted by the claimant, submit an e-verification report to the IEPF Authority, and take out a special contingency insurance policy to cover risks from the verification."
+}

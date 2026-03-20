@@ -1,0 +1,369 @@
+{
+  "batch_id": "BATCH_036",
+  "batch_no": 36,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "167",
+      "compliance_activities": [
+        {
+          "activity_id": "167_CA_1",
+          "activity_title": "Promoter/Central Govt — Appoint Directors on Mass Vacation — When all directors vacate",
+          "action_type": "shall appoint the required number of directors who shall hold office till the directors are appointed by the company in the general meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "promoter",
+          "applicable_to": "the promoter or, in his absence, the Central Government",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "Where all the directors of a company vacate their offices under any of the disqualifications specified in sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where all the directors of a company vacate their offices under any of the disqualifications specified in sub-section (1), the promoter or, in his absence, the Central Government shall appoint the required number of directors who shall hold office till the directors are appointed by the company in the general meeting.",
+          "plain_language_summary": "If all directors of a company vacate their office at the same time due to disqualifications, the promoter must appoint new directors. If the promoter is absent, the Central Government will make the appointments. These new directors will hold office until the company appoints permanent directors in a general meeting.",
+          "specific_actions": [
+            "1. Determine if all director positions have become vacant simultaneously due to disqualifications listed in Section 167(1).",
+            "2. The promoter must immediately take steps to appoint the required number of directors to run the company.",
+            "3. If the promoter is unavailable, an application must be made to the Central Government to appoint the necessary directors.",
+            "4. The newly appointed directors must then convene a general meeting to appoint directors as per the company's articles."
+          ],
+          "dependency_explanation": "REQUIRES: A situation where all directors of the company have vacated their offices under Section 167(1). ENABLES: The company to continue functioning by having a validly constituted Board, which can then call a general meeting to appoint new directors."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "167_UE_1",
+          "trigger": "Director Vacates Office",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "The office of a director shall become vacant in case—",
+          "linked_activity_id": null,
+          "response_window": null
+        },
+        {
+          "event_id": "167_UE_2",
+          "trigger": "All Directors Vacate Office",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where all the directors of a company vacate their offices under any of the disqualifications specified in sub-section (1)",
+          "linked_activity_id": "167_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "167_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "director",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If a person, functions as a director even when he knows that the office of director held by him has become vacant on account of any of the disqualifications specified in subsection (1), he shall be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "A person acting as a director despite knowing their office is vacant faces imprisonment up to 1 year, a fine between ₹1,00,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "169",
+      "compliance_activities": [
+        {
+          "activity_id": "169_CA_1",
+          "activity_title": "Company — Give Director Opportunity of Being Heard — Before removal",
+          "action_type": "remove a director...after giving him a reasonable opportunity of being heard",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "remove a director",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that nothing contained in this sub-section shall apply where the company has availed itself of the option given to it under section 163 to appoint not less than two-thirds of the total number of directors according to the principle of proportional representation."
+          ],
+          "obligation_text": "A company may, by ordinary resolution, remove a director, not being a director appointed by the Tribunal under section 242, before the expiry of the period of his office after giving him a reasonable opportunity of being heard:",
+          "plain_language_summary": "A company can remove a director before their term ends by passing an ordinary resolution, but it must first provide the director with a reasonable opportunity to be heard. This rule does not apply to directors appointed by the Tribunal or in companies that use proportional representation for appointing most of their directors.",
+          "specific_actions": [
+            "1. Receive a special notice from a member to remove a director.",
+            "2. Ensure the director is given a chance to present their case, either in writing or in person at the meeting.",
+            "3. Place the ordinary resolution for removal on the agenda for a general meeting.",
+            "4. Hold the general meeting and allow the director to be heard before the vote."
+          ],
+          "dependency_explanation": "REQUIRES: A special notice of a resolution to remove a director must be received. ENABLES: The legal removal of a director by the shareholders via an ordinary resolution."
+        },
+        {
+          "activity_id": "169_CA_2",
+          "activity_title": "Company — Require Special Notice for Director Removal — For any removal resolution",
+          "action_type": "shall be required of any resolution, to remove a director under this section, or to appoint somebody in place of a director so removed, at the meeting at which he is removed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A special notice",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "resolution, to remove a director under this section, or to appoint somebody in place of a director so removed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "169_CA_3"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A special notice shall be required of any resolution, to remove a director under this section, or to appoint somebody in place of a director so removed, at the meeting at which he is removed.",
+          "plain_language_summary": "To remove a director, or to appoint a replacement for the removed director at the same meeting, a 'special notice' must be given by the proposing member(s) to the company. This is a mandatory procedural step for the removal process to be valid.",
+          "specific_actions": [
+            "1. Receive a special notice from a member intending to propose a resolution for a director's removal.",
+            "2. Verify that the notice complies with the requirements for a special notice under the Act.",
+            "3. Initiate the process for calling a general meeting and include this resolution in the meeting's notice."
+          ],
+          "dependency_explanation": "REQUIRES: A member must wish to propose a resolution to remove a director. ENABLES: The company to officially begin the process of removing a director by triggering the next steps, such as notifying the director concerned (169_CA_3)."
+        },
+        {
+          "activity_id": "169_CA_3",
+          "activity_title": "Company — Send Notice Copy to Director — Forthwith on receipt",
+          "action_type": "shall forthwith send a copy thereof to the director concerned",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "forthwith",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "On receipt of notice of a resolution to remove a director under this section",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "169_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "On receipt of notice of a resolution to remove a director under this section, the company shall forthwith send a copy thereof to the director concerned, and the director, whether or not he is a member of the company, shall be entitled to be heard on the resolution at the meeting.",
+          "plain_language_summary": "Immediately after receiving a special notice to remove a director, the company must send a copy of that notice to the director in question. This ensures the director is officially informed and can prepare to exercise their right to be heard at the meeting.",
+          "specific_actions": [
+            "1. Upon receiving a valid special notice for director removal, identify the director concerned.",
+            "2. Immediately dispatch a copy of the notice to that director.",
+            "3. Document the date and method of sending the notice to prove compliance."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have received a special notice for a director's removal (169_CA_2). ENABLES: The director's right to be heard and to make a written representation."
+        },
+        {
+          "activity_id": "169_CA_4",
+          "activity_title": "Company — Notify Members of Director's Representation — In the meeting notice",
+          "action_type": "in any notice of the resolution given to members of the company, state the fact of the representation having been made",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where notice has been given of a resolution to remove a director under this section and the director concerned makes with respect thereto representation in writing to the company and requests its notification to members",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "169_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that copy of the representation need not be sent out and the representation need not be read out at the meeting if, on the application either of the company or of any other person who claims to be aggrieved, the Tribunal is satisfied that the rights conferred by this sub-section are being abused to secure needless publicity for defamatory matter; and the Tribunal may order the company‘s costs on the application to be paid in whole or in part by the director notwithstanding that he is not a party to it."
+          ],
+          "obligation_text": "the company shall, if the time permits it to do so,— (a) in any notice of the resolution given to members of the company, state the fact of the representation having been made; and",
+          "plain_language_summary": "If a director facing removal submits a written representation and asks for it to be shared, the company must state in its meeting notice to members that such a representation has been made. This is required if time permits before the notice is sent.",
+          "specific_actions": [
+            "1. Receive a written representation from the director who is subject to a removal resolution.",
+            "2. If the notice of the general meeting has not yet been sent, include a statement that the director has made a representation.",
+            "3. Proceed to send the notice of the meeting to all members."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have notified the director (169_CA_3), and the director must have submitted a written representation. ENABLES: Informs members that a detailed representation from the director exists."
+        },
+        {
+          "activity_id": "169_CA_5",
+          "activity_title": "Company — Send Director's Representation to Members — If time permits",
+          "action_type": "send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the representation by the company)",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where notice has been given of a resolution to remove a director under this section and the director concerned makes with respect thereto representation in writing to the company and requests its notification to members",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "169_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that copy of the representation need not be sent out and the representation need not be read out at the meeting if, on the application either of the company or of any other person who claims to be aggrieved, the Tribunal is satisfied that the rights conferred by this sub-section are being abused to secure needless publicity for defamatory matter; and the Tribunal may order the company‘s costs on the application to be paid in whole or in part by the director notwithstanding that he is not a party to it."
+          ],
+          "obligation_text": "the company shall, if the time permits it to do so,— (b) send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the representation by the company)",
+          "plain_language_summary": "If a director facing removal provides a written representation, the company must send a copy of it to every member receiving the meeting notice, provided there is enough time. If time is short or the company defaults, the director can demand it be read at the meeting.",
+          "specific_actions": [
+            "1. Receive a written representation from the director.",
+            "2. If there is sufficient time, circulate a copy of this representation to all members along with the meeting notice or separately.",
+            "3. If time is insufficient, prepare for the director's potential request to have the representation read aloud at the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have notified the director (169_CA_3), and the director must have submitted a written representation. ENABLES: Ensures all members are fully informed of the director's perspective before voting on the removal resolution."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "169_UE_1",
+          "trigger": "Receipt of Special Notice to Remove Director",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "On receipt of notice of a resolution to remove a director under this section",
+          "linked_activity_id": "169_CA_3",
+          "response_window": "forthwith"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "174",
+      "compliance_activities": [
+        {
+          "activity_id": "174_CA_1",
+          "activity_title": "Board — Ensure Quorum at Board Meetings — At every meeting",
+          "action_type": "shall be one-third of its total strength or two directors, whichever is higher",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The quorum for a meeting of the Board of Directors of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The quorum for a meeting of the Board of Directors of a company hall be one-third of its total strength or two directors, whichever is higher, and the participation of the directors by video conferencing or by other audio visual means shall also be counted for the purposes of quorum under this sub-section.",
+          "plain_language_summary": "For any Board meeting to be valid, a minimum number of directors, known as the quorum, must be present. The quorum is one-third of the Board's total strength or two directors, whichever is greater. Directors attending via video conference are counted towards this quorum.",
+          "specific_actions": [
+            "1. Before starting any Board meeting, calculate the total strength of the Board.",
+            "2. Determine the required quorum: either one-third of the total strength (rounded up to the next whole number) or two directors, whichever is higher.",
+            "3. Count the number of directors physically present and those participating via video conferencing or other audio-visual means.",
+            "4. Confirm that the total count meets or exceeds the required quorum before proceeding with the meeting's business."
+          ],
+          "dependency_explanation": "REQUIRES: A Board meeting must be convened. ENABLES: The Board to validly transact any business at the meeting. Without a quorum, no resolutions can be passed."
+        },
+        {
+          "activity_id": "174_CA_2",
+          "activity_title": "Board — Ensure Quorum of Non-Interested Directors — When interested directors are 2/3 or more",
+          "action_type": "shall be the quorum during such time",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the number of directors who are not interested directors and present at the meeting, being not less than two",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where at any time the number of interested directors exceeds or is equal to two-thirds of the total strength of the Board of Directors",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "184_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where at any time the number of interested directors exceeds or is equal to two-thirds of the total strength of the Board of Directors, the number of directors who are not interested directors and present at the meeting, being not less than two, shall be the quorum during such time.",
+          "plain_language_summary": "If a Board meeting discusses a matter where two-thirds or more of the directors are 'interested' (as defined in Sec 184), the normal quorum rule is suspended for that item. Instead, the quorum becomes the number of non-interested directors present, as long as there are at least two.",
+          "specific_actions": [
+            "1. For each agenda item, identify any 'interested directors' as per Section 184.",
+            "2. If the number of interested directors is two-thirds or more of the total Board strength, apply this special quorum rule.",
+            "3. Ensure at least two non-interested directors are present to form the quorum for that specific agenda item.",
+            "4. If fewer than two non-interested directors are present, the matter cannot be voted upon."
+          ],
+          "dependency_explanation": "REQUIRES: Directors must have disclosed their interests under Section 184 (184_CA_1). This rule is triggered when a high proportion of directors are interested in a particular agenda item. ENABLES: The Board to make valid decisions on matters where most directors have a conflict of interest, provided a minimum of two independent minds are present to approve it."
+        },
+        {
+          "activity_id": "174_CA_3",
+          "activity_title": "Board — Adjourn Meeting for Want of Quorum — Automatically to the next week",
+          "action_type": "the meeting shall automatically stand adjourned to the same day at the same time and place in the next week or if that day is a national holiday, till the next succeeding day, which is not a national holiday, at the same time and place",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where a meeting of the Board could not be held for want of quorum",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where a meeting of the Board could not be held for want of quorum, then, unless the articles of the company otherwise provide, the meeting shall automatically stand adjourned to the same day at the same time and place in the next week or if that day is a national holiday, till the next succeeding day, which is not a national holiday, at the same time and place.",
+          "plain_language_summary": "If a Board meeting cannot be held because there is no quorum, it is automatically postponed. Unless the company's articles state otherwise, the meeting will be held on the same day, at the same time, and at the same place in the following week. If that day is a national holiday, it moves to the next working day.",
+          "specific_actions": [
+            "1. At the scheduled start time of the meeting, confirm that the quorum is not met.",
+            "2. Check the company's Articles of Association for any specific provisions on adjourning meetings.",
+            "3. If the articles are silent, declare the meeting automatically adjourned to the same day, time, and place of the next week.",
+            "4. If the adjourned date is a national holiday, schedule it for the next succeeding day that is not a holiday."
+          ],
+          "dependency_explanation": "REQUIRES: A convened Board meeting must fail to achieve quorum. ENABLES: The company to hold the meeting at a later date without needing to issue a new notice, ensuring business can eventually be transacted."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "174_UE_1",
+          "trigger": "Board meeting held without quorum",
+          "category": "Board Meeting",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where a meeting of the Board could not be held for want of quorum",
+          "linked_activity_id": "174_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "278",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

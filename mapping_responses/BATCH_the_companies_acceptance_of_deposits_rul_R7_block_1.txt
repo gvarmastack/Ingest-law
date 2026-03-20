@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R7",
+  "rule_no": "7",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule creates new, specific obligations (appointing a trustee, obtaining consent, executing a trust deed in Form DPT-2) that are not present in any of the candidate activities. The candidates cover general deposit acceptance, filing circulars, and creating a charge, but none specifically mention the appointment of a trustee or the execution of a deposit trust deed as a prerequisite for issuing a circular for secured deposits.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company - Appoint Trustee and Execute Deposit Trust Deed - Before inviting secured deposits",
+    "action_type": "shall appoint one or more trustees for depositors for creating security for the deposits",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "company referred to in sub-section (2) of section 73 or any eligible company",
+    "deadline_text": "at least seven days before issuing the circular or circular in the form of advertisement",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "before issuing circular/advertisement for secured deposits",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form DPT-2",
+      "filing_mode": null
+    },
+    "events": "Issuing a circular or advertisement to invite secured deposits",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "73"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be one that is eligible to accept secured deposits under Section 73(2) or is an eligible company. ENABLES: This action is a prerequisite for issuing a circular or advertisement to invite secured deposits from the public.",
+    "urgency_level": "high",
+    "exceptions": [
+      "No person including a company that is in the business of providing trusteeship services shall be appointed as a trustee for the depositors, if the proposed trustee – (a) is a director, key managerial personnel or any other officer or an employee of the company or of its holding, subsidiary or associate company or a depositor in the company; (b) is indebted to the company, or its subsidiary or its holding or associate company or a subsidiary of such holding company; (c) has any material pecuniary relationship with the company; (d) has entered into any guarantee arrangement in respect of principal debts secured by the deposits or interest thereon; (e) is related to any person specified in clause (a) above.",
+      "No trustee for depositors shall be removed from office after the issue of circular or advertisement and before the expiry of his term except with the consent of all the directors present at a meeting of the board.",
+      "in case the company is required to have independent directors, at least one independent director shall be present in such meeting of the Board"
+    ],
+    "obligation_text": "No company referred to in sub-section (2) of section 73 or any eligible company shall issue a circular or advertisement inviting secured deposits unless the company has appointed one or more trustees for depositors for creating security for the deposits:",
+    "plain_language_summary": "Before a company can issue an advertisement to invite secured deposits, it must appoint a trustee for the depositors. The company must get written consent from the trustee before appointing them. It must also execute a deposit trust deed in Form DPT-2 at least 7 days before issuing the advertisement.",
+    "specific_actions": [
+      "1. Identify and select one or more persons to act as trustees for depositors, ensuring they are not disqualified under Rule 7(3).",
+      "2. Obtain written consent from the proposed trustee(s) before their appointment.",
+      "3. Appoint the trustee(s) for the purpose of creating security for the deposits.",
+      "4. Execute a deposit trust deed in Form DPT-2.",
+      "5. Ensure the deposit trust deed is executed at least seven days before issuing any circular or advertisement for inviting secured deposits.",
+      "6. Include a statement in the circular/advertisement confirming that the trustees have given their consent for appointment."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_section": "73",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

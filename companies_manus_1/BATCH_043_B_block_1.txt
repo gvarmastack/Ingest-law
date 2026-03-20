@@ -1,0 +1,159 @@
+```json
+{
+  "batch_id": "BATCH_043_B",
+  "batch_no": "43.2",
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "201",
+      "compliance_activities": [
+        {
+          "activity_id": "201_CA_1",
+          "activity_title": "Company — Make Application to Central Government — In Prescribed Form",
+          "action_type": "shall be in such form as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every application made to the Central Government under this Chapter",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "application made to the Central Government under this Chapter",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "201_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every application made to the Central Government under this Chapter shall be in such form as may be prescribed.",
+          "plain_language_summary": "Any application a company makes to the Central Government under Chapter XIII (Appointment and Remuneration of Managerial Personnel) must be submitted in the specific form prescribed by the rules. This is a procedural requirement for all such applications.",
+          "specific_actions": [
+            "1. Determine the need to make an application to the Central Government under Chapter XIII.",
+            "2. Identify the correct prescribed form for the specific application.",
+            "3. Ensure all prerequisite actions, like issuing a public notice (201_CA_2), are completed.",
+            "4. Prepare and submit the application in the designated form."
+          ],
+          "dependency_explanation": "REQUIRES: A general notice must be issued to members and published before the application is made (201_CA_2). ENABLES: This activity is the final step of making the application to the Central Government."
+        },
+        {
+          "activity_id": "201_CA_2",
+          "activity_title": "Company — Issue General Notice to Members — Before Applying to Central Government",
+          "action_type": "there shall be issued by or on behalf of the company a general notice to the members thereof, indicating the nature of the application proposed to be made",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": "Before any application is made",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Before any application is made by a company to the Central Government",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "201_CA_1",
+            "201_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Before any application is made by a company to the Central Government under any of the sections aforesaid, there shall be issued by or on behalf of the company a general notice to the members thereof, indicating the nature of the application proposed to be made.",
+          "plain_language_summary": "Before a company applies to the Central Government regarding managerial personnel matters, it must first issue a general notice to its members. This notice must clearly state the nature of the application the company intends to make.",
+          "specific_actions": [
+            "1. Draft a general notice explaining the purpose of the upcoming application to the Central Government.",
+            "2. Issue the notice to all members of the company.",
+            "3. Proceed with the newspaper publication of this notice as required by 201_CA_3."
+          ],
+          "dependency_explanation": "REQUIRES: This is a prerequisite for making an application to the Central Government. ENABLES: This notice is the first step, which then needs to be published in newspapers (201_CA_3) before the final application can be filed (201_CA_1)."
+        },
+        {
+          "activity_id": "201_CA_3",
+          "activity_title": "Company — Publish Notice in Newspapers — Before Applying to Central Government",
+          "action_type": "shall be published at least once in a newspaper in the principal language of the district in which the registered office of the company is situate and circulating in that district, and at least once in English in an English newspaper circulating in that district",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Such notice",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Before any application is made by a company to the Central Government",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "201_CA_2"
+          ],
+          "enables": [
+            "201_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Such notice shall be published at least once in a newspaper in the principal language of the district in which the registered office of the company is situate and circulating in that district, and at least once in English in an English newspaper circulating in that district.",
+          "plain_language_summary": "The notice issued to members must also be published in two newspapers. One publication must be in a newspaper of the principal local language of the district where the company's registered office is located, and another must be in an English newspaper circulating in that same district.",
+          "specific_actions": [
+            "1. Identify a newspaper in the principal language of the registered office's district.",
+            "2. Identify an English newspaper circulating in the same district.",
+            "3. Publish the notice (from 201_CA_2) at least once in each of these newspapers.",
+            "4. Obtain copies of the published notices as proof."
+          ],
+          "dependency_explanation": "REQUIRES: The general notice to members must have been prepared (201_CA_2). ENABLES: The publication of these notices is a necessary step before the copies can be attached to the final application (201_CA_4)."
+        },
+        {
+          "activity_id": "201_CA_4",
+          "activity_title": "Company — Attach Notice Copies and Certificate to Application — When Applying to Central Government",
+          "action_type": "shall be attached to the application",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The copies of the notices, together with a certificate by the company as to the due publication thereof,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "application is made by a company to the Central Government",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "201_CA_3"
+          ],
+          "enables": [
+            "201_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The copies of the notices, together with a certificate by the company as to the due publication thereof, shall be attached to the application.",
+          "plain_language_summary": "When submitting the application to the Central Government, the company must attach copies of the published newspaper notices. Along with these copies, a certificate from the company confirming that the notices were duly published must also be included.",
+          "specific_actions": [
+            "1. Gather the copies of the newspaper advertisements (from 201_CA_3).",
+            "2. Prepare and sign a certificate confirming that the publication requirements were met.",
+            "3. Attach both the notice copies and the certificate to the final application form being sent to the Central Government."
+          ],
+          "dependency_explanation": "REQUIRES: The newspaper publications must have been completed (201_CA_3). ENABLES: Attaching these documents is a mandatory part of the final application submission process (201_CA_1)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "201_UE_1",
+          "trigger": "Company decides to apply to Central Government under Chapter XIII",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "Before any application is made by a company to the Central Government under any of the sections aforesaid",
+          "linked_activity_id": "201_CA_2",
+          "response_window": "Before any application is made"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

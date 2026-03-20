@@ -1,0 +1,43 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R36",
+  "rule_no": "36",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "287_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 36 explicitly states that the meeting of creditors and contributories under section 287(3) shall be convened, held, and conducted in the manner provided in these rules. Candidate activity 287_CA_1 is the obligation for the Company Liquidator to convene this exact meeting. Therefore, Rule 36 directly operationalises the procedure for the activity described in 287_CA_1.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Convene the meeting of creditors and contributories in accordance with the provisions of sub-section (3) of section 287.",
+          "2. Hold and conduct the meeting in the manner provided in these rules for the holding and conducting of meetings of creditors and contributories."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 287"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

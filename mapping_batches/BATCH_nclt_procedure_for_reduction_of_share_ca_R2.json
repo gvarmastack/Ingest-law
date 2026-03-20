@@ -1,0 +1,105 @@
+{
+  "batch_id": "nclt_procedure_for_reduction_of_share_ca_R2",
+  "rule_no": "2",
+  "document": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+  "sections_searched": [
+    "66",
+    "133",
+    "469"
+  ],
+  "total_candidates": 4,
+  "rule": {
+    "rule_no": "2",
+    "rule_title": "Form of application or petition for Reduction of share capital under section 66",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+    "authorising_sections": [
+      "469",
+      "66"
+    ],
+    "full_text": "(1) An application to the Tribunal to confirm a\nreduction of share capital of a company shall be in Form No. RSC-1\nand fee shall be, as prescribed in the Schedule of fee to these rules.\n(2) An application to confirm a reduction of share capital of a company\nshall be accompanied with ─\n    (a) the list of creditors duly certified by the Managing Director, or\nin his absence, by two directors, as true and correct, which is\nmade as on a date not earlier than fifteen days prior to the date of\n\nfiling of an application showing the details of the creditors of the\ncompany, class-wise, indicating their names, addresses and\namounts owed to them;\n    (b) a certificate from the auditor of the company to the effect that\nthe list of creditors referred to in clause (a) is correct as per the\nrecords of the company verified by the auditor;\n    (c) a certificate by the auditor and declaration by a director of the\ncompany that the company is not, as on the date of filing of the\napplication, in arrears in the repayment of the deposits or the\ninterest thereon; and\n    (d) a certificate by the company’s auditor to the effect that the\naccounting treatment proposed by the company for the reduction\nof share capital is in conformity with the accounting standards\nspecified in section 133 or any other provisions of Act.\n(3) Copies of the list of creditors shall be kept at the registered office of\nthe company and any person desirous of inspecting the same may, at\nany time during the ordinary hours of business, inspect and take\nextracts from the same on payment of the sum of rupees fifty for\ninspection and for taking extracts on payment of the sum of rupees ten\nper page to the company.",
+    "compliance_signals": [
+      "reduction of share capital of a company shall be in Form No. RSC-1",
+      "and fee shall be, as prescribed in the Schedule of fee to these rules.",
+      "shall be accompanied with ─",
+      "(3) Copies of the list of creditors shall be kept at the registered office of"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [
+      {
+        "amount_text": "fifty for\ninspection and for taking extracts on payment of the sum of rupees",
+        "payer": "applicant",
+        "purpose": "application_fee"
+      }
+    ],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "66_CA_1",
+      "action_type": "reduce the share capital in any manner",
+      "obligated_party": "company",
+      "applicable_to": "a company limited by shares or limited by guarantee and having a share capital",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share capital in any manner and in particular, may—",
+      "depends_on": [],
+      "enables": [
+        "66_CA_2"
+      ]
+    },
+    {
+      "activity_id": "66_CA_2",
+      "action_type": "shall be published by the company in such manner as the Tribunal may direct.",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+      "depends_on": [],
+      "enables": [
+        "66_CA_3"
+      ]
+    },
+    {
+      "activity_id": "66_CA_3",
+      "action_type": "shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal...to the Registrar within thirty days of the receipt of the copy of the order",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of the receipt of the copy of the order",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of shares into which it is to be divided; (c) the amount o",
+      "depends_on": [
+        "66_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1391
+}

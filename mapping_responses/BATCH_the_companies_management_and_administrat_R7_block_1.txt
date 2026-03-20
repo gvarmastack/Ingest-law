@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R7",
+  "rule_no": "7",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 7 creates a new obligation for companies that maintain a foreign register. Sub-rule (2) imposes a specific filing requirement (Form MGT.3 within 30 days of opening the register) that does not exist in any of the provided candidate activities. The candidates relate to general register maintenance (88_CA_1), beneficial ownership declarations (89_CA_*), register closure (91_CA_1), annual returns (92_CA_*), and place of keeping registers (94_CA_1), none of which cover the specific act of notifying the Registrar about the opening of a foreign register.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Notice of Foreign Register Location — Within 30 days of opening",
+    "action_type": "shall, within thirty days from the date of the opening of any foreign register, file with the Registrar notice of the situation of the office in Form No. MGT.3",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company which has share capital or which has issued debentures or any other security and is authorised by its articles to keep a foreign register.",
+    "deadline_text": "within thirty days from the date of the opening of any foreign register",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of opening of the foreign register",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. MGT.3",
+      "filing_mode": "electronic"
+    },
+    "events": "Opening of a foreign register of members, debenture holders, other security holders, or beneficial owners.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "88"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company's articles must first authorise the keeping of a foreign register, as per Section 88. ENABLES: This filing formally notifies the Registrar of the existence and location of the foreign register, which is a prerequisite for its legal operation.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The company shall, within thirty days from the date of the opening of any foreign register, file with the Registrar notice of the situation of the office in Form No. MGT.3 along with the fee where such register is kept; and in the event of any change in the situation of such office or of its discontinuance, shall, within thirty days from the date of such change or discontinuance, as the case may be, fil[e notice]",
+    "plain_language_summary": "If a company opens a register of members or security holders outside India (a 'foreign register'), it must inform the Registrar of Companies within 30 days. This notification must be made by filing Form MGT.3 and paying the required fee. A similar filing is required within 30 days if the location of that foreign office changes or is closed.",
+    "specific_actions": [
+      "1. Open a foreign register in a country outside India, as authorised by the company's articles.",
+      "2. Within 30 days of opening the register, prepare Form No. MGT.3 with details of the office's location.",
+      "3. Pay the prescribed fee for the filing.",
+      "4. File Form No. MGT.3 with the Registrar.",
+      "5. If the location of the office changes or is discontinued, file a new notice with the Registrar within 30 days of the change or discontinuance."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "88",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

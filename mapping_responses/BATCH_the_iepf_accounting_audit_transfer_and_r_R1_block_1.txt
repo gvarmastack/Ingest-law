@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "the_iepf_accounting_audit_transfer_and_r_R1",
+  "rule_no": "1",
+  "document": "The Investor Education and Protection Fund Authority",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Submit Documents for Transmission of Securities — When claiming as legal heir",
+    "action_type": "shall be accompanied with: (a) a notarised indemnity bond from the legal heir or claimant to whom the securities are transmitted; (b) a no objection certificate from all non-claimants",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Legal heir or claimant submitting a legal heir certificate for transmission of securities",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Submission of a legal heir certificate for transmission of securities",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A legal heir certificate issued by a revenue authority (Tahsildar or higher) must be obtained first. ENABLES: Submission of these documents allows the company to process the transmission of securities to the legal heir.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Provided that in case the legal heir(s) or claimant(s) is named in the succession certificate or probate of will or Letter of Administration, an Affidavit from such legal heir(s) or claimant(s) alone would be sufficient."
+    ],
+    "obligation_text": "In cases where a copy of legal heir certificate issued by the revenue authority not below the rank of Tahsildar having jurisdiction is submitted, the same shall be accompanied with:\n    (a) a notarised indemnity bond from the legal heir or claimant to whom the securities are transmitted;\n    (b) a no objection certificate from all non-claimants, stating that they have relinquished their rights to the claim for transmission of securities, duly attested by a notary public or by a gazetted officer.",
+    "plain_language_summary": "When a legal heir uses a Tahsildar-issued certificate to claim securities, they must also submit a notarized indemnity bond and a no-objection certificate from all other non-claimants. However, if the heir is named in a succession certificate or probate, only an affidavit is needed.",
+    "specific_actions": [
+      "1. Obtain a legal heir certificate from a revenue authority (not below the rank of Tahsildar).",
+      "2. Prepare a notarised indemnity bond.",
+      "3. Obtain a no-objection certificate from all non-claimants, attested by a notary public or a gazetted officer.",
+      "4. Submit the legal heir certificate along with the indemnity bond and the no-objection certificate to the company.",
+      "5. Quantify the value of the securities as per the rule's valuation method (closing price for listed, face/maturity value for unlisted)."
+    ],
+    "source": "rules",
+    "source_rule": "1",
+    "source_document": "The Investor Education and Protection Fund Authority",
+    "authorising_section": "124",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

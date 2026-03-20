@@ -1,0 +1,73 @@
+{
+  "batch_id": "the_companies_audit_and_auditors_rules_2_R4",
+  "rule_no": "4",
+  "document": "The Companies (Audit and Auditors) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "140_CA_1",
+    "140_CA_2",
+    "140_CA_3",
+    "140_CA_4",
+    "140_CA_5",
+    "140_CA_6",
+    "141_CA_1",
+    "143_CA_1",
+    "143_CA_2",
+    "143_CA_3",
+    "143_CA_4",
+    "143_CA_5",
+    "143_CA_6",
+    "143_CA_7",
+    "143_CA_8"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_139_(AR_2",
+    "activity_title": "Auditor — Submit Certificate of Eligibility — Prior to appointment",
+    "action_type": "shall submit a certificate",
+    "compliance_type": "event_based",
+    "obligated_party": "auditor",
+    "applicable_to": "The auditor appointed under rule 3",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Appointment of auditor",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Appointment of an auditor under Rule 3",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_3"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The auditor must be appointed under Rule 3. ENABLES: Submission of this certificate is a precondition for the appointment to be effective.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The auditor appointed under rule 3 shall submit a certificate that –\n    (a) the individual or the firm, as the case may be, is eligible for\nappointment and is not disqualified for appointment under the\nAct, the Chartered Accountants Act, 1949 and the rules or\nregulations made thereunder;\n    (b) the proposed appointment is as per the term provided under\nthe Act;\n    (c) the proposed appointment is within the limits laid down by or\nunder the authority of the Act;\n    (d) the list of proceedings against the auditor or audit firm or any\npartner of the audit firm pending with respect to professional\nmatters of conduct, as disclosed in the certificate, is true and\n\ncorrect.",
+    "plain_language_summary": "Before an appointment is finalized, the appointed auditor must provide a written certificate confirming their eligibility. This certificate must state that they are not disqualified under the Companies Act or Chartered Accountants Act, the appointment follows the prescribed term limits, is within the allowed number of audits, and that all pending professional conduct proceedings have been truthfully disclosed.",
+    "specific_actions": [
+      "1. Verify eligibility for appointment under the Companies Act, 2013, and the Chartered Accountants Act, 1949.",
+      "2. Confirm the proposed appointment term is as per the Act.",
+      "3. Ensure the proposed appointment does not exceed the statutory limits on the number of audits.",
+      "4. Compile a true and correct list of all pending proceedings related to professional conduct against the auditor, the firm, or any partner.",
+      "5. Prepare and submit a formal certificate containing these four confirmations to the company."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Audit and Auditors) Rules, 2014",
+    "authorising_section": "139",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before an appointment is finalized, the appointed auditor must provide a written certificate confirming their eligibility. This certificate must state that they are not disqualified under the Companies Act or Chartered Accountants Act, the appointment follows the prescribed term limits, is within the allowed number of audits, and that all pending professional conduct proceedings have been truthfully disclosed."
+}

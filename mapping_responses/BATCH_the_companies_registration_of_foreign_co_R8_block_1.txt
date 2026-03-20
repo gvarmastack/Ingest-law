@@ -1,0 +1,62 @@
+```json
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R8",
+  "rule_no": "8",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_1",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 8(3) creates a new obligation for a foreign company to notify the Registrar when it ceases to have a place of business in India. This specific 'cessation notification' activity does not exist in the provided candidate list. The other parts of the rule (8(1) and 8(2)) are procedural (specifying jurisdiction of Registrar and referencing fee rules) and do not map to a specific compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Give Notice of Cessation of Place of Business in India — Forthwith",
+    "action_type": "shall forthwith give notice of the fact to the Registrar",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any foreign company which ceases to have a place of business in India",
+    "deadline_text": "forthwith",
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": "Cessation of place of business in India",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A foreign company ceases to have a place of business in India.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The foreign company must have previously established a place of business in India. ENABLES: Ceases the obligation of the company to deliver any further documents to the Registrar, provided it has no other place of business in India.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "the obligation of the company to deliver any document to the Registrar shall cease, provided it has no other place of business in India"
+    ],
+    "obligation_text": "If any foreign company ceases to have a place of business in India, it shall forthwith give notice of the fact to the Registrar, and as from the date on which notice is so given, the obligation of the company to deliver any document to the Registrar shall cease, provided it has no other place of business in India.",
+    "plain_language_summary": "If a foreign company closes its place of business in India, it must immediately inform the Registrar. Once this notice is given, the company is no longer required to submit documents to the Registrar, as long as it has no other places of business in India.",
+    "specific_actions": [
+      "1. Determine the date of cessation of the place of business in India.",
+      "2. Prepare a formal notice of this fact for the Registrar.",
+      "3. Give the notice to the Registrar immediately ('forthwith').",
+      "4. Confirm that the company has no other places of business in India to be relieved of future filing obligations."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_section": "380",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

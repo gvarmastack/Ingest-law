@@ -1,0 +1,440 @@
+{
+  "batch_id": "BATCH_043_A",
+  "batch_no": "43.1",
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "188",
+      "compliance_activities": [
+        {
+          "activity_id": "188_CA_1",
+          "activity_title": "Company — Obtain Board consent for Related Party Transactions — Before entering into contract",
+          "action_type": "shall enter into any contract or arrangement with a related party with respect to— (a) sale, purchase or supply of any goods or materials; (b) selling or otherwise disposing of, or buying, property of any kind; (c) leasing of property of any kind; (d) availing or rendering of any services; (e) appointment of any agent for purchase or sale of goods, materials, services or property; (f) such related party's appointment to any office or place of profit in the company, its subsidiary company or associate company; and (g) underwriting the subscription of any securities or derivatives thereof, of the company:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "no company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Board of Directors",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "enter into any contract or arrangement with a related party",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "188_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided also that nothing in this sub-section shall apply to any transactions entered into by the company in its ordinary course of business other than transactions which are not on an arm‘s length basis:",
+            "[Provided also that the requirement of passing the resolution under first proviso shall not be applicable for transactions entered into between a holding company and its wholly owned subsidiary whose accounts are consolidated with such holding company and placed before the shareholders at the general meeting for approval.]"
+          ],
+          "obligation_text": "Except with the consent of the Board of Directors given by a\nresolution at a meeting of the Board and subject to such conditions as may be prescribed, no company\nshall enter into any contract or arrangement with a related party with respect to—",
+          "plain_language_summary": "A company is prohibited from entering into specified contracts or arrangements with a related party unless it first obtains the consent of the Board of Directors through a resolution at a Board meeting. This applies to transactions like sale of goods, leasing property, and appointments. Transactions in the ordinary course of business at arm's length are exempt.",
+          "specific_actions": [
+            "1. Identify if a proposed contract or arrangement is with a 'related party' as defined by the Act.",
+            "2. Determine if the transaction falls under the categories listed in Section 188(1)(a) to (g).",
+            "3. Convene a Board meeting to present the proposed transaction.",
+            "4. Pass a Board resolution to approve the contract before it is executed.",
+            "5. For high-value transactions, obtain prior approval from shareholders as per the first proviso."
+          ],
+          "dependency_explanation": "REQUIRES: Identification of a transaction with a related party. ENABLES: The legal execution of the related party contract and the subsequent disclosure in the Board's Report (188_CA_3)."
+        },
+        {
+          "activity_id": "188_CA_2",
+          "activity_title": "Company — Obtain prior shareholder approval for high-value RPTs — Before entering into contract",
+          "action_type": "shall be entered into except with the prior approval of the company by a [resolution]:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company having a paid-up share capital of not less than such amount, or transactions exceeding such sums, as may be prescribed,",
+          "deadline_text": "prior approval",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "transactions exceeding such sums, as may be prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided further that no member of the company shall vote on such [resolution], to approve any contract or arrangement which may be entered into by the company, if such member is a related party:",
+            "[Provided also that the requirement of passing the resolution under first proviso shall not be applicable for transactions entered into between a holding company and its wholly owned subsidiary whose accounts are consolidated with such holding company and placed before the shareholders at the general meeting for approval.]"
+          ],
+          "obligation_text": "Provided that no contract or arrangement, in the case of a company having a paid-up share capital of\nnot less than such amount, or transactions exceeding such sums, as may be prescribed, shall be entered\ninto except with the prior approval of the company by a [resolution]:",
+          "plain_language_summary": "For companies with a paid-up share capital or transaction value above a prescribed threshold, a related party contract requires prior approval from the shareholders via a resolution. Any member who is a related party is barred from voting on this resolution. This is a stricter requirement than just Board approval for significant transactions.",
+          "specific_actions": [
+            "1. Determine if the company's paid-up capital or the transaction value exceeds the prescribed limits.",
+            "2. If thresholds are met, convene a general meeting of shareholders.",
+            "3. Present the proposed related party contract for shareholder approval.",
+            "4. Pass a resolution to approve the contract before it is executed.",
+            "5. Ensure that no member who is a related party votes on the resolution."
+          ],
+          "dependency_explanation": "REQUIRES: A proposed related party transaction that exceeds prescribed monetary or capital thresholds. ENABLES: The legal execution of a high-value related party contract."
+        },
+        {
+          "activity_id": "188_CA_3",
+          "activity_title": "Board — Disclose RPTs in Board's Report — Annually",
+          "action_type": "shall be referred to in the Board‘s report to the shareholders along with the justification for entering into such contract or arrangement.",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "Every contract or arrangement entered into under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Board's report preparation",
+          "authority": "shareholders",
+          "form_reference": null,
+          "events": "Board‘s report to the shareholders",
+          "event_type": "scheduled",
+          "depends_on": [
+            "188_CA_1",
+            "134_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every contract or arrangement entered into under sub-section (1) shall be referred to in the\nBoard‘s report to the shareholders along with the justification for entering into such contract or\narrangement.",
+          "plain_language_summary": "The Board of Directors must disclose every related party contract or arrangement in its annual report to the shareholders. This disclosure must include a justification explaining why the company entered into the transaction.",
+          "specific_actions": [
+            "1. Compile a list of all related party contracts entered into during the financial year.",
+            "2. Draft a justification for each contract, explaining the business rationale.",
+            "3. Include a specific section in the Board's Report detailing these contracts and their justifications.",
+            "4. Ensure the final Board's Report is approved by the Board before being sent to shareholders."
+          ],
+          "dependency_explanation": "REQUIRES: A related party contract must have been entered into (188_CA_1) and the Board's Report must be under preparation (134_CA_2). ENABLES: Shareholder transparency and oversight regarding related party dealings."
+        },
+        {
+          "activity_id": "188_CA_4",
+          "activity_title": "Director — Indemnify company for loss from unratified RPTs — Upon failure to ratify",
+          "action_type": "shall indemnify the company against any loss incurred by it.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "the directors concerned",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "if it is not ratified by the Board or, as the case may be, by the shareholders at a meeting within three months from the date on which such contract or arrangement was entered into",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the directors concerned shall indemnify the company against any loss incurred by it.",
+          "plain_language_summary": "If a director enters into a related party contract without proper approval, and that contract is not subsequently approved (ratified) by the Board or shareholders within three months, the directors involved must personally compensate the company for any financial loss it suffers as a result.",
+          "specific_actions": [
+            "1. Identify if a related party contract was entered into without the required prior consent.",
+            "2. Track the three-month deadline for ratification from the contract date.",
+            "3. If ratification fails, calculate the total loss incurred by the company due to the voidable contract.",
+            "4. The directors who authorized the contract must pay this amount to the company."
+          ],
+          "dependency_explanation": "REQUIRES: A related party contract was executed without prior approval and was not ratified within three months, resulting in a loss to the company. ENABLES: Recovery of financial loss by the company from the responsible directors."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "188_SE_1",
+          "event_name": "Board's Report Preparation",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "End of financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "Board‘s report to the shareholders",
+          "linked_activity_id": "188_CA_3"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "188_UE_1",
+          "trigger": "Entering into a related party transaction",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "enter into any contract or arrangement with a related party",
+          "linked_activity_id": "188_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "188_UE_2",
+          "trigger": "Failure to ratify an unapproved RPT within 3 months",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "if it is not ratified by the Board or, as the case may be, by the shareholders at a meeting within three months from the date on which such contract or arrangement was entered into",
+          "linked_activity_id": "188_CA_4",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "188_PEN_1",
+          "related_activity_id": "188_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "in case of listed company, be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees, or with both;",
+          "penalty_summary": "For a listed company, a director or employee violating this section faces imprisonment up to 1 year, or a fine between ₹25,000 and ₹5,00,000, or both."
+        },
+        {
+          "penalty_id": "188_PEN_2",
+          "related_activity_id": "188_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "in case of any other company, be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "For an unlisted company, a director or employee violating this section faces a fine between ₹25,000 and ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "194",
+      "compliance_activities": [
+        {
+          "activity_id": "194_CA_1",
+          "activity_title": "Director/KMP — Prohibition on forward dealings in securities — Ongoing",
+          "action_type": "shall buy in the company, or in its holding, subsidiary or associate company— (a) a right to call for delivery or a right to make delivery at a specified price and within a specified time, of a specified number of relevant shares or a specified amount of relevant debentures; or (b) a right, as he may elect, to call for delivery or to make delivery at a specified price and within a specified time, of a specified number of relevant shares or a specified amount of relevant debentures.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No director of a company or any of its key managerial personnel",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No director of a company or any of its key managerial personnel shall buy in the company, or in its holding, subsidiary or associate company—\n(a) a right to call for delivery or a right to make delivery at a specified price and within a specified time, of a specified number of relevant shares or a specified amount of relevant debentures; or\n(b) a right, as he may elect, to call for delivery or to make delivery at a specified price and within a specified time, of a specified number of relevant shares or a specified amount of relevant debentures.",
+          "plain_language_summary": "Directors and Key Managerial Personnel (KMPs) are strictly forbidden from engaging in forward dealings, such as call and put options, involving the securities of their company, its holding company, subsidiary, or associate company. This is a complete prohibition on speculative trading in the company's shares and debentures.",
+          "specific_actions": [
+            "1. Identify all individuals designated as Directors or Key Managerial Personnel.",
+            "2. Inform them of the absolute prohibition on buying call or put options or any similar forward contracts for the company's securities.",
+            "3. Ensure internal trading policies explicitly forbid such forward dealings.",
+            "4. Monitor compliance as part of the company's code of conduct for insiders."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "194_CA_2",
+          "activity_title": "Director/KMP — Surrender securities acquired in contravention — Immediately upon acquisition",
+          "action_type": "shall, subject to the provisions contained in sub-section (2), be liable to surrender the same to the company",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "he",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "Where a director or other key managerial personnel acquires any securities in contravention of sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "194_CA_3"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where a director or other key managerial personnel acquires any securities in contravention of sub-section (1), he shall, subject to the provisions contained in sub-section (2), be liable to surrender the same to the company",
+          "plain_language_summary": "If a director or KMP illegally acquires securities through forward dealing, they must surrender those securities to the company. This is in addition to any fines or imprisonment they may face.",
+          "specific_actions": [
+            "1. Upon discovery of a prohibited acquisition, the director or KMP must be notified of their liability to surrender the securities.",
+            "2. The director or KMP must transfer the securities to the company.",
+            "3. The company must take possession of the surrendered securities."
+          ],
+          "dependency_explanation": "REQUIRES: A director or KMP has acquired securities in violation of the forward dealing prohibition. ENABLES: The company's corresponding duty to not register the transfer and to inform the depository (194_CA_3)."
+        },
+        {
+          "activity_id": "194_CA_3",
+          "activity_title": "Company — Refuse registration of illegally acquired securities — Immediately upon acquisition",
+          "action_type": "shall not register the securities so acquired in his name in the register, and if they are in dematerialised form, it shall inform the depository not to record such acquisition",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "depository",
+          "form_reference": null,
+          "events": "Where a director or other key managerial personnel acquires any securities in contravention of sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "194_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "the company shall not register the securities so acquired in his name in the register, and if they are in dematerialised form, it shall inform the depository not to record such acquisition and such securities, in both the cases, shall continue to remain in the names of the transferors.",
+          "plain_language_summary": "When a director or KMP illegally acquires securities through forward dealing, the company has a duty to act. It must refuse to register the securities in the director's/KMP's name. If the shares are in demat form, the company must instruct the depository not to record the transfer, ensuring the securities remain with the original seller.",
+          "specific_actions": [
+            "1. Upon learning of an illegal acquisition, immediately block any attempt to register the securities in the acquirer's name.",
+            "2. If securities are in physical form, refuse to update the register of members.",
+            "3. If securities are in dematerialized form, send a formal communication to the depository instructing them not to process the acquisition.",
+            "4. Ensure the securities legally remain in the name of the original transferor."
+          ],
+          "dependency_explanation": "REQUIRES: A director or KMP has illegally acquired securities and is liable to surrender them (194_CA_2). ENABLES: Prevents the illegal transaction from being legally completed and protects the company from complicity."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "194_UE_1",
+          "trigger": "Director/KMP acquires securities via forward dealing",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where a director or other key managerial personnel acquires any securities in contravention of sub-section (1)",
+          "linked_activity_id": "194_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "194_PEN_1",
+          "related_activity_id": "194_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 24,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a director or any key managerial personnel of the company contravenes the provisions of subsection (1), such director or key managerial personnel shall be punishable with imprisonment for a term which may extend to two years or with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "A director or KMP engaging in prohibited forward dealing faces imprisonment up to 2 years, or a fine between ₹1,00,000 and ₹5,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "195",
+      "compliance_activities": [
+        {
+          "activity_id": "195_CA_1",
+          "activity_title": "All Persons — Prohibition on insider trading — Ongoing",
+          "action_type": "shall enter into insider trading:",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No person including any director or key managerial personnel of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that nothing contained in this sub-section shall apply to any communication required in the ordinary course of business or profession or employment or under any law."
+          ],
+          "obligation_text": "No person including any director or key\nmanagerial personnel of a company shall enter into insider trading:",
+          "plain_language_summary": "No person, especially directors and Key Managerial Personnel (KMPs), is allowed to engage in insider trading. This means they cannot use non-public, price-sensitive information to trade in the company's securities or pass such information to others. Communications made as a required part of business or law are exempt.",
+          "specific_actions": [
+            "1. Do not buy, sell, or deal in the company's securities if you possess non-public price-sensitive information.",
+            "2. Do not advise, counsel, or procure any other person to deal in securities based on such information.",
+            "3. Do not communicate non-public price-sensitive information to anyone, except for legitimate business, professional, or legal purposes.",
+            "4. Adhere to the company's insider trading policy and pre-clearance procedures for all trades."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "195_PEN_1",
+          "related_activity_id": "195_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": 500000,
+          "fine_max_inr": 250000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 60,
+          "other_consequence": "or three times the amount of profits made out of insider trading, whichever is higher",
+          "cross_batch": false,
+          "penalty_text": "If any person contravenes the provisions of this section, he shall be punishable with imprisonment\nfor a term which may extend to five years or with fine which shall not be less than five lakh rupees but\n\nwhich may extend to twenty-five crore rupees or three times the amount of profits made out of insider\ntrading, whichever is higher, or with both.",
+          "penalty_summary": "Any person engaging in insider trading faces severe penalties: imprisonment up to 5 years, or a fine from ₹5,00,000 up to ₹25 crore or 3 times the profit made (whichever is higher), or both."
+        }
+      ]
+    },
+    {
+      "section_no": "200",
+      "compliance_activities": [
+        {
+          "activity_id": "200_CA_1",
+          "activity_title": "Central Govt/Company — Consider specific factors when fixing remuneration — During approval process",
+          "action_type": "shall have regard to— (a) the financial position of the company; (b) the remuneration or commission drawn by the individual concerned in any other capacity; (c) the remuneration or commission drawn by him from any other company; (d) professional qualifications and experience of the individual concerned; (e) such other matters as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the Central Government or the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "while according its approval under section 196, to any appointment or to any remuneration under section 197 in respect of cases where the company has inadequate or no profits",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_1",
+            "197_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "while fixing the remuneration, the Central Government or the company shall have regard to—\n(a) the financial position of the company;\n(b) the remuneration or commission drawn by the individual concerned in any other capacity;\n(c) the remuneration or commission drawn by him from any other company;\n(d) professional qualifications and experience of the individual concerned;\n(e) such other matters as may be prescribed.",
+          "plain_language_summary": "When the Central Government or a company approves managerial remuneration in cases of inadequate or no profits (under Sections 196 and 197), it must consider several factors. These include the company's financial health, the individual's earnings from other roles and companies, and their professional qualifications and experience.",
+          "specific_actions": [
+            "1. When preparing a remuneration proposal for a manager in a no-profit scenario, gather all required information.",
+            "2. Document the company's current financial position.",
+            "3. Obtain declarations from the individual regarding their remuneration from all other sources.",
+            "4. Assess the individual's qualifications and experience against the proposed pay.",
+            "5. Ensure the approving body (company or Central Government) formally records that it has considered these factors before making a decision."
+          ],
+          "dependency_explanation": "REQUIRES: An approval process for managerial appointment or remuneration is underway under Section 196 or 197, specifically for a company with inadequate or no profits. ENABLES: A compliant and well-justified decision on fixing managerial remuneration."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "200_UE_1",
+          "trigger": "Approval of managerial remuneration in a no-profit company",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "while according its approval under section 196, to any appointment or to any remuneration under section 197 in respect of cases where the company has inadequate or no profits",
+          "linked_activity_id": "200_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

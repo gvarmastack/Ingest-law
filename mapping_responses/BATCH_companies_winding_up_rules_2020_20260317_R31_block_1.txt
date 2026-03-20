@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R31",
+  "rule_no": "31",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Issue Notice of Settled List to Contributories — Within 7 days of receipt of certified list",
+    "action_type": "shall within a period of 7 days issue notice to every person placed on the said list of contributories",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator upon receipt of the settled list of contributories certified by the Tribunal.",
+    "deadline_text": "within a period of 7 days",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "Upon the receipt of the settled list of contributories, as certified by the Tribunal",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 21",
+      "filing_mode": "physical"
+    },
+    "events": "Receipt of the settled list of contributories certified by the Tribunal.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_30"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must have first received the settled list of contributories, as certified by the Tribunal under Rule 30. ENABLES: This notice informs contributories of their status and the 15-day window to apply to the Tribunal for any changes to the list.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Upon the receipt of the settled list of contributories, as certified by the Tribunal interms of rule 30 , the Company Liquidator shall within a period of 7 days issue notice to every person placed on the said list of contributories, stating in what character and for what number of shares or interest he has been placed on the said list, what amount has been called up and what amount paid up in respect of such shares or interest and in the notice he shall inform such person that any application for the removal of his name from the aforesaid list or for a variation of the said list, must be made to the Tribunal within fifteen days from the date of service on the contributory of such notice, and such notice shall be in Form WIN 21 and shall be sent to each person settled on the said list by pre-paid registered post or speed post at the address mentioned in the said list.",
+    "plain_language_summary": "Within 7 days of receiving the certified list of contributories from the Tribunal, the Company Liquidator must send a notice in Form WIN 21 to every person on that list. The notice must detail their inclusion, share details, and inform them they have 15 days to apply to the Tribunal if they wish to be removed or have the list varied.",
+    "specific_actions": [
+      "1. Receive the settled list of contributories as certified by the Tribunal under Rule 30.",
+      "2. Prepare a notice in Form WIN 21 for each person on the list.",
+      "3. Ensure the notice states the character, number of shares/interest, amount called up, and amount paid up for each contributory.",
+      "4. Include information that any application for removal or variation must be made to the Tribunal within 15 days of service of the notice.",
+      "5. Send the notice via pre-paid registered post or speed post to the address mentioned in the list within 7 days of receiving the certified list."
+    ],
+    "source": "rules",
+    "source_rule": "31",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

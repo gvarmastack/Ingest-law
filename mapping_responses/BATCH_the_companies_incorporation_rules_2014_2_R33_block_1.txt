@@ -1,0 +1,70 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R33",
+  "rule_no": "33",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The rule describes the specific procedural filing for converting a company (private to public or vice versa) using Form INC.27. None of the candidate activities from sections 3, 4, 5, 7, or 8 cover this specific action of filing an application for conversion. The candidates relate to incorporation, memorandum/articles content, and nominee details, which are distinct from the post-incorporation act of conversion.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Application for Conversion — When converting from private to public or vice versa",
+    "action_type": "shall be filed in Form No. INC.27 with fee",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company effecting the conversion of a private company into a public company or vice versa.",
+    "deadline_text": "within fifteen days from the date of receipt of the order from the Regional Director",
+    "deadline_days": 15,
+    "frequency": "one_time",
+    "schedule_anchor": "date of receipt of the order from the Regional Director",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. INC.27",
+      "filing_mode": "electronic"
+    },
+    "events": "Conversion of a private company into a public company or vice versa.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: For public to private conversion, an order from the Regional Director approving the alteration must be obtained first. ENABLES: Successful filing completes the procedural requirement for the conversion of the company's class.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "(1) For effecting the conversion of a private company into a public company or vice versa, the application shall be filed in Form No. INC.27 with fee. (2) Subject to the provisions of sub-rule (1), for effecting the conversion of a public company into a private company, Service Request Number (SRN) of Form No. RD-1, pertaining to order of the Regional Director approving the alteration, shall be mentioned in Form No. INC-27 to be filed with Registrar along with fee together with the altered e-Memorandum of Association and e-Article of Association within fifteen days from the date of receipt of the order from the Regional Director.",
+    "plain_language_summary": "To convert a company from private to public (or vice-versa), the company must file an application in Form INC.27 with the required fee. If converting from a public to a private company, this filing must be done within 15 days of receiving the approval order from the Regional Director, and must include the altered e-MOA and e-AOA.",
+    "specific_actions": [
+      "1. For public to private conversion, first obtain an approval order from the Regional Director via Form RD-1.",
+      "2. Prepare the application for conversion in Form No. INC.27.",
+      "3. For public to private conversion, mention the SRN of the approved Form RD-1 in Form INC.27.",
+      "4. Attach the altered e-Memorandum of Association and e-Article of Association.",
+      "5. File Form INC.27 with the Registrar and pay the prescribed fee within 15 days of receiving the Regional Director's order (if applicable)."
+    ],
+    "source": "rules",
+    "source_rule": "33",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "14",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

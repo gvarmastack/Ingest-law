@@ -1,0 +1,64 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_audit_and_auditors_rules_2_R7",
+  "rule_no": "7",
+  "document": "The Companies (Audit and Auditors) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "government",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "7",
+    "rule_title": "Removal of the auditor before expiry of his term",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Audit and Auditors) Rules, 2014",
+    "authorising_sections": [
+      "139",
+      "140",
+      "141",
+      "143",
+      "148",
+      "469"
+    ],
+    "rule_text_summary": "(1) The\napplication to the Central Government for removal of auditor shall be\nmade in Form ADT-2 and shall be accompanied with fees as provided\nfor this purpose under the Companies (Registration Offices and Fees)\nRules, 2014.\n(2) The application shall be made to the Central Government within\nthirty days of the resolution passed by the Board.\n(3) The company shall hold the general meeting within sixty days of\nreceipt of approval of the Central Government for passing the special\nresolution.",
+    "compliance_signals": [
+      "application to the Central Government for removal of auditor shall be",
+      "made in Form ADT-2 and shall be accompanied with fees as provided",
+      "(2) The application shall be made to the Central Government within",
+      "(3) The company shall hold the general meeting within sixty days of"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within\nthirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of the resolution passed by the Board."
+      },
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within sixty days",
+        "amount": "sixty",
+        "unit": "day",
+        "basis": "of\nreceipt of approval of the Central Government for passing the special\nresolut"
+      }
+    ],
+    "form_references": [
+      "ADT-2"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

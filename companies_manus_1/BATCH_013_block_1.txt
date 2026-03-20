@@ -1,0 +1,500 @@
+```json
+{
+  "batch_id": "BATCH_013",
+  "batch_no": 13,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "62",
+      "compliance_activities": [
+        {
+          "activity_id": "62_CA_1",
+          "activity_title": "Company - Offer further shares to existing equity shareholders (Rights Issue) - Pro-rata basis",
+          "action_type": "shall be offered—to persons who, at the date of the offer, are holders of equity shares of the company in proportion, as nearly as circumstances admit, to the paid-up share capital on those shares by sending a letter of offer",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company having a share capital proposes to increase its subscribed capital by the issue of further shares",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "proposes to increase its subscribed capital by the issue of further shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "62_CA_2",
+            "62_CA_3"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where at any time, a company having a share capital proposes to increase its subscribed capital by the issue of further shares, such shares shall be offered—to persons who, at the date of the offer, are holders of equity shares of the company in proportion, as nearly as circumstances admit, to the paid-up share capital on those shares by sending a letter of offer subject to the following conditions, namely:—",
+          "plain_language_summary": "When a company wants to issue more shares to increase its capital, it must first offer these new shares to its existing equity shareholders. This offer, known as a rights issue, must be proportional to their current shareholding. The company must send a formal letter of offer to these shareholders.",
+          "specific_actions": [
+            "1. Determine the number of new shares to be issued and the ratio for the rights issue.",
+            "2. Prepare a letter of offer for all existing equity shareholders.",
+            "3. Ensure the offer includes details on the number of shares offered and the acceptance period as per sub-clause (i).",
+            "4. Dispatch the letter of offer as per the requirements of sub-section (2)."
+          ],
+          "dependency_explanation": "REQUIRES: A board decision to increase the company's subscribed share capital. ENABLES: This action initiates the rights issue process, leading to the dispatch of the offer notice (62_CA_3) and the potential for share allotment."
+        },
+        {
+          "activity_id": "62_CA_2",
+          "activity_title": "Company - Specify offer period in rights issue notice - 15 to 30 days",
+          "action_type": "shall be made by notice specifying the number of shares offered and limiting a time not being less than fifteen days and not exceeding thirty days from the date of the offer within which the offer, if not accepted, shall be deemed to have been declined;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company making a rights issue offer",
+          "deadline_text": "not being less than fifteen days and not exceeding thirty days from the date of the offer",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "the offer shall be made by notice",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "62_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the offer shall be made by notice specifying the number of shares offered and limiting a time not being less than fifteen days and not exceeding thirty days from the date of the offer within which the offer, if not accepted, shall be deemed to have been declined;",
+          "plain_language_summary": "The rights issue offer notice sent to shareholders must specify the number of shares being offered. It must also state a clear deadline for acceptance, which cannot be less than 15 days or more than 30 days from the offer date. If a shareholder doesn't accept within this period, the offer is considered declined.",
+          "specific_actions": [
+            "1. Draft the offer notice, clearly stating the number of shares offered to the shareholder.",
+            "2. Set an offer period that is at least 15 days long but no more than 30 days.",
+            "3. Clearly state in the notice that failure to accept within the specified time will result in the offer being automatically declined.",
+            "4. Dispatch the notice to all eligible shareholders."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have decided to make a rights issue offer (62_CA_1). ENABLES: This sets the legal timeframe for shareholders to respond to the rights issue."
+        },
+        {
+          "activity_id": "62_CA_3",
+          "activity_title": "Company - Dispatch rights issue notice to shareholders - At least 3 days before issue opening",
+          "action_type": "shall be despatched through registered post or speed post or through electronic mode to all the existing shareholders at least three days before the opening of the issue.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company making a rights issue offer",
+          "deadline_text": "at least three days before the opening of the issue",
+          "deadline_days": 3,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "opening of the issue",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "62_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The notice referred to in sub-clause (i) of clause (a) of sub-section (1) shall be despatched through registered post or speed post or through electronic mode to all the existing shareholders at least three days before the opening of the issue.",
+          "plain_language_summary": "The company must send the rights issue offer notice to all existing shareholders at least three days before the issue's opening date. This notice can be sent via registered post, speed post, or electronic means.",
+          "specific_actions": [
+            "1. Finalize the list of existing shareholders and their addresses (postal and electronic).",
+            "2. Choose the method of dispatch: registered post, speed post, or electronic mode.",
+            "3. Dispatch the notices to ensure they are sent out no later than three full days before the rights issue is scheduled to open.",
+            "4. Maintain proof of dispatch for all notices sent."
+          ],
+          "dependency_explanation": "REQUIRES: The rights issue offer notice must be prepared as part of the overall offer process (62_CA_1). ENABLES: Legally informs shareholders about the upcoming rights issue, allowing them time to consider the offer before it opens."
+        },
+        {
+          "activity_id": "62_CA_4",
+          "activity_title": "Company - Obtain shareholder approval for debenture/loan conversion option - Via Special Resolution",
+          "action_type": "have been approved before the issue of such debentures or the raising of loan by a special resolution passed by the company in general meeting.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company issuing debentures or raising a loan with an option to convert to shares",
+          "deadline_text": "before the issue of such debentures or the raising of loan",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "issue of such debentures or the raising of loan",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that the terms of issue of such debentures or loan containing such an option have been approved before the issue of such debentures or the raising of loan by a special resolution passed by the company in general meeting.",
+          "plain_language_summary": "If a company plans to issue debentures or take a loan that includes an option to be converted into shares later, it must get approval from its shareholders first. This approval must be in the form of a special resolution passed in a general meeting before the debentures are issued or the loan is taken.",
+          "specific_actions": [
+            "1. Draft the terms of the debentures or loan, including the share conversion option.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Present the terms and the conversion option to the shareholders for approval.",
+            "4. Ensure a special resolution is passed to approve these terms before proceeding with the issue or loan."
+          ],
+          "dependency_explanation": "REQUIRES: A board decision to raise funds via convertible debentures or loans. ENABLES: Legitimizes the inclusion of a share conversion option in the terms of the debenture or loan agreement."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_4",
+          "chain_name": "Share Allotment",
+          "step_no": 1,
+          "activity_id": "62_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "62_UE_1",
+          "trigger": "Company proposes to increase subscribed capital",
+          "category": "Share Allotment",
+          "urgency_level": "critical",
+          "trigger_phrase": "proposes to increase its subscribed capital by the issue of further shares",
+          "linked_activity_id": "62_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "62_UE_2",
+          "trigger": "Rights issue offer is made",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "the offer shall be made by notice",
+          "linked_activity_id": "62_CA_2",
+          "response_window": "not being less than fifteen days and not exceeding thirty days from the date of the offer"
+        },
+        {
+          "event_id": "62_UE_3",
+          "trigger": "Opening of a rights issue",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "opening of the issue",
+          "linked_activity_id": "62_CA_3",
+          "response_window": "at least three days before the opening of the issue"
+        },
+        {
+          "event_id": "62_UE_4",
+          "trigger": "Issuance of convertible debentures or loans",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "issue of such debentures or the raising of loan",
+          "linked_activity_id": "62_CA_4",
+          "response_window": "before the issue of such debentures or the raising of loan"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "67",
+      "compliance_activities": [
+        {
+          "activity_id": "67_CA_1",
+          "activity_title": "Company - Prohibition on buying its own shares - Ongoing",
+          "action_type": "shall have power to buy its own shares unless the consequent reduction of share capital is effected under the provisions of this Act.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company limited by shares or by guarantee and having a share capital",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No company limited by shares or by guarantee and having a share capital shall have power to buy its own shares unless the consequent reduction of share capital is effected under the provisions of this Act.",
+          "plain_language_summary": "A company is prohibited from buying its own shares. This is a strict rule, and the only exception is if the purchase is part of a formal reduction of share capital that is carried out according to the specific procedures laid out in the Companies Act.",
+          "specific_actions": [
+            "1. Do not enter into any transaction to purchase the company's own shares.",
+            "2. If a reduction of capital is intended, ensure the process strictly follows the relevant provisions of the Companies Act.",
+            "3. Verify that any proposed transaction does not indirectly amount to a purchase of the company's own shares."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section. This is a general prohibition."
+        },
+        {
+          "activity_id": "67_CA_2",
+          "activity_title": "Public Company - Prohibition on financing purchase of own shares - Ongoing",
+          "action_type": "shall give, whether directly or indirectly and whether by means of a loan, guarantee, the provision of security or otherwise, any financial assistance for the purpose of, or in connection with, a purchase or subscription made or to be made, by any person of or for any shares in the company or in its holding company.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No public company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "the lending of money by a banking company in the ordinary course of its business;",
+            "the provision by a company of money in accordance with any scheme approved by company through special resolution and in accordance with such requirements as may be prescribed, for the purchase of, or subscription for, fully paid-up shares in the company or its holding company, if the purchase of, or the subscription for, the shares held by trustees for the benefit of the employees or such shares held by the employee of the company;",
+            "the giving of loans by a company to persons in the employment of the company other than its directors or key managerial personnel, for an amount not exceeding their salary or wages for a period of six months with a view to enabling them to purchase or subscribe for fully paid-up shares in the company or its holding company to be held by them by way of beneficial ownership:"
+          ],
+          "obligation_text": "No public company shall give, whether directly or indirectly and whether by means of a loan, guarantee, the provision of security or otherwise, any financial assistance for the purpose of, or in connection with, a purchase or subscription made or to be made, by any person of or for any shares in the company or in its holding company.",
+          "plain_language_summary": "A public company is forbidden from providing any financial help (like a loan or guarantee) to any person for the purpose of buying shares in the company itself or its holding company. This is a strict prohibition to prevent manipulation of the company's share value. Certain exceptions apply, such as for employee stock purchase schemes approved by a special resolution.",
+          "specific_actions": [
+            "1. Do not provide loans, guarantees, or any form of security to any person to facilitate the purchase of the company's shares.",
+            "2. Review all financial assistance transactions to ensure they are not indirectly funding the purchase of company shares.",
+            "3. If providing financial assistance for an employee share scheme, ensure it is approved by a special resolution and complies with all prescribed conditions."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section. This is a general prohibition with specific exceptions."
+        },
+        {
+          "activity_id": "67_CA_3",
+          "activity_title": "Company - Disclose details of employee share scheme voting rights - In Board's Report",
+          "action_type": "shall be made in the Board's report in such manner as may be prescribed.",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "a company providing loans to employees for share purchase",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Board's Report preparation",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "disclosures in respect of voting rights not exercised directly by the employees in respect of shares to which the scheme relates",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that disclosures in respect of voting rights not exercised directly by the employees in respect of shares to which the scheme relates shall be made in the Board's report in such manner as may be prescribed.",
+          "plain_language_summary": "If a company has an employee share scheme where the voting rights are not exercised directly by the employees (e.g., held by a trust), the company must disclose details about these voting rights. This disclosure must be included in the annual Board's Report in the prescribed format.",
+          "specific_actions": [
+            "1. Identify any employee share schemes where voting rights are not directly exercised by employees.",
+            "2. Gather the required information about these voting rights as per prescribed rules.",
+            "3. Draft the disclosure for inclusion in the Board's Report.",
+            "4. Ensure the final Board's Report contains this disclosure before it is approved and circulated."
+          ],
+          "dependency_explanation": "REQUIRES: This disclosure is part of the annual Board's Report, which is prepared under Section 134 (134_CA_1). ENABLES: Provides transparency to shareholders regarding the control and exercise of voting power within the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "67_SE_1",
+          "event_name": "Disclosure of employee share scheme voting rights in Board's Report",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "Annual preparation of Board's Report",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "disclosures in respect of voting rights not exercised directly by the employees in respect of shares to which the scheme relates shall be made in the Board's report",
+          "linked_activity_id": "67_CA_3"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "67_PEN_1",
+          "related_activity_id": "67_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, it shall be punishable with fine which shall not be less than one lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years and with fine which shall not be less than one lakh rupees but which may extend to twentyfive lakh rupees.",
+          "penalty_summary": "The company faces a fine between ₹1,00,000 and ₹25,00,000 for contravention."
+        },
+        {
+          "penalty_id": "67_PEN_2",
+          "related_activity_id": "67_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": "imprisonment for a term which may extend to three years",
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, it shall be punishable with fine which shall not be less than one lakh rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years and with fine which shall not be less than one lakh rupees but which may extend to twentyfive lakh rupees.",
+          "penalty_summary": "Every officer in default faces imprisonment up to 3 years and a fine between ₹1,00,000 and ₹25,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "69",
+      "compliance_activities": [
+        {
+          "activity_id": "69_CA_1",
+          "activity_title": "Company - Transfer sum to Capital Redemption Reserve after share purchase - On purchase",
+          "action_type": "a sum equal to the nominal value of the shares so purchased shall be transferred to the capital redemption reserve account",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Where a company purchases its own shares out of free reserves or securities premium account",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "purchases its own shares out of free reserves or securities premium account",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a company purchases its own shares out of free reserves or securities premium account, a sum equal to the nominal value of the shares so purchased shall be transferred to the capital redemption reserve account and details of such transfer shall be disclosed in the balance sheet.",
+          "plain_language_summary": "When a company buys back its own shares using its free reserves or securities premium account, it must transfer an amount equal to the face value (nominal value) of the purchased shares into a special account called the 'Capital Redemption Reserve Account'. This transfer is a mandatory accounting entry.",
+          "specific_actions": [
+            "1. After completing a share purchase (buy-back) out of free reserves or securities premium, calculate the total nominal value of the shares bought back.",
+            "2. Pass the necessary accounting entries to transfer this amount from free reserves/securities premium to the Capital Redemption Reserve Account.",
+            "3. Ensure this transfer is correctly recorded in the company's books of account."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have completed a purchase of its own shares using free reserves or the securities premium account. ENABLES: This action creates the Capital Redemption Reserve, which can then be used for issuing fully paid bonus shares as per sub-section (2)."
+        },
+        {
+          "activity_id": "69_CA_2",
+          "activity_title": "Company - Disclose Capital Redemption Reserve transfer in Balance Sheet - Annually",
+          "action_type": "details of such transfer shall be disclosed in the balance sheet.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Where a company purchases its own shares out of free reserves or securities premium account",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": "details of such transfer",
+          "event_type": "scheduled",
+          "depends_on": [
+            "69_CA_1",
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where a company purchases its own shares out of free reserves or securities premium account, a sum equal to the nominal value of the shares so purchased shall be transferred to the capital redemption reserve account and details of such transfer shall be disclosed in the balance sheet.",
+          "plain_language_summary": "Following the transfer of funds to the Capital Redemption Reserve Account after a share buy-back, the company must disclose the details of this transfer in its annual Balance Sheet. This ensures transparency for shareholders and regulators.",
+          "specific_actions": [
+            "1. Ensure the transfer to the Capital Redemption Reserve Account (69_CA_1) has been completed.",
+            "2. When preparing the annual financial statements, include a specific disclosure in the Balance Sheet detailing the transfer.",
+            "3. Verify that the disclosure is compliant with the format prescribed under Schedule III of the Companies Act."
+          ],
+          "dependency_explanation": "REQUIRES: A transfer to the Capital Redemption Reserve must have occurred (69_CA_1), and the company must be preparing its annual financial statements (129_CA_1). ENABLES: Fulfills statutory disclosure requirements related to share buy-backs."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "69_SE_1",
+          "event_name": "Disclosure of CRR transfer in Balance Sheet",
+          "category": "Financial Year Close",
+          "calendar_anchor": "Preparation of annual Balance Sheet",
+          "recurrence_rule": "Every financial year in which a transfer occurs",
+          "trigger_phrase": "details of such transfer shall be disclosed in the balance sheet",
+          "linked_activity_id": "69_CA_2"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "69_UE_1",
+          "trigger": "Company buys back its own shares",
+          "category": "Buy-Back Completion",
+          "urgency_level": "high",
+          "trigger_phrase": "purchases its own shares out of free reserves or securities premium account",
+          "linked_activity_id": "69_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "70",
+      "compliance_activities": [
+        {
+          "activity_id": "70_CA_1",
+          "activity_title": "Company - Prohibition on buy-back via subsidiary or investment co. - Ongoing",
+          "action_type": "shall directly or indirectly purchase its own shares or other specified securities—through any subsidiary company including its own subsidiary companies; through any investment company or group of investment companies;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No company shall directly or indirectly purchase its own shares or other specified securities—through any subsidiary company including its own subsidiary companies; through any investment company or group of investment companies;",
+          "plain_language_summary": "A company is strictly forbidden from buying back its own shares, either directly or indirectly, through any of its subsidiary companies or through any investment company. This is a continuous prohibition to prevent complex and non-transparent corporate structures from being used for buy-backs.",
+          "specific_actions": [
+            "1. Ensure any share buy-back plan is executed directly by the parent company.",
+            "2. Do not use funds from or route transactions through any subsidiary company for the purpose of buying back the parent company's shares.",
+            "3. Do not engage with investment companies to facilitate an indirect buy-back of the company's own shares."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section. This is a general prohibition."
+        },
+        {
+          "activity_id": "70_CA_2",
+          "activity_title": "Company - Prohibition on buy-back if in default of payments - Ongoing",
+          "action_type": "shall directly or indirectly purchase its own shares or other specified securities—if a default, is made by the company, in the repayment of deposits accepted either before or after the commencement of this Act, interest payment thereon, redemption of debentures or preference shares or payment of dividend to any shareholder, or repayment of any term loan or interest payable thereon to any financial institution or banking company:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "if a default, is made by the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that the buy-back is not prohibited, if the default is remedied and a period of three years has lapsed after such default ceased to subsist."
+          ],
+          "obligation_text": "No company shall directly or indirectly purchase its own shares or other specified securities—if a default, is made by the company, in the repayment of deposits accepted either before or after the commencement of this Act, interest payment thereon, redemption of debentures or preference shares or payment of dividend to any shareholder, or repayment of any term loan or interest payable thereon to any financial institution or banking company:",
+          "plain_language_summary": "A company is prohibited from buying back its own shares if it has defaulted on certain financial obligations. These include repaying deposits, interest, debentures, preference shares, dividends, or loans to banks/financial institutions. This ban remains in effect until the default is corrected and a cooling-off period of three years has passed.",
+          "specific_actions": [
+            "1. Before initiating any buy-back, conduct a thorough review to confirm the company is not in default of any listed financial obligations.",
+            "2. If a past default existed, verify that it was fully remedied.",
+            "3. Confirm that at least three years have passed since the date the default was fully corrected before proceeding with a buy-back."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section. This prohibition is triggered by a specific negative event (default)."
+        },
+        {
+          "activity_id": "70_CA_3",
+          "activity_title": "Company - Prohibition on buy-back if non-compliant with key sections - Ongoing",
+          "action_type": "shall, directly or indirectly, purchase its own shares or other specified securities in case such company has not complied with the provisions of sections 92, 123, 127 and section 129.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "in case such company has not complied with the provisions of sections 92, 123, 127 and section 129",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "92_CA_2",
+            "123_CA_1",
+            "127_CA_1",
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No company shall, directly or indirectly, purchase its own shares or other specified securities in case such company has not complied with the provisions of sections 92, 123, 127 and section 129.",
+          "plain_language_summary": "A company is forbidden from buying back its shares if it has failed to comply with key statutory provisions. These include filing the Annual Return (Sec 92), declaration and payment of dividends (Sec 123 & 127), and preparation of Financial Statements (Sec 129). This ensures that only companies with good compliance records

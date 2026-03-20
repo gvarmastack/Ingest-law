@@ -1,0 +1,50 @@
+{
+  "pass": 1,
+  "batch_id": "companies_winding_up_rules_2020_20260317_R119",
+  "rule_no": "119",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "119",
+    "rule_title": "Proofs and list of creditors to be filed in Tribunal",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(None) The\nCompany Liquidator shall, within thirty days from the date fixed for\nthe submission of proofs under rule 100 or such further time as the\nTribunal may allow, file in the Tribunal a list of the creditors, in Form\n\nWIN 50, who submitted to him proofs of their claims in pursuance of\nthe advertisement and the notice referred to in rule 100, mentioning\nthe amounts of debt for which they claimed to be creditors,\ndistinguishing in such list the proofs admitted wholly, the proofs\nadmitted or rejected in part, and the proofs wholly rejected, and the\nproofs, with the memorandum of admission or rejection of the same in\nwhole or in part, as the case may be, endorsed thereon, shall be filed\nin Tribunal along with the certificate.",
+    "compliance_signals": [
+      "Company Liquidator shall, within thirty days from the date fixed for",
+      "whole or in part, as the case may be, endorsed thereon, shall be filed"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the date fixed for\nthe submission of proofs under rule 100 or such further "
+      }
+    ],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

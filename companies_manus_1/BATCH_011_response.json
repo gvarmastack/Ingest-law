@@ -1,0 +1,413 @@
+{
+  "batch_id": "BATCH_011",
+  "batch_no": 11,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "55",
+      "compliance_activities": [
+        {
+          "activity_id": "55_CA_1",
+          "activity_title": "Company — Prohibition on Issuing Irredeemable Preference Shares — Ongoing",
+          "action_type": "shall, after the commencement of this Act, issue any preference shares which are irredeemable",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company limited by shares",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No company limited by shares shall, after the commencement of this Act, issue any preference shares which are irredeemable.",
+          "plain_language_summary": "A company with share capital is prohibited from issuing preference shares that cannot be redeemed. All preference shares issued must have a fixed redemption date or period.",
+          "specific_actions": [
+            "1. Ensure any proposal to issue preference shares includes a redemption term not exceeding twenty years (or longer for specified infrastructure projects).",
+            "2. Verify that the company's Articles of Association authorize the issuance of redeemable preference shares.",
+            "3. Do not issue any class of preference shares that are labeled or structured as 'irredeemable' or perpetual."
+          ],
+          "dependency_explanation": "REQUIRES: This is a foundational requirement for any preference share issuance. ENABLES: Allows the company to proceed with a compliant preference share issue under the terms of this section."
+        },
+        {
+          "activity_id": "55_CA_2",
+          "activity_title": "Company — Transfer to Capital Redemption Reserve on Redemption from Profits — At time of redemption",
+          "action_type": "shall, out of such profits, be transferred, a sum equal to the nominal amount of the shares to be redeemed, to a reserve, to be called the Capital Redemption Reserve Account",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "where such shares are proposed to be redeemed out of the profits of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "redemption of preference shares out of profits",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "where such shares are proposed to be redeemed out of the profits of the company, there shall, out of such profits, be transferred, a sum equal to the nominal amount of the shares to be redeemed, to a reserve, to be called the Capital Redemption Reserve Account, and the provisions of this Act relating to reduction of share capital of a company shall, except as provided in this section, apply as if the Capital Redemption Reserve Account were paid-up share capital of the company; and",
+          "plain_language_summary": "If a company redeems its preference shares using its profits, it must transfer an amount equal to the face value (nominal amount) of the redeemed shares from its profits to a special reserve account called the 'Capital Redemption Reserve Account'. This account is treated similarly to paid-up share capital.",
+          "specific_actions": [
+            "1. Determine the nominal value of the preference shares being redeemed out of profits.",
+            "2. Ensure sufficient profits are available for the transfer.",
+            "3. Pass necessary accounting entries to transfer the equivalent amount from the profit and loss account to the Capital Redemption Reserve Account.",
+            "4. Reflect the creation and balance of the Capital Redemption Reserve Account in the company's financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be redeeming preference shares and has decided to use its accumulated profits for this purpose. ENABLES: This action maintains the capital base of the company after redemption and is a mandatory step for completing the redemption process out of profits."
+        },
+        {
+          "activity_id": "55_CA_3",
+          "activity_title": "Company — Provide for Redemption Premium from Profits/Securities Premium — Before redemption",
+          "action_type": "the premium, if any, payable on redemption shall be provided for out of the profits of the company or out of the company‘s securities premium account, before such shares are redeemed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "in a case not falling under sub-clause (i) above",
+          "deadline_text": "before such shares are redeemed",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "redemption of preference shares at a premium",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "in a case not falling under sub-clause (i) above, the premium, if any, payable on redemption shall be provided for out of the profits of the company or out of the company‘s securities premium account, before such shares are redeemed.",
+          "plain_language_summary": "If preference shares are to be redeemed at a premium (an amount above their face value), the company must arrange for this premium amount. The funds for the premium must be taken from either the company's profits or its securities premium account before the redemption takes place.",
+          "specific_actions": [
+            "1. Calculate the total premium payable on the preference shares to be redeemed.",
+            "2. Verify that there are sufficient funds in either the company's profits or the securities premium account to cover the premium.",
+            "3. Pass the necessary accounting entries to provide for the premium amount before processing the redemption payment to shareholders."
+          ],
+          "dependency_explanation": "REQUIRES: The terms of the preference share issue must provide for redemption at a premium. ENABLES: Legally allows the company to pay the premium amount to shareholders during redemption."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "55_UE_1",
+          "trigger": "Redemption of preference shares",
+          "category": "Preference Share Redemption",
+          "urgency_level": "high",
+          "trigger_phrase": "where such shares are proposed to be redeemed out of the profits of the company",
+          "linked_activity_id": "55_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "56",
+      "compliance_activities": [
+        {
+          "activity_id": "56_CA_1",
+          "activity_title": "Company — Prohibition on Registering Improper Share Transfers — Ongoing",
+          "action_type": "shall not register a transfer of securities of the company... unless a proper instrument of transfer... has been delivered to the company... within a period of sixty days from the date of execution",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "within a period of sixty days from the date of execution",
+          "deadline_days": 60,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of share transfer request",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "56_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that where the instrument of transfer has been lost or the instrument of transfer has not been delivered within the prescribed period, the company may register the transfer on such terms as to indemnity as the Board may think fit."
+          ],
+          "obligation_text": "A company shall not register a transfer of securities of the company, or the interest of a member in the company in the case of a company having no share capital, other than the transfer between persons both of whose names are entered as holders of beneficial interest in the records of a depository, unless a proper instrument of transfer, in such form as may be prescribed, duly stamped, dated and executed by or on behalf of the transferor and the transferee and specifying the name, address and occupation, if any, of the transferee has been delivered to the company by the transferor or the transferee within a period of sixty days from the date of execution, along with the certificate relating to the securities, or if no such certificate is in existence, along with the letter of allotment of securities:",
+          "plain_language_summary": "A company must not register a transfer of its physical securities unless it receives a valid, stamped, and executed transfer deed within 60 days of its execution. This deed must be accompanied by the original share certificate. This rule does not apply to transfers happening electronically within a depository system.",
+          "specific_actions": [
+            "1. Upon receiving a transfer request, verify that the instrument of transfer is in the prescribed form (e.g., Form SH-4).",
+            "2. Check that the instrument is properly stamped, dated, and signed by both the transferor and transferee.",
+            "3. Confirm that the instrument was delivered to the company within 60 days of the execution date.",
+            "4. Ensure the original security certificate is attached before proceeding with registration."
+          ],
+          "dependency_explanation": "REQUIRES: A transferor and transferee must have executed a transfer deed. ENABLES: A validly submitted transfer deed allows the company to proceed with issuing a new certificate to the transferee (56_CA_4)."
+        },
+        {
+          "activity_id": "56_CA_2",
+          "activity_title": "Company — Give Notice to Transferee for Partly Paid Shares — Upon receiving transfer application",
+          "action_type": "gives the notice of the application, in such manner as may be prescribed, to the transferee and the transferee gives no objection to the transfer within two weeks from the receipt of notice",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within two weeks from the receipt of notice",
+          "deadline_days": 14,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "application is made by the transferor alone and relates to partly paid shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where an application is made by the transferor alone and relates to partly paid shares, the transfer shall not be registered, unless the company gives the notice of the application, in such manner as may be prescribed, to the transferee and the transferee gives no objection to the transfer within two weeks from the receipt of notice.",
+          "plain_language_summary": "If a transfer application for partly paid shares is submitted only by the seller (transferor), the company cannot register the transfer immediately. It must first send a notice to the buyer (transferee), who then has two weeks to object. If no objection is received, the transfer can be registered.",
+          "specific_actions": [
+            "1. Identify if a transfer application is for partly paid shares and submitted only by the transferor.",
+            "2. Send a formal notice of the application to the transferee in the prescribed manner.",
+            "3. Calendar a two-week period from the date the transferee receives the notice.",
+            "4. Do not register the transfer if the transferee objects within the two-week window."
+          ],
+          "dependency_explanation": "REQUIRES: An application to transfer partly paid shares is received from the transferor alone. ENABLES: Completion of this notice period without objection allows the company to legally register the transfer."
+        },
+        {
+          "activity_id": "56_CA_3",
+          "activity_title": "Company — Deliver Share Certificates to Subscribers — Within 2 months of incorporation",
+          "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of incorporation, in the case of subscribers to the memorandum",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "within a period of two months from the date of incorporation",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": "date of incorporation",
+          "authority": null,
+          "form_reference": null,
+          "events": "incorporation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of incorporation, in the case of subscribers to the memorandum;",
+          "plain_language_summary": "Every new company must deliver share certificates to the initial subscribers of its Memorandum of Association. This must be done within two months from the company's date of incorporation.",
+          "specific_actions": [
+            "1. Note the date of incorporation from the Certificate of Incorporation.",
+            "2. Prepare and execute the share certificates for all subscribers to the memorandum.",
+            "3. Dispatch and deliver the certificates to the subscribers within the two-month deadline.",
+            "4. Maintain a record of delivery."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be incorporated (related to Section 7). ENABLES: Fulfills the company's first obligation to its founding members regarding their securities."
+        },
+        {
+          "activity_id": "56_CA_4",
+          "activity_title": "Company — Deliver Share Certificates on Allotment/Transfer — Within 1-2 months",
+          "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of allotment, in the case of any allotment of any of its shares; within a period of one month from the date of receipt by the company of the instrument of transfer under sub-section (1) or, as the case may be, of the intimation of transmission under subsection (2), in the case of a transfer or transmission of securities;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "within a period of two months from the date of allotment... within a period of one month from the date of receipt by the company of the instrument of transfer",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "allotment of any of its shares; receipt by the company of the instrument of transfer",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "39_CA_1",
+            "56_CA_1"
+          ],
+          "enables": [
+            "88_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of allotment, in the case of any allotment of any of its shares; within a period of one month from the date of receipt by the company of the instrument of transfer under sub-section (1) or, as the case may be, of the intimation of transmission under subsection (2), in the case of a transfer or transmission of securities;",
+          "plain_language_summary": "A company must deliver security certificates within specific deadlines: within two months for a new allotment of shares, and within one month for a transfer or transmission of shares after receiving the transfer documents. This is a key obligation following any change in shareholding.",
+          "specific_actions": [
+            "1. Upon allotment of new shares, prepare and deliver certificates to allottees within two months.",
+            "2. Upon receiving a valid transfer instrument, prepare and deliver a new certificate to the transferee within one month.",
+            "3. Record the dispatch date to ensure compliance with the deadline.",
+            "4. Update the Register of Members (Section 88) after completing the transfer."
+          ],
+          "dependency_explanation": "REQUIRES: A share allotment must have occurred (related to Section 39) or a valid transfer instrument must have been received (56_CA_1). ENABLES: The new shareholder receives legal proof of ownership, and this action is a prerequisite for updating the Register of Members (related to Section 88)."
+        },
+        {
+          "activity_id": "56_CA_5",
+          "activity_title": "Company — Deliver Debenture Certificates — Within 6 months of allotment",
+          "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of six months from the date of allotment in the case of any allotment of debenture:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "within a period of six months from the date of allotment",
+          "deadline_days": 180,
+          "frequency": "one_time",
+          "schedule_anchor": "date of allotment",
+          "authority": null,
+          "form_reference": null,
+          "events": "allotment of debenture",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of six months from the date of allotment in the case of any allotment of debenture:",
+          "plain_language_summary": "Following an allotment of debentures, the company is required to deliver the debenture certificates to the allottees within a period of six months from the date of allotment.",
+          "specific_actions": [
+            "1. Note the date of allotment for the debenture issue.",
+            "2. Prepare and execute the debenture certificates.",
+            "3. Dispatch and deliver the certificates to the debenture holders within the six-month deadline.",
+            "4. Maintain a record of delivery."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have completed an allotment of debentures. ENABLES: Provides debenture holders with legal proof of their investment."
+        },
+        {
+          "activity_id": "56_CA_6",
+          "activity_title": "Company — Intimate Depository of Allotment Details — Immediately on allotment",
+          "action_type": "shall intimate the details of allotment of securities to depository immediately on allotment of such securities",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "immediately on allotment",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Depository",
+          "form_reference": null,
+          "events": "allotment of such securities",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "39_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that where the securities are dealt with in a depository, the company shall intimate the details of allotment of securities to depository immediately on allotment of such securities.",
+          "plain_language_summary": "If a company's securities are held in dematerialized (electronic) form with a depository, the company must immediately inform the depository of the details of any new allotment of securities. This ensures the securities are promptly credited to the allottees' demat accounts.",
+          "specific_actions": [
+            "1. As soon as the Board approves the allotment, compile the list of allottees and their security details.",
+            "2. Transmit this information to the depository (NSDL/CDSL) without delay.",
+            "3. Coordinate with the Registrar and Transfer Agent (RTA) to ensure the corporate action is processed for credit of securities."
+          ],
+          "dependency_explanation": "REQUIRES: A new allotment of securities has been made by the company (related to Section 39). ENABLES: The crediting of dematerialized securities into the accounts of the new security holders."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_4",
+          "chain_name": "Share Allotment",
+          "step_no": 4,
+          "activity_id": "56_CA_4",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "56_UE_1",
+          "trigger": "Receipt of share transfer request",
+          "category": "Share Transfer",
+          "urgency_level": "medium",
+          "trigger_phrase": "delivered to the company by the transferor or the transferee within a period of sixty days from the date of execution",
+          "linked_activity_id": "56_CA_1",
+          "response_window": "within a period of sixty days from the date of execution"
+        },
+        {
+          "event_id": "56_UE_2",
+          "trigger": "Transfer application for partly paid shares by transferor alone",
+          "category": "Share Transfer",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where an application is made by the transferor alone and relates to partly paid shares",
+          "linked_activity_id": "56_CA_2",
+          "response_window": "within two weeks from the receipt of notice"
+        },
+        {
+          "event_id": "56_UE_3",
+          "trigger": "Company Incorporation",
+          "category": "Incorporation",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of incorporation, in the case of subscribers to the memorandum",
+          "linked_activity_id": "56_CA_3",
+          "response_window": "within a period of two months from the date of incorporation"
+        },
+        {
+          "event_id": "56_UE_4",
+          "trigger": "Allotment or Transfer of Shares",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of allotment, in the case of any allotment of any of its shares",
+          "linked_activity_id": "56_CA_4",
+          "response_window": "within a period of two months from the date of allotment... within a period of one month from the date of receipt by the company of the instrument of transfer"
+        },
+        {
+          "event_id": "56_UE_5",
+          "trigger": "Allotment of Debentures",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "from the date of allotment in the case of any allotment of debenture",
+          "linked_activity_id": "56_CA_5",
+          "response_window": "within a period of six months from the date of allotment"
+        },
+        {
+          "event_id": "56_UE_6",
+          "trigger": "Allotment of dematerialized securities",
+          "category": "Share Allotment",
+          "urgency_level": "critical",
+          "trigger_phrase": "immediately on allotment of such securities",
+          "linked_activity_id": "56_CA_6",
+          "response_window": "immediately on allotment"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "56_PEN_1",
+          "related_activity_id": "56_CA_4",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Where any default is made in complying with the provisions of sub-sections (1) to (5), the company shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees and every officer of the company who is in default shall be punishable with fine which shall not be less than ten thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "The company faces a fine between ₹25,000 and ₹5,00,000 for non-compliance."
+        },
+        {
+          "penalty_id": "56_PEN_2",
+          "related_activity_id": "56_CA_4",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 10000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Where any default is made in complying with the provisions of sub-sections (1) to (5), the company shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees and every officer of the company who is in default shall be punishable with fine which shall not be less than ten thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "Every officer in default faces a fine between ₹10,000 and ₹1,00,000 for non-compliance."
+        }
+      ]
+    },
+    {
+      "section_no": "108",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

@@ -1,0 +1,68 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R12",
+  "rule_no": "12",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 12 creates a new obligation for a company to furnish a deposit receipt to the depositor. None of the candidate activities from sections 73 or 76 cover the specific action of furnishing a receipt to the depositor after accepting a deposit. The candidates relate to inviting deposits, filing circulars, creating reserves, or creating charges, which are distinct from this procedural step.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Furnish Deposit Receipt to Depositor — Upon acceptance or renewal of a deposit",
+    "action_type": "shall, on the acceptance or renewal of a deposit, furnish to the depositor or his agent a receipt for the amount received by the company",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every company",
+    "deadline_text": "within a period of twenty one days from the date of receipt of money or realisation of cheque or date of renewal.",
+    "deadline_days": 21,
+    "frequency": "event_based",
+    "schedule_anchor": "date of receipt of money or realisation of cheque or date of renewal",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Acceptance or renewal of a deposit",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "73",
+      "76"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A deposit must first be accepted or renewed by the company under the provisions of Section 73 or Section 76. ENABLES: Furnishing this receipt completes the procedural requirement for the deposit transaction from the company's side.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every company shall, on the acceptance or renewal of a deposit, furnish to the depositor or his agent a receipt for the amount received by the company, within a period of twenty one days from the date of receipt of money or realisation of cheque or date of renewal.",
+    "plain_language_summary": "After a company accepts or renews a deposit, it must provide a formal receipt to the depositor within 21 days. This receipt must be signed by an authorized officer and detail the deposit date, depositor's name and address, amount, interest rate, and repayment date.",
+    "specific_actions": [
+      "1. Upon acceptance or renewal of a deposit, prepare a receipt.",
+      "2. Ensure the receipt contains the date of deposit, name and address of the depositor, amount received, rate of interest, and the date of repayment.",
+      "3. Have the receipt signed by an officer of the company duly authorised by the Board.",
+      "4. Furnish the signed receipt to the depositor or their agent within 21 days from receiving the money, realizing the cheque, or the date of renewal."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_section": "73",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

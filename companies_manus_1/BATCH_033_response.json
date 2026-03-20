@@ -1,0 +1,351 @@
+{
+  "batch_id": "BATCH_033",
+  "batch_no": 33,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "149",
+      "compliance_activities": [
+        {
+          "activity_id": "149_CA_1",
+          "activity_title": "Company — Maintain Minimum Number of Directors — Ongoing",
+          "action_type": "shall have a Board of Directors consisting of individuals as directors and shall have— (a) a minimum number of three directors in the case of a public company, two directors in the case of a private company, and one director in the case of a One Person Company; and (b) a maximum of fifteen directors:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every company shall have a Board of Directors\nconsisting of individuals as directors and shall have—\n(a) a minimum number of three directors in the case of a public company, two directors in the\ncase of a private company, and one director in the case of a One Person Company; and\n(b) a maximum of fifteen directors:",
+          "plain_language_summary": "Every company is required to maintain a Board of Directors with a specific minimum number of directors based on its type: three for a public company, two for a private company, and one for a One Person Company. The maximum number of directors is capped at fifteen, unless increased by a special resolution.",
+          "specific_actions": [
+            "1. Determine the company type (Public, Private, or OPC).",
+            "2. Ensure the number of appointed directors meets the statutory minimum (3 for Public, 2 for Private, 1 for OPC).",
+            "3. Continuously monitor the Board composition to ensure the minimum number is maintained at all times.",
+            "4. If the number of directors falls below the minimum, take immediate steps to appoint new directors."
+          ],
+          "dependency_explanation": "REQUIRES: This is a foundational requirement for a company's existence. ENABLES: A validly constituted Board is required to carry out all corporate actions."
+        },
+        {
+          "activity_id": "149_CA_2",
+          "activity_title": "Company — Appoint More Than 15 Directors — Via Special Resolution",
+          "action_type": "may appoint more than fifteen directors after passing a special resolution",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "members",
+          "form_reference": null,
+          "events": "appointment of more than fifteen directors",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that a company may appoint more than fifteen directors after passing a special resolution:",
+          "plain_language_summary": "If a company wishes to have more than fifteen directors on its Board, it must first obtain approval from its members by passing a special resolution. This is a pre-condition for exceeding the standard maximum limit.",
+          "specific_actions": [
+            "1. The Board must decide to increase the number of directors beyond fifteen.",
+            "2. A general meeting of members must be called.",
+            "3. A special resolution must be passed at the meeting to approve the increase.",
+            "4. Only after the resolution is passed can the company appoint the additional directors."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the company to expand its board beyond 15 members. ENABLES: The legal appointment of more than 15 directors."
+        },
+        {
+          "activity_id": "149_CA_3",
+          "activity_title": "Prescribed Companies — Appoint At Least One Woman Director — As Prescribed",
+          "action_type": "shall have at least one\nwoman director.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "such class or classes of companies as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that such class or classes of companies as may be prescribed, shall have at least one\nwoman director.",
+          "plain_language_summary": "Certain classes of companies, as specified by the government, are mandated to have at least one woman director on their Board. This is a continuous requirement for the specified companies.",
+          "specific_actions": [
+            "1. Determine if the company falls into the class of companies required to appoint a woman director.",
+            "2. Identify and appoint a qualified woman director to the Board.",
+            "3. Ensure that at all times, the Board includes at least one woman director.",
+            "4. If the position becomes vacant, take steps to fill the vacancy promptly."
+          ],
+          "dependency_explanation": "REQUIRES: The company must fall within the category prescribed by the rules. ENABLES: Compliance with board composition norms for specified companies."
+        },
+        {
+          "activity_id": "149_CA_4",
+          "activity_title": "Company — Appoint One Resident Director — Ongoing",
+          "action_type": "shall have at least one director who has stayed in India for a total period of not\nless than one hundred and eighty-two days in the previous calendar year.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall have at least one director who has stayed in India for a total period of not\nless than one hundred and eighty-two days in the previous calendar year.",
+          "plain_language_summary": "Every company must ensure that at least one of its directors is a resident of India. A director is considered a resident if they have stayed in India for a minimum of 182 days during the previous calendar year.",
+          "specific_actions": [
+            "1. Review the residency status of all directors at the beginning of each calendar year.",
+            "2. Confirm that at least one director meets the 182-day stay requirement from the previous calendar year.",
+            "3. If no director meets the criteria, the company must appoint a resident director.",
+            "4. Maintain this requirement continuously throughout the company's existence."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of a calendar year to assess the residency status of directors. ENABLES: Compliance with a mandatory board composition requirement for all companies."
+        },
+        {
+          "activity_id": "149_CA_5",
+          "activity_title": "Listed Public Company — Appoint Independent Directors — Ongoing",
+          "action_type": "shall have at least one-third of the total number of directors as\nindependent directors",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every listed public company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every listed public company shall have at least one-third of the total number of directors as\nindependent directors and the Central Government may prescribe the minimum number of independent\ndirectors in case of any class or classes of public companies.",
+          "plain_language_summary": "Every listed public company is required to ensure that at least one-third of its Board consists of independent directors. Any fraction in this calculation must be rounded up to one. This is a continuous requirement to ensure independent oversight.",
+          "specific_actions": [
+            "1. Calculate the total number of directors on the Board.",
+            "2. Determine the required number of independent directors (at least one-third of the total, rounded up).",
+            "3. Appoint a sufficient number of directors who meet the independence criteria defined in Section 149(6).",
+            "4. Continuously monitor the Board composition to maintain the required ratio of independent directors."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be a listed public company. ENABLES: Compliance with corporate governance norms mandated for listed entities."
+        },
+        {
+          "activity_id": "149_CA_6",
+          "activity_title": "Independent Director — Submit Declaration of Independence — Periodically",
+          "action_type": "shall at the first meeting of the Board in which he participates as a\ndirector and thereafter at the first meeting of the Board in every financial year or whenever there is any\nchange in the circumstances which may affect his status as an independent director, give a declaration that\nhe meets the criteria of independence as provided in sub-section (6).",
+          "compliance_type": "periodic",
+          "obligated_party": "director",
+          "applicable_to": "Every independent director",
+          "deadline_text": "at the first meeting of the Board in which he participates as a director and thereafter at the first meeting of the Board in every financial year or whenever there is any change",
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "First Board Meeting of Financial Year",
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": "first meeting of the Board in which he participates as a director and thereafter at the first meeting of the Board in every financial year or whenever there is any change in the circumstances which may affect his status as an independent director",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every independent director shall at the first meeting of the Board in which he participates as a\ndirector and thereafter at the first meeting of the Board in every financial year or whenever there is any\nchange in the circumstances which may affect his status as an independent director, give a declaration that\nhe meets the criteria of independence as provided in sub-section (6).",
+          "plain_language_summary": "An independent director must provide a formal declaration confirming they meet the independence criteria. This declaration must be given at their first board meeting, at the first board meeting of every subsequent financial year, and anytime their circumstances change in a way that could affect their independence.",
+          "specific_actions": [
+            "1. Upon appointment, prepare a declaration of independence for the first Board meeting attended.",
+            "2. At the start of each new financial year, prepare and submit a new declaration at the first Board meeting.",
+            "3. If any personal or financial circumstances change (e.g., a new relationship with the company), immediately inform the company and submit a revised declaration.",
+            "4. The declaration confirms that the criteria listed in Section 149(6) are met."
+          ],
+          "dependency_explanation": "REQUIRES: The individual must be appointed as an independent director. ENABLES: The Board can formally take on record the director's independent status, which is crucial for corporate governance."
+        },
+        {
+          "activity_id": "149_CA_7",
+          "activity_title": "Company & Independent Directors — Abide by Schedule IV — Ongoing",
+          "action_type": "shall abide by the provisions specified in Schedule IV.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The company and independent directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The company and independent directors shall abide by the provisions specified in Schedule IV.",
+          "plain_language_summary": "Both the company and its independent directors are legally bound to follow the code of conduct and duties outlined in Schedule IV of the Companies Act. This is a continuous obligation that governs the behavior and responsibilities of independent directors.",
+          "specific_actions": [
+            "1. Independent directors must familiarize themselves with all provisions of Schedule IV.",
+            "2. The company must establish processes to facilitate the independent directors' compliance with their duties under Schedule IV.",
+            "3. Both parties must ensure their actions and decisions are in alignment with the code of conduct at all times.",
+            "4. The company should periodically review its governance practices to ensure they support the requirements of Schedule IV."
+          ],
+          "dependency_explanation": "REQUIRES: The presence of independent directors on the company's Board. ENABLES: Establishes a clear framework for the role, duties, and professional conduct of independent directors."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "149_SE_1",
+          "event_name": "First Board Meeting of the Financial Year",
+          "category": "Board Meeting",
+          "calendar_anchor": "First Board Meeting of Financial Year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "at the first meeting of the Board in every financial year",
+          "linked_activity_id": "149_CA_6"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "149_UE_1",
+          "trigger": "Appointment of more than 15 directors",
+          "category": "Director Change",
+          "urgency_level": "medium",
+          "trigger_phrase": "appoint more than fifteen directors",
+          "linked_activity_id": "149_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "149_UE_2",
+          "trigger": "Change in circumstances affecting director's independence",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "whenever there is any change in the circumstances which may affect his status as an independent director",
+          "linked_activity_id": "149_CA_6",
+          "response_window": "at the first meeting of the Board in which he participates as a director and thereafter at the first meeting of the Board in every financial year or whenever there is any change"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "160",
+      "compliance_activities": [
+        {
+          "activity_id": "160_CA_1",
+          "activity_title": "Company — Inform Members of Director Candidature — Before General Meeting",
+          "action_type": "shall inform its members of the candidature of a person for the office of director\nunder sub-section (1) in such manner as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "members",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "candidature of a person for the office of director under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The company shall inform its members of the candidature of a person for the office of director\nunder sub-section (1) in such manner as may be prescribed.",
+          "plain_language_summary": "When a company receives a valid notice from a person (who is not a retiring director) wishing to stand for election as a director, the company must inform its members about this candidature. This notice must be given to members in the prescribed manner before the general meeting where the election will take place.",
+          "specific_actions": [
+            "1. Receive a notice of candidature and deposit from a prospective director or a member proposing them, at least 14 days before the general meeting.",
+            "2. Verify that the notice and deposit are compliant with Section 160(1).",
+            "3. In the manner prescribed by the rules, circulate the information about this new candidate to all members.",
+            "4. Ensure this information is provided to members with sufficient time to consider the candidate before the vote at the general meeting."
+          ],
+          "dependency_explanation": "REQUIRES: Receipt of a valid notice of candidature under Section 160(1). ENABLES: Members are made aware of all candidates standing for election, allowing for an informed vote."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "160_UE_1",
+          "trigger": "Receipt of notice for director candidature",
+          "category": "Director Change",
+          "urgency_level": "medium",
+          "trigger_phrase": "candidature of a person for the office of director under sub-section (1)",
+          "linked_activity_id": "160_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "208",
+      "compliance_activities": [
+        {
+          "activity_id": "208_CA_1",
+          "activity_title": "Registrar/Inspector — Submit Inspection Report to Central Government — After Inspection/Inquiry",
+          "action_type": "shall, after the inspection of the\nbooks of account or an inquiry under section 206 and other books and papers of the company under\nsection 207, submit a report in writing to the Central Government",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Registrar or inspector",
+          "deadline_text": "after the inspection of the books of account or an inquiry under section 206 and other books and papers of the company under section 207",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "after the inspection of the books of account or an inquiry under section 206 and other books and papers of the company under section 207",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Registrar or inspector shall, after the inspection of the\nbooks of account or an inquiry under section 206 and other books and papers of the company under\nsection 207, submit a report in writing to the Central Government along with such documents, if any, and\nsuch report may, if necessary, include a recommendation that further investigation into the affairs of the\ncompany is necessary giving his reasons in support.",
+          "plain_language_summary": "Following an inspection of a company's books and papers under sections 206 and 207, the Registrar or the appointed inspector must submit a written report to the Central Government. This report should include any relevant documents and may recommend a further, more detailed investigation if deemed necessary.",
+          "specific_actions": [
+            "1. Complete the inspection of the company's books of account and other papers.",
+            "2. Compile all findings and supporting documents into a formal written report.",
+            "3. If required, include a specific recommendation for a further investigation under Section 210, providing clear reasons.",
+            "4. Submit the final report to the Central Government."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of an inspection or inquiry under Section 206 or 207. ENABLES: The Central Government can make an informed decision on whether to order a full investigation into the company's affairs."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "208_UE_1",
+          "trigger": "Completion of inspection or inquiry",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "after the inspection of the books of account or an inquiry under section 206 and other books and papers of the company under section 207",
+          "linked_activity_id": "208_CA_1",
+          "response_window": "after the inspection of the books of account or an inquiry under section 206 and other books and papers of the company under section 207"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

@@ -1,0 +1,95 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R3",
+  "rule_no": "3",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "272",
+    "469"
+  ],
+  "total_candidates": 4,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Petition for winding up",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(1) For the purposes of sub-section (1) of\nsection 272, a petition for winding up of a company shall be presented\nin Form WIN 1 or Form WIN 2, as the case may be, with such\nvariations as the circumstances may require, and shall be presented in\ntriplicate.\n(2) Every petition shall be verified by an affidavit made by the\npetitioner or by the petitioners, where there are more than one\npetitioners, and in case the petition is presented by a body corporate,\nby the Director, Secretary or any other authorised person thereof, and\nsuch affidavit shall be in Form WIN 3.",
+    "compliance_signals": [
+      "section 272, a petition for winding up of a company shall be presented",
+      "variations as the circumstances may require, and shall be presented in",
+      "(2) Every petition shall be verified by an affidavit made by the",
+      "such affidavit shall be in Form WIN 3."
+    ],
+    "deadlines": [],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "272_CA_1",
+      "action_type": "shall be admitted only if accompanied by a statement of affairs in such form and in such manner as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "A petition presented by the company for winding up before the Tribunal",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A petition presented by the company for winding up before the Tribunal shall be admitted only if accompanied by a statement of affairs in such form and in such manner as may be prescribed.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "272_CA_2",
+      "action_type": "shall also be filed with the Registrar",
+      "obligated_party": "other",
+      "applicable_to": "A copy of the petition made under this section",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "A copy of the petition made under this section shall also be filed with the Registrar and the Registrar shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty days of receipt of such petition.",
+      "depends_on": [],
+      "enables": [
+        "272_CA_3"
+      ]
+    },
+    {
+      "activity_id": "272_CA_3",
+      "action_type": "shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty days of receipt of such petition",
+      "obligated_party": "other",
+      "applicable_to": "the Registrar",
+      "compliance_type": "one_time",
+      "deadline_text": "within sixty days of receipt of such petition",
+      "deadline_days": 60,
+      "form_reference": null,
+      "obligation_text": "A copy of the petition made under this section shall also be filed with the Registrar and the Registrar shall, without prejudice to any other provisions, submit his views to the Tribunal within sixty days of receipt of such petition.",
+      "depends_on": [
+        "272_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1025
+}

@@ -1,0 +1,71 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R14",
+  "rule_no": "14",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": "The rule imposes an obligation on the Chairperson of the meeting to submit a report to the Tribunal. None of the candidate activities from the Act sections (230, 233, 235) describe this specific action by a Chairperson. The candidates focus on actions by the company, auditor, or other persons making the application. Therefore, this is a new obligation created by the Rules.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Chairperson of the Meeting — Submit Report on Meeting Result to Tribunal — Within 3 days of meeting conclusion",
+    "action_type": "shall, within the time fixed by the Tribunal, or where no time has been fixed, within three days after the conclusion of the meeting, submit a report to the Tribunal on the result of the meeting in Form No. CAA. 4.",
+    "compliance_type": "event_based",
+    "obligated_party": "other",
+    "applicable_to": "The Chairperson of the meeting (or where there are separate meetings, the Chairperson of each meeting)",
+    "deadline_text": "within three days after the conclusion of the meeting",
+    "deadline_days": 3,
+    "frequency": "one_time",
+    "schedule_anchor": "conclusion of the meeting",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form No. CAA. 4",
+      "filing_mode": "physical"
+    },
+    "events": "Conclusion of a meeting called for a compromise or arrangement",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "230"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting for a compromise or arrangement must have been held as ordered by the Tribunal under Section 230. ENABLES: This report provides the Tribunal with the official outcome of the meeting, which is a prerequisite for the Tribunal to sanction the compromise or arrangement.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The Chairperson of the meeting (or where there are separate meetings, the Chairperson of each meeting) shall, within the time fixed by the Tribunal, or where no time has been fixed, within three days after the conclusion of the meeting, submit a report to the Tribunal on the result of the meeting in Form No. CAA. 4.",
+    "plain_language_summary": "The Chairperson of a meeting for a compromise or arrangement must submit a report on the meeting's result to the Tribunal. This report must be in Form CAA. 4 and submitted within three days of the meeting's conclusion, unless the Tribunal has set a different deadline.",
+    "specific_actions": [
+      "1. Obtain Form No. CAA. 4.",
+      "2. Prepare the report detailing the result of the meeting.",
+      "3. Submit the completed Form No. CAA. 4 to the Tribunal.",
+      "4. Ensure submission occurs within the time fixed by the Tribunal, or if no time is fixed, within three days after the meeting concludes."
+    ],
+    "source": "rules",
+    "source_rule": "14",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

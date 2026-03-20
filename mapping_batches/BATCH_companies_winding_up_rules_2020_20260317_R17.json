@@ -1,0 +1,155 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R17",
+  "rule_no": "17",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "20",
+    "277",
+    "469"
+  ],
+  "total_candidates": 7,
+  "rule": {
+    "rule_no": "17",
+    "rule_title": "Order to be sent to liquidator and form of order",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(1) For the\npurposes of sub section (1) of section 277, the order for winding up\nshall be in Form WIN 11 with such variations as may be necessary\nand the order for winding-up shall be sent by the Registrar after it is\nsigned and sealed within a period not exceeding seven days from the\ndate of receipt of the order by the Registrar, to the Company\nLiquidator and the Registrar of Companies in Form WIN 12 and Form\nWIN 13, and the copy of the order sent to Company Liquidator shall be\naccompanied by a copy of the petition and the affidavit, if any, filed in\nsupport thereof if not already sent at the time of appointment of the\nprovisional liquidator.\n(2) The Company Liquidator shall cause a sealed copy of the order to\nbe served upon the company in accordance with the provisions of\nsection 20, at its registered office or if there is no registered office, at\nits principal or last known principal place of business, or upon such\nother person or persons or in such manner as the Tribunal may direct.\n(3) A copy of the order made by the Tribunal shall also be filed by the\nliquidator within thirty days of the receipt with the Registrar of\nCompanies in Form INC-28 of the Companies (Incorporation) Rules,\n2014.",
+    "compliance_signals": [
+      "shall be in Form WIN 11 with such variations as may be necessary",
+      "and the order for winding-up shall be sent by the Registrar after it is",
+      "WIN 13, and the copy of the order sent to Company Liquidator shall be",
+      "(2) The Company Liquidator shall cause a sealed copy of the order to",
+      "(3) A copy of the order made by the Tribunal shall also be filed by the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period not exceeding seven days",
+        "amount": "a period not exceeding seven",
+        "unit": "day",
+        "basis": "from the\ndate of receipt of the order by the Registrar, to the Company\nLiquidato"
+      },
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of the receipt with the Registrar of\nCompanies in Form INC-28 of the Companies ("
+      }
+    ],
+    "form_references": [
+      "WIN",
+      "INC-28"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "20_CA_1",
+      "action_type": "shall pay such fees as may be determined by the company in its annual general meeting.",
+      "obligated_party": "other",
+      "applicable_to": "a member",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that a member may request for delivery of any document through a particular mode, for which he shall pay such fees as may be determined by the company in its annual general meeting.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "277_CA_1",
+      "action_type": "shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the progress of liquidation proceedings by the Company Liquidator",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "Within three weeks from the date of passing of winding up order",
+      "deadline_days": 21,
+      "form_reference": null,
+      "obligation_text": "Within three weeks from the date of passing of winding up order, the Company Liquidator shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the progress of liquidation proceedings by the Company ",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "277_CA_2",
+      "action_type": "shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings in following areas of liquidation functions, namely:—",
+      "depends_on": [
+        "277_CA_1"
+      ],
+      "enables": [
+        "277_CA_3"
+      ]
+    },
+    {
+      "activity_id": "277_CA_3",
+      "action_type": "shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": "on monthly basis",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration till the final report for dissolution of the comp",
+      "depends_on": [
+        "277_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "277_CA_4",
+      "action_type": "shall prepare the draft final report for consideration and approval of the winding up committee.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall prepare the draft final report for consideration and approval of the winding up committee.",
+      "depends_on": [],
+      "enables": [
+        "277_CA_5"
+      ]
+    },
+    {
+      "activity_id": "277_CA_5",
+      "action_type": "shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The final report so approved by the winding up committee",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The final report so approved by the winding up committee shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company.",
+      "depends_on": [
+        "277_CA_4"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1796
+}

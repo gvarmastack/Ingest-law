@@ -1,0 +1,62 @@
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R5",
+  "rule_no": "5",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "76_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 5 details the procedural requirements for creating security for deposits, which directly operationalises the obligation in Section 76 to 'create a charge on its assets...in accordance with such rules as may be prescribed'. The rule specifies how the security is created (in favour of a trustee), on what assets (movable/immovable), and the valuation requirements for that security (market value assessed by a registered valuer), making it a specific enrichment of 76_CA_2.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Create security in favour of a trustee for the depositors.",
+          "2. The security must be on specific movable property of the company or specific immovable property of the company.",
+          "3. Ensure the security is not in the nature of a pledge.",
+          "4. If deposits are secured by a charge on assets from Schedule III (excluding intangible assets), ensure the deposit amount and interest do not exceed the market value of such assets.",
+          "5. The market value must be assessed by a registered valuer.",
+          "6. Ensure the total value of the security (via deposit insurance, charge, or both) is not less than the amount of deposits accepted and the interest payable thereon."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Pending notification of sub-section (1) of section 247 of the Act and finalisation of qualifications and experience of valuers, valuation of stocks, shares, debentures, securities etc. shall be conducted by an independent merchant banker who is registered with the Securities and Exchange Board of India or an independent chartered accountant in practice having a minimum experience of ten years."
+        ],
+        "dependencies_revealed": [
+          "section 247"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

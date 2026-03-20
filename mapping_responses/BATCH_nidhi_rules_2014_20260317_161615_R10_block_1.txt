@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R10",
+  "rule_no": "10",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": "No candidate activities were provided for matching.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Nidhi Company — Obtain Prior Permission of Regional Director — Before opening more than three branches or any branch outside the district",
+    "action_type": "shall obtain the prior permission of the Regional Director",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A Nidhi company proposing to open more than three branches within the district or any branch outside the district.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Regional Director",
+    "form_reference": {
+      "form_no": "Form NDH-2",
+      "filing_mode": "electronic"
+    },
+    "events": "Decision to open more than three branches in the district or any branch outside the district.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Nidhi must have earned net profits after tax continuously during the preceding three financial years. It must also have filed its up-to-date financial statements and annual returns with the Registrar. ENABLES: This permission allows the Nidhi to open additional branches beyond the initial three within the district or to expand outside the district.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "If a Nidhi proposes to open more than three branches within the district or any branch outside the district, it shall obtain the prior permission of the Regional Director [by applying in Form NDH-2 along with fee specified in the Companies (the Registration Offices and Fees) Rules, 2014] and an intimation is to be given to the Registrar about opening of every branch within thirty days of such opening.",
+    "plain_language_summary": "A Nidhi company must get prior approval from the Regional Director before opening more than three branches in its home district or any branch outside of it. This requires filing Form NDH-2 and paying the specified fee. This is only allowed if the Nidhi has been profitable for the last three years and has filed all its financial statements and annual returns.",
+    "specific_actions": [
+      "1. Verify that the Nidhi has earned net profits after tax continuously for the preceding three financial years.",
+      "2. Confirm that all financial statements and annual returns are filed up-to-date with the Registrar.",
+      "3. Prepare an application in Form NDH-2 for the prior permission of the Regional Director.",
+      "4. Pay the fee as specified in the Companies (the Registration Offices and Fees) Rules, 2014.",
+      "5. Submit the application (Form NDH-2) and fee to the Regional Director.",
+      "6. Await permission from the Regional Director before opening the new branch(es).",
+      "7. After opening, provide an intimation to the Registrar within thirty days of opening."
+    ],
+    "source": "rules",
+    "source_rule": "10",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

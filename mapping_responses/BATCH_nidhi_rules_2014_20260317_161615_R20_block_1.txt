@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R20",
+  "rule_no": "20",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Adhere to Prudential Norms for Revenue Recognition and Asset Classification — Ongoing",
+    "action_type": "shall adhere to the prudential norms for revenue recognition and classification of assets in respect of mortgage loans or jewel loans",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every Nidhi",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing business operations involving mortgage or jewel loans.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "406"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be operating as a Nidhi under Section 406. ENABLES: Compliance with these norms ensures accurate financial reporting and risk management for the Nidhi's loan portfolio.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that a Nidhi may make provision for exceeding the percentage specific herein.",
+      "The estimated realisable value of the collateral security to which a Nidhi has valid recourse may be reduced from the aggregate outstanding amount, if the proceedings for the sale of the mortgaged property have been initiated in a court of law within the previous two years of the interest, income or instalment remaining unrealised."
+    ],
+    "obligation_text": "Every Nidhi shall adhere to the prudential norms for revenue recognition and classification of assets in respect of mortgage loans or jewel loans as contained hereunder.",
+    "plain_language_summary": "A Nidhi company must follow specific accounting rules (prudential norms) for recognizing income and classifying assets, particularly for mortgage and jewel loans. This includes reversing unrealized income on non-performing assets and making provisions for potential losses on sub-standard, doubtful, and loss assets according to prescribed percentages.",
+    "specific_actions": [
+      "1. Continuously monitor the status of all mortgage and jewel loans to classify them as Standard, Sub-standard, Doubtful, or Loss assets.",
+      "2. Recognize income (interest or other charges) on non-performing assets only upon actual realization.",
+      "3. Reverse any income recognized before an asset became non-performing, if it remains unrealized, in the profit and loss account of the next year.",
+      "4. Make provisions for sub-standard assets at 10% of the outstanding amount.",
+      "5. Make provisions for doubtful assets at 25% of the outstanding amount.",
+      "6. Make provisions for loss assets at 100% of the outstanding amount.",
+      "7. Disclose in the notes to financial statements the total provisions for income reversal and non-performing assets."
+    ],
+    "source": "rules",
+    "source_rule": "20",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

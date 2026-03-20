@@ -1,0 +1,85 @@
+{
+  "batch_id": "the_companies_creation_and_maintenance_o_R5",
+  "rule_no": "5",
+  "document": "The Companies (Creation and Maintenance of databank of",
+  "sections_searched": [
+    "150",
+    "469"
+  ],
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Panel",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Creation and Maintenance of databank of",
+    "authorising_sections": [
+      "150",
+      "469"
+    ],
+    "full_text": "(1) There shall be a panel of not more than ten members\nnominated by the Central Government, for the purpose of approving\nthe outline of the courses and study material prepared by the institute.\n(2) Panel referred to in sub-rule (1) shall consist of:—\n    (a) Secretary, Ministry of Corporate Affairs or his nominee;\n    (b) Director General and Chief Executive Officer of the institute or\nhis nominee;\n    (c) one member nominated by the Department of Economic\nAffairs;\n    (d) one member nominated by the Department of Public\nEnterprises;\n    (e) one member nominated by the Securities and Exchange Board\n\nof India;\n    (f) at-least one representative from the stock exchange nominated\nby the Central Government;\n    (g) at-least one representative from the industry nominated by the\nCentral Government; and\n    (h) at-least one representative from the academia nominated by\nthe Central Government.\n[6. Annual report on the capacity building of independent\ndirectors:- The institute shall within sixty days from the end of every\nfinancial year send an annual report to every individual whose name\nis included in the data bank and also to every company in which such\nindividual is appointed as an independent director in format provided\nin the Schedule to these Rules.]\n[SCHEDULE\nAnnual Report on Capacity Building of Independent Director\n(To be submitted by the institute)\nDirector’s Name:\nDIN Number:\nIDDB Registration Number:\nSubscription (1 yr/5 yr/Lifetime):\nMembership Validity:\nOnline Self-Assessment Proficiency Test Status (N.A if exempted):\nA. Participation during the Financial Year ___\nE-Learning Modules Other Training Colloquium / Workshops / Events of IDDB\nPrograms/ Courses\nNo. of modules No. of No. of No. of No. of No. of events attended by the reportee\nreleased by modules cour se s cour ses ev ents\nthe institute completed organized attended by organized\nduring the FY by the by the the by the\nreportee institute reportee institute\nduring the during the\nFY FY\n\nB. Total Participa",
+    "compliance_signals": [
+      "(1) There shall be a panel of not more than ten members",
+      "(2) Panel referred to in sub-rule (1) shall consist of:—",
+      "directors:- The institute shall within sixty days from the end of every"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within sixty days",
+        "amount": "sixty",
+        "unit": "day",
+        "basis": "from the end of every\nfinancial year send an annual report to every individual w"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "150_CA_1",
+      "action_type": "shall lie with the company making such appointment",
+      "obligated_party": "company",
+      "applicable_to": "responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an indepen",
+      "compliance_type": "one_time",
+      "deadline_text": "before selecting a person",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director shall lie with the company making such appointment.",
+      "depends_on": [],
+      "enables": [
+        "150_CA_2"
+      ]
+    },
+    {
+      "activity_id": "150_CA_2",
+      "action_type": "shall be approved by the company in general meeting as provided in sub-section (2) of section 152",
+      "obligated_party": "company",
+      "applicable_to": "The appointment of independent director",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The appointment of independent director shall be approved by the company in general meeting as provided in sub-section (2) of section 152 and the explanatory statement annexed to the notice of the general meeting called to consider the said appointme",
+      "depends_on": [
+        "150_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1269
+}

@@ -1,0 +1,78 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R22",
+  "rule_no": "22",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "12_CA_1",
+    "12_CA_2",
+    "12_CA_3",
+    "12_CA_4",
+    "12_CA_5",
+    "12_CA_6",
+    "13_CA_1",
+    "13_CA_2",
+    "13_CA_3",
+    "13_CA_4",
+    "13_CA_5",
+    "13_CA_6",
+    "13_CA_7",
+    "48_CA_1"
+  ],
+  "no_match_reason": "Rule 22 creates a new, detailed procedural obligation for conducting business via postal ballot that is not specifically represented in any of the candidate activities. The candidates relate to company incorporation, registered office, and alteration of memorandum, which are unrelated to the specific procedure of postal ballots.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Conduct Business via Postal Ballot — When required or decided",
+    "action_type": "shall send a notice to all the shareholders, along with a draft resolution explaining the reasons therefor and requesting them to send their assent or dissent in writing on a postal ballot",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company required or deciding to pass any resolution by way of postal ballot",
+    "deadline_text": "within a period of thirty days from the date of dispatch of the notice",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of dispatch of the notice",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company is required or decides to pass a resolution by postal ballot.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "110"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision or requirement for the company to pass a resolution using a postal ballot, as governed by Section 110. ENABLES: The valid passing of a resolution without a physical general meeting for specific business items.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that any aforesaid items of business under this sub-rule, required to be transacted by means of postal ballot, may be transacted at a general meeting by a company which is required to provide the facility to members to vote by electronic means under section 108, in the manner provided in that section:",
+      "Provided further that One Person Companies and other companies having members upto two hundred are not required to transact any business through postal ballot.]"
+    ],
+    "obligation_text": "Where a company is required or decides to pass any resolution by way of postal ballot, it shall send a notice to all the shareholders, along with a draft resolution explaining the reasons therefor and requesting them to send their assent or dissent in writing on a postal ballot because postal ballot means voting by post or through electronic means within a period of thirty days from the date of dispatch of the notice.",
+    "plain_language_summary": "When a company needs to pass a resolution by postal ballot, it must send a notice with a draft resolution to all shareholders, who then have 30 days to respond with their vote. The process involves appointing a scrutinizer, publishing an advertisement, and placing the notice on the company website.",
+    "specific_actions": [
+      "1. Send a notice to all shareholders with a draft resolution and explanation.",
+      "2. Send the notice by Registered Post, speed post, electronic means (like email), or courier service.",
+      "3. Publish an advertisement regarding the postal ballot at least once in a vernacular newspaper and in an English newspaper.",
+      "4. Place the notice of the postal ballot on the company's website.",
+      "5. Appoint one scrutinizer who is not in the employment of the company to oversee the process.",
+      "6. The scrutinizer shall prepare a report on the results of the postal ballot.",
+      "7. Declare the results by placing the scrutinizer's report on the company's website.",
+      "8. The company shall preserve the ballot papers and other related papers or register."
+    ],
+    "source": "rules",
+    "source_rule": "22",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "110",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

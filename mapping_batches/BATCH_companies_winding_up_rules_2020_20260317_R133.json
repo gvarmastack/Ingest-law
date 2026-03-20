@@ -1,0 +1,56 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R133",
+  "rule_no": "133",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "469"
+  ],
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "133",
+    "rule_title": "Application for leave to make call",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(1) The Company Liquidator\nshall not make any call without obtaining the leave of the Tribunal for\nthe purpose.\n(2) Within seven days of the settlement of the list of contributories, the\nCompany Liquidator may apply to the Tribunal for leave to make a\ncall on the contributories and the application shall state the proposed\namount of such call and shall be in Form WIN 52 which shall be\nsupported by the affidavit of the Company Liquidator which shall be\nin Form WIN 53.",
+    "compliance_signals": [
+      "shall not make any call without obtaining the leave of the Tribunal for",
+      "call on the contributories and the application shall state the proposed",
+      "amount of such call and shall be in Form WIN 52 which shall be",
+      "supported by the affidavit of the Company Liquidator which shall be"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "Within seven days",
+        "amount": "seven",
+        "unit": "day",
+        "basis": "of the settlement of the list of contributories, the\nCompany Liquidator may appl"
+      }
+    ],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 571
+}

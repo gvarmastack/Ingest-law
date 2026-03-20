@@ -1,0 +1,57 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R167",
+  "rule_no": "167",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Pay Charges and Expenses to Auctioneer or Agent — After receiving gross proceeds of sale",
+    "action_type": "shall afterwards be paid to such auctioneer or agent in accordance with the scales, if any, fixed by the Tribunal",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator selling company assets through an auctioneer or other agent",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Sale of company assets by a Company Liquidator through an auctioneer or agent",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Gross proceeds from the sale of company assets must first be paid over to the Company Liquidator by the auctioneer or agent. ENABLES: This action settles the payment obligations to the auctioneer or agent for their services.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "The Tribunal may order otherwise regarding the payment of gross proceeds to the liquidator."
+    ],
+    "obligation_text": "the charges and expenses connected with the sale shall afterwards be paid to such auctioneer or agent in accordance with the scales, if any, fixed by the Tribunal.",
+    "plain_language_summary": "When a Company Liquidator sells company assets using an auctioneer, the auctioneer must first hand over the total sale proceeds to the liquidator. The liquidator is then required to pay the auctioneer's fees and expenses, following any fee scale set by the Tribunal.",
+    "specific_actions": [
+      "1. Ensure the gross proceeds from the sale of assets have been received from the auctioneer or agent.",
+      "2. Determine the applicable charges and expenses for the sale.",
+      "3. Check for any fee scales fixed by the Tribunal for such sales.",
+      "4. Pay the determined charges and expenses to the auctioneer or agent in accordance with the Tribunal's scales."
+    ],
+    "source": "rules",
+    "source_rule": "167",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

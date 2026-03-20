@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Adhere to Conditions for Accepting Deposits — Ongoing",
+    "action_type": "shall accept deposits under specific conditions",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Nidhi Companies",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Accepting fixed or recurring deposits from members.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "406"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be a declared Nidhi under Section 406. ENABLES: Compliance with these deposit terms allows the Nidhi to legally raise funds from its members.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ],
+    "obligation_text": "The fixed deposits shall be accepted for a minimum period of six months and a maximum period of sixty months. Recurring deposits shall be accepted for a minimum period of twelve months and a maximum period of sixty months. The maximum balance in a savings deposit account at any given time qualifying for interest shall not exceed one lakh rupees at any point of time and the rate of interest shall not exceed two per cent above the rate of interest payable on savings bank account by nationalised banks. A Nidhi may offer interest on fixed and recurring deposits at a rate not exceeding the maximum rate of interest prescribed by the Reserve Bank of India which the Non-Banking Financial Companies can pay on their public deposits. A Nidhi shall not repay any deposit within a period of three months from the date of its acceptance.",
+    "plain_language_summary": "A Nidhi company must follow specific rules when accepting deposits. Fixed deposits must be for a term between 6 and 60 months. Recurring deposits must be for a term between 12 and 60 months. The savings account balance eligible for interest cannot exceed Rs 1 lakh, with interest capped at 2% above nationalised bank rates. Interest on fixed and recurring deposits cannot exceed the RBI's prescribed maximum for NBFCs. Deposits cannot be repaid within the first 3 months of acceptance.",
+    "specific_actions": [
+      "1. Ensure fixed deposits are accepted for a minimum period of six months and a maximum of sixty months.",
+      "2. Ensure recurring deposits are accepted for a minimum period of twelve months and a maximum of sixty months.",
+      "3. For recurring deposits linked to mortgage loans, ensure the deposit period corresponds to the loan repayment period.",
+      "4. Monitor savings deposit accounts to ensure the balance does not exceed one lakh rupees for interest qualification.",
+      "5. Set the interest rate for savings accounts to not more than two per cent above the rate offered by nationalised banks.",
+      "6. Set interest rates for fixed and recurring deposits to not exceed the maximum rate prescribed by the RBI for NBFC public deposits.",
+      "7. Enforce the condition that no deposit can be repaid within three months of its acceptance, except in the case of a depositor's death.",
+      "8. Apply interest penalties for premature withdrawal of deposits after three months as specified in the rule."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

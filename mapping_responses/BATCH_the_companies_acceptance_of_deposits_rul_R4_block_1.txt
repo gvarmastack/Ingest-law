@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R4",
+  "rule_no": "4",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "73_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 4 specifies the exact form (DPT-1) and procedure for issuing a circular to members to invite deposits. Candidate activity 73_CA_3 is the obligation from the Act that requires the 'issuance of a circular to its members'. Rule 4 directly operationalises this specific activity by providing the 'how' (Form DPT-1, method of delivery) and 'what' (content requirements like the auditor's certificate).",
+      "enrichment": {
+        "form_no": "Form DPT-1",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "certificate of the statutory auditor"
+        ],
+        "procedure_steps": [
+          "1. Issue a circular in Form DPT-1 to all members by registered post with acknowledgement due, speed post, or electronic mode.",
+          "2. Optionally, publish the circular in an English newspaper and a vernacular newspaper with wide circulation in the State of the registered office.",
+          "3. Attach a certificate from the statutory auditor in Form DPT-1, stating the company has not defaulted on deposit repayments or interest, or that five years have passed since making good a default.",
+          "4. For eligible companies inviting deposits from the public, issue the circular as an advertisement in Form DPT-1 in a national English newspaper and a local vernacular newspaper.",
+          "5. For companies inviting deposits from the public, upload a copy of the circular to the company's website, if any.",
+          "6. Ensure the circular is issued on the authority and in the name of the company's Board of Directors."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Companies intending to invite deposits from members and eligible companies intending to invite deposits from the public.",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

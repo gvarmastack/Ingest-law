@@ -1,0 +1,205 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R10_chunk22of45",
+  "rule_no": "10",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "board",
+  "chunk_no": 22,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "10",
+    "rule_title": "Branches",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi may open branches, only if it has earned\n\nnet profits after tax continuously during the preceding three financial\nyears.\n(2) Subject to the provisions contained in sub-rule (1), a Nidhi may\nopen up to three branches within the district.\n(3) If a Nidhi proposes to open more than three branches within the\ndistrict or any branch outside the district, it shall obtain the prior\npermission of the Regional Director [by applying in Form NDH-2\nalong with fee specified in the Companies (the Registration Offices and\nFees) Rules, 2014] and an intimation is to be given to the Registrar\nabout opening of every branch within thirty days of such opening.\n(4) No Nidhi shall open branches [**] outside the State where its\nregistered office is situated.\n(5) No Nidhi shall open branches [**] unless financial statement and\nannual return (up to date) are filed with the Registrar.\n[(6) (a) A Nidhi shall not close any branch, unless, –\n  (i) the proposal to close the branch along with the plan as to how\nthe existing deposits have been or shall be paid off and how the\nexisting loan shall be recovered is duly approved by the Board at\nits meeting; and\n  (ii) it has obtained the prior approval of the Regional Director by\napplying in Form NDH-2 along with fee as specified in the\nCompanies (the Registration Offices and Fees) Rules, 2014 at least\nsixty days prior to such closure.\nProvided that the Regional director shall consider such\napplication and pass orders within a period of thirty days of\n",
+    "compliance_signals": [
+      "district or any branch outside the district, it shall obtain the prior",
+      "(4) No Nidhi shall open branches [**] outside the State where its",
+      "(5) No Nidhi shall open branches [**] unless financial statement and",
+      "[(6) (a) A Nidhi shall not close any branch, unless, –",
+      "the existing deposits have been or shall be paid off and how the",
+      "existing loan shall be recovered is duly approved by the Board at",
+      "Provided that the Regional director shall consider such",
+      "Nidhi carries on its operation shall be closed within a period of six",
+      "Rules, 2022 and intimation shall be sent to the Registrar in this regard"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of such opening."
+      },
+      {
+        "sub_rule_no": "5",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "of\nreceipt of such application."
+      }
+    ],
+    "form_references": [
+      "NDH-2"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the Regional director shall consider such application and pass orders within a period of thirty days of receipt of such application. (b) After obtaining approval from the Regional Director, the Nidhi"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "169_CA_4",
+      "action_type": "in any notice of the resolution given to members of the company, state the fact of the representation having been made",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the company shall, if the time permits it to do so,— (a) in any notice of the resolution given to members of the company, state the fact of the representation having been made; and"
+    },
+    {
+      "activity_id": "169_CA_5",
+      "action_type": "send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the representation by the company)",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the company shall, if the time permits it to do so,— (b) send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the "
+    },
+    {
+      "activity_id": "170_CA_1",
+      "action_type": "shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securities held by each of them in the company or its holding, subsidiary, subsidiary of company‘s holding company or associate companies.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securiti"
+    },
+    {
+      "activity_id": "170_CA_2",
+      "action_type": "shall be filed with the Registrar within thirty days from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+      "obligated_party": "company",
+      "applicable_to": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel shall be filed with the Registrar within thirty days from the appointment of "
+    },
+    {
+      "activity_id": "171_CA_1",
+      "action_type": "shall be open for inspection during business hours",
+      "obligated_party": "company",
+      "applicable_to": "The register kept under sub-section (1) of section 170",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "shall be open for inspection during business hours and the members shall have a right to take extracts therefrom and copies thereof, on a request by the members, be provided to them free of cost withi"
+    },
+    {
+      "activity_id": "171_CA_2",
+      "action_type": "be provided to them free of cost within thirty days",
+      "obligated_party": "company",
+      "applicable_to": "The register kept under sub-section (1) of section 170",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": null,
+      "obligation_text": "copies thereof, on a request by the members, be provided to them free of cost within thirty days"
+    },
+    {
+      "activity_id": "171_CA_3",
+      "action_type": "shall also be kept open for inspection at every annual general meeting of the company and shall be made accessible to any person attending the meeting.",
+      "obligated_party": "company",
+      "applicable_to": "The register kept under sub-section (1) of section 170",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "shall also be kept open for inspection at every annual general meeting of the company and shall be made accessible to any person attending the meeting."
+    },
+    {
+      "activity_id": "171_CA_4",
+      "action_type": "shall on an application made to him order immediate inspection and supply of copies required thereunder.",
+      "obligated_party": "other",
+      "applicable_to": "the Registrar",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "If any inspection as provided in clause (a) of sub-section (1) is refused, or if any copy required under that clause is not sent within thirty days from the date of receipt of such request, the Regist"
+    },
+    {
+      "activity_id": "173_CA_1",
+      "action_type": "shall hold the first meeting of the Board of Directors within thirty days of the date of its incorporation",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of the date of its incorporation",
+      "form_reference": null,
+      "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors"
+    },
+    {
+      "activity_id": "173_CA_2",
+      "action_type": "hold a minimum number of four meetings of its Board of Directors every year in such a manner that not more than one hundred and twenty days shall intervene between two consecutive meetings of the Board",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": "not more than one hundred and twenty days shall intervene between two consecutive meetings",
+      "form_reference": null,
+      "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors"
+    },
+    {
+      "activity_id": "173_CA_3",
+      "action_type": "shall be called by giving not less than seven days‘ notice in writing to every director at his address registered with the company and such notice shall be sent by hand delivery or by post or by electronic means",
+      "obligated_party": "company",
+      "applicable_to": "A meeting of the Board",
+      "compliance_type": "event_based",
+      "deadline_text": "not less than seven days‘ notice",
+      "form_reference": null,
+      "obligation_text": "A meeting of the Board shall be called by giving not less than seven days‘ notice in writing to\nevery director at his address registered with the company and such notice shall be sent by hand delivery"
+    },
+    {
+      "activity_id": "173_CA_4",
+      "action_type": "shall be deemed to have complied with the provisions of this section if at least one meeting of the Board of Directors has been conducted in each half of a calendar year and the gap between the two meetings is not less than ninety days",
+      "obligated_party": "company",
+      "applicable_to": "A One Person Company, small company and dormant company",
+      "compliance_type": "periodic",
+      "deadline_text": "the gap between the two meetings is not less than ninety days",
+      "form_reference": null,
+      "obligation_text": "A One Person Company, small company and dormant company shall be deemed to have complied\nwith the provisions of this section if at least one meeting of the Board of Directors has been conducted in\neac"
+    },
+    {
+      "activity_id": "174_CA_1",
+      "action_type": "shall be one-third of its total strength or two directors, whichever is higher",
+      "obligated_party": "board",
+      "applicable_to": "The quorum for a meeting of the Board of Directors of a company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The quorum for a meeting of the Board of Directors of a company hall be one-third of its total strength or two directors, whichever is higher, and the participation of the directors by video conferenc"
+    },
+    {
+      "activity_id": "174_CA_2",
+      "action_type": "shall be the quorum during such time",
+      "obligated_party": "board",
+      "applicable_to": "the number of directors who are not interested directors and present at the meeting, being not less than two",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where at any time the number of interested directors exceeds or is equal to two-thirds of the total strength of the Board of Directors, the number of directors who are not interested directors and pre"
+    }
+  ]
+}

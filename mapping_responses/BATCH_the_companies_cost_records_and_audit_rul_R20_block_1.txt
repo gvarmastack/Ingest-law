@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R20",
+  "rule_no": "20",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Records for Captive Consumption — Ongoing",
+    "action_type": "shall be maintained showing the quantity and cost of each such goods or services transferred to other departments or cost centres or units of the company for selfconsumption and sold to outside parties separately",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies where goods or services are used for captive consumption",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Goods or services are used for captive consumption",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be using goods or services for captive consumption. ENABLES: This record-keeping is a prerequisite for accurate cost audits and reporting.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "If the goods or services under reference are used for captive consumption, proper records shall be maintained showing the quantity and cost of each such goods or services transferred to other departments or cost centres or units of the company for selfconsumption and sold to outside parties separately.",
+    "plain_language_summary": "If a company uses its own goods or services internally (captive consumption), it must keep detailed records. These records must show the quantity and cost of items transferred to other departments for self-use, and also track items sold to external parties separately.",
+    "specific_actions": [
+      "1. Identify all goods and services used for captive consumption.",
+      "2. Establish a system to track the quantity and cost of each good or service transferred to other departments, cost centres, or units for self-consumption.",
+      "3. Maintain separate records for the quantity and cost of goods or services sold to outside parties.",
+      "4. Ensure these records are proper and continuously updated as transfers or sales occur."
+    ],
+    "source": "rules",
+    "source_rule": "20",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

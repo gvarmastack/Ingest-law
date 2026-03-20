@@ -1,0 +1,44 @@
+```json
+{
+  "batch_id": "the_companies_miscellaneous_rules_2014_2_R10",
+  "rule_no": "10",
+  "document": "The Companies (Miscellaneous) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "464_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 10 sets the maximum number of persons in an unregistered association or partnership at fifty. This directly operationalises the candidate activity 464_CA_1, which states that no association or partnership consisting of 'more than such number of persons as may be prescribed' shall be formed. Rule 10 is the prescription of that number.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Any association or partnership carrying on business for the acquisition of gain.",
+        "exemptions": [
+          "An association or partnership registered as a company under the Act.",
+          "An association or partnership formed under any other law for the time being in force."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "455_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

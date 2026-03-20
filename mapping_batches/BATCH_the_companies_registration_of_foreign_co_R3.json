@@ -1,0 +1,163 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R3",
+  "rule_no": "3",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "sections_searched": [
+    "380",
+    "381",
+    "385",
+    "386",
+    "389",
+    "390",
+    "469"
+  ],
+  "total_candidates": 6,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Particulars relating to directors and Secretary to be furnished to the Registrar by foreign Companies",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_sections": [
+      "380",
+      "381",
+      "385",
+      "386",
+      "389",
+      "390",
+      "469"
+    ],
+    "full_text": "(1) Every foreign company\nshall, within thirty days of establishment of its place of business in\nIndia, in addition to the particulars specified in sub-section (1) of\nsection 380 of the Act, also deliver to the Registrar for registration, a\nlist of directors and Secretary of such company.\n(2) The list of directors and secretary or equivalent (by whatever name\ncalled) of the foreign company shall contain the following particulars,\nfor each of the persons included in such list, namely:-\n    (a) personal name and surname in full;\n    (b) any former name or names and surname or surnames in full;\n[(c) father’s name or mother’s name or spouse’s name;]\n    (d) date of birth;\n    (e) residential address;\n    (f) nationality;\n    (g) if the present nationality is not the nationality of origin, his\nnationality of origin;\n    (h) passport Number, date of issue and country of issue; (if a\nperson holds more than one passport then details of all passports\nto be given)\n    (i) income-tax permanent account number (PAN) , if applicable;\n    (j) occupation, if any ;\n    (k) whether directorship in any other Indian company, (Director\nIdentification Number (DIN), Name and Corporate Identity\nNumber (CIN) of the company in case of holding directorship);\n    (l) other directorship or directorships held by him;\n    (m) Membership Number (for Secretary only); and\n    (n) e-mail ID.\n(3) A foreign company shall, within a period of thirty days of the\nestablishment of its place of business in India, file with the [Registrar,\nCentral Registration Centre] Form FC-1 with such fee as provided in\nCompanies (Registration Offices and Fees) Rules, 2014 and with the\ndocuments required to be delivered for registration by a foreign\ncompany in accordance with the provisions of sub-section (1) of\nsection 380 and the application shall also be supported with an\nattested copy of approval from the Reserve Bank of India under\nForeign Exchange Management Act or Regulations, and also from\nother regulators, if any,",
+    "compliance_signals": [
+      "shall, within thirty days of establishment of its place of business in",
+      "called) of the foreign company shall contain the following particulars,",
+      "(3) A foreign company shall, within a period of thirty days of the",
+      "section 380 and the application shall also be supported with an",
+      "the foreign company shall file with the Registrar, a return in Form"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of establishment of its place of business in\nIndia, in addition to the particula"
+      },
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "of the\nestablishment of its place of business in India, file with the [Registrar"
+      }
+    ],
+    "form_references": [
+      "FC-1",
+      "FC-2"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "380_CA_1",
+      "action_type": "shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles...",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles, of the company or other instr",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "380_CA_2",
+      "action_type": "shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of the alteration in the prescribed form",
+      "obligated_party": "company",
+      "applicable_to": "the foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section, the foreign company shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of",
+      "depends_on": [
+        "380_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "381_CA_1",
+      "action_type": "shall, in every calendar year,— (a) make out a balance sheet and profit and loss account... and (b) deliver a copy of those documents to the Registrar",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, in every calendar year,— (a) make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached thereto such documents as may be prescribed; and (b) ",
+      "depends_on": [],
+      "enables": [
+        "381_CA_2"
+      ]
+    },
+    {
+      "activity_id": "381_CA_2",
+      "action_type": "shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company in India as at the date wit",
+      "depends_on": [
+        "381_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "385_CA_1",
+      "action_type": "shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "There",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "There shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 2017
+}

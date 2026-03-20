@@ -1,0 +1,66 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R28",
+  "rule_no": "28",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 28, however, prescribes the detailed content and preparation requirements for the underlying cost statements themselves, which are a prerequisite for the audit but are not the audit activity itself. Since no candidate activity covers the preparation of these cost statements, this rule creates a new obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_16",
+    "activity_title": "Company — Prepare Cost Statements — Ongoing",
+    "action_type": "shall be prepared",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "A company required to maintain cost records.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing operations of a company required to maintain cost records.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148. ENABLES: These prepared cost statements are the basis for the cost audit conducted by the cost auditor.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Cost statements (monthly, quarterly and annually) showing quantitative information in respect of each goods or service under reference shall be prepared showing details of available capacity, actual production, production as per excise records, production as per GST records, capacity utilisation (inhouse), stock purchased for trading, stock and other adjustments, quantity available for sale, wastage and actual sale, total quantity of outward supplies as per cost records and total outward supplies as per GST records during current financial year and previous year.",
+    "plain_language_summary": "The company must prepare monthly, quarterly, and annual cost statements for each product or service. These statements must include detailed quantitative data, cost breakdowns, and a reconciliation with indirect tax records (like GST). If the company has multiple plants, separate statements are required for each.",
+    "specific_actions": [
+      "1. Prepare monthly, quarterly, and annual cost statements showing quantitative information for each good or service, including capacity, production (actual vs. excise/GST records), sales, and wastage.",
+      "2. Ensure statements include details of all major cost items for production, sales, and the resulting margin per unit and in total.",
+      "3. Value goods or services from one process that become input for a subsequent process at the cost of production up to the previous stage.",
+      "4. Prepare separate cost statements for each plant, factory, or service centre if the company operates more than one.",
+      "5. Prepare cost statements for reconciling indirect taxes, showing clearances, taxable value, taxes paid, credit utilized, and any interest or penalty paid.",
+      "6. Prepare any other statements necessary for a suitable presentation of costs and profitability."
+    ],
+    "source": "rules",
+    "source_rule": "28",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The company must prepare monthly, quarterly, and annual cost statements for each product or service. These statements must include detailed quantitative data, cost breakdowns, and a reconciliation with indirect tax records (like GST). If the company has multiple plants, separate statements are required for each."
+}

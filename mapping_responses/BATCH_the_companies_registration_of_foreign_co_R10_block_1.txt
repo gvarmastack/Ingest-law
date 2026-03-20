@@ -1,0 +1,71 @@
+```json
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R10",
+  "rule_no": "10",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_1",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 10 creates a new, specific obligation for foreign companies to provide certified English translations of documents filed with the Registrar if the original is not in English. None of the candidate activities from sections 3, 380, 381, 385, or 469 cover the specific procedural requirement of authenticating translated documents. The candidates relate to initial registration, alteration filings, and annual financial statement filings, but not the translation and authentication process itself.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Foreign Company — Provide Certified English Translation of Documents — When filing documents not in English",
+    "action_type": "shall be in English language and where any such document is not in English language, there shall be attached a translation thereof in English language duly certified to be correct",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Foreign companies filing documents with the Registrar",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Filing of any document that is not in English language",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Filing of any document required to be filed with the Registrar by a foreign company, where the original document is not in English.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "380",
+      "381"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A foreign company must have a primary obligation to file a document under the Act (e.g., under Section 380 or 381). ENABLES: This rule enables the successful filing of those documents when the original is not in English.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that where the company is incorporated in a country outside the Commonwealth, the signature or seal of the person so certifying shall be authenticated by a diplomatic or consular officer empowered in this behalf under section 3 of the Diplomatic and Consular Officers (Oaths and Fees) Act, 1948, or, where there is no such officer, by any of the officials mentioned in section 6, of the Commissioners of Oaths Act, 1889 (52 and 53 Vic C 10), or in any relevant Act for the said purpose."
+    ],
+    "obligation_text": "All the documents required to be filed with the Registrar by the foreign companies shall be in English language and where any such document is not in English language, there shall be attached a translation thereof in English language duly certified to be correct in the manner given in these rules.",
+    "plain_language_summary": "If a foreign company needs to file a document with the Registrar and that document is not in English, it must attach a certified English translation. The rule specifies how this translation must be authenticated, with different procedures depending on whether the translation is done inside or outside India, and special requirements for companies from non-Commonwealth countries.",
+    "specific_actions": [
+      "1. Identify if any document required for filing with the Registrar is not in English.",
+      "2. If not in English, prepare a translation of the document into English.",
+      "3. If the translation is made outside India, get it authenticated by the official having custody of the original or a Notary Public in the country of incorporation.",
+      "4. If the translation is made within India, get it authenticated by an advocate, attorney, or pleader entitled to appear before a High Court, or by an affidavit from a competent person with adequate language knowledge.",
+      "5. If the company is from a non-Commonwealth country, ensure the certifier's signature/seal is authenticated by a specified diplomatic or consular officer.",
+      "6. Attach the duly certified English translation to the original document for filing."
+    ],
+    "source": "rules",
+    "source_rule": "10",
+    "source_document": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_section": "380, 381, 385, 386, 389, 390, 469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R19",
+  "rule_no": "19",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "8_CA_1",
+    "8_CA_2",
+    "8_CA_3",
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1"
+  ],
+  "no_match_reason": "Rule 19 creates new, specific obligations regarding the appointment and form of proxies that are not present in any of the candidate activities. The candidates relate to general register maintenance, beneficial interest declarations, and annual return filings, none of which cover the procedural requirements for appointing a proxy as detailed in this rule.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Use Prescribed Form for Proxy Appointment — For any general meeting",
+    "action_type": "shall use Form No. MGT.11 for the appointment of a proxy",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "All companies holding a general meeting where members appoint proxies.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Notice of a general meeting",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. MGT.11",
+      "filing_mode": null
+    },
+    "events": "A member appoints a proxy for a general meeting.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A general meeting must be called and a member must wish to appoint a proxy. ENABLES: This ensures the valid appointment of a proxy to vote at the meeting.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "A member of a company registered under section 8 shall not be entitled to appoint any other person as his proxy unless such other person is also a member of such company.",
+      "A person can act as proxy on behalf of members not exceeding fifty and holding in the aggregate not more than ten percent of the total share capital of the company carrying voting rights.",
+      "A member holding more than ten percent of the total share capital of the Company carrying voting rights may appoint a single person as proxy and such person shall not act as proxy for any other person or shareholder."
+    ],
+    "obligation_text": "The appointment of proxy shall be in the Form No. MGT.11.",
+    "plain_language_summary": "When a member appoints a proxy for a meeting, the appointment must be made using the official Form MGT.11. There are restrictions on who can be a proxy for a Section 8 company and limits on how many members a single person can act as a proxy for.",
+    "specific_actions": [
+      "1. Ensure that any instrument for appointing a proxy provided to members is in Form No. MGT.11.",
+      "2. For Section 8 companies, verify that any appointed proxy is also a member of the company.",
+      "3. Track proxy appointments to ensure no single person acts as a proxy for more than 50 members holding less than 10% of share capital in aggregate.",
+      "4. If a member holding more than 10% of share capital appoints a proxy, ensure that proxy does not represent any other shareholder."
+    ],
+    "source": "rules",
+    "source_rule": "19",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "105",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

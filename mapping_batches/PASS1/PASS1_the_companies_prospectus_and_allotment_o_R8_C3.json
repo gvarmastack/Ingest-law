@@ -1,0 +1,73 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_prospectus_and_allotment_o_R8_chunk3of3",
+  "rule_no": "8",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 25,
+  "rule": {
+    "rule_no": "8",
+    "rule_title": "Offer of Sale by Members",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+    "authorising_sections": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "31",
+      "39",
+      "40",
+      "42",
+      "469"
+    ],
+    "rule_text_summary": "(1) The provisions of Part I of Chapter\nIII namely “Prospectus and Allotment of Securities” and rules made\nthere under shall be applicable to an offer of sale referred to in section\n28 except for the following, namely:-\n  (a) the provisions relating to minimum subscription;\n  (b) the provisions for minimum application value;\n  (c) the provisions requiring any statement to be made by the\nBoard of directors in respect of the utilization of money; and\n  (d) any other provision or information which cannot be compiled\nor gathered by the offeror, with detailed justifications for not\nbeing able to comply with such provisions.\n(2) The prospectus issued under section 28 shall disclose the name of\nthe person or persons or entity bearing the cost of making the offer of\nsale along with reasons.",
+    "compliance_signals": [
+      "there under shall be applicable to an offer of sale referred to in section",
+      "(2) The prospectus issued under section 28 shall disclose the name of"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "42_CA_5",
+      "action_type": "shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "a company makes any allotment of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Whenever a company makes any allotment of securities under this section, it shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all "
+    },
+    {
+      "activity_id": "42_CA_6",
+      "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty."
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

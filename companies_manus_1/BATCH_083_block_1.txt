@@ -1,0 +1,191 @@
+```json
+{
+  "batch_id": "BATCH_083",
+  "batch_no": 83,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "439",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "440",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "441",
+      "compliance_activities": [
+        {
+          "activity_id": "441_CA_1",
+          "activity_title": "Company/Officer — Apply for Compounding of Offence — To Registrar",
+          "action_type": "shall be made to the Registrar who shall forward the same, together with his comments thereon, to the Tribunal or the Regional Director or any officer authorised by the Central Government, as the case may be.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Every application for the compounding of an offence",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "compounding of an offence",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "441_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every application for the compounding of an offence shall be made to the Registrar who shall forward the same, together with his comments thereon, to the Tribunal or the Regional Director or any officer authorised by the Central Government, as the case may be.",
+          "plain_language_summary": "To compound an offence (settle it by paying a sum of money), an application must be made to the Registrar of Companies. The Registrar will then forward this application, along with their comments, to the appropriate authority, which could be the NCLT, the Regional Director, or another officer authorized by the Central Government.",
+          "specific_actions": [
+            "1. Identify an offence punishable with a fine only that is eligible for compounding.",
+            "2. Prepare an application for compounding the offence.",
+            "3. Submit the application to the Registrar of Companies.",
+            "4. Await the Registrar to forward the application to the relevant authority (NCLT or Regional Director)."
+          ],
+          "dependency_explanation": "REQUIRES: An offence eligible for compounding must have been committed. ENABLES: This application initiates the compounding process, leading to the potential intimation of compounding to the Registrar (441_CA_2)."
+        },
+        {
+          "activity_id": "441_CA_2",
+          "activity_title": "Company — Intimate Compounding of Offence to Registrar — Within 7 days",
+          "action_type": "shall be given by the company to the Registrar within seven days from the date on which the offence is so compounded.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within seven days",
+          "deadline_days": 7,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "the date on which the offence is so compounded",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "441_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where any offence is compounded under this section, whether before or after the institution of any prosecution, an intimation thereof shall be given by the company to the Registrar within seven days from the date on which the offence is so compounded.",
+          "plain_language_summary": "After an offence has been successfully compounded, the company must inform the Registrar of Companies about it. This intimation must be given within seven days from the date the compounding order was made.",
+          "specific_actions": [
+            "1. Note the date on which the offence was compounded.",
+            "2. Prepare an intimation letter or form for the Registrar.",
+            "3. File the intimation with the Registrar of Companies within the 7-day deadline.",
+            "4. Retain proof of filing the intimation."
+          ],
+          "dependency_explanation": "REQUIRES: An offence must have been compounded following an application (441_CA_1). ENABLES: This action officially records the closure of the offence with the Registrar."
+        },
+        {
+          "activity_id": "441_CA_3",
+          "activity_title": "Officer/Employee — Comply with Compounding Order to File Documents — Within specified time",
+          "action_type": "who fails to comply with any order made by the Tribunal or the Regional Director or any officer authorised by the Central Government under sub-section (4) shall be punishable with imprisonment for a term which may extend to six months, or with fine not exceeding one lakh rupees, or with both.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Any officer or other employee of the company",
+          "deadline_text": "within such time as may be specified in the order",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "order made by the Tribunal or the Regional Director or any officer authorised by the Central Government under sub-section (4)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Any officer or other employee of the company who fails to comply with any order made by the Tribunal or the Regional Director or any officer authorised by the Central Government under sub-section (4) shall be punishable with imprisonment for a term which may extend to six months, or with fine not exceeding one lakh rupees, or with both.",
+          "plain_language_summary": "If the NCLT or Regional Director, as part of a compounding order, directs an officer or employee to file a specific document, that person must comply within the time given in the order. Failure to do so is a separate offence punishable with imprisonment up to six months, a fine up to ₹1,00,000, or both.",
+          "specific_actions": [
+            "1. Receive the compounding order which includes a direction to file a return, account, or document.",
+            "2. Identify the specific document and the deadline mentioned in the order.",
+            "3. File the required document with the Registrar within the specified timeframe.",
+            "4. Confirm successful filing and report compliance back to the relevant authority if required."
+          ],
+          "dependency_explanation": "REQUIRES: A compounding order must have been issued containing a specific direction to file a document. ENABLES: Fulfills the condition of the compounding order and avoids personal liability for the officer/employee."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "441_UE_1",
+          "trigger": "Offence is compounded",
+          "category": "Compounding of Offence",
+          "urgency_level": "medium",
+          "trigger_phrase": "the date on which the offence is so compounded",
+          "linked_activity_id": "441_CA_2",
+          "response_window": "within seven days"
+        },
+        {
+          "event_id": "441_UE_2",
+          "trigger": "Compounding order directs filing of documents",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "order made by the Tribunal or the Regional Director or any officer authorised by the Central Government under sub-section (4)",
+          "linked_activity_id": "441_CA_3",
+          "response_window": "within such time as may be specified in the order"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "441_PEN_1",
+          "related_activity_id": "441_CA_3",
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Any officer or other employee of the company who fails to comply with any order made by the Tribunal or the Regional Director or any officer authorised by the Central Government under sub-section (4) shall be punishable with imprisonment for a term which may extend to six months, or with fine not exceeding one lakh rupees, or with both.",
+          "penalty_summary": "An officer or employee who fails to comply with a compounding order to file documents may face imprisonment up to 6 months, a fine up to ₹1,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "442",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "444",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "445",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "446",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

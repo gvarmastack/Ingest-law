@@ -1,0 +1,76 @@
+{
+  "batch_id": "the_companies_authorised_to_register_rul_R5",
+  "rule_no": "5",
+  "document": "The Companies (Authorised to Register) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "374_CA_4",
+      "confidence": "high",
+      "match_reason": "Rule 5 details the 'other obligations' for companies seeking registration, which directly operationalises Section 374(d) that requires companies to 'comply with such other conditions as may be prescribed'. Rule 5(2) explicitly states that the company shall attach required documents and information to the Registrar along with Form No. URC. 1. This rule prescribes the specific form and procedural requirements mandated by the Act.",
+      "enrichment": {
+        "form_no": "Form No. URC. 1",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "A list showing the names, addresses, and occupations of all persons named therein as members with details of shares held by them",
+          "Notice given to the Registrar of firms/Societies/Trusts",
+          "Declaration by the Limited Liability Partnership that it has filed all required documents under the Liability Partnership Act",
+          "An undertaking that the proposed directors shall comply with the requirements of Indian Stamp Act, 1899",
+          "Declaration from all the members regarding compliance with all provisions of the Stamp Act",
+          "An undertaking from the proposed directors for compliance with requirements of the Income-tax Act, 1961",
+          "Proof of service of intimation to the Income-tax authorities",
+          "Copy of the resolution declaring the amount of capital"
+        ],
+        "procedure_steps": [
+          "1. Obtain availability of name under section 4 of the Act.",
+          "2. Prepare Form No. URC. 1.",
+          "3. Attach a list of members with share details.",
+          "4. Give notice to the original Registrar (Firms/Societies/Trusts) and allow 21 days for objections.",
+          "5. For LLPs, attach a declaration of compliance with the LLP Act.",
+          "6. Attach an undertaking from proposed directors regarding compliance with the Indian Stamp Act.",
+          "7. Attach an undertaking from proposed directors regarding compliance with the Income-tax Act.",
+          "8. Send an intimation to the Income-tax authorities and attach proof of service.",
+          "9. Attach a copy of the resolution on the amount of capital.",
+          "10. Submit Form No. URC. 1 with all attachments to the Registrar."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that if the assets of the existing company during the immediately preceding three years are revalued for the purpose of vesting of its assets with the company to be incorporated under this Act, the surplus arising out of such revaluation shall not be deemed to have been credited to the capital account or current account of partners.",
+          "Provided that there shall be seven or more members for the purposes of registration of a company under this sub-rule."
+        ],
+        "dependencies_revealed": [
+          "section 4"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "8_CA_1",
+    "8_CA_2",
+    "8_CA_3",
+    "164_CA_1",
+    "164_CA_2",
+    "367_CA_1",
+    "374_CA_1",
+    "374_CA_2",
+    "374_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

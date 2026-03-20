@@ -1,0 +1,42 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R78",
+  "rule_no": "78",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "291_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 78 directly operationalises the activity in Section 291 by specifying the exact form (Form WIN 38) to be used for the declaration of conflict of interest. The candidate activity 291_CA_1 requires this disclosure in the 'prescribed form', and Rule 78 prescribes it. This is the most specific and primary match.",
+      "enrichment": {
+        "form_no": "Form WIN 38",
+        "filing_mode": "electronic",
+        "deadline_days": 0,
+        "deadline_text": "forthwith",
+        "deadline_basis": "appointment of the professional",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare a declaration disclosing any conflict of interest or lack of independence in respect of the appointment.",
+          "2. Use Form WIN 38 for the declaration.",
+          "3. File the declaration with the Tribunal forthwith."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

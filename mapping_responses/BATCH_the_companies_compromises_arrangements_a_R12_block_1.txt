@@ -1,0 +1,71 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R12",
+  "rule_no": "12",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for the Chairperson of the meeting to file an affidavit of service. None of the candidate activities from the Act sections (230, 233, 235) describe this specific action of filing an affidavit of service with the Tribunal. The candidates relate to making disclosures, sending notices, and filing orders, but not the specific act of proving that notices were sent.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Chairperson — File Affidavit of Service with Tribunal — Before Meeting for Compromise or Arrangement",
+    "action_type": "shall file an affidavit before the Tribunal",
+    "compliance_type": "event_based",
+    "obligated_party": "other",
+    "applicable_to": "The Chairperson appointed for the meeting of the company or other person directed to issue the advertisement and the notices of the meeting",
+    "deadline_text": "not less than seven days before the date fixed for the meeting or the date of the first of the meetings, as the case may be",
+    "deadline_days": 7,
+    "frequency": "one_time",
+    "schedule_anchor": "before the date fixed for the meeting",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "After being directed to issue notices and advertisements for a meeting regarding a compromise or arrangement, and before the meeting is held.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "230"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Tribunal must have first ordered a meeting and directed the issuance of notices and advertisements under Section 230. ENABLES: Compliance with this rule allows the scheduled meeting to proceed; default may lead to the application being reviewed by the Tribunal for further orders.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The Chairperson appointed for the meeting of the company or other person directed to issue the advertisement and the notices of the meeting shall file an affidavit before the Tribunal not less than seven days before the date fixed for the meeting or the date of the first of the meetings, as the case may be, stating that the directions regarding the issue of notices and the advertisement have been duly complied with.",
+    "plain_language_summary": "The Chairperson of a company meeting (or another designated person) must file a sworn statement (affidavit) with the National Company Law Tribunal. This affidavit must be filed at least 7 days before the meeting and must confirm that all required notices and advertisements for the meeting have been properly issued as directed by the Tribunal.",
+    "specific_actions": [
+      "1. Verify that all directions from the Tribunal regarding the issuance of notices and advertisements for the meeting have been fully complied with.",
+      "2. Prepare an affidavit stating that the directions have been duly complied with.",
+      "3. File the affidavit with the Tribunal.",
+      "4. Ensure the filing is completed no later than seven days before the scheduled date of the meeting."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

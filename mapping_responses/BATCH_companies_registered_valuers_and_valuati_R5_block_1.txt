@@ -1,0 +1,70 @@
+```json
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R5",
+  "rule_no": "5",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Pass Valuation Examination — Before applying for registration as a valuer",
+    "action_type": "shall pass the valuation examination",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "Individuals who possess the qualifications and experience as specified in rule 4, and have completed their educational courses as member of a registered valuers organisation",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "IBBI",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Individual seeking to become a registered valuer",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_4"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [
+      "rule_6"
+    ],
+    "dependency_explanation": "REQUIRES: Individual must possess qualifications and experience under Rule 4 and have completed educational courses with an RVO. ENABLES: Passing the examination is a prerequisite for applying for registration as a valuer under Rule 6.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that the authority may recognise an educational course conducted by a registered valuers organisation before its recognition as adequate for the purpose of appearing for valuation examination:",
+      "Provided also that the authority may recognise an examination conducted as part of a master’s or post graduate degree course conducted by a University which is equivalent to the valuation examination."
+    ],
+    "obligation_text": "An individual who passes the valuation examination, shall receive acknowledgement of passing the examination.",
+    "plain_language_summary": "An individual aspiring to be a registered valuer must pass a valuation examination conducted by the authority. This exam tests professional knowledge and skills. The syllabus and format are published three months in advance. An individual can attempt the exam multiple times and receives an acknowledgement upon passing.",
+    "specific_actions": [
+      "1. Confirm possession of qualifications and experience as specified in Rule 4.",
+      "2. Complete educational courses as a member of a Registered Valuers Organisation (RVO).",
+      "3. Review the syllabus, format, and frequency of the examination published on the authority's website.",
+      "4. Appear for the valuation examination for the relevant asset class.",
+      "5. Achieve the qualifying marks to pass the examination.",
+      "6. Receive an acknowledgement of passing the examination from the authority."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

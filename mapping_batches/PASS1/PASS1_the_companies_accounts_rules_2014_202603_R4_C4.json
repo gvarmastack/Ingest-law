@@ -1,0 +1,93 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_accounts_rules_2014_202603_R4_chunk4of4",
+  "rule_no": "4",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 4,
+  "total_chunks": 4,
+  "total_candidates": 33,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Conditions regarding maintenance and inspection of certain financial information by directors",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Accounts) Rules, 2014",
+    "authorising_sections": [
+      "128",
+      "129",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "469"
+    ],
+    "rule_text_summary": "(1) The summarised returns of\nthe books of account of the company kept and maintained outside\nIndia shall be sent to the registered office at quarterly intervals, which\nshall be kept and maintained at the registered office of the company\nand kept open to directors for inspection.\n(2) Where any other financial information maintained outside the\ncountry is required by a director, the director shall furnish a request\nto the company setting out the full details of the financial information\nsought, the period for which such information is sought.\n(3) The company shall produce such financial information to the\ndirector within fifteen days of the date of receipt of the written\nrequest.\n(4) The financial information required under sub-rules (2) and (3) shall\nbe sought for by the director himself and not by or through his power\nof attorney holder or agent or representative.\n[4A. Forms and items contained in financial statements.– The\nfinancial statements shall be in the form specified in Schedule III to\nthe Act and comply with Accounting Standards or Indian Accounting\nStandards as applicable:\nProvided that the items contained in the financial statements shall be\nprepared in accordance with the definitions and other requirements\n\nspecified in the Accounting Standards or the Indian Accounting\nStandards, as the case may be.]",
+    "compliance_signals": [
+      "India shall be sent to the registered office at quarterly intervals, which",
+      "shall be kept and maintained at the registered office of the company",
+      "country is required by a director, the director shall furnish a request",
+      "(3) The company shall produce such financial information to the",
+      "(4) The financial information required under sub-rules (2) and (3) shall",
+      "financial statements shall be in the form specified in Schedule III to",
+      "Provided that the items contained in the financial statements shall be"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within fifteen days",
+        "amount": "fifteen",
+        "unit": "day",
+        "basis": "of the date of receipt of the written\nrequest."
+      }
+    ],
+    "form_references": [
+      "SPECIF"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the items contained in the financial statements shall be prepared in accordance with the definitions and other requirements"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "137_CA_2",
+      "action_type": "shall be filed with the Registrar within thirty days of the last date before which the annual general meeting should have been held",
+      "obligated_party": "company",
+      "applicable_to": "Where the annual general meeting of a company for any year has not been held",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "AOC-4",
+        "filing_mode": "electronic"
+      },
+      "obligation_text": "Where the annual general meeting of a company for any year has not been held, the financial statements along with the documents required to be attached under sub-section (1), duly signed along with th"
+    },
+    {
+      "activity_id": "138_CA_1",
+      "action_type": "shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as may be decided by the Board to conduct internal audit of the functions and activities of the company.",
+      "obligated_party": "board",
+      "applicable_to": "Such class or classes of companies as may be prescribed",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Such class or classes of companies as may be prescribed shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

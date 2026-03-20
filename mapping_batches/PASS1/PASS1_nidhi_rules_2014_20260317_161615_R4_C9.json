@@ -1,0 +1,197 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R4_chunk9of48",
+  "rule_no": "4",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "company",
+  "chunk_no": 9,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Incorporation and incidental matters",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi [**] shall be a\npublic company and shall have a minimum paid up equity share\ncapital of [ten lakh rupees].\n[Provided that every Nidhi existing as on the date of commencement\nof the Nidhi Amendment Rules,2022, shall comply with this\nrequirement within a period of eighteen months from the date of such\ncommencement.]\n(2) On and after the commencement of the Act, no Nidhi shall issue\npreference shares.\n(3) If preference shares had been issued by a Nidhi before the\ncommencement of this Act, such preference shares shall be redeemed\nin accordance with the terms of issue of such shares.\n(4) Except as provided under the proviso to sub-rule (e) to rule 6, no\nNidhi shall have any object in its Memorandum of Association other\nthan the object of cultivating the habit of thrift and savings amongst\nits members, receiving deposits from, and lending to, its members\nonly, for their mutual benefit.\n(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part\nof its name.\n[Provided that a company shall not use the words “Nidhi Limited” in\nits name unless it is declared as such under sub-section (1) of section\n406 of the Act.]",
+    "compliance_signals": [
+      "(1) A Nidhi [**] shall be a",
+      "public company and shall have a minimum paid up equity share",
+      "of the Nidhi Amendment Rules,2022, shall comply with this",
+      "(2) On and after the commencement of the Act, no Nidhi shall issue",
+      "commencement of this Act, such preference shares shall be redeemed",
+      "Nidhi shall have any object in its Memorandum of Association other",
+      "(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part",
+      "[Provided that a company shall not use the words “Nidhi Limited” in"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of eighteen months",
+        "amount": "a period of eighteen",
+        "unit": "month",
+        "basis": "from the date of such\ncommencement.]"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that every Nidhi existing as on the date of commencement of the Nidhi Amendment Rules,2022, shall comply with this requirement within a period of eighteen months from the date of such commencement.] (2) On and after the commencement of the Act, no Nidhi shall issue preference shares. (3) If preference shares had been issued by a Nidhi before the commencement of this Act, such preference shares shall be redeemed in accordance with the terms of issue of such shares. (4) Except as provided under the proviso to sub-rule (e) to rule 6, no Nidhi shall have any object in its Memorandum of Association other than the object of cultivating the habit of thrift and savings amongst its members, receiving deposits from, and lending to, its members only, for their mutual benefit. (5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part of its name. [Provided that a company shall not use the words “Nidhi Limited” in its name unless it is declared as such under sub-section (1) of section 406 of the Act.]"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "66_CA_3",
+      "action_type": "shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal...to the Registrar within thirty days of the receipt of the copy of the order",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of the receipt of the copy of the order",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of share"
+    },
+    {
+      "activity_id": "68_CA_1",
+      "action_type": "a special resolution has been passed at a general meeting of the company authorising the buyback",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "a special resolution has been passed at a general meeting of the company authorising the buyback:"
+    },
+    {
+      "activity_id": "68_CA_2",
+      "action_type": "shall be completed within a period of one year from the date of passing of the special resolution, or as the case may be, the resolution passed by the Board under clause (b) of subsection (2).",
+      "obligated_party": "company",
+      "applicable_to": "Every buy-back",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of one year",
+      "form_reference": null,
+      "obligation_text": "Every buy-back shall be completed within a period of one year from the date of passing of the special resolution, or as the case may be, the resolution passed by the Board under clause (b) of subsecti"
+    },
+    {
+      "activity_id": "68_CA_3",
+      "action_type": "it shall, before making such buy-back, file with the Registrar and the Securities and Exchange Board, a declaration of solvency signed by at least two directors of the company, one of whom shall be the managing director, if any, in such form as may be prescribed and verified by an affidavit",
+      "obligated_party": "company",
+      "applicable_to": "Where a company proposes to buy-back its own shares or other specified securities under this section",
+      "compliance_type": "one_time",
+      "deadline_text": "before making such buy-back",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company proposes to buy-back its own shares or other specified securities under this section in pursuance of a special resolution under clause (b) of sub-section (2) or a resolution under item"
+    },
+    {
+      "activity_id": "68_CA_4",
+      "action_type": "it shall extinguish and physically destroy the shares or securities so bought back within seven days of the last date of completion of buy-back.",
+      "obligated_party": "company",
+      "applicable_to": "Where a company buys back its own shares or other specified securities",
+      "compliance_type": "one_time",
+      "deadline_text": "within seven days of the last date of completion of buy-back",
+      "form_reference": null,
+      "obligation_text": "Where a company buys back its own shares or other specified securities, it shall extinguish and physically destroy the shares or securities so bought back within seven days of the last date of complet"
+    },
+    {
+      "activity_id": "68_CA_5",
+      "action_type": "it shall maintain a register of the shares or securities so bought, the consideration paid for the shares or securities bought back, the date of cancellation of shares or securities, the date of extinguishing and physically destroying the shares or securities and such other particulars as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Where a company buys back its shares or other specified securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where a company buys back its shares or other specified securities under this section, it shall maintain a register of the shares or securities so bought, the consideration paid for the shares or secu"
+    },
+    {
+      "activity_id": "68_CA_6",
+      "action_type": "shall, after the completion of the buy-back under this section, file with the Registrar and the Securities and Exchange Board a return containing such particulars relating to the buy-back within thirty days of such completion, as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of such completion",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall, after the completion of the buy-back under this section, file with the Registrar and the Securities and Exchange Board a return containing such particulars relating to the buy-back wi"
+    },
+    {
+      "activity_id": "71_CA_1",
+      "action_type": "shall be approved by a special resolution passed at a general meeting",
+      "obligated_party": "company",
+      "applicable_to": "the issue of debentures with an option to convert such debentures into shares, wholly or partly,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the issue of debentures with an option to convert such debentures into shares, wholly or partly, shall be approved by a special resolution passed at a general meeting."
+    },
+    {
+      "activity_id": "71_CA_2",
+      "action_type": "shall issue any debentures carrying any voting rights",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company shall issue any debentures carrying any voting rights."
+    },
+    {
+      "activity_id": "71_CA_3",
+      "action_type": "shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where debentures are issued by a company under this section, the company shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend and the"
+    },
+    {
+      "activity_id": "71_CA_4",
+      "action_type": "shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": "before such issue or offer",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No company shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such is"
+    },
+    {
+      "activity_id": "71_CA_5",
+      "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A debenture trustee",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed."
+    },
+    {
+      "activity_id": "71_CA_6",
+      "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": "in accordance with the terms and conditions of their issue",
+      "form_reference": null,
+      "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R13",
+  "rule_no": "13",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 13 creates a new, specific obligation for maintaining records related to pollution control expenses. None of the candidate activities from Section 148 (which relate to the appointment of a cost auditor, the audit process, and report submission) or Section 469 (laying rules before Parliament) cover the specific action of maintaining pollution control cost records.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Records of Pollution Control Expenses — Ongoing",
+    "action_type": "shall maintain adequate records to indicate the expenses incurred in respect of pollution control",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under the Act.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Incurring of any expense related to pollution control.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to cost records requirements under Section 148. ENABLES: Proper calculation of cost statements and facilitates the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Contingent future remediation or disposal costs e.g. those likely to arise on account of future legislative changes on pollution control shall not be treated as cost until the incidence of such costs become reasonably certain and can be measured.",
+      "External costs of pollution which are generally the costs imposed on external parties including social costs are difficult to estimate with reasonable accuracy and are excluded from general purpose cost statements.",
+      "Fines, penalties, damages and other similar levies paid to statutory authorities or other third parties shall not form part of the pollution control costs.",
+      "Pollution control costs shall not include imputed costs."
+    ],
+    "obligation_text": "Adequate records shall be maintained to indicate the expenses incurred in respect of pollution control.",
+    "plain_language_summary": "A company must keep detailed records of all expenses related to pollution control. This includes maintaining a clear and consistent basis for allocating these costs to different goods or services. The records must distinguish between direct and indirect costs and follow specific accounting principles outlined in the rule.",
+    "specific_actions": [
+      "1. Establish a system to track all direct and indirect costs related to pollution control activities (e.g., waste processing, disposal, remediation).",
+      "2. Define and consistently apply an equitable and reasonable basis for apportioning pollution control costs to relevant goods or services.",
+      "3. Account for internal pollution control costs at their historical cost when they are incurred.",
+      "4. Estimate and account for future remediation or disposal costs that are legally enforceable or represent a constructive obligation.",
+      "5. Ensure that contingent costs, external social costs, fines, penalties, and imputed costs are excluded from the pollution control cost records as specified by the rule."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

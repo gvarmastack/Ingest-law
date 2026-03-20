@@ -1,0 +1,65 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R3",
+  "rule_no": "3",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities all relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 3, however, creates a new, distinct obligation for the company to maintain detailed cost records for utilities. This is a prerequisite for any audit but is not the audit activity itself. Therefore, it does not map to any of the provided candidates and creates a new activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Proper Records for Utilities — Ongoing",
+    "action_type": "shall maintain proper records showing the quantity and cost of each major utility",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under section 148",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing operations involving the production or consumption of utilities.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be one to which Section 148 applies, mandating the maintenance of cost records. ENABLES: Proper maintenance of these utility cost records is a prerequisite for the cost auditor to conduct the cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records shall be maintained showing the quantity and cost of each major utility such as power, water, steam, effluent treatment, and other related utilities produced and consumed by the different cost centres in such detail as to have particulars for each utility separately.",
+    "plain_language_summary": "The company must keep detailed records for all major utilities (like power, water, steam). These records must show the quantity and cost for each utility, broken down by the different cost centers that produce or consume them.",
+    "specific_actions": [
+      "1. Identify all major utilities produced and consumed, such as power, water, and steam.",
+      "2. Establish a system to track the quantity and cost of each utility for each distinct cost center.",
+      "3. Measure the cost of purchased utilities at the purchase cost, including all attributable duties, taxes, and transportation, net of any rebates or refundable taxes.",
+      "4. Calculate the cost of self-generated utilities, including direct material, employee costs, direct expenses, and factory overheads.",
+      "5. Ensure that finance costs and imputed costs are not included in the cost of utilities.",
+      "6. Continuously maintain these records to reflect ongoing production and consumption."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

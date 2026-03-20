@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R31",
+  "rule_no": "31",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 31 creates a new obligation for listed companies to prepare and file a report on the AGM under Section 121. None of the provided candidate activities from sections 88, 89, 91, 92, 93, 94, or 100 relate to the preparation or filing of a report on the AGM as required by Section 121. The candidate activities concern registers, beneficial ownership, annual returns, and calling of meetings, which are distinct compliance obligations.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Report on Annual General Meeting with Registrar — Within 30 days of AGM",
+    "action_type": "shall be filed with the Registrar in Form No. MGT.15 within thirty days of the conclusion of the annual general meeting along with the fee",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every listed company",
+    "deadline_text": "within thirty days of the conclusion of the annual general meeting",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "conclusion of the annual general meeting",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. MGT.15",
+      "filing_mode": "electronic"
+    },
+    "events": "Conclusion of an Annual General Meeting",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "121"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An Annual General Meeting must be concluded. A report on the AGM must be prepared and signed as per Rule 31(1). ENABLES: This filing fulfills the compliance requirement under Section 121(2).",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "A copy of the report prepared in pursuance of sub-section (1) of section 121 and sub-rule (1), shall be filed with the Registrar in Form No. MGT.15 within thirty days of the conclusion of the annual general meeting along with the fee.",
+    "plain_language_summary": "Every listed company must prepare a detailed report on its Annual General Meeting (AGM) as per Section 121. This report must be filed with the Registrar in Form MGT-15 within 30 days of the AGM's conclusion, along with the required fee.",
+    "specific_actions": [
+      "1. Prepare the report on the Annual General Meeting in addition to the minutes, containing all details specified in Rule 31(1)(c).",
+      "2. Ensure the report is signed and dated by the Chairman of the meeting, or by two directors (one being the MD, if any) and the company secretary if the Chairman is unable to sign.",
+      "3. Complete Form No. MGT.15.",
+      "4. Attach the signed AGM report to Form MGT-15.",
+      "5. File Form MGT-15 with the Registrar within 30 days of the conclusion of the AGM.",
+      "6. Pay the prescribed filing fee."
+    ],
+    "source": "rules",
+    "source_rule": "31",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "121",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

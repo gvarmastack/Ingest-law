@@ -1,0 +1,214 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13_chunk11of45",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 11,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Deposits",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) The fixed deposits shall be accepted for a minimum\nperiod of six months and a maximum period of sixty months.\n(2) Recurring deposits shall be accepted for a minimum period of\ntwelve months and a maximum period of sixty months.\n(3) In case of recurring deposits relating to mortgage loans, the\nmaximum period of recurring deposits shall correspond to the\nrepayment period of such loans granted by Nidhi.\n(4) The maximum balance in a savings deposit account at any given\ntime qualifying for interest shall not exceed one lakh rupees at any\npoint of time and the rate of interest shall not exceed two per cent\nabove the rate of interest payable on savings bank account by\nnationalised banks.\n(5) A Nidhi may offer interest on fixed and recurring deposits at a rate\nnot exceeding the maximum rate of interest prescribed by the Reserve\nBank of India which the Non-Banking Financial Companies can pay on\ntheir public deposits.\n(6) A fixed deposit account or a recurring deposit account shall be\nforeclosed by the depositor subject to the following conditions,\nnamely:—\n  (a) a Nidhi shall not repay any deposit within a period of three\nmonths from the date of its acceptance;\n  (b) where at the request of the depositor, a Nidhi repays any\n\ndeposit after a period of three months, the depositor shall not be\nentitled to any interest up to six months from the date of deposit;\n  (c) where at the request of the depositor, a Nidhi makes\nrepayment of a deposit before the expiry of the period for which\nsu",
+    "compliance_signals": [
+      "(1) The fixed deposits shall be accepted for a minimum",
+      "(2) Recurring deposits shall be accepted for a minimum period of",
+      "maximum period of recurring deposits shall correspond to the",
+      "time qualifying for interest shall not exceed one lakh rupees at any",
+      "point of time and the rate of interest shall not exceed two per cent",
+      "(6) A fixed deposit account or a recurring deposit account shall be",
+      "(a) a Nidhi shall not repay any deposit within a period of three",
+      "deposit after a period of three months, the depositor shall not be",
+      "by Nidhi on such deposit shall be reduced by two per cent from"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within a period of three\nmonths",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of its acceptance;"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "89_CA_3",
+      "action_type": "shall, within a period of thirty days from the date of such change, make a declaration to the company in such form and containing such particulars as may be prescribed.",
+      "obligated_party": "other",
+      "applicable_to": "the person referred to in sub-section (1) and the beneficial owner specified in sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any change occurs in the beneficial interest in such shares, the person referred to in subsection (1) and the beneficial owner specified in sub-section (2) shall, within a period of thirty days "
+    },
+    {
+      "activity_id": "89_CA_4",
+      "action_type": "shall make a note of such declaration in the register concerned and shall file, within thirty days from the date of receipt of declaration by it, a return in the prescribed form with the Registrar in respect of such declaration",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days from the date of receipt of declaration by it",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any declaration under this section is made to a company, the company shall make a note of such declaration in the register concerned and shall file, within thirty days from the date of receipt o"
+    },
+    {
+      "activity_id": "91_CA_1",
+      "action_type": "close the register of members or the register of debenture-holders or the register of other security holders for any period or periods not exceeding in the aggregate forty-five days in each year, but not exceeding thirty days at any one time, subject to giving of previous notice of at least seven days or such lesser period as may be specified by Securities and Exchange Board for listed companies or the companies which intend to get their securities listed, in such manner as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "at least seven days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company may close the register of members or the register of debenture-holders or the register of other security holders for any period or periods not exceeding in the aggregate forty-five days in e"
+    },
+    {
+      "activity_id": "92_CA_1",
+      "action_type": "shall prepare a return (hereinafter referred to as the annual return) in the prescribed form containing the particulars as they stood on the close of the financial year regarding—",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall prepare a return (hereinafter referred to as the annual return) in the prescribed form containing the particulars as they stood on the close of the financial year regarding—"
+    },
+    {
+      "activity_id": "92_CA_2",
+      "action_type": "shall be certified by a company secretary in practice in the prescribed form, stating that the annual return discloses the facts correctly and adequately and that the company has complied with all the provisions of this Act",
+      "obligated_party": "company",
+      "applicable_to": "a listed company or, by a company having such paid-up capital and turnover as may be prescribed",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The annual return, filed by a listed company or, by a company having such paid-up capital and turnover as may be prescribed, shall be certified by a company secretary in practice in the prescribed for"
+    },
+    {
+      "activity_id": "92_CA_3",
+      "action_type": "shall form part of the Board‘s report",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "An extract of the annual return in such form as may be prescribed shall form part of the Board‘s report."
+    },
+    {
+      "activity_id": "92_CA_4",
+      "action_type": "shall file with the Registrar a copy of the annual return, within sixty days from the date on which the annual general meeting is held or where no annual general meeting is held in any year within sixty days from the date on which the annual general meeting should have been held together with the statement specifying the reasons for not holding the annual general meeting, with such fees or additional fees as may be prescribed, within the time as specified, under section 403",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": "within sixty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall file with the Registrar a copy of the annual return, within sixty days from the date on which the annual general meeting is held or where no annual general meeting is held in any y"
+    },
+    {
+      "activity_id": "93_CA_1",
+      "action_type": "shall file a return in the prescribed form with the Registrar with respect to change in the number of shares held by promoters and top ten shareholders of such company, within fifteen days of such change",
+      "obligated_party": "company",
+      "applicable_to": "Every listed company",
+      "compliance_type": "event_based",
+      "deadline_text": "within fifteen days of such change",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every listed company shall file a return in the prescribed form with the Registrar with respect to change in the number of shares held by promoters and top ten shareholders of such company, within fif"
+    },
+    {
+      "activity_id": "94_CA_1",
+      "action_type": "shall be kept at the registered office of the company",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The registers required to be kept and maintained by a company under section 88 and copies of the annual return filed under section 92 shall be kept at the registered office of the company:"
+    },
+    {
+      "activity_id": "94_CA_2",
+      "action_type": "shall be open for inspection by any member, debenture-holder, other security holder or beneficial owner, during business hours without payment of any fees and by any other person on payment of such fees as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "The registers and their indices, except when they are closed under the provisions of this Act, and the copies of all the returns",
+      "compliance_type": "event_based",
+      "deadline_text": "during business hours",
+      "form_reference": null,
+      "obligation_text": "The registers and their indices, except when they are closed under the provisions of this Act, and the copies of all the returns shall be open for inspection by any member, debenture-holder, other sec"
+    },
+    {
+      "activity_id": "96_CA_1",
+      "action_type": "shall in each year hold in addition to any other meetings, a general meeting as its annual general meeting and shall specify the meeting as such in the notices calling it, and not more than fifteen months shall elapse between the date of one annual general meeting of a company and that of the next",
+      "obligated_party": "company",
+      "applicable_to": "Every company other than a One Person Company",
+      "compliance_type": "periodic",
+      "deadline_text": "not more than fifteen months shall elapse between the date of one annual general meeting of a company and that of the next",
+      "form_reference": null,
+      "obligation_text": "Every company other than a One Person Company shall in each year hold in addition to any other meetings, a general meeting as its annual general meeting and shall specify the meeting as such in the no"
+    },
+    {
+      "activity_id": "96_CA_2",
+      "action_type": "shall be called during business hours, that is, between 9 a.m. and 6 p.m. on any day that is not a National Holiday and shall be held either at the registered office of the company or at some other place within the city, town or village in which the registered office of the company is situate",
+      "obligated_party": "company",
+      "applicable_to": "Every annual general meeting",
+      "compliance_type": "periodic",
+      "deadline_text": "during business hours, that is, between 9 a.m. and 6 p.m. on any day that is not a National Holiday",
+      "form_reference": null,
+      "obligation_text": "Every annual general meeting shall be called during business hours, that is, between 9 a.m. and 6 p.m. on any day that is not a National Holiday and shall be held either at the registered office of th"
+    },
+    {
+      "activity_id": "100_CA_1",
+      "action_type": "shall, at the requisition made by,... call an extraordinary general meeting of the company within the period specified in sub-section (4).",
+      "obligated_party": "board",
+      "applicable_to": "The Board",
+      "compliance_type": "event_based",
+      "deadline_text": "within twenty-one days from the date of receipt of a valid requisition",
+      "form_reference": null,
+      "obligation_text": "The Board shall, at the requisition made by,— (a) in the case of a company having a share capital, such number of members who hold, on the date of the receipt of the requisition, not less than one-ten"
+    },
+    {
+      "activity_id": "100_CA_2",
+      "action_type": "shall be reimbursed to the requisitionists by the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Any reasonable expenses incurred by the requisitionists in calling a meeting under sub-section (4) shall be reimbursed to the requisitionists by the company and the sums so paid shall be deducted from"
+    }
+  ]
+}

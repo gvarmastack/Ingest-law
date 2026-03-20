@@ -1,0 +1,91 @@
+{
+  "law_name": "THE CODE ON SOCIAL SECURITY, 2020",
+  "law_year": 2020,
+  "obligated_party_roles": [
+    "employer",
+    "employee",
+    "contractor",
+    "establishment",
+    "occupier",
+    "owner",
+    "agent",
+    "manager",
+    "other"
+  ],
+  "known_chains": {
+    "CHAIN_1": {
+      "name": "Establishment Registration and Cancellation",
+      "sections": ["3"],
+      "type": "linear",
+      "break_impact": "Establishment cannot legally operate or comply with social security norms without valid registration."
+    },
+    "CHAIN_2": {
+      "name": "Provident Fund Scheme Implementation",
+      "sections": ["15", "16", "17"],
+      "type": "linear",
+      "break_impact": "Failure to establish the fund or define the scheme prevents legal collection of employee contributions."
+    },
+    "CHAIN_3": {
+      "name": "Gratuity Settlement Process",
+      "sections": ["55", "53", "56"],
+      "type": "linear",
+      "break_impact": "Lack of nomination or determination prevents the legal discharge of gratuity liability to the correct person."
+    },
+    "CHAIN_4": {
+      "name": "Maternity Benefit Claim Cycle",
+      "sections": ["62", "60", "71"],
+      "type": "linear",
+      "break_impact": "Failure to provide notice as per Section 62 may result in forfeiture or delay of maternity benefits."
+    },
+    "CHAIN_5": {
+      "name": "Construction Cess Compliance",
+      "sections": ["100", "103", "101"],
+      "type": "linear",
+      "break_impact": "Incorrect self-assessment or non-payment of levy leads to mandatory interest and penalty proceedings."
+    }
+  },
+  "statute_schedules": [
+    {
+      "schedule_no": "FIRST",
+      "title": "APPLICABILITY",
+      "compliance_bearing": false,
+      "linked_section": "1"
+    },
+    {
+      "schedule_no": "SECOND",
+      "title": "MATTERS FOR WHICH PROVISION MAY BE MADE IN SCHEMES",
+      "compliance_bearing": false,
+      "linked_section": "15"
+    },
+    {
+      "schedule_no": "THIRD",
+      "title": "LIST OF OCCUPATIONAL DISEASES",
+      "compliance_bearing": false,
+      "linked_section": "36"
+    },
+    {
+      "schedule_no": "FOURTH",
+      "title": "LIST OF INJURIES DEEMED TO RESULT IN PERMANENT TOTAL DISABLEMENT",
+      "compliance_bearing":false,
+      "linked_section": "76"
+    },
+    {
+      "schedule_no": "FIFTH",
+      "title": "MATTERS THAT MAY BE PROVIDED FOR IN THE SCHEME FOR UNORGANISED WORKERS",
+      "compliance_bearing": false,
+      "linked_section": "109"
+    },
+    {
+      "schedule_no": "SIXTH",
+      "title": "FACTORS FOR WORKING OUT LUMP SUM EQUIVALENT OF COMPENSATION AMOUNT",
+      "compliance_bearing": false,
+      "linked_section": "76"
+    },
+    {
+      "schedule_no": "SEVENTH",
+      "title": "CLASSIFICATION OF OFFENCES",
+      "compliance_bearing": false,
+      "linked_section": "138"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+```json
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R14",
+  "rule_no": "14",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "The provided candidate activities relate to OPC nomination, private placements, and transfer of securities. Rule 14 imposes a specific obligation on a company not to withdraw a bonus issue once its Board has recommended it. This action is distinct from and not covered by any of the candidate activities.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Not Withdraw Bonus Issue Recommendation — After Board decision is announced",
+    "action_type": "shall not subsequently withdraw the same",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company which has announced the decision of its Board recommending a bonus issue",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Announcement of Board's decision to recommend a bonus issue",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Board of Directors must have decided to recommend a bonus issue and this decision must have been announced. ENABLES: This ensures the bonus issue process proceeds towards shareholder approval and allotment without being withdrawn by the company.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The company which has once announced the decision of its Board recommending a bonus issue, shall not subsequently withdraw the same.",
+    "plain_language_summary": "Once a company announces its Board's recommendation for a bonus issue, it is prohibited from withdrawing that recommendation later. This creates a binding obligation to proceed with the bonus issue process.",
+    "specific_actions": [
+      "1. Ensure the Board of Directors passes a resolution recommending a bonus issue.",
+      "2. Announce the Board's decision to the public and/or shareholders.",
+      "3. Refrain from taking any corporate action to withdraw or cancel the announced bonus issue recommendation.",
+      "4. Proceed with the necessary steps for the approval and implementation of the bonus issue."
+    ],
+    "source": "rules",
+    "source_rule": "14",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "63",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

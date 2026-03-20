@@ -1,0 +1,60 @@
+{
+  "batch_id": "iepfa_appointment_of_chairperson_and_mem_R12",
+  "rule_no": "12",
+  "document": "The Investor Education and Protection Fund Authority",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "125_CA_1",
+    "125_CA_2",
+    "125_CA_3",
+    "125_CA_4",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_125_IEP_1",
+    "activity_title": "Member — Disclose pecuniary interest in a matter — At the meeting where the matter is considered",
+    "action_type": "shall, as soon as possible after relevant circumstances have come to his knowledge, disclose the nature of his interest at such meeting",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A member of the Authority and its Committees",
+    "deadline_text": "as soon as possible after relevant circumstances have come to his knowledge",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "A matter in which the member has a pecuniary interest is brought up for consideration at a meeting.",
+    "authority": "Authority and its Committees",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A matter in which a member has a pecuniary interest is brought up for consideration at a meeting of the Authority or its Committees.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The individual must be a member of the Authority or its Committees, and a matter in which they have a pecuniary interest must be on the meeting agenda. ENABLES: This disclosure ensures the integrity of the Authority's decision-making process by recusing the interested member.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A member, who has any pecuniary interest, direct or indirect in any matter that is brought up for consideration at a meeting of the Authority and its Committees, shall, as soon as possible after relevant circumstances have come to his knowledge, disclose the nature of his interest at such meeting and such disclosure shall be recorded in the proceedings of the Authority and its Committees, and the member shall not take any part in any deliberation or decision of the Authority and its Committees with respect to that matter.",
+    "plain_language_summary": "If a member of the IEPF Authority or its Committees has a financial interest in any matter being discussed at a meeting, they must immediately disclose that interest. The disclosure will be recorded, and the member is then prohibited from participating in any discussion or decision on that specific matter.",
+    "specific_actions": [
+      "1. Identify any direct or indirect pecuniary interest in a matter being considered at a meeting of the Authority or its Committees.",
+      "2. As soon as the interest is known, disclose the nature of the interest at the meeting.",
+      "3. Ensure the disclosure is recorded in the proceedings of the meeting.",
+      "4. Refrain from taking any part in any deliberation or decision related to that matter."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Investor Education and Protection Fund Authority",
+    "authorising_section": "125",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a member of the IEPF Authority or its Committees has a financial interest in any matter being discussed at a meeting, they must immediately disclose that interest. The disclosure will be recorded, and the member is then prohibited from participating in any discussion or decision on that specific matter."
+}

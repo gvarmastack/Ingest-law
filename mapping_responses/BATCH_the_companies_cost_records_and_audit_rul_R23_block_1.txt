@@ -1,0 +1,63 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R23",
+  "rule_no": "23",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule imposes an obligation on the company to reconcile cost and financial statements. None of the candidate activities from Section 148 (which cover appointment of cost auditor, conduct of audit, and submission of the audit report) or Section 469 (laying rules before Parliament) relate to this specific internal reconciliation process. Therefore, this is a new obligation created by the Rules.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Reconcile Cost and Financial Statements — Annually",
+    "action_type": "shall be reconciled with the financial statements for the financial year",
+    "compliance_type": "periodic",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "annual",
+    "schedule_anchor": "end of financial year",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Preparation of annual financial and cost statements",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Completion of both cost statements and financial statements for the financial year. ENABLES: Ensures accuracy of cost records and provides a basis for explaining variations between the two sets of accounts, which may be required during a cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The cost statements shall be reconciled with the financial statements for the financial year specifically indicating the expenses or incomes not considered in the cost records or statements so as to ensure accuracy and to adjust the profit of the goods or services under reference with the overall profit of the company. The variations, if any, shall be clearly indicated and explained.",
+    "plain_language_summary": "The company must reconcile its cost statements with its financial statements for each financial year. This process involves identifying and explaining any differences, such as expenses or incomes included in one set of accounts but not the other, to ensure accuracy and align profits.",
+    "specific_actions": [
+      "1. Prepare the final cost statements for the financial year.",
+      "2. Prepare the final financial statements for the financial year.",
+      "3. Compare the cost statements and financial statements to identify any variations.",
+      "4. Specifically indicate any expenses or incomes not considered in the cost records or statements.",
+      "5. Clearly indicate and provide explanations for any identified variations.",
+      "6. Adjust the profit of goods/services in cost records to align with the company's overall profit."
+    ],
+    "source": "rules",
+    "source_rule": "23",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

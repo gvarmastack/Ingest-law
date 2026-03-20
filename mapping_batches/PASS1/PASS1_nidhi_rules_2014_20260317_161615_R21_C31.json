@@ -1,0 +1,227 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R21_chunk31of37",
+  "rule_no": "21",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 31,
+  "total_chunks": 37,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "21",
+    "rule_title": "Filing of half yearly return",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(None) Every company covered under rule\n2 shall file half yearly return with the Registrar in Form NDH-3 along\nwith such fee as provided in Companies (Registration Offices and Fees)\nRules, 2014 within thirty days from the conclusion of each half year\nduly certified by a company secretary in practice or chartered\naccountant in practice or cost accountant in practice.",
+    "compliance_signals": [
+      "2 shall file half yearly return with the Registrar in Form NDH-3 along"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the conclusion of each half year\nduly certified by a company secretary in p"
+      }
+    ],
+    "form_references": [
+      "NDH-3"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "288_CA_1",
+      "action_type": "shall make periodical reports to the Tribunal and in any case make a report at the end of each quarter with respect to the progress of the winding up of the company in such form and manner as may be prescribed",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": "at the end of each quarter",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Company Liquidator shall make periodical reports to the Tribunal and in any case make a report at the end of each quarter with respect to the progress of the winding up of the company in such form"
+    },
+    {
+      "activity_id": "289_CA_1",
+      "action_type": "shall forthwith be forwarded by the Company Liquidator to the Registrar who shall make an endorsement of the order in his books and records relating to the company",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "forthwith",
+      "form_reference": null,
+      "obligation_text": "A copy of every order made under this section shall forthwith be forwarded by the Company Liquidator to the Registrar who shall make an endorsement of the order in his books and records relating to th"
+    },
+    {
+      "activity_id": "290_CA_1",
+      "action_type": "shall perform such other duties as the Tribunal may specify in this behalf",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Notwithstanding the provisions of sub-section (1), the Company Liquidator shall perform such other duties as the Tribunal may specify in this behalf."
+    },
+    {
+      "activity_id": "291_CA_1",
+      "action_type": "shall disclose forthwith to the Tribunal in the prescribed form any conflict of interest or lack of independence in respect of his appointment.",
+      "obligated_party": "other",
+      "applicable_to": "Any person appointed under this section",
+      "compliance_type": "one_time",
+      "deadline_text": "forthwith",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Any person appointed under this section shall disclose forthwith to the Tribunal in the prescribed form any conflict of interest or lack of independence in respect of his appointment."
+    },
+    {
+      "activity_id": "292_CA_1",
+      "action_type": "shall, in the administration of the assets of the company and the distribution thereof among its creditors, have regard to any directions which may be given by the resolution of the creditors or contributories at any general meeting or by the advisory committee",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Subject to the provisions of this Act, the Company Liquidator shall, in the administration of the assets of the company and the distribution thereof among its creditors, have regard to any directions "
+    },
+    {
+      "activity_id": "292_CA_2",
+      "action_type": "shall summon such meetings at such times, as the creditors or contributories, as the case may be, may, by resolution, direct, or whenever requested in writing to do so by not less than one-tenth in value of the creditors or contributories, as the case may be",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "shall summon such meetings at such times, as the creditors or contributories, as the case may be, may, by resolution, direct, or whenever requested in writing to do so by not less than one-tenth in va"
+    },
+    {
+      "activity_id": "293_CA_1",
+      "action_type": "shall keep proper books in such manner, as may be prescribed, in which he shall cause entries or minutes to be made of proceedings at meetings and of such other matters as may be prescribed.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Company Liquidator shall keep proper books in such manner, as may be prescribed, in which he shall cause entries or minutes to be made of proceedings at meetings and of such other matters as may b"
+    },
+    {
+      "activity_id": "294_CA_1",
+      "action_type": "shall maintain proper and regular books of account including accounts of receipts and payments made by him in such form and manner as may be prescribed",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Company Liquidator shall maintain proper and regular books of account including accounts of receipts and payments made by him in such form and manner as may be prescribed."
+    },
+    {
+      "activity_id": "294_CA_2",
+      "action_type": "shall, at such times as may be prescribed but not less than twice in each year during his tenure of office, present to the Tribunal an account of the receipts and payments as such liquidator in the prescribed form in duplicate, which shall be verified by a declaration in such form and manner as may be prescribed",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": "not less than twice in each year",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Company Liquidator shall, at such times as may be prescribed but not less than twice in each year during his tenure of office, present to the Tribunal an account of the receipts and payments as su"
+    },
+    {
+      "activity_id": "294_CA_3",
+      "action_type": "shall be filed by the Company Liquidator with the Tribunal, and the other copy shall be delivered to the Registrar which shall be open to inspection by any creditor, contributory or person interested",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "When the accounts of the company have been audited, one copy thereof shall be filed by the Company Liquidator with the Tribunal, and the other copy shall be delivered to the Registrar which shall be o"
+    },
+    {
+      "activity_id": "294_CA_4",
+      "action_type": "shall forward a copy thereof— (a) to the Central Government, if that Government is a member of the Government company; or (b) to any State Government, if that Government is a member of the Government company; or (c) to the Central Government and any State Government, if both the Governments are members of the Government company",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where an account referred to in sub-section (4) relates to a Government company, the Company Liquidator shall forward a copy thereof—\n(a) to the Central Government, if that Government is a member of t"
+    },
+    {
+      "activity_id": "294_CA_5",
+      "action_type": "shall cause the accounts when audited, or a summary thereof, to be printed, and shall send a printed copy of the accounts or summary thereof by post to every creditor and every contributory",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall cause the accounts when audited, or a summary thereof, to be printed, and shall send a printed copy of the accounts or summary thereof by post to every creditor and every "
+    },
+    {
+      "activity_id": "300_CA_1",
+      "action_type": "shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him",
+      "obligated_party": "other",
+      "applicable_to": "The person",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The person shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him."
+    },
+    {
+      "activity_id": "300_CA_2",
+      "action_type": "shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator",
+      "obligated_party": "other",
+      "applicable_to": "A person ordered to be examined under this section",
+      "compliance_type": "event_based",
+      "deadline_text": "before his examination",
+      "form_reference": null,
+      "obligation_text": "A person ordered to be examined under this section shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator; and"
+    },
+    {
+      "activity_id": "300_CA_3",
+      "action_type": "it shall be the duty of the Company Liquidator to appear on the hearing of such application and call the attention of the Tribunal to any matters which appear to the Company Liquidator to be relevant",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "If any such person applies to the Tribunal to be exculpated from any charges made or suggested against him, it shall be the duty of the Company Liquidator to appear on the hearing of such application "
+    },
+    {
+      "activity_id": "302_CA_1",
+      "action_type": "shall make an application to the Tribunal for dissolution of such company",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "When the affairs of a company have been completely wound up, the Company Liquidator shall make an application to the Tribunal for dissolution of such company."
+    },
+    {
+      "activity_id": "302_CA_2",
+      "action_type": "shall, within thirty days from the date thereof, be forwarded by the Company Liquidator to the Registrar",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days from the date thereof",
+      "form_reference": null,
+      "obligation_text": "A copy of the order shall, within thirty days from the date thereof, be forwarded by the Company Liquidator to the Registrar who shall record in the register relating to the company a minute of the di"
+    }
+  ]
+}

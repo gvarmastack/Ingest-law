@@ -1,0 +1,61 @@
+{
+  "batch_id": "the_companies_significant_beneficial_own_R4",
+  "rule_no": "4",
+  "document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 4 creates a new obligation for the company to file Form BEN-2 upon receiving a declaration under Rule 3. Candidate 2_CA_1 is about aligning the financial year and is irrelevant. Candidate 469_CA_1 is about laying rules before Parliament, an action for the government, not a private party. Therefore, neither candidate matches the specific compliance obligation in Rule 4.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_90_(BO_2",
+    "activity_title": "Company — File Return of Significant Beneficial Owners — Within 30 days of receiving declaration",
+    "action_type": "shall file a return in Form No. BEN-2 with the Registrar",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company that receives a declaration under rule 3",
+    "deadline_text": "within a period of thirty days from the date of receipt of declaration by it",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "date of receipt of declaration under rule 3",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. BEN-2",
+      "filing_mode": "electronic"
+    },
+    "events": "Receipt of a declaration of significant beneficial ownership under Rule 3",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_3"
+    ],
+    "depends_on_act_sections": [
+      "90"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must first receive a declaration of significant beneficial ownership from an individual under Rule 3. ENABLES: This filing updates the Registrar's records regarding the company's beneficial ownership structure.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Where any declaration under rule 3 is received by the company, it shall file a return in Form No. BEN-2 with the Registrar in respect of such declaration, within a period of thirty days from the date of receipt of declaration by it, along with the fees as prescribed in Companies (Registration offices and fees) Rules, 2014.",
+    "plain_language_summary": "When a company receives a declaration from a significant beneficial owner (under Rule 3), it must file a return in Form BEN-2 with the Registrar. This filing must be done within 30 days of receiving the declaration and must include the prescribed fees.",
+    "specific_actions": [
+      "1. Receive a declaration of significant beneficial ownership under Rule 3.",
+      "2. Prepare the return in Form No. BEN-2.",
+      "3. Arrange for payment of fees as prescribed in the Companies (Registration offices and fees) Rules, 2014.",
+      "4. File Form No. BEN-2 with the Registrar within 30 days from the date the declaration was received."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+    "authorising_section": "90",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a company receives a declaration from a significant beneficial owner (under Rule 3), it must file a return in Form BEN-2 with the Registrar. This filing must be done within 30 days of receiving the declaration and must include the prescribed fees."
+}

@@ -1,0 +1,186 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R9_chunk1of3",
+  "rule_no": "9",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 1,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "9",
+    "rule_title": "Issue and redemption of preference shares",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) A company having a share capital may, if so authorised by its\narticles, issue preference shares subject to the following conditions,\nnamely:-\n  (a) the issue of such shares has been authorized by passing a\nspecial resolution in the general meeting of the company\n  (b) the company, at the time of such issue of preference shares,\nhas no subsisting default in the redemption of preference shares\nissued either before or after the commencement of this Act or in\npayment of dividend due on any preference shares.\n(2) A company issuing preference shares shall set out in the resolution,\nparticulars in respect of the following matters relating to such shares,\nnamely:-\n  (a) the priority with respect to payment of dividend or repayment\nof capital vis-a-vis equity shares;\n  (b) the participation in surplus fund;\n  (c) the participation in surplus assets and profits, on winding-up\nwhich may remain after the entire capital has been repaid;\n  (d) the payment of dividend on cumulative or non-cumulative\nbasis.\n  (e) the conversion of preference shares into equity shares.\n  (f) the voting rights;\n  (g) the redemption of preference shares.\n(3) The explanatory statement to be annexed to the notice of the\ngeneral meeting pursuant to section 102 shall, inter-alia, provide the\ncomplete material facts concerned with and relevant to the issue of\nsuch shares, including-\n  (a) the size of the issue and number of preference shares to be\nissued and nominal value of each share;\n  (b) the nature of such ",
+    "compliance_signals": [
+      "(2) A company issuing preference shares shall set out in the resolution,",
+      "general meeting pursuant to section 102 shall, inter-alia, provide the",
+      "Members maintained under section 88 shall contain the particulars in",
+      "stock exchange shall issue such shares in accordance with the"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "56_CA_1",
+      "action_type": "shall not register a transfer of securities of the company... unless a proper instrument of transfer... has been delivered to the company... within a period of sixty days from the date of execution",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of sixty days from the date of execution",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall not register a transfer of securities of the company, or the interest of a member in the company in the case of a company having no share capital, other than the transfer between perso"
+    },
+    {
+      "activity_id": "56_CA_2",
+      "action_type": "gives the notice of the application, in such manner as may be prescribed, to the transferee and the transferee gives no objection to the transfer within two weeks from the receipt of notice",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within two weeks from the receipt of notice",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where an application is made by the transferor alone and relates to partly paid shares, the transfer shall not be registered, unless the company gives the notice of the application, in such manner as "
+    },
+    {
+      "activity_id": "56_CA_3",
+      "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of incorporation, in the case of subscribers to the memorandum",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of two months from the date of incorporation",
+      "form_reference": null,
+      "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— with"
+    },
+    {
+      "activity_id": "56_CA_4",
+      "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of two months from the date of allotment, in the case of any allotment of any of its shares; within a period of one month from the date of receipt by the company of the instrument of transfer under sub-section (1) or, as the case may be, of the intimation of transmission under subsection (2), in the case of a transfer or transmission of securities;",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of two months from the date of allotment... within a period of one month from the date of receipt by the company of the instrument of transfer",
+      "form_reference": null,
+      "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— with"
+    },
+    {
+      "activity_id": "56_CA_5",
+      "action_type": "shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— within a period of six months from the date of allotment in the case of any allotment of debenture:",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of six months from the date of allotment",
+      "form_reference": null,
+      "obligation_text": "Every company shall, unless prohibited by any provision of law or any order of Court, Tribunal or other authority, deliver the certificates of all securities allotted, transferred or transmitted— with"
+    },
+    {
+      "activity_id": "56_CA_6",
+      "action_type": "shall intimate the details of allotment of securities to depository immediately on allotment of such securities",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "immediately on allotment",
+      "form_reference": null,
+      "obligation_text": "Provided that where the securities are dealt with in a depository, the company shall intimate the details of allotment of securities to depository immediately on allotment of such securities."
+    },
+    {
+      "activity_id": "42_CA_1",
+      "action_type": "shall be paid through cheque or demand draft or other banking channels but not by cash",
+      "obligated_party": "other",
+      "applicable_to": "All monies payable towards subscription of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "All monies payable towards subscription of securities under this section shall be paid through cheque or demand draft or other banking channels but not by cash."
+    },
+    {
+      "activity_id": "42_CA_2",
+      "action_type": "shall allot its securities within sixty days from the date of receipt of the application money for such securities",
+      "obligated_party": "company",
+      "applicable_to": "A company making an offer or invitation under this section",
+      "compliance_type": "event_based",
+      "deadline_text": "within sixty days",
+      "form_reference": null,
+      "obligation_text": "A company making an offer or invitation under this section shall allot its securities within sixty days from the date of receipt of the application money for such securities and if the company is not "
+    },
+    {
+      "activity_id": "42_CA_3",
+      "action_type": "shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment against allotment of securities; or (b) for the repayment of monies where the company is unable to allot securities.",
+      "obligated_party": "company",
+      "applicable_to": "monies received on application under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that monies received on application under this section shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment ag"
+    },
+    {
+      "activity_id": "42_CA_4",
+      "action_type": "shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter",
+      "obligated_party": "company",
+      "applicable_to": "complete information about such offer",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "and complete information about such offer shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter."
+    },
+    {
+      "activity_id": "42_CA_5",
+      "action_type": "shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "a company makes any allotment of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Whenever a company makes any allotment of securities under this section, it shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all "
+    },
+    {
+      "activity_id": "42_CA_6",
+      "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty."
+    },
+    {
+      "activity_id": "63_CA_1",
+      "action_type": "shall be made by capitalising reserves created by the revaluation of assets",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that no issue of bonus shares shall be made by capitalising reserves created by the revaluation of assets."
+    }
+  ]
+}

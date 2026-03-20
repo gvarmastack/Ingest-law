@@ -1,0 +1,64 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R26",
+  "rule_no": "26",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The rule creates a new obligation for maintaining quantitative records of production, which is not covered by any of the candidate activities related to cost audit appointment, conduct, or report filing.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Quantitative Records of Production and Services — Ongoing",
+    "action_type": "shall be maintained",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under the Act.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing production of goods or rendering of services.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A company to be subject to cost records maintenance under Section 148. ENABLES: Proper preparation of cost records and facilitates the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Quantitative records of all finished goods (packed or unpacked) or services rendered showing production, issues for sales and balances of different type of the goods or services under reference, shall be maintained. The quantitative details of production of goods or services rendered shall be maintained separately for self-produced, third party on job work, loan license basis etc.",
+    "plain_language_summary": "A company must keep detailed quantitative records for all finished goods and services. These records must track production, sales, and balances for each type of good or service. The company must also separately maintain these details for items it produced itself versus those made by third parties on a job work or loan license basis.",
+    "specific_actions": [
+      "1. Establish a system to track quantitative records for all finished goods (packed or unpacked) and services rendered.",
+      "2. Record the total production, issues for sales, and closing balances for each distinct type of good or service.",
+      "3. Maintain separate quantitative details for goods/services that are self-produced.",
+      "4. Maintain separate quantitative details for goods/services produced by a third party on a job work basis.",
+      "5. Maintain separate quantitative details for goods/services produced on a loan license basis."
+    ],
+    "source": "rules",
+    "source_rule": "26",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

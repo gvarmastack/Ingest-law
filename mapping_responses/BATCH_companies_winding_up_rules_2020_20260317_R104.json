@@ -1,0 +1,58 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R104",
+  "rule_no": "104",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate 469_CA_1 is about laying rules before Parliament, an obligation on the government, not a private party. Rule 104 creates a new, specific obligation for a representative of workmen to file a consolidated proof of claim.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_6",
+    "activity_title": "Individual — File Consolidated Proof of Claim for Workmen's Dues — During winding up proceedings",
+    "action_type": "shall be sufficient if one proof in Form WIN 45 for all such claims is made either by a foreman or some other person on behalf of all such creditors",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A foreman or some other person acting on behalf of numerous workmen and other employees of a company in winding up.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form WIN 45",
+      "filing_mode": null
+    },
+    "events": "Winding up of a company where numerous claims for wages or accrued remuneration exist.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up proceeding must be active and there must be numerous claims for wages by workmen. ENABLES: This consolidated proof allows for the efficient processing of multiple workmen's claims as if each had filed a separate proof.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "In any case where there are numerous claims for wages or any accrued remuneration by workmen and others employed by the company, it shall be sufficient if one proof in Form WIN 45 for all such claims is made either by a foreman or some other person on behalf of all such creditors and such proof shall be annexed thereto as forming part thereof, setting forth the names of the workmen and others and the amounts severally due to them in the schedule in the said form, and any proof made in compliance with this rule shall have the same effect as if separate proofs had been made by each of the said workmen and others.",
+    "plain_language_summary": "During a company's winding up, if there are many claims for wages from workmen, a foreman or another representative can file a single consolidated proof of claim for everyone using Form WIN 45. This form must include a schedule listing each workman and the amount they are owed.",
+    "specific_actions": [
+      "1. Identify a foreman or other suitable person to act on behalf of all workmen with claims.",
+      "2. Obtain Form WIN 45.",
+      "3. Prepare a schedule listing the names of all workmen and the specific amounts due to each of them.",
+      "4. Complete Form WIN 45, making one proof for all claims.",
+      "5. Annex the schedule of workmen and their dues to Form WIN 45.",
+      "6. Submit the consolidated proof of claim as required in the winding up process."
+    ],
+    "source": "rules",
+    "source_rule": "104",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "During a company's winding up, if there are many claims for wages from workmen, a foreman or another representative can file a single consolidated proof of claim for everyone using Form WIN 45. This form must include a schedule listing each workman and the amount they are owed."
+}

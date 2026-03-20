@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R72",
+  "rule_no": "72",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Refrain from Voting on Resolutions Granting Personal Remuneration — When acting under proxy",
+    "action_type": "shall vote in favour of any resolution which would directly or indirectly place himself, his partner or employer in a position to receive any remuneration out of the assets of the company",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any person acting either under a general or special proxy",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Voting on a resolution during a company's winding-up process while acting as a proxy holder.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The individual must be appointed as a proxy holder. ENABLES: Ensures impartial voting by proxy holders in matters of financial interest during winding up.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "No person acting either under a general or special proxy, shall vote in favour of any resolution which would directly or indirectly place himself, his partner or employer in a position to receive any remuneration out of the assets of the company otherwise than as a creditor ratably with the other creditors of the company.",
+    "plain_language_summary": "A person acting as a proxy holder is prohibited from voting for any resolution that would result in them, their partner, or their employer receiving payment from the company's assets, unless it is a payment as a regular creditor.",
+    "specific_actions": [
+      "1. Identify if you are acting as a proxy holder in a vote.",
+      "2. Review the resolution to be voted upon.",
+      "3. Determine if the resolution would directly or indirectly provide remuneration to yourself, your partner, or your employer from the company's assets.",
+      "4. If it does, and the remuneration is not a standard payment as a creditor, you must not vote in favour of the resolution."
+    ],
+    "source": "rules",
+    "source_rule": "72",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

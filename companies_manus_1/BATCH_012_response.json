@@ -1,0 +1,405 @@
+{
+  "batch_id": "BATCH_012",
+  "batch_no": 12,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "58",
+      "compliance_activities": [
+        {
+          "activity_id": "58_CA_1",
+          "activity_title": "Private Company — Send Notice of Refusal to Register Transfer — Within 30 days",
+          "action_type": "shall within a period of thirty days from the date on which the instrument of transfer, or the intimation of such transmission, as the case may be, was delivered to the company, send notice of the refusal to the transferor and the transferee or to the person giving intimation of such transmission, as the case may be, giving reasons for such refusal",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a private company limited by shares",
+          "deadline_text": "within a period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "the instrument of transfer, or the intimation of such transmission, as the case may be, was delivered to the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "If a private company limited by shares refuses, whether in pursuance of any power of the company under its articles or otherwise, to register the transfer of, or the transmission by operation of law of the right to, any securities or interest of a member in the company, it shall within a period of thirty days from the date on which the instrument of transfer, or the intimation of such transmission, as the case may be, was delivered to the company, send notice of the refusal to the transferor and the transferee or to the person giving intimation of such transmission, as the case may be, giving reasons for such refusal.",
+          "plain_language_summary": "If a private company refuses to register a transfer or transmission of securities, it must send a notice of refusal to the relevant parties within 30 days of receiving the transfer request. This notice must include the reasons for the refusal.",
+          "specific_actions": [
+            "1. Receive the instrument of transfer or intimation of transmission.",
+            "2. If the decision is to refuse registration, document the reasons for the refusal.",
+            "3. Draft a formal notice of refusal addressed to the transferor and transferee (or the person intimating transmission).",
+            "4. Dispatch the notice of refusal within 30 days from the delivery of the transfer documents."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have received a valid instrument of transfer or intimation of transmission. ENABLES: The aggrieved party may appeal to the Tribunal based on this notice."
+        },
+        {
+          "activity_id": "58_CA_2",
+          "activity_title": "Company — Comply with Tribunal Order to Register Transfer — Within 10 days",
+          "action_type": "shall comply with such order within a period of ten days of the receipt of the order",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within a period of ten days",
+          "deadline_days": 10,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "receipt of the order",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "direct that the transfer or transmission shall be registered by the company and the company shall comply with such order within a period of ten days of the receipt of the order; or",
+          "plain_language_summary": "If the National Company Law Tribunal (NCLT) orders a company to register a transfer or transmission of securities, the company must comply with that order within 10 days of receiving it. Failure to comply is a serious offense with penalties including imprisonment and significant fines.",
+          "specific_actions": [
+            "1. Receive and acknowledge the order from the Tribunal.",
+            "2. Immediately process the registration of the transfer or transmission as directed.",
+            "3. Update the register of members accordingly.",
+            "4. Complete the registration within the 10-day deadline to avoid severe penalties."
+          ],
+          "dependency_explanation": "REQUIRES: An order must be issued by the Tribunal directing the company to register a transfer/transmission. ENABLES: Avoids penalties for non-compliance with a Tribunal order."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "58_UE_1",
+          "trigger": "Delivery of transfer instrument to private company",
+          "category": "Share Transfer",
+          "urgency_level": "medium",
+          "trigger_phrase": "the instrument of transfer, or the intimation of such transmission, as the case may be, was delivered to the company",
+          "linked_activity_id": "58_CA_1",
+          "response_window": "within a period of thirty days"
+        },
+        {
+          "event_id": "58_UE_2",
+          "trigger": "Receipt of Tribunal order to register transfer",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "receipt of the order",
+          "linked_activity_id": "58_CA_2",
+          "response_window": "within a period of ten days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "58_PEN_1",
+          "related_activity_id": "58_CA_2",
+          "defaulting_party": "other",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 12,
+          "other_consequence": "imprisonment for a term which shall not be less than one year but which may extend to three years",
+          "cross_batch": false,
+          "penalty_text": "If a person contravenes the order of the Tribunal under this section, he shall be punishable with imprisonment for a term which shall not be less than one year but which may extend to three years and with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "A person contravening a Tribunal order faces imprisonment for a minimum of 1 year (up to 3 years) and a fine between ₹1,00,000 and ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "59",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "59_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If any default is made in complying with the order of the Tribunal under this section, the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to one year or with fine which shall not be less than one lakh rupees but which may extend to three lakh rupees, or with both.",
+          "penalty_summary": "If the company defaults on a Tribunal order, it faces a fine from ₹1,00,000 to ₹5,00,000. Officers in default face up to 1 year imprisonment or a fine from ₹1,00,000 to ₹3,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "61",
+      "compliance_activities": [
+        {
+          "activity_id": "61_CA_1",
+          "activity_title": "Company — Obtain Tribunal Approval for Share Consolidation/Division Affecting Voting Rights — Before taking effect",
+          "action_type": "shall take effect unless it is approved by the Tribunal on an application made in the prescribed manner",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A limited company having a share capital",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "consolidation and division which results in changes in the voting percentage of shareholders",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that no consolidation and division which results in changes in the voting percentage of shareholders shall take effect unless it is approved by the Tribunal on an application made in the prescribed manner;",
+          "plain_language_summary": "If a company's plan to consolidate and divide its share capital results in a change to the voting percentage of shareholders, the action cannot take effect until it is approved by the Tribunal. The company must file an application with the Tribunal in the prescribed manner to get this approval.",
+          "specific_actions": [
+            "1. Pass a resolution in a general meeting to alter the share capital.",
+            "2. Determine if the proposed consolidation and division changes shareholder voting percentages.",
+            "3. If voting percentages change, prepare and file an application with the Tribunal in the prescribed form.",
+            "4. Await the Tribunal's approval before implementing the change to the share capital structure."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution to alter share capital must be passed, and this alteration must affect shareholder voting percentages. ENABLES: The legal implementation of the share consolidation and division."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "61_UE_1",
+          "trigger": "Share consolidation/division changes shareholder voting rights",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "consolidation and division which results in changes in the voting percentage of shareholders",
+          "linked_activity_id": "61_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "63",
+      "compliance_activities": [
+        {
+          "activity_id": "63_CA_1",
+          "activity_title": "Company — Prohibition on Capitalizing Revaluation Reserves for Bonus Shares — Ongoing",
+          "action_type": "shall be made by capitalising reserves created by the revaluation of assets",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that no issue of bonus shares shall be made by capitalising reserves created by the revaluation of assets.",
+          "plain_language_summary": "A company is strictly prohibited from issuing bonus shares by using reserves that were created from the revaluation of its assets. Bonus shares can only be funded from free reserves, the securities premium account, or the capital redemption reserve account.",
+          "specific_actions": [
+            "1. When planning a bonus issue, identify the source of funds.",
+            "2. Ensure that the reserves being capitalized are not from the revaluation of assets.",
+            "3. Verify that funds are drawn only from free reserves, securities premium, or capital redemption reserve accounts."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "63_CA_2",
+          "activity_title": "Company — Prohibition on Issuing Bonus Shares Before Fulfilling Pre-conditions — Ongoing",
+          "action_type": "shall capitalise its profits or reserves for the purpose of issuing fully paid-up bonus shares under sub-section (1), unless—",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No company shall capitalise its profits or reserves for the purpose of issuing fully paid-up bonus shares under sub-section (1), unless—",
+          "plain_language_summary": "A company is forbidden from capitalizing its profits or reserves to issue bonus shares unless several conditions are met. These include authorization by its articles, approval in a general meeting, no defaults in payments of deposits or statutory dues, and ensuring all existing shares are fully paid-up.",
+          "specific_actions": [
+            "1. Verify that the company's articles of association authorize the issue of bonus shares.",
+            "2. Obtain Board recommendation and then shareholder authorization in a general meeting.",
+            "3. Confirm there are no defaults in paying interest/principal on deposits/debt or statutory dues to employees.",
+            "4. Ensure all partly paid-up shares are made fully paid-up before the bonus allotment date.",
+            "5. Comply with any other prescribed conditions."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "63_CA_3",
+          "activity_title": "Company — Prohibition on Issuing Bonus Shares in Lieu of Dividend — Ongoing",
+          "action_type": "shall not be issued in lieu of dividend",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The bonus shares",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The bonus shares shall not be issued in lieu of dividend.",
+          "plain_language_summary": "A company cannot issue bonus shares as a substitute for paying out dividends to its shareholders. This is a standing prohibition to ensure bonus issues are not used to avoid dividend distribution.",
+          "specific_actions": [
+            "1. When the Board considers a bonus issue, ensure the decision is independent of any decision regarding dividends.",
+            "2. Do not present the bonus issue to shareholders as an alternative to a dividend payment.",
+            "3. Maintain clear records showing that the bonus issue and dividend policy are separate matters."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "65",
+      "compliance_activities": [
+        {
+          "activity_id": "65_CA_1",
+          "activity_title": "Unlimited Company — Condition on Increased Capital on Conversion — At time of winding up",
+          "action_type": "increase the nominal amount of its share capital by increasing the nominal amount of each of its shares, subject to the condition that no part of the increased capital shall be capable of being called up except in the event and for the purposes of the company being wound up",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "An unlimited company having a share capital",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "registration as a limited company under this Act",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "increase the nominal amount of its share capital by increasing the nominal amount of each of its shares, subject to the condition that no part of the increased capital shall be capable of being called up except in the event and for the purposes of the company being wound up;",
+          "plain_language_summary": "When an unlimited company converts to a limited company, it can pass a resolution to increase its nominal share capital. However, this increased portion of capital must be designated as reserve capital, which cannot be called up from shareholders except in the event of the company being wound up.",
+          "specific_actions": [
+            "1. Pass a resolution for registration as a limited company.",
+            "2. In the same resolution, specify the increase in nominal share capital.",
+            "3. Clearly state in the resolution that this increased capital is reserve capital, callable only during winding up."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution by an unlimited company to convert into a limited company. ENABLES: Creation of a reserve liability for shareholders that is only triggered upon winding up."
+        },
+        {
+          "activity_id": "65_CA_2",
+          "activity_title": "Unlimited Company — Create Reserve Liability on Conversion — At time of winding up",
+          "action_type": "provide that a specified portion of its uncalled share capital shall not be capable of being called up except in the event and for the purposes of the company being wound up",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "An unlimited company having a share capital",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "registration as a limited company under this Act",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "provide that a specified portion of its uncalled share capital shall not be capable of being called up except in the event and for the purposes of the company being wound up.",
+          "plain_language_summary": "When an unlimited company converts to a limited company, it can pass a resolution to specify that a portion of its existing uncalled share capital will become reserve capital. This portion cannot be called up from shareholders except in the event of the company being wound up.",
+          "specific_actions": [
+            "1. Pass a resolution for registration as a limited company.",
+            "2. In the same resolution, identify a specific portion of the uncalled share capital.",
+            "3. Clearly state in the resolution that this specified portion is now reserve capital, callable only during winding up."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution by an unlimited company to convert into a limited company. ENABLES: Creation of a reserve liability for shareholders that is only triggered upon winding up."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "65_UE_1",
+          "trigger": "Unlimited company converts to limited company",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "registration as a limited company under this Act",
+          "linked_activity_id": "65_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "93",
+      "compliance_activities": [
+        {
+          "activity_id": "93_CA_1",
+          "activity_title": "Listed Company — File Return on Change in Promoter/Top 10 Shareholder Stake — Within 15 days",
+          "action_type": "shall file a return in the prescribed form with the Registrar with respect to change in the number of shares held by promoters and top ten shareholders of such company, within fifteen days of such change",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every listed company",
+          "deadline_text": "within fifteen days of such change",
+          "deadline_days": 15,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "change in the number of shares held by promoters and top ten shareholders of such company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every listed company shall file a return in the prescribed form with the Registrar with respect to change in the number of shares held by promoters and top ten shareholders of such company, within fifteen days of such change.",
+          "plain_language_summary": "Every listed company must file a return with the Registrar of Companies whenever there is a change in the shareholding of its promoters or its top ten shareholders. This return must be filed in the prescribed form within 15 days of the change occurring.",
+          "specific_actions": [
+            "1. Monitor changes in the shareholding of promoters and the top ten shareholders.",
+            "2. Upon detecting a change, note the date of the change.",
+            "3. Prepare the specified return in the prescribed form detailing the change.",
+            "4. File the return with the Registrar within 15 days of the date of the change."
+          ],
+          "dependency_explanation": "REQUIRES: A change must occur in the shareholding of the company's promoters or top ten shareholders. ENABLES: Maintains transparency of significant shareholding changes with the Registrar."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "93_UE_1",
+          "trigger": "Change in promoter or top 10 shareholder stake",
+          "category": "Share Transfer",
+          "urgency_level": "high",
+          "trigger_phrase": "change in the number of shares held by promoters and top ten shareholders of such company",
+          "linked_activity_id": "93_CA_1",
+          "response_window": "within fifteen days of such change"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

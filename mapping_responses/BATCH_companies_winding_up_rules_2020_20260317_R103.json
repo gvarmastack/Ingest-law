@@ -1,0 +1,58 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R103",
+  "rule_no": "103",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_5",
+    "activity_title": "Creditor — Submit Proof of Debt — During winding up proceedings",
+    "action_type": "shall contain or refer to a statement of account showing the particulars of the debt, and shall specify the vouchers, if any, by which the same can be substantiated and the affidavit shall state whether the creditor is a secured creditor, or a preferential creditor, and if so, shall set out the particulars of the security or of the preferential claims, and the affidavit shall be in Form WIN 44",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A creditor proving a debt in winding up proceedings",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form WIN 44",
+      "filing_mode": null
+    },
+    "events": "Proving a debt during winding up of a company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up proceeding must be in progress. ENABLES: Allows the creditor's claim to be considered by the liquidator for settlement.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An affidavit proving a debt shall contain or refer to a statement of account showing the particulars of the debt, and shall specify the vouchers, if any, by which the same can be substantiated and the affidavit shall state whether the creditor is a secured creditor, or a preferential creditor, and if so, shall set out the particulars of the security or of the preferential claims, and the affidavit shall be in Form WIN 44.",
+    "plain_language_summary": "A creditor must submit an affidavit in Form WIN 44 to prove a debt during a company's winding up. This affidavit must include a statement of account, reference any supporting vouchers, and declare if the creditor is secured or preferential, providing details of the security or claim.",
+    "specific_actions": [
+      "1. Prepare an affidavit to prove the debt.",
+      "2. Ensure the affidavit is in Form WIN 44.",
+      "3. Include or refer to a statement of account with debt particulars.",
+      "4. Specify any vouchers that can substantiate the debt.",
+      "5. State whether the creditor is a secured or preferential creditor.",
+      "6. If secured or preferential, set out the particulars of the security or preferential claim in the affidavit."
+    ],
+    "source": "rules",
+    "source_rule": "103",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A creditor must submit an affidavit in Form WIN 44 to prove a debt during a company's winding up. This affidavit must include a statement of account, reference any supporting vouchers, and declare if the creditor is secured or preferential, providing details of the security or claim."
+}

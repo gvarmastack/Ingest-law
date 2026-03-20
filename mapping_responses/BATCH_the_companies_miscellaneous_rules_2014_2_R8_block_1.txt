@@ -1,0 +1,64 @@
+```json
+{
+  "batch_id": "the_companies_miscellaneous_rules_2014_2_R8",
+  "rule_no": "8",
+  "document": "The Companies (Miscellaneous) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "206_CA_1",
+    "206_CA_2",
+    "206_CA_3",
+    "206_CA_4",
+    "455_CA_1",
+    "464_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 8 creates two distinct obligations not present in the candidate activities. Sub-rule (1) details the process for a dormant company to apply to become active, which is not covered by 455_CA_1 (which is about *retaining* dormant status). Sub-rule (3) creates a separate, event-triggered obligation for directors to apply for active status within 7 days of an event that changes the company's dormant status. Neither of these specific application obligations exists in the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Directors — Apply for Active Company Status — Within 7 days of status change event",
+    "action_type": "shall within seven days from such event, file an application, under sub-rule (1) of this rule, for obtaining the status of an active company.",
+    "compliance_type": "event_based",
+    "obligated_party": "director",
+    "applicable_to": "Directors of a dormant company that does or omits to do any act affecting its status of dormant company",
+    "deadline_text": "within seven days from such event",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "The date of an event that affects the company's dormant status.",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form MSC-4",
+      "filing_mode": "electronic"
+    },
+    "events": "A dormant company does or omits to do any act mentioned in the Grounds of application in Form MSC-1 submitted to Registrar for obtaining the status of dormant company, affecting its status of dormant company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "455"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have previously obtained dormant status under Section 455. The trigger is an event that contradicts the grounds stated in the original Form MSC-1 application. ENABLES: Successful filing and approval by the Registrar (issuance of Form MSC-5) restores the company to 'active' status, allowing it to resume normal business operations.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Where a dormant company does or omits to do any act mentioned in the Grounds of application in Form MSC-1 submitted to Registrar for obtaining the status of dormant company, affecting its status of dormant company, the directors shall within seven days from such event, file an application, under sub-rule (1) of this rule, for obtaining the status of an active company.",
+    "plain_language_summary": "If a dormant company takes any action that violates the conditions under which it was granted dormant status, its directors must apply to the Registrar to change its status back to 'active' within 7 days of that action. The application must be made in Form MSC-4.",
+    "specific_actions": [
+      "1. Identify that an event has occurred which affects the company's dormant status.",
+      "2. Within 7 days of this event, prepare an application in Form MSC-4.",
+      "3. Prepare the accompanying return in Form MSC-3 for the current financial year.",
+      "4. Pay the prescribed fees as per the Companies (Registration Offices and Fees) Rules, 2014.",
+      "5. File Form MSC-4 and Form MSC-3 with the Registrar."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Miscellaneous) Rules, 2014",
+    "authorising_section": "455",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

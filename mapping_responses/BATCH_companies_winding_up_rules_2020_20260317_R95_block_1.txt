@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R95",
+  "rule_no": "95",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Facilitate Audit of Accounts — During winding up proceedings",
+    "action_type": "shall produce before the auditor all his books and vouchers for the purposes of the audit, and shall give the auditor all such explanations, information and assistance as may be required of him in respect of the accounts",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator whose accounts are being audited",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Upon appointment of an auditor by the Tribunal for the liquidator's accounts",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Audit of the Company Liquidator's accounts",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Tribunal must have appointed an auditor to audit the Company Liquidator's accounts. ENABLES: Completion of the audit of the liquidator's accounts.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall produce before the auditor all his books and vouchers for the purposes of the audit, and shall give the auditor all such explanations, information and assistance as may be required of him in respect of the accounts.",
+    "plain_language_summary": "When the Tribunal appoints an auditor to review the Company Liquidator's accounts during a winding-up, the liquidator must cooperate fully. This includes providing all necessary books, vouchers, explanations, and any other information or assistance the auditor requires to complete the audit.",
+    "specific_actions": [
+      "1. Identify all books and vouchers related to the company's accounts under liquidation.",
+      "2. Produce all identified books and vouchers for the appointed auditor.",
+      "3. Provide any explanations requested by the auditor regarding the accounts.",
+      "4. Supply any information required by the auditor for the audit.",
+      "5. Render all necessary assistance to the auditor to facilitate a complete check of the accounts."
+    ],
+    "source": "rules",
+    "source_rule": "95",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,60 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R3",
+  "rule_no": "3",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "149_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 3 directly operationalises the activity from Section 149 which requires a prescribed class of companies to appoint at least one woman director. The rule defines exactly which classes of companies this applies to (listed companies, and public companies meeting certain capital or turnover thresholds), making it a specific enrichment of candidate 149_CA_3.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": "within a period of six months from the date of its incorporation",
+        "deadline_basis": "date of incorporation (for newly incorporated companies covered by the rule)",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Determine if the company is a listed company or a public company with paid-up share capital of Rs. 100 crore or more, or turnover of Rs. 300 crore or more.",
+          "2. Appoint at least one woman director to the Board.",
+          "3. For newly incorporated companies covered by the rule, ensure compliance within six months from the date of incorporation.",
+          "4. In case of an intermittent vacancy of a woman director, fill the vacancy at the earliest, but not later than the immediate next Board meeting or three months from the date of such vacancy, whichever is later."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "every listed company; and every other public company having – (a) paid-up share capital of one hundred crore rupees or more; or (b) turnover of three hundred crore rupees or more",
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 149"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

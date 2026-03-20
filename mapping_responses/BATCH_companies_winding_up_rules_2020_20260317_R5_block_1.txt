@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R5",
+  "rule_no": "5",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Petitioner — Bear Costs of Advertisement — Upon direction by the Tribunal",
+    "action_type": "shall bear all costs of the advertisement",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "The petitioner in a winding up petition",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Tribunal gives directions for advertisement of a winding up petition",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up petition must be filed and the Tribunal must issue directions for its advertisement. ENABLES: Payment of advertisement costs allows the winding up proceedings to be publicized as directed, a necessary step for the hearing of the petition.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "the petitioner shall bear all costs of the advertisement.",
+    "plain_language_summary": "When a winding up petition is filed and the Tribunal orders it to be advertised, the person who filed the petition (the petitioner) is responsible for paying all the costs associated with that advertisement.",
+    "specific_actions": [
+      "1. Receive direction from the Tribunal regarding the advertisement of the winding up petition.",
+      "2. Ascertain the total costs for publishing the advertisement as directed.",
+      "3. Pay all costs associated with the advertisement.",
+      "4. Retain proof of payment for the advertisement costs."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

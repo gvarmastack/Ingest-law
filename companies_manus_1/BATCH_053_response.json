@@ -1,0 +1,426 @@
+{
+  "batch_id": "BATCH_053",
+  "batch_no": 53,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "233",
+      "compliance_activities": [
+        {
+          "activity_id": "233_CA_1",
+          "activity_title": "Companies — Issue Notice of Proposed Merger Scheme — Within 30 days for objections",
+          "action_type": "a notice of the proposed scheme inviting objections or suggestions, if any, from the Registrar and Official Liquidators where registered office of the respective companies are situated or persons affected by the scheme within thirty days is issued by the transferor company or companies and the transferee company;",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the transferor company or companies and the transferee company",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar and Official Liquidators",
+          "form_reference": null,
+          "events": "proposed scheme of merger or amalgamation",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "233_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "a notice of the proposed scheme inviting objections or suggestions, if any, from the Registrar and Official Liquidators where registered office of the respective companies are situated or persons affected by the scheme within thirty days is issued by the transferor company or companies and the transferee company;",
+          "plain_language_summary": "Before proceeding with a fast-track merger, both the transferring and acquiring companies must issue a notice of the proposed scheme. This notice invites objections or suggestions from the Registrar, Official Liquidators, and any other affected persons, giving them a 30-day window to respond.",
+          "specific_actions": [
+            "1. Finalize the proposed scheme of merger or amalgamation.",
+            "2. Draft a notice inviting objections and suggestions on the scheme.",
+            "3. Issue the notice to the Registrar of Companies and Official Liquidator for both companies.",
+            "4. Issue the notice to any other persons affected by the scheme.",
+            "5. Calendar the 30-day period for receiving responses."
+          ],
+          "dependency_explanation": "REQUIRES: A finalized scheme of merger. ENABLES: Consideration of objections and approval of the scheme by members and creditors (233_CA_2, 233_CA_4)."
+        },
+        {
+          "activity_id": "233_CA_2",
+          "activity_title": "Companies — Consider Objections and Approve Scheme in General Meeting — By 90% of members",
+          "action_type": "the objections and suggestions received are considered by the companies in their respective general meetings and the scheme is approved by the respective members or class of members at a general meeting holding at least ninety per cent. of the total number of shares;",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the companies in their respective general meetings",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "objections and suggestions received",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "233_CA_1"
+          ],
+          "enables": [
+            "233_CA_5"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "the objections and suggestions received are considered by the companies in their respective general meetings and the scheme is approved by the respective members or class of members at a general meeting holding at least ninety per cent. of the total number of shares;",
+          "plain_language_summary": "After the objection period, each company involved in the merger must hold a general meeting to consider any feedback received. The scheme must then be approved by members holding at least 90% of the total shares.",
+          "specific_actions": [
+            "1. Convene a general meeting after the 30-day objection period from issuing the notice.",
+            "2. Present all received objections and suggestions to the members.",
+            "3. Conduct a vote on the resolution to approve the merger scheme.",
+            "4. Ensure the resolution is passed by members representing at least 90% of the company's shares.",
+            "5. Record the results of the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: The 30-day period for objections must have passed (233_CA_1). ENABLES: Filing the approved scheme with the Central Government (233_CA_5)."
+        },
+        {
+          "activity_id": "233_CA_3",
+          "activity_title": "Companies — File Declaration of Solvency with Registrar — Before scheme approval",
+          "action_type": "each of the companies involved in the merger files a declaration of solvency, in the prescribed form, with the Registrar of the place where the registered office of the company is situated;",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "each of the companies involved in the merger",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "merger",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "233_CA_5"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "each of the companies involved in the merger files a declaration of solvency, in the prescribed form, with the Registrar of the place where the registered office of the company is situated; and",
+          "plain_language_summary": "Each company participating in the fast-track merger must file a formal declaration of solvency with its respective Registrar of Companies. This declaration, made in the prescribed form, confirms that the company is able to pay its debts.",
+          "specific_actions": [
+            "1. Prepare the declaration of solvency in the prescribed format.",
+            "2. Have the declaration verified and signed by the appropriate authorities within the company.",
+            "3. File the signed declaration with the Registrar of Companies where the company's registered office is located.",
+            "4. Obtain acknowledgement of filing."
+          ],
+          "dependency_explanation": "REQUIRES: Board must have assessed the company's solvency. ENABLES: This is a mandatory prerequisite for the Central Government to approve the scheme (233_CA_5)."
+        },
+        {
+          "activity_id": "233_CA_4",
+          "activity_title": "Companies — Obtain Creditor Approval for Scheme — By nine-tenths in value",
+          "action_type": "the scheme is approved by majority representing nine-tenths in value of the creditors or class of creditors of respective companies indicated in a meeting convened by the company by giving a notice of twenty-one days along with the scheme to its creditors for the purpose or otherwise approved in writing.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "respective companies",
+          "deadline_text": "twenty-one days",
+          "deadline_days": 21,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "convened meeting of creditors",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "233_CA_5"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "the scheme is approved by majority representing nine-tenths in value of the creditors or class of creditors of respective companies indicated in a meeting convened by the company by giving a notice of twenty-one days along with the scheme to its creditors for the purpose or otherwise approved in writing.",
+          "plain_language_summary": "Each company must secure approval for the merger scheme from its creditors. This can be done either by holding a meeting with 21 days' notice or by obtaining written consent from creditors representing at least nine-tenths (90%) of the value of the debt.",
+          "specific_actions": [
+            "1. Identify all creditors and their respective values.",
+            "2. Choose the approval method: a formal meeting or written consent.",
+            "3. If holding a meeting, issue a notice at least 21 days in advance, including a copy of the scheme.",
+            "4. Secure approval from a majority of creditors who represent at least 90% of the total creditor value.",
+            "5. Document the creditor approval."
+          ],
+          "dependency_explanation": "REQUIRES: The merger scheme must be finalized. ENABLES: Filing the fully approved scheme with the Central Government (233_CA_5)."
+        },
+        {
+          "activity_id": "233_CA_5",
+          "activity_title": "Transferee Company — File Approved Scheme with Authorities — After all approvals",
+          "action_type": "shall file a copy of the scheme so approved in the manner as may be prescribed, with the Central Government, Registrar and the Official Liquidator where the registered office of the company is situated.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The transferee company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government, Registrar and the Official Liquidator",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "scheme so approved",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "233_CA_2",
+            "233_CA_3",
+            "233_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The transferee company shall file a copy of the scheme so approved in the manner as may be prescribed, with the Central Government, Registrar and the Official Liquidator where the registered office of the company is situated.",
+          "plain_language_summary": "Once the merger scheme has been approved by members and creditors of all companies, the acquiring (transferee) company must file a copy of the approved scheme with the Central Government, the Registrar of Companies, and the Official Liquidator.",
+          "specific_actions": [
+            "1. Collate all approval documents: member resolutions, creditor approvals, and declarations of solvency.",
+            "2. Prepare the filing in the prescribed manner.",
+            "3. File the complete package with the Central Government.",
+            "4. File copies with the Registrar of Companies and the Official Liquidator where the transferee company is registered."
+          ],
+          "dependency_explanation": "REQUIRES: Scheme must be approved by members (233_CA_2), creditors (233_CA_4), and solvency declarations must be filed (233_CA_3). ENABLES: Registration and confirmation of the scheme by the Central Government."
+        },
+        {
+          "activity_id": "233_CA_6",
+          "activity_title": "Transferee Company — Cancel or Extinguish Own Shares — Upon merger",
+          "action_type": "shall not on merger or amalgamation, hold any shares in its own name or in the name of any trust either on its behalf or on behalf of any of its subsidiary or associate company and all such shares shall be cancelled or extinguished on the merger or amalgamation.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A transferee company",
+          "deadline_text": "on the merger or amalgamation",
+          "deadline_days": 0,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "merger or amalgamation",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A transferee company shall not on merger or amalgamation, hold any shares in its own name or in the name of any trust either on its behalf or on behalf of any of its subsidiary or associate company and all such shares shall be cancelled or extinguished on the merger or amalgamation.",
+          "plain_language_summary": "Upon a merger, the acquiring (transferee) company is prohibited from holding any of its own shares, either directly or through a trust. Any such shares that come into its possession as a result of the merger must be immediately cancelled or extinguished.",
+          "specific_actions": [
+            "1. Identify any shares of the transferee company held by the transferor company prior to the merger.",
+            "2. Upon the merger becoming effective, ensure these shares are not recorded as assets.",
+            "3. Take necessary corporate action to formally cancel or extinguish these shares.",
+            "4. Ensure the share capital is adjusted accordingly in the company's records."
+          ],
+          "dependency_explanation": "REQUIRES: The merger must be effective. ENABLES: Compliance with the prohibition against a company holding its own shares."
+        },
+        {
+          "activity_id": "233_CA_7",
+          "activity_title": "Transferee Company — File for Revised Authorised Capital — After scheme registration",
+          "action_type": "shall file an application with the Registrar along with the scheme registered, indicating the revised authorised capital and pay the prescribed fees due on revised capital:",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The transferee company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "scheme registered",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that the fee, if any, paid by the transferor company on its authorised capital prior to its merger or amalgamation with the transferee company shall be set-off against the fees payable by the transferee company on its authorised capital enhanced by the merger or amalgamation."
+          ],
+          "obligation_text": "The transferee company shall file an application with the Registrar along with the scheme registered, indicating the revised authorised capital and pay the prescribed fees due on revised capital:",
+          "plain_language_summary": "After the merger scheme is registered, the acquiring (transferee) company must file an application with the Registrar to update its authorised capital. It must also pay any prescribed fees on the new, increased capital, though it can offset fees already paid by the merged company.",
+          "specific_actions": [
+            "1. Obtain the registered scheme from the Central Government.",
+            "2. Calculate the new total authorised capital of the merged entity.",
+            "3. Calculate the fees payable, taking credit for fees already paid by the transferor company.",
+            "4. File the application with the Registrar, attaching the registered scheme and paying the net fee.",
+            "5. Ensure the company's records reflect the revised authorised capital."
+          ],
+          "dependency_explanation": "REQUIRES: The merger scheme must be officially registered by the Central Government or Tribunal. ENABLES: Formalizes the new capital structure of the post-merger company on the public record."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "233_UE_1",
+          "trigger": "Proposed fast-track merger or amalgamation",
+          "category": "Asset Acquisition",
+          "urgency_level": "critical",
+          "trigger_phrase": "a scheme of merger or amalgamation may be entered into",
+          "linked_activity_id": "233_CA_1",
+          "response_window": "within thirty days"
+        },
+        {
+          "event_id": "233_UE_2",
+          "trigger": "Receipt of objections to merger scheme",
+          "category": "Application Received",
+          "urgency_level": "critical",
+          "trigger_phrase": "the objections and suggestions received are considered",
+          "linked_activity_id": "233_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "233_UE_3",
+          "trigger": "Merger scheme approved by members and creditors",
+          "category": "Regulatory Filing",
+          "urgency_level": "critical",
+          "trigger_phrase": "scheme so approved",
+          "linked_activity_id": "233_CA_5",
+          "response_window": null
+        },
+        {
+          "event_id": "233_UE_4",
+          "trigger": "Merger scheme is registered by authorities",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "along with the scheme registered",
+          "linked_activity_id": "233_CA_7",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "238",
+      "compliance_activities": [
+        {
+          "activity_id": "238_CA_1",
+          "activity_title": "Directors — Accompany Offer Circular with Prescribed Information — For every offer",
+          "action_type": "every circular containing such offer and recommendation to the members of the transferor company by its directors to accept such offer shall be accompanied by such information and in such manner as may be prescribed;",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "offer of a scheme or contract involving the transfer of shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "238_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "every circular containing such offer and recommendation to the members of the transferor company by its directors to accept such offer shall be accompanied by such information and in such manner as may be prescribed;",
+          "plain_language_summary": "When directors of a company recommend that members accept an offer involving the transfer of shares (as in a takeover), the circular containing this offer and recommendation must include specific information as laid out in the rules. This ensures members have adequate information to make a decision.",
+          "specific_actions": [
+            "1. Draft the circular containing the offer and the board's recommendation.",
+            "2. Compile all information required by the prescribed rules to accompany the circular.",
+            "3. Ensure the information is presented in the prescribed manner.",
+            "4. Attach the required information to the circular before it is sent for registration or issued to members."
+          ],
+          "dependency_explanation": "REQUIRES: A scheme or contract involving share transfer must be proposed. ENABLES: The circular can be presented to the Registrar for registration (238_CA_3)."
+        },
+        {
+          "activity_id": "238_CA_2",
+          "activity_title": "Transferee Company — Disclose Cash Availability in Offer — For every offer",
+          "action_type": "every such offer shall contain a statement by or on behalf of the transferee company, disclosing the steps it has taken to ensure that necessary cash will be available;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the transferee company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "offer of a scheme or contract involving the transfer of shares",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "238_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "every such offer shall contain a statement by or on behalf of the transferee company, disclosing the steps it has taken to ensure that necessary cash will be available; and",
+          "plain_language_summary": "In any offer involving a share transfer, the acquiring (transferee) company must include a statement in the offer document. This statement must disclose the specific steps the company has taken to ensure it has the necessary cash to complete the transaction.",
+          "specific_actions": [
+            "1. Secure firm arrangements for the cash required for the offer (e.g., bank loans, escrow account).",
+            "2. Draft a clear statement detailing these arrangements.",
+            "3. Include this statement within the offer circular before it is sent for registration or issued.",
+            "4. Be prepared to provide evidence of these arrangements if required."
+          ],
+          "dependency_explanation": "REQUIRES: A scheme or contract involving share transfer must be proposed. ENABLES: The circular can be presented to the Registrar for registration (238_CA_3)."
+        },
+        {
+          "activity_id": "238_CA_3",
+          "activity_title": "Company — Register Offer Circular with Registrar — Before issuance to members",
+          "action_type": "every such circular shall be presented to the Registrar for registration and no such circular shall be issued until it is so registered:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "offer of a scheme or contract involving the transfer of shares",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "238_CA_1",
+            "238_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that the Registrar may refuse, for reasons to be recorded in writing, to register any such circular which does not contain the information required to be given under clause (a) or which sets out such information in a manner likely to give a false impression, and communicate such refusal to the parties within thirty days of the application."
+          ],
+          "obligation_text": "every such circular shall be presented to the Registrar for registration and no such circular shall be issued until it is so registered:",
+          "plain_language_summary": "Any circular containing an offer for share transfer must be presented to the Registrar of Companies for registration before it is sent to any members. A circular cannot be legally issued until it has been registered by the Registrar. Failure to register is a punishable offense for the directors.",
+          "specific_actions": [
+            "1. Finalize the offer circular, ensuring it includes the prescribed information (238_CA_1) and cash availability statement (238_CA_2).",
+            "2. Submit the circular to the Registrar for registration.",
+            "3. Wait for confirmation of registration from the Registrar.",
+            "4. Only after receiving registration confirmation, issue the circular to the members of the transferor company."
+          ],
+          "dependency_explanation": "REQUIRES: The circular must be complete with all prescribed information (238_CA_1) and the cash availability statement (238_CA_2). ENABLES: Lawful issuance of the offer circular to members."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "238_UE_1",
+          "trigger": "Offer of a scheme involving share transfer",
+          "category": "Share Transfer",
+          "urgency_level": "critical",
+          "trigger_phrase": "offer of a scheme or contract involving the transfer of shares",
+          "linked_activity_id": "238_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "238_PEN_1",
+          "related_activity_id": "238_CA_3",
+          "defaulting_party": "director",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "The director who issues a circular which has not been presented for registration and registered under clause (c) of sub-section (1), shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "A director who issues an offer circular that has not been registered with the Registrar is liable for a fine between ₹25,000 and ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "345",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

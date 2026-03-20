@@ -1,0 +1,76 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R190",
+  "rule_no": "190",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "349_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 190(6) directly operationalises the activity in 349_CA_1. The Act says the Official Liquidator shall pay monies received 'in such manner and at such times as may be prescribed'. Rule 190(6) prescribes that time: 'not later than the next working day'. This is a direct and specific match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": 1,
+        "deadline_text": "not later than the next working day of the said Bank",
+        "deadline_basis": "receipt of monies",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Receive monies as referred to in section 349.",
+          "2. Pay the monies into the public account of India in the Reserve Bank of India.",
+          "3. Ensure payment is made not later than the next working day of the Reserve Bank of India."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 349"
+        ],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "363_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 190(7) specifies the manner for proving claims, which is required by 363_CA_1 ('in such manner as may be prescribed'). The rule states that creditors shall prove their claim in the manner provided under rules 100 to 125, thus operationalizing the activity.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. For the purposes of section 363, the creditors of the company shall prove their claim in the manner as provided under rules 100 to 125.",
+          "2. Follow any modifications and directions by the Central Government as mentioned in sub-rule (4)."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 363"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "361_CA_1",
+    "361_CA_2",
+    "363_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

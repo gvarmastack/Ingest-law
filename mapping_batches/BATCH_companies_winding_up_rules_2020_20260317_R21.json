@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R21",
+  "rule_no": "21",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "275",
+    "469"
+  ],
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "21",
+    "rule_title": "Declaration by Company Liquidator",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(None) The declaration by the\nCompany Liquidator regarding disclosing conflict of interest or lack of\nindependence, if any, in respect of his appointment as Company\nLiquidator as referred to in sub-section (6) of section 275 shall be filed\nin Form WIN 10 with the Tribunal.",
+    "compliance_signals": [
+      "Liquidator as referred to in sub-section (6) of section 275 shall be filed"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "275_CA_1",
+      "action_type": "shall file a declaration within seven days from the date of appointment in the prescribed form disclosing conflict of interest or lack of independence in respect of his appointment, if any, with the T",
+      "obligated_party": "liquidator",
+      "applicable_to": "such liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within seven days from the date of appointment",
+      "deadline_days": 7,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "On appointment as provisional liquidator or Company Liquidator, as the case may be, such liquidator shall file a declaration within seven days from the date of appointment in the prescribed form disclosing conflict of interest or lack of independence",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 628
+}

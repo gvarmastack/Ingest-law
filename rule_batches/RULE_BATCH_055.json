@@ -1,0 +1,1023 @@
+{
+  "BATCH_ID": "RULE_BATCH_055",
+  "BATCH_NO": 55,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The National Company Law Tribunal Rules, 2016",
+  "doc_stem": "nclt-rules-2016-20260317-161727",
+  "authorising_sections": [
+    "469"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "83",
+      "rule_title": "Application under section 243",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "An application under clause",
+          "clauses": [
+            {
+              "clause_no": "b",
+              "text": "of sub-section (1) of section 243 of the Act for leave to any of the\npersons mentioned therein to be appointed or to act as the managing\ndirector or other director or manager of the company, shall be filed as\nper the appropriate Form NCLT-1 and shall be accompanied with such\ndocuments as are mentioned in Annexure-B."
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "An application under sub – rule (1) shall state whether a notice of\nintention to apply for such leave, as required under the proviso to subsection (1) of section 243 of the Act, has been given to the Central\nGovernment and such application shall also be accompanied by a copy\nof such notice."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The notice of the date of hearing of the application together with a\ncopy of the application shall be served on the Central Government not\nless than fifteen days before the date fixed for the hearing.\n[83A. Application under sub-section (1) of section 244.- An\napplication in Form No. NCLT. 9 may be filed before the Tribunal for\nwaiver of requirement of clause (a) or (b) of Section 244 of the Act\n\nwhich shall be accompanied by such documents as mentioned in\nAnnexure-B.]"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "243",
+          "244"
+        ],
+        "form_references": [
+          "NCLT-1",
+          "NO"
+        ],
+        "compliance_signals": [
+          "director or other director or manager of the company, shall be filed as",
+          "per the appropriate Form NCLT-1 and shall be accompanied with such",
+          "(2) An application under sub – rule (1) shall state whether a notice of",
+          "Government and such application shall also be accompanied by a copy",
+          "copy of the application shall be served on the Central Government not",
+          "which shall be accompanied by such documents as mentioned in"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "243_CA_1",
+          "activity_title": "Terminated Director/Manager — Do not act as director/manager for 5 years — Ongoing",
+          "obligation_text": "no managing director or other director or manager whose agreement is so terminated or set aside shall, for a period of five years from the date of the order terminating or setting aside the agreement,",
+          "plain_language_summary": "A managing director, director, or manager whose contract is terminated by a Tribunal order under Section 242 is barred from being appointed or acting ",
+          "specific_actions": [
+            "1. Identify the date of the Tribunal order terminating the managerial agreement.",
+            "2. The terminated individual must not act as a director or manager for the company for 5 years from that date.",
+            "3. If seeking to act as director/manager within the 5-year period, serve notice to the Central Government of the intention to apply for leave."
+          ],
+          "obligated_party": "director",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "243",
+          "_broken": false
+        },
+        {
+          "activity_id": "243_CA_2",
+          "activity_title": "Applicant for leave — Serve notice on Central Government — Before applying to Tribunal",
+          "obligation_text": "Provided that the Tribunal shall not grant leave under this clause unless notice of the intention to apply for leave has been served on the Central Government and that Government has been given a reas",
+          "plain_language_summary": "Before the Tribunal can grant permission (leave) for a terminated director to be re-appointed within the five-year ban, the applicant must first serve",
+          "specific_actions": [
+            "1. Prepare a notice detailing the intention to apply to the Tribunal for leave.",
+            "2. Serve this notice on the Central Government.",
+            "3. Ensure the Central Government is given a reasonable opportunity to present its views."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "243",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "242_CA_1",
+        "242_CA_2",
+        "242_CA_3",
+        "249_CA_1",
+        "249_CA_2"
+      ],
+      "_sections_used": [
+        "243",
+        "244"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "84",
+      "rule_title": "Right to apply under section 245",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "An application under subsection (1) of section 245, read with sub-section (3) of section 245 of the\nAct, shall be filled in Form NCLT-9."
+        },
+        {
+          "subsection_no": "2",
+          "text": "A copy of every application under sub-rule (1) shall be served on\nthe company, other respondents and all such persons as the Tribunal\nmay direct.\n[(3) In case of a company having a share capital, the requisite\nnumber of member or members to file an application under subsection (1) of section 245 shall be –",
+          "clauses": [
+            {
+              "clause_no": "i",
+              "text": "(a) at least five per cent. of the total number of members of the\ncompany; or"
+            },
+            {
+              "clause_no": "b",
+              "text": "one hundred members of the company,\nwhichever is less; or"
+            },
+            {
+              "clause_no": "ii",
+              "text": "(a) member or members holding not less than five per cent. of\nthe issued share capital of the company, in case of an unlisted\ncompany;"
+            },
+            {
+              "clause_no": "b",
+              "text": "member or members holding not less than two per cent. of the\nissued share capital of the company, in case of a listed company."
+            }
+          ]
+        },
+        {
+          "subsection_no": "4",
+          "text": "The requisite number of depositor or depositors to file an\napplication under sub-section (1) of section 245 shall be –",
+          "clauses": [
+            {
+              "clause_no": "i",
+              "text": "(a) at least five per cent. of the total number of depositors of\nthe company; or"
+            },
+            {
+              "clause_no": "b",
+              "text": "one hundred depositors of the company,\n\nwhichever is less; or;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "depositor or depositors to whom the company owes five per cent.\nof total deposits of the company.]"
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "245"
+        ],
+        "form_references": [
+          "NCLT-9"
+        ],
+        "compliance_signals": [
+          "Act, shall be filled in Form NCLT-9.",
+          "(2) A copy of every application under sub-rule (1) shall be served on",
+          "number of member or members to file an application under subsection (1) of section 245 shall be –",
+          "application under sub-section (1) of section 245 shall be –"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "245_CA_1",
+          "activity_title": "Company — Comply with Tribunal Order from Class Action — Upon passing of order",
+          "obligation_text": "Any company which fails to comply with an order passed by the Tribunal under this section shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-fiv",
+          "plain_language_summary": "If the National Company Law Tribunal (NCLT) passes an order in a class action lawsuit, the company is legally bound to comply with it. Failure to comp",
+          "specific_actions": [
+            "1. Receive and review the order passed by the Tribunal in the class action suit.",
+            "2. Immediately take all necessary steps to implement the directions contained in the order.",
+            "3. Document all actions taken to comply with the order."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "245",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "263_CA_1",
+        "247_CA_1"
+      ],
+      "_sections_used": [
+        "245"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "85",
+      "rule_title": "Conducting a class action suit",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Without prejudice to the\ngenerality of the provisions of sub-section (4) of section 245 of the Act,\nthe Tribunal may, while considering the admissibility of an\napplication under the said section, in addition to the grounds specified\ntherein, take into account the following:",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "whether the class has so many members that joining them\nindividually would be impractical, making a class action\ndesirable;"
+            },
+            {
+              "clause_no": "b",
+              "text": "whether there are questions of law or fact common to the\nclass;"
+            },
+            {
+              "clause_no": "c",
+              "text": "whether the claims or defences of the representative parties\nare typical of the claims or defences of the class;"
+            },
+            {
+              "clause_no": "d",
+              "text": "whether the representative parties will fairly and adequately\nprotect the interests of the class."
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "For the purposes of clause (c) of sub-section (4) of section 245,\nwhile considering the desirability of an individual or separate action\nas opposed to a class action, the Tribunal may take into account, in\nparticular, whether admitting separate actions by member or\nmembers or depositor or depositors would create a risk of:-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "inconsistent or varying adjudications in such separate actions;\nor"
+            },
+            {
+              "clause_no": "b",
+              "text": "adjudications that, as a practical matter, would be dispositive\nof the interests of the other members;"
+            },
+            {
+              "clause_no": "c",
+              "text": "adjudications which would substantially impair or impede the\nability of other members of the class to protect their interests."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "245"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "245_CA_1",
+          "activity_title": "Company — Comply with Tribunal Order from Class Action — Upon passing of order",
+          "obligation_text": "Any company which fails to comply with an order passed by the Tribunal under this section shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-fiv",
+          "plain_language_summary": "If the National Company Law Tribunal (NCLT) passes an order in a class action lawsuit, the company is legally bound to comply with it. Failure to comp",
+          "specific_actions": [
+            "1. Receive and review the order passed by the Tribunal in the class action suit.",
+            "2. Immediately take all necessary steps to implement the directions contained in the order.",
+            "3. Document all actions taken to comply with the order."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "245",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "263_CA_1",
+        "247_CA_1"
+      ],
+      "_sections_used": [
+        "245"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "86",
+      "rule_title": "Rule of opt-out",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "A member of a class action under section 245\nof the Act is entitled to opt-out of the proceedings at any time after the\ninstitution of the class action, with the permission of the Tribunal, as\nper Form No. NCLT-1."
+        },
+        {
+          "subsection_no": "2",
+          "text": "For the purposes of this rule, a class member who receives a notice\nunder clause (a) of sub section (5) of section 245 of the Act shall be\ndeemed to be the member of a class, unless he expressly opts out of\nthe proceedings, as per the requirements of the notice issued by the\nTribunal in accordance with rule 38."
+        },
+        {
+          "subsection_no": "3",
+          "text": "A class member opting out shall not be precluded from pursuing a\nclaim against the company on an individual basis under any other law,\nwhere a remedy may be available, subject to any conditions imposed\nby the Tribunal."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "245"
+        ],
+        "form_references": [
+          "NO"
+        ],
+        "compliance_signals": [
+          "under clause (a) of sub section (5) of section 245 of the Act shall be",
+          "(3) A class member opting out shall not be precluded from pursuing a"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "245_CA_1",
+          "activity_title": "Company — Comply with Tribunal Order from Class Action — Upon passing of order",
+          "obligation_text": "Any company which fails to comply with an order passed by the Tribunal under this section shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-fiv",
+          "plain_language_summary": "If the National Company Law Tribunal (NCLT) passes an order in a class action lawsuit, the company is legally bound to comply with it. Failure to comp",
+          "specific_actions": [
+            "1. Receive and review the order passed by the Tribunal in the class action suit.",
+            "2. Immediately take all necessary steps to implement the directions contained in the order.",
+            "3. Document all actions taken to comply with the order."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "245",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "263_CA_1",
+        "247_CA_1"
+      ],
+      "_sections_used": [
+        "245"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "87",
+      "rule_title": "Publication of notice",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "For the purposes of clause (a) of sub\nsection (5) of section 245 of the Act, on the admission of an application\nfiled under sub-section (1) of section 245 of the Act, a public notice\nshall be issued by the Tribunal as per Form No. NCLT-13 to all the\nmembers of the class by-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "publishing the same within seven days of admission of the\nApplication by the Tribunal at least once in a vernacular\nnewspaper in the principal vernacular language of the State in\nwhich the registered office of the company is situated and at least\nonce in English in an English newspaper that is in circulation in\nthat State;"
+            },
+            {
+              "clause_no": "b",
+              "text": "requiring the company to place the public notice on the\nwebsite of such company, if any, in addition to publication of\nsuch public notice in newspaper under sub-clause (a):\n\nProvided that such notice shall also be placed on the websites of the\nTribunal and the Ministry of Corporate Affairs, the concerned\nRegistrar of Companies and in respect of a listed company on the\nwebsite of the concerned stock exchange where the company has any\nof its securities listed, until the application is disposed of by the\nTribunal."
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "The date of issue of the newspaper in which such notice appears\nshall be considered as the date of serving the public notice to all the\nmembers of the class."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The public notice shall, inter alia, contain the following-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "name of the lead applicant;"
+            },
+            {
+              "clause_no": "b",
+              "text": "brief particulars of the grounds of application;"
+            },
+            {
+              "clause_no": "c",
+              "text": "relief sought by such application;"
+            },
+            {
+              "clause_no": "d",
+              "text": "statement to the effect that application has been made by the\nrequisite number of members/depositors;"
+            },
+            {
+              "clause_no": "e",
+              "text": "statement to the effect that the application has been admitted\nby the Tribunal after considering the matters stated under subsection (4) of section 245 and these rules and it is satisfied that the\napplication may be admitted;"
+            },
+            {
+              "clause_no": "f",
+              "text": "date and time of the hearing of the said application;"
+            },
+            {
+              "clause_no": "g",
+              "text": "time within which any representation may be filed with the\nTribunal on the application;"
+            },
+            {
+              "clause_no": "h",
+              "text": "the details of the admission of the application and the date by\nwhich the form of opt out has to be completed and sent as per\nForm NCLT-1 and shall be accompanied with such documents as\nare mentioned in Annexure-B, and such other particulars as the\n\nTribunal thinks fit."
+            }
+          ]
+        },
+        {
+          "subsection_no": "4",
+          "text": "The cost or expenses connected with the publication of the public\nnotice under this rule shall be borne by the applicant and shall be\ndefrayed by the company or any other person responsible for any\noppressive act in case order is passed in favour of the applicant.\n[87A. Appeal or application under sub-section (1) and sub-section\n(3) of section 252.—(1) An appeal under sub-section (1) or an\napplication under sub-section (3) of section 252, may be filed before\nthe Tribunal in Form No. NCLT. 9, with such modifications as may be\nnecessary.\n(2) A copy of the appeal or application, shall be served on the Registrar\nand on such other persons as the Tribunal may direct, not less than\nfourteen days before the date fixed for hearing of the appeal or\napplication, as the case may be.\n(3) Upon hearing the appeal or the application or any adjourned\nhearing thereof, the Tribunal may pass appropriate order, as it deems\nfit.\n(4) Where the Tribunal makes an order restoring the name of a\ncompany in the register of companies, the order shall direct that-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "the appellant or applicant shall deliver a certified copy to the\nRegistrar of Companies within thirty days from the date of the\norder;"
+            },
+            {
+              "clause_no": "b",
+              "text": "on such delivery, the Registrar of Companies do, in his official\nname and seal, publish the order in the Official Gazette;"
+            },
+            {
+              "clause_no": "c",
+              "text": "the appellant or applicant do pay to the Registrar of Companies\nhis costs of, and occasioned by, the appeal or application, unless\nthe Tribunal directs otherwise; and"
+            },
+            {
+              "clause_no": "d",
+              "text": "the company shall file pending financial statements and\nannual returns with the Registrar and comply with the\nrequirements of the Companies Act, 2013 and rules made\nthereunder within such time as may be directed by the Tribunal."
+            }
+          ]
+        },
+        {
+          "subsection_no": "5",
+          "text": "An application filed by the Registrar of Companies for restoration\nof name of a company in the register of companies under second\nproviso to sub-section (1) of section 252 shall be in Form No. NCLT 9\nand upon hearing the application or any adjourned hearing thereof,\nthe Tribunal may pass an appropriate order, as it deems fit.]"
+        }
+      ],
+      "provisos": [
+        "Provided that such notice shall also be placed on the websites of the Tribunal and the Ministry of Corporate Affairs, the concerned Registrar of Companies and in respect of a listed company on the website of the concerned stock exchange where the company has any of its securities listed, until the application is disposed of by the Tribunal. (2) The date of issue of the newspaper in which such notice appears shall be considered as the date of serving the public notice to all the members of the class. (3) The public notice shall, inter alia, contain the following- (a) name of the lead applicant; (b) brief particulars of the grounds of application; (c) relief sought by such application; (d) statement to the effect that application has been made by the requisite number of members/depositors; (e) statement to the effect that the application has been admitted by the Tribunal after considering the matters stated under subsection (4) of section 245 and these rules and it is satisfied that the application may be admitted; (f) date and time of the hearing of the said application; (g) time within which any representation may be filed with the Tribunal on the application; (h) the details of the admission of the application and the date by which the form of opt out has to be completed and sent as per Form NCLT-1 and shall be accompanied with such documents as are mentioned in Annexure-B, and such other particulars as the"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "245",
+          "252"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "1",
+            "deadline_text": "within seven days",
+            "amount": "seven",
+            "unit": "day",
+            "basis": "of admission of the\nApplication by the Tribunal at least once in a vernacular\nne"
+          },
+          {
+            "sub_rule_no": "4",
+            "deadline_text": "within thirty days",
+            "amount": "thirty",
+            "unit": "day",
+            "basis": "from the date of the\norder;"
+          }
+        ],
+        "form_references": [
+          "NO",
+          "OF",
+          "NCLT-1"
+        ],
+        "compliance_signals": [
+          "shall be issued by the Tribunal as per Form No. NCLT-13 to all the",
+          "Provided that such notice shall also be placed on the websites of the",
+          "shall be considered as the date of serving the public notice to all the",
+          "(3) The public notice shall, inter alia, contain the following-",
+          "Form NCLT-1 and shall be accompanied with such documents as",
+          "notice under this rule shall be borne by the applicant and shall be",
+          "(2) A copy of the appeal or application, shall be served on the Registrar",
+          "company in the register of companies, the order shall direct that-",
+          "(a) the appellant or applicant shall deliver a certified copy to the",
+          "(d) the company shall file pending financial statements and",
+          "proviso to sub-section (1) of section 252 shall be in Form No. NCLT 9"
+        ],
+        "provisos": [
+          "Provided that such notice shall also be placed on the websites of the Tribunal and the Ministry of Corporate Affairs, the concerned Registrar of Companies and in respect of a listed company on the website of the concerned stock exchange where the company has any of its securities listed, until the application is disposed of by the Tribunal. (2) The date of issue of the newspaper in which such notice appears shall be considered as the date of serving the public notice to all the members of the class. (3) The public notice shall, inter alia, contain the following- (a) name of the lead applicant; (b) brief particulars of the grounds of application; (c) relief sought by such application; (d) statement to the effect that application has been made by the requisite number of members/depositors; (e) statement to the effect that the application has been admitted by the Tribunal after considering the matters stated under subsection (4) of section 245 and these rules and it is satisfied that the application may be admitted; (f) date and time of the hearing of the said application; (g) time within which any representation may be filed with the Tribunal on the application; (h) the details of the admission of the application and the date by which the form of opt out has to be completed and sent as per Form NCLT-1 and shall be accompanied with such documents as are mentioned in Annexure-B, and such other particulars as the"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "245_CA_1",
+          "activity_title": "Company — Comply with Tribunal Order from Class Action — Upon passing of order",
+          "obligation_text": "Any company which fails to comply with an order passed by the Tribunal under this section shall be punishable with fine which shall not be less than five lakh rupees but which may extend to twenty-fiv",
+          "plain_language_summary": "If the National Company Law Tribunal (NCLT) passes an order in a class action lawsuit, the company is legally bound to comply with it. Failure to comp",
+          "specific_actions": [
+            "1. Receive and review the order passed by the Tribunal in the class action suit.",
+            "2. Immediately take all necessary steps to implement the directions contained in the order.",
+            "3. Document all actions taken to comply with the order."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "245",
+          "_broken": false
+        },
+        {
+          "activity_id": "252_CA_1",
+          "activity_title": "Company — File Tribunal Order for Name Restoration with Registrar — Within 30 days",
+          "obligation_text": "A copy of the order passed by the Tribunal shall be filed by the company with the Registrar within thirty days from the date of the order and on receipt of the order, the Registrar shall cause the nam",
+          "plain_language_summary": "If the Tribunal orders the restoration of a company's name that was struck off, the company must file a copy of that order with the Registrar of Compa",
+          "specific_actions": [
+            "1. Obtain a certified copy of the restoration order from the Tribunal.",
+            "2. Note the date of the order to calculate the 30-day deadline.",
+            "3. File the certified copy of the order with the Registrar of Companies within the 30-day period."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "252",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "248_CA_1",
+        "248_CA_2",
+        "263_CA_1",
+        "247_CA_1",
+        "256_CA_1"
+      ],
+      "_sections_used": [
+        "245",
+        "252"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "88",
+      "rule_title": "Reference to the Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Any reference to the Tribunal by the\nRegistrar of Companies under section 441 of the Act, or any reference\nto the Tribunal by the Central Government under proviso to subsection (5) of section 140, 221, sub-section (2) of section 224, subsection (5) of section 224, sub-section (2) of section 241 of the Act, or\nreference under sub-section (2) of section 75 or any complaint by any\nperson under sub-section (1) of section 222, or any reference by a\ncompany under clause (c) of sub-section (4) of section 22A of the\nSecurities Contracts (Regulations) Act, 1956 shall be made by way of a\npetition or application in Form No. NCLT- 9 in Annexure-A and shall\nbe accompanied by documents mentioned in Annexure-B.\nPART IX\nCAUSE LIST"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "441",
+          "140",
+          "224",
+          "241",
+          "75",
+          "222",
+          "22A"
+        ],
+        "form_references": [
+          "NO"
+        ],
+        "compliance_signals": [
+          "Securities Contracts (Regulations) Act, 1956 shall be made by way of a",
+          "petition or application in Form No. NCLT- 9 in Annexure-A and shall"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "441_CA_1",
+          "activity_title": "Company/Officer — Apply for Compounding of Offence — To Registrar",
+          "obligation_text": "Every application for the compounding of an offence shall be made to the Registrar who shall forward the same, together with his comments thereon, to the Tribunal or the Regional Director or any offic",
+          "plain_language_summary": "To compound an offence (settle it by paying a sum of money), an application must be made to the Registrar of Companies. The Registrar will then forwar",
+          "specific_actions": [
+            "1. Identify an offence punishable with a fine only that is eligible for compounding.",
+            "2. Prepare an application for compounding the offence.",
+            "3. Submit the application to the Registrar of Companies."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "441_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "441",
+          "_broken": false
+        },
+        {
+          "activity_id": "441_CA_2",
+          "activity_title": "Company — Intimate Compounding of Offence to Registrar — Within 7 days",
+          "obligation_text": "Where any offence is compounded under this section, whether before or after the institution of any prosecution, an intimation thereof shall be given by the company to the Registrar within seven days f",
+          "plain_language_summary": "After an offence has been successfully compounded, the company must inform the Registrar of Companies about it. This intimation must be given within s",
+          "specific_actions": [
+            "1. Note the date on which the offence was compounded.",
+            "2. Prepare an intimation letter or form for the Registrar.",
+            "3. File the intimation with the Registrar of Companies within the 7-day deadline."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "441_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "441",
+          "_broken": false
+        },
+        {
+          "activity_id": "441_CA_3",
+          "activity_title": "Officer/Employee — Comply with Compounding Order to File Documents — Within specified time",
+          "obligation_text": "Any officer or other employee of the company who fails to comply with any order made by the Tribunal or the Regional Director or any officer authorised by the Central Government under sub-section (4) ",
+          "plain_language_summary": "If the NCLT or Regional Director, as part of a compounding order, directs an officer or employee to file a specific document, that person must comply ",
+          "specific_actions": [
+            "1. Receive the compounding order which includes a direction to file a return, account, or document.",
+            "2. Identify the specific document and the deadline mentioned in the order.",
+            "3. File the required document with the Registrar within the specified timeframe."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "441",
+          "_broken": false
+        },
+        {
+          "activity_id": "140_CA_1",
+          "activity_title": "Company — Give reasonable opportunity of being heard to auditor before removal",
+          "obligation_text": "Provided that before taking any action under this sub-section, the auditor concerned shall be given a reasonable opportunity of being heard.",
+          "plain_language_summary": "Before a company can take any action to remove an auditor before their term expires, it must provide the auditor with a reasonable chance to present t",
+          "specific_actions": [
+            "1. Issue a formal notice to the auditor outlining the proposed action for their removal.",
+            "2. Schedule a hearing or allow for a written representation from the auditor.",
+            "3. Document that the opportunity to be heard was provided to the auditor."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "140",
+          "_broken": false
+        },
+        {
+          "activity_id": "140_CA_2",
+          "activity_title": "Auditor — File resignation statement with Company and Registrar — Within 30 days of resignation",
+          "obligation_text": "The auditor who has resigned from the company shall file within a period of thirty days from the date of resignation, a statement in the prescribed form with the company and the Registrar, and in case",
+          "plain_language_summary": "An auditor who resigns from a company must file a statement explaining the reasons for their resignation. This statement must be filed with both the c",
+          "specific_actions": [
+            "1. Draft a statement in the prescribed form (Form ADT-3) detailing the reasons for resignation.",
+            "2. File the statement with the company from which the resignation is effective.",
+            "3. File the same statement with the Registrar of Companies within the 30-day deadline."
+          ],
+          "obligated_party": "auditor",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "140",
+          "_broken": false
+        },
+        {
+          "activity_id": "140_CA_3",
+          "activity_title": "Company — Send copy of special notice to retiring auditor — Forthwith",
+          "obligation_text": "On receipt of notice of such a resolution, the company shall forthwith send a copy thereof to the retiring auditor.",
+          "plain_language_summary": "When a company receives a special notice for a resolution to appoint a new auditor or to not re-appoint the retiring one, it must immediately send a c",
+          "specific_actions": [
+            "1. Receive a special notice from a member regarding an auditor change.",
+            "2. Immediately prepare a copy of this notice.",
+            "3. Send the copy to the retiring auditor without delay."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "140",
+          "_broken": false
+        },
+        {
+          "activity_id": "140_CA_4",
+          "activity_title": "Company — Notify members of auditor's representation — In AGM notice",
+          "obligation_text": "Where notice is given of such a resolution and the retiring auditor makes with respect thereto representation in writing to the company (not exceeding a reasonable length) and requests its notificatio",
+          "plain_language_summary": "If a retiring auditor submits a written representation regarding their proposed removal or non-reappointment, the company must inform its members. The",
+          "specific_actions": [
+            "1. Receive a written representation from the retiring auditor.",
+            "2. If received in time, include a statement in the notice of the general meeting that a representation has been received from the auditor.",
+            "3. Proceed to send the notice to all members."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "140_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "140",
+          "_broken": false
+        },
+        {
+          "activity_id": "140_CA_5",
+          "activity_title": "Company — Send copy of auditor's representation to members — Before or after receipt",
+          "obligation_text": "send a copy of the representation to every member of the company to whom notice of the meeting is sent, whether before or after the receipt of the representation by the company, and if a copy of the r",
+          "plain_language_summary": "If a retiring auditor provides a written representation, the company must send a copy of it to every member who receives the meeting notice. This must",
+          "specific_actions": [
+            "1. Receive the written representation from the retiring auditor.",
+            "2. Circulate a copy of this representation to every member entitled to receive the meeting notice.",
+            "3. If unable to send the copy, prepare for the auditor's potential request to have it read aloud at the meeting."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "140_CA_3"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "140",
+          "_broken": false
+        },
+        {
+          "activity_id": "140_CA_6",
+          "activity_title": "Company — File auditor's representation with Registrar — If not sent to members",
+          "obligation_text": "Provided that if a copy of representation is not sent as aforesaid, a copy thereof shall be filed with the Registrar:",
+          "plain_language_summary": "If the company fails to send the retiring auditor's written representation to its members (for instance, because it was received too late), the compan",
+          "specific_actions": [
+            "1. Determine that the auditor's representation was not sent to members.",
+            "2. Prepare a copy of the representation for filing.",
+            "3. File the copy with the Registrar of Companies."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "140_CA_5"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "140",
+          "_broken": false
+        },
+        {
+          "activity_id": "224_CA_1",
+          "activity_title": "Company Officers & Employees — Assist Central Government in Prosecution — On initiation of prosecution",
+          "obligation_text": "it shall be the duty of all officers and other employees of the company or body corporate to give the Central Government the necessary assistance in connection with the prosecution.",
+          "plain_language_summary": "If the Central Government decides to prosecute a person based on an inspector's report finding criminal liability, it is the duty of all officers and ",
+          "specific_actions": [
+            "1. Await notification from the Central Government regarding the initiation of prosecution.",
+            "2. Identify the officers and employees required to assist.",
+            "3. Provide all documents, information, and support requested by the Central Government for the prosecution."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "223_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "224",
+          "_broken": false
+        },
+        {
+          "activity_id": "224_CA_2",
+          "activity_title": "Company — Indemnify Central Government for Legal Costs — When proceedings are brought in public interest",
+          "obligation_text": "The Central Government, shall be indemnified by such company or body corporate against any costs or expenses incurred by it in, or in connection with, any proceedings brought by virtue of subsection (",
+          "plain_language_summary": "If the Central Government, based on an inspector's report, initiates legal proceedings in the public interest on behalf of a company to recover damage",
+          "specific_actions": [
+            "1. Receive a demand from the Central Government for reimbursement of legal costs and expenses.",
+            "2. Verify the costs incurred in connection with proceedings brought under sub-section (3).",
+            "3. Make payment to the Central Government to cover the full amount of the incurred costs."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "223_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "224",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "223_CA_1",
+        "223_CA_2",
+        "223_CA_3",
+        "147_CA_1",
+        "147_CA_2",
+        "219_CA_1",
+        "226_CA_1",
+        "237_CA_1",
+        "237_CA_2",
+        "225_CA_1",
+        "234_CA_1",
+        "66_CA_1",
+        "66_CA_2",
+        "66_CA_3",
+        "235_CA_1",
+        "235_CA_2",
+        "235_CA_3",
+        "235_CA_4",
+        "235_CA_5",
+        "235_CA_6",
+        "235_CA_7",
+        "351_CA_1",
+        "220_CA_1",
+        "236_CA_1",
+        "236_CA_2",
+        "236_CA_3",
+        "236_CA_4",
+        "236_CA_5"
+      ],
+      "_sections_used": [
+        "441",
+        "140",
+        "224",
+        "241",
+        "75",
+        "222",
+        "22A"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "89",
+      "rule_title": "Preparation and publication of daily cause list",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The\nRegistry shall prepare and publish on the notice board of the Registry\nbefore the closing of working hours on each working day the cause list\nfor the next working day and subject to the directions of the President,\nlisting of cases in the daily cause list shall be in the following order of\npriority, unless otherwise ordered by the concerned Bench; namely;-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "cases for pronouncement of orders;"
+            },
+            {
+              "clause_no": "b",
+              "text": "cases for clarification;"
+            },
+            {
+              "clause_no": "c",
+              "text": "cases for admission;"
+            },
+            {
+              "clause_no": "d",
+              "text": "cases for orders or directions;"
+            },
+            {
+              "clause_no": "e",
+              "text": "part-heard cases, latest part-heard having precedence; and"
+            },
+            {
+              "clause_no": "f",
+              "text": "cases posted as per numerical order or as directed by the\nBench;"
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "The title of the daily cause list shall consist of the number of the\nappeal or petition, the day, date and time of the court sitting, court hall\nnumber and the coram indicating the names of the President, Judicial\nMember and Technical Member constituting the Bench."
+        },
+        {
+          "subsection_no": "3",
+          "text": "Against the number of each case listed in the daily cause list, the\nfollowing shall be shown, namely;-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "names of the legal practitioners appearing for both sides and\nsetting out in brackets the rank of the parties whom they\nrepresent;"
+            },
+            {
+              "clause_no": "b",
+              "text": "names of the parties, if unrepresented, with their ranks in\nbrackets."
+            }
+          ]
+        },
+        {
+          "subsection_no": "4",
+          "text": "The objections and special directions, if any, of the Registry shall be\nbriefly indicated in the daily cause list in remarks column, whenever\ncompliance is required."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "Registry shall prepare and publish on the notice board of the Registry",
+          "listing of cases in the daily cause list shall be in the following order of",
+          "(2) The title of the daily cause list shall consist of the number of the",
+          "following shall be shown, namely;-",
+          "(4) The objections and special directions, if any, of the Registry shall be"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "90",
+      "rule_title": "Carry forward of cause list and adjournment of cases on account of non-sitting of a Bench",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "If by reason of declaration of\nholiday or for any other unforeseen reason, the Bench does not\nfunction for the day, the daily cause list for that day shall, unless\notherwise directed, be treated as the daily cause list for the next\nworking day in addition to the cases already posted for that day."
+        },
+        {
+          "subsection_no": "2",
+          "text": "When the sitting of a particular Bench is cancelled for the reason of\ninability of a Member of the Bench, the Registrar shall, unless\notherwise directed, adjourn the cases posted before that Bench to a\nconvenient date and the adjournment or posting or directions shall be\nnotified on the notice board of the Registry.\nPART X\nRECORD OF PROCEEDINGS"
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "function for the day, the daily cause list for that day shall, unless",
+          "inability of a Member of the Bench, the Registrar shall, unless",
+          "convenient date and the adjournment or posting or directions shall be"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "91",
+      "rule_title": "Diaries",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Diaries shall be kept by the clerk-in-charge in such\nform as may be specified in each appeal or petition or application and\nthey shall be written legibly."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The diary in the main file shall contain a concise history of the\nappeal or petition or application, the substance of the order passed\nthereon and in execution proceedings, it shall contain a complete\nrecord of all proceedings in execution of order or direction or rule and\nshall be checked by the Deputy Registrar and initialed once in a\nfortnight."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "AS"
+        ],
+        "compliance_signals": [
+          "(1) Diaries shall be kept by the clerk-in-charge in such",
+          "they shall be written legibly.",
+          "(2) The diary in the main file shall contain a concise history of the",
+          "thereon and in execution proceedings, it shall contain a complete",
+          "shall be checked by the Deputy Registrar and initialed once in a"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "92",
+      "rule_title": "Order sheet",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The Court Master of the Bench shall maintain\norder sheet in every proceedings and shall contain all orders passed\nby the Tribunal from time to time."
+        },
+        {
+          "subsection_no": "2",
+          "text": "All orders passed by the Tribunal shall be in English and the same\nshall be signed by the Members of the Tribunal constituting the Bench:\nProvided that the routine orders, such as call for of the records, put up\nwith records, adjourned and any other order as may be directed by the\nMember of the Tribunal shall be signed by the Court Master of the\nBench."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The order sheet shall also contain the reference number of the\nappeal or petition or application, date of order and all incidental\ndetails including short cause title thereof."
+        }
+      ],
+      "provisos": [
+        "Provided that the routine orders, such as call for of the records, put up with records, adjourned and any other order as may be directed by the Member of the Tribunal shall be signed by the Court Master of the Bench. (3) The order sheet shall also contain the reference number of the appeal or petition or application, date of order and all incidental details including short cause title thereof."
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "(1) The Court Master of the Bench shall maintain",
+          "order sheet in every proceedings and shall contain all orders passed",
+          "(2) All orders passed by the Tribunal shall be in English and the same",
+          "shall be signed by the Members of the Tribunal constituting the Bench:",
+          "Member of the Tribunal shall be signed by the Court Master of the",
+          "(3) The order sheet shall also contain the reference number of the"
+        ],
+        "provisos": [
+          "Provided that the routine orders, such as call for of the records, put up with records, adjourned and any other order as may be directed by the Member of the Tribunal shall be signed by the Court Master of the Bench. (3) The order sheet shall also contain the reference number of the appeal or petition or application, date of order and all incidental details including short cause title thereof."
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    }
+  ]
+}

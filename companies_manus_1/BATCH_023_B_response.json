@@ -1,0 +1,59 @@
+{
+  "batch_id": "BATCH_023_B",
+  "batch_no": "23.2",
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "138",
+      "compliance_activities": [
+        {
+          "activity_id": "138_CA_1",
+          "activity_title": "Board — Appoint Internal Auditor — For prescribed classes of companies",
+          "action_type": "shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as may be decided by the Board to conduct internal audit of the functions and activities of the company.",
+          "compliance_type": "one_time",
+          "obligated_party": "board",
+          "applicable_to": "Such class or classes of companies as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Company meeting prescribed criteria in preceding financial year",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Such class or classes of companies as may be prescribed shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as may be decided by the Board to conduct internal audit of the functions and activities of the company.",
+          "plain_language_summary": "Certain classes of companies, as specified by the rules, must appoint an internal auditor to review the company's functions and activities. The Board of Directors is responsible for this appointment and can choose a chartered accountant, a cost accountant, or another professional they deem suitable for the role. [1, 2, 3]",
+          "specific_actions": [
+            "1. Determine if the company falls into a class requiring an internal auditor based on the criteria in the Companies (Accounts) Rules, 2014. [1, 10]",
+            "2. The Board must identify and decide on a qualified individual (Chartered Accountant, Cost Accountant, or other professional) to be the internal auditor. [2, 5]",
+            "3. Formally appoint the internal auditor in a Board meeting.",
+            "4. The Audit Committee or the Board, in consultation with the appointed auditor, must then formulate the scope, frequency, and methodology of the audit. [3, 9]"
+          ],
+          "dependency_explanation": "REQUIRES: The company must meet the specific thresholds for turnover, paid-up capital, loans, or deposits as defined in the rules for the preceding financial year. [1] ENABLES: The conduct of internal audits as per the defined scope and frequency."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "138_UE_1",
+          "trigger": "Company meets prescribed thresholds for internal audit",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "Such class or classes of companies as may be prescribed",
+          "linked_activity_id": "138_CA_1",
+          "response_window": "within six months of commencement of such section"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

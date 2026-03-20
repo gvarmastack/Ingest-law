@@ -1,0 +1,113 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R84",
+  "rule_no": "84",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "352",
+    "469"
+  ],
+  "total_candidates": 5,
+  "rule": {
+    "rule_no": "84",
+    "rule_title": "Company Liquidator’s Dividend Account",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(None) The Company\nLiquidator shall also open a separate dividend account for the\ncompany under liquidation with the sanction of the Tribunal, in any\nscheduled bank, under the name ‘the Dividend Account of…………..\n(name of the company) in liquidation‘ into which account he shall,\nupon a declaration of dividend being made in the winding up of the\ncompany, deposit by transfer from special bank account, the total\namount of the dividend payable upon such declaration and there shall\nbe a separate such account in respect of each declaration of dividend\nand all payments of dividend shall be made from the said Company\nLiquidator’s dividend account and any unpaid balance in the said\naccount shall be transferred to the Company Liquidation Dividend and\nUndistributed Assets Account referred to in sub-section (1) of section\n352, and all payments of dividends shall be made by cheques or\nthrough Electronic Clearing System drawn against the said account.",
+    "compliance_signals": [
+      "Liquidator shall also open a separate dividend account for the",
+      "(name of the company) in liquidation‘ into which account he shall,",
+      "amount of the dividend payable upon such declaration and there shall",
+      "and all payments of dividend shall be made from the said Company",
+      "account shall be transferred to the Company Liquidation Dividend and",
+      "352, and all payments of dividends shall be made by cheques or"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "352_CA_1",
+      "action_type": "shall forthwith deposit the said money into a separate special account to be known as the Company Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+      "obligated_party": "liquidator",
+      "applicable_to": "the liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "forthwith",
+      "deadline_days": 0,
+      "form_reference": null,
+      "obligation_text": "the liquidator shall forthwith deposit the said money into a separate special account to be known as the\nCompany Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+      "depends_on": [],
+      "enables": [
+        "352_CA_3"
+      ]
+    },
+    {
+      "activity_id": "352_CA_2",
+      "action_type": "shall, on the dissolution of the company, pay into the Company Liquidation Dividend and Undistributed Assets Account any money representing unpaid dividends or undistributed assets in his hands at the",
+      "obligated_party": "liquidator",
+      "applicable_to": "The liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "on the dissolution of the company",
+      "deadline_days": 0,
+      "form_reference": null,
+      "obligation_text": "The liquidator shall, on the dissolution of the company, pay into the Company Liquidation\nDividend and Undistributed Assets Account any money representing unpaid dividends or undistributed\nassets in his hands at the date of dissolution.",
+      "depends_on": [],
+      "enables": [
+        "352_CA_3"
+      ]
+    },
+    {
+      "activity_id": "352_CA_3",
+      "action_type": "shall, when making any payment referred to in sub-sections (1) and (2), furnish to the Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in such payment, th",
+      "obligated_party": "liquidator",
+      "applicable_to": "The liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "when making any payment referred to in sub-sections (1) and (2)",
+      "deadline_days": 0,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The liquidator shall, when making any payment referred to in sub-sections (1) and (2), furnish to\nthe Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in such\npayment, the nature of the sums, the names and",
+      "depends_on": [
+        "352_CA_1",
+        "352_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "352_CA_4",
+      "action_type": "shall, when filing a statement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable under sub-sections (1) and (2) of this section during the six months preceding",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "within fourteen days of the date of filing the said statement",
+      "deadline_days": 14,
+      "form_reference": null,
+      "obligation_text": "Where a company is being wound up voluntarily, the Company Liquidator shall, when filing a\nstatement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable\nunder sub-sections (1) and (2) of this section during the ",
+      "depends_on": [
+        "348_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1450
+}

@@ -1,0 +1,74 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R26",
+  "rule_no": "26",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "94_CA_2",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": "Rule 26 creates a new obligation on the company to furnish copies of general meeting minutes to a member upon request. This specific obligation does not exist in any of the provided candidate activities, which relate to maintaining registers, filing returns, or calling meetings. The closest candidate, 94_CA_2, is about inspection, not furnishing copies. Therefore, this is a new, rules-only activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Furnish Copy of General Meeting Minutes to Member — Upon Request",
+    "action_type": "shall be entitled to be furnished, within seven working days after he has made a request in that behalf to the company, with a copy of any minutes of any general meeting",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any member",
+    "deadline_text": "within seven working days after he has made a request",
+    "deadline_days": 7,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of member's request",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A member makes a request to the company for a copy of the minutes of any general meeting.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "118"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A member must first make a request to the company. The existence of minutes from a general meeting (an outcome of Section 118 compliance) is a prerequisite. ENABLES: This action fulfills the member's right to receive a copy of the minutes.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "A member who has made a request for provision of soft copy in respect of minutes of any previous general meetings held during a period immediately preceding three financial years shall be entitled to be furnished, with the same free of cost."
+    ],
+    "obligation_text": "Any member shall be entitled to be furnished, within seven working days after he has made a request in that behalf to the company, with a copy of any minutes of any general meeting, on payment of such sum as may be specified in the articles of association of the company, but not exceeding a sum of ten rupees for each page or part of any page.",
+    "plain_language_summary": "Upon a member's request, the company must provide a copy of the minutes of any general meeting within seven working days. The company can charge a fee as per its articles, not exceeding ten rupees per page. However, if a member requests a soft copy of minutes from the last three financial years, it must be provided free of cost.",
+    "specific_actions": [
+      "1. Receive and acknowledge the request from the member for a copy of general meeting minutes.",
+      "2. Determine if the request is for a hard copy or a soft copy and if it falls within the last three financial years.",
+      "3. If a fee is applicable (for hard copies), calculate the fee based on the number of pages (not exceeding Rs. 10 per page) and inform the member.",
+      "4. Upon receipt of payment (if applicable), furnish the copy of the minutes to the member.",
+      "5. Ensure the copy is furnished within seven working days from the date of the initial request."
+    ],
+    "source": "rules",
+    "source_rule": "26",
+    "source_document": "The Companies (Management and Administration) Rules, 2014",
+    "authorising_section": "118",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

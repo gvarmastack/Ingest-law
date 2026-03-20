@@ -1,0 +1,55 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R12",
+  "rule_no": "12",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_14",
+    "activity_title": "Petitioner — File and Serve Affidavit in Reply — Not less than 7 days before hearing",
+    "action_type": "shall be filed not less than seven days before the day fixed for the hearing of the petition, and a copy of the affidavit in reply shall be served on the day of the filing thereof on the person by whom the affidavit in objection was filed or his authorised representative",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A petitioner responding to an affidavit in objection to a winding up petition.",
+    "deadline_text": "not less than seven days before the day fixed for the hearing of the petition",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "date of hearing of the petition",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Filing of an affidavit in objection to a winding up petition",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An affidavit in objection to the winding up petition must have been filed. ENABLES: This filing allows the petitioner's reply to be considered at the hearing of the petition.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An affidavit in reply to the affidavit in objection to the petition shall be filed not less than seven days before the day fixed for the hearing of the petition, and a copy of the affidavit in reply shall be served on the day of the filing thereof on the person by whom the affidavit in objection was filed or his authorised representative.",
+    "plain_language_summary": "If someone files an objection to your winding up petition, you must file an affidavit in reply at least 7 days before the court hearing. You must also serve a copy of your reply to the person who filed the objection on the same day you file it.",
+    "specific_actions": [
+      "1. Draft the affidavit in reply to the affidavit in objection.",
+      "2. File the affidavit in reply with the Tribunal not less than seven days before the scheduled hearing date.",
+      "3. On the same day of filing, serve a copy of the affidavit in reply to the person who filed the objection (or their authorised representative)."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If someone files an objection to your winding up petition, you must file an affidavit in reply at least 7 days before the court hearing. You must also serve a copy of your reply to the person who filed the objection on the same day you file it."
+}

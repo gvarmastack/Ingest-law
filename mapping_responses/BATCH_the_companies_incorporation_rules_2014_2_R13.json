@@ -1,0 +1,82 @@
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R13",
+  "rule_no": "13",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the contents of the memorandum (4_CA_*), articles (5_CA_*), filing for incorporation (7_CA_*), or specific OPC requirements (3_CA_*). Rule 13 does not operationalize any of these. Instead, it creates a new, distinct obligation regarding the specific procedure for how the memorandum and articles must be signed by subscribers and attested by witnesses, which is not covered by any existing candidate.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_7_(R2_1",
+    "activity_title": "Subscriber — Sign Memorandum and Articles of Association — Before filing for incorporation",
+    "action_type": "shall be signed by each subscriber to the memorandum, who shall add his name, address, description and occupation, if any, in the presence of at least one witness",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "Each subscriber to the memorandum of association of a company.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": "Prior to incorporation filing",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Formation of a new company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "7"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The memorandum and articles must be prepared as per the Act. ENABLES: Proper signing and attestation of the memorandum and articles is a prerequisite for filing incorporation documents with the Registrar under Section 7.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that in either case, the person so authorized shall not, at the same time, be a subscriber to the memorandum and articles of Association.",
+      "Where subscriber to the memorandum is a foreign national residing outside India- (a) in a country in any part of the Commonwealth, his signatures and address on the memorandum and articles of association and proof of identity shall be notarized by a Notary (Public) in that part of the Commonwealth.",
+      "(b) in a country which is a party to the Hague Apostille Convention, 1961, his signatures and address on the memorandum and articles of association and proof of identity shall be notarized before the Notary (Public) of the country of his origin and be duly apostillised in accordance with the said Hague Convention.",
+      "(c) in a country outside the Commonwealth and which is not a party to the Hague Apostille Convention, 1961, his signatures and address on the memorandum and articles of association and proof of identity, shall be notarized before the Notary (Public) of such country and the certificate of the Notary (Public) shall be authenticated by a Diplomatic or Consular Officer empowered in this behalf under section 3 of the Diplomatic and Consular Officers (Oaths and Fees) Act, 1948 (40 of 1948) or, where there is no such officer by any of the officials mentioned in section 6 of the Commissioners of Oaths Act, 1889 (52 and 53 Vic.C.10), or in any Act amending the same;",
+      "(d) visited in India and intended to incorporate a company, in such case the incorporation shall be allowed if, he/she is having a valid Business Visa."
+    ],
+    "obligation_text": "The memorandum and articles of association of the company shall be signed by each subscriber to the memorandum, who shall add his name, address, description and occupation, if any, in the presence of at least one witness who shall attest the signature and shall likewise sign and add his name, address, description and occupation, if any and the witness shall state that “I witness to subscriber/subscriber(s), who has/have subscribed and signed in my presence (date and place to be given); further I have verified his or their Identity Details (ID) for their identification and satisfied myself of his/her/their identification particulars as filled in”.",
+    "plain_language_summary": "Each subscriber to a company's memorandum and articles must sign the documents, adding their name, address, and occupation. This must be done in front of at least one witness, who must also sign and add their details, and provide a specific declaration verifying the subscriber's identity. Special procedures apply for illiterate subscribers, corporate subscribers, and foreign nationals.",
+    "specific_actions": [
+      "1. Each subscriber must sign the memorandum and articles of association.",
+      "2. Each subscriber must add their name, address, description, and occupation next to their signature.",
+      "3. The signing must occur in the presence of at least one witness.",
+      "4. The witness must attest the signature by signing and adding their own name, address, description, and occupation.",
+      "5. The witness must include a specific declaration stating they witnessed the signature and verified the subscriber's identity.",
+      "6. If a subscriber is illiterate, they must affix their thumb impression, which must be properly described by the person writing for them.",
+      "7. If a subscriber is a corporate body or LLP, an authorized person must sign on its behalf.",
+      "8. If a subscriber is a foreign national, follow the specific notarization or apostille requirements based on their country of residence."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "7",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Each subscriber to a company's memorandum and articles must sign the documents, adding their name, address, and occupation. This must be done in front of at least one witness, who must also sign and add their details, and provide a specific declaration verifying the subscriber's identity. Special procedures apply for illiterate subscribers, corporate subscribers, and foreign nationals."
+}

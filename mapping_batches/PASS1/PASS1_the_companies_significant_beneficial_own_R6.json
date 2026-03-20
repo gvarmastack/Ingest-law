@@ -1,0 +1,54 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_significant_beneficial_own_R6",
+  "rule_no": "6",
+  "document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+  "pool_source": "authorising_sections",
+  "rule_party": "mixed",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "6",
+    "rule_title": "Notice seeking information about significant beneficial owners",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Significant Beneficial Owners) Rules, 2018",
+    "authorising_sections": [
+      "90",
+      "469",
+      "2"
+    ],
+    "rule_text_summary": "(None) A company shall give notice seeking information in accordance with\nunder sub-section (5) of section 90, in Form No. BEN-4.\n[7. Application to the Tribunal.- The reporting company shall apply\nto the Tribunal, –\n  (i) where any person fails to give the information required by the\nnotice in Form No. BEN-4, within the time specified therein; or\n  (ii) where the information given is not satisfactory,\nin accordance with sub-section (7) of section 90, for order\ndirecting that the shares in question be subject to restrictions,\nincluding –\n  (a) restrictions on the transfer of interest attached to the\nshares in question;\n  (b) suspension of the right to receive dividend or any other\ndistribution in relation to the shares in question;\n  (c) suspension of voting rights in relation to the shares in\nquestion;\n  (d) any other restriction on all or any of the rights attached\nwith the shares in question.",
+    "compliance_signals": [
+      "A company shall give notice seeking information in accordance with",
+      "[7. Application to the Tribunal.- The reporting company shall apply"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    },
+    {
+      "activity_id": "2_CA_1",
+      "action_type": "shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause",
+      "obligated_party": "company",
+      "applicable_to": "a company or body corporate, existing on the commencement of this Act,",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of two years from such commencement",
+      "form_reference": null,
+      "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions "
+    }
+  ]
+}

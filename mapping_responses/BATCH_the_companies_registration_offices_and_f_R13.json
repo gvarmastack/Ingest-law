@@ -1,0 +1,56 @@
+{
+  "batch_id": "the_companies_registration_offices_and_f_R13",
+  "rule_no": "13",
+  "document": "The Companies (Registration Offices and Fees) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(OF_2",
+    "activity_title": "Company — Pay Fees for Filing Documents — At the time of filing",
+    "action_type": "shall be paid by means of credit card; or internet banking; or remittance at the counter of the authorised banks or any other mode as approved by the Central Government",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any party filing an application, form, return or any other document under the Act or Rules",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Filing of any document",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Filing any application, form, return or any other document.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision to file an application, form, return, or other document with the Registrar. ENABLES: Successful completion of the filing process for that document.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The fees, charges or other sums payable for filing any application, form, return or any other document in pursuance of the Act or any rule made thereunder shall be paid by means of credit card; or internet banking; or remittance at the counter of the authorised banks or any other mode as approved by the Central Government.",
+    "plain_language_summary": "This rule specifies that any fees or charges due when filing documents under the Companies Act must be paid using one of the approved methods: credit card, internet banking, or payment at an authorized bank counter.",
+    "specific_actions": [
+      "1. Determine the applicable fees, charges, or other sums for the document being filed.",
+      "2. Choose a payment method from the approved options: credit card, internet banking, or bank counter remittance.",
+      "3. Execute the payment for the full amount.",
+      "4. Retain proof of payment for records."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Registration Offices and Fees) Rules, 2014",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "This rule specifies that any fees or charges due when filing documents under the Companies Act must be paid using one of the approved methods: credit card, internet banking, or payment at an authorized bank counter."
+}

@@ -1,0 +1,181 @@
+```json
+{
+  "batch_id": "BATCH_081",
+  "batch_no": 81,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "421",
+      "compliance_activities": [
+        {
+          "activity_id": "421_CA_1",
+          "activity_title": "Aggrieved Person — File Appeal to Appellate Tribunal — Within 45 days of Tribunal order",
+          "action_type": "shall be filed within a period of forty-five days from the date on which a copy of the order of the Tribunal is made available to the person aggrieved and shall be in such form, and accompanied by such fees, as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "Any person aggrieved by an order of the Tribunal",
+          "deadline_text": "within a period of forty-five days",
+          "deadline_days": 45,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Appellate Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "from the date on which a copy of the order of the Tribunal is made available to the person aggrieved",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days from the date aforesaid, but within a further period not exceeding forty-five days, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal within that period."
+          ],
+          "obligation_text": "Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order of the Tribunal is made available to the person aggrieved and shall be in such form, and accompanied by such fees, as may be prescribed:",
+          "plain_language_summary": "Any person who is unhappy with an order from the National Company Law Tribunal (NCLT) must file an appeal with the National Company Law Appellate Tribunal (NCLAT) within 45 days of receiving the order copy. The appeal must be in the prescribed format and include the required fees. The NCLAT has the discretion to accept an appeal filed up to 45 days late if there was a sufficient reason for the delay.",
+          "specific_actions": [
+            "1. Obtain a copy of the order from the Tribunal.",
+            "2. Note the date the order copy is made available, as the 45-day deadline starts from this date.",
+            "3. Prepare the appeal in the prescribed form and gather the necessary fees.",
+            "4. File the appeal with the Appellate Tribunal before the 45-day deadline expires.",
+            "5. If delayed, prepare an application explaining the 'sufficient cause' for the delay to request condonation from the Appellate Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: An order must have been issued by the Tribunal and a copy made available to the aggrieved person. ENABLES: The Appellate Tribunal can review the original order and confirm, modify, or set it aside."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "421_UE_1",
+          "trigger": "Receipt of Tribunal Order Copy",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date on which a copy of the order of the Tribunal is made available to the person aggrieved",
+          "linked_activity_id": "421_CA_1",
+          "response_window": "within a period of forty-five days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "422",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "424",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "425",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "426",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "427",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "428",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "429",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "430",
+      "compliance_activities": [
+        {
+          "activity_id": "430_CA_1",
+          "activity_title": "All Persons — Prohibition on Approaching Civil Court for NCLT/NCLAT Matters — Ongoing",
+          "action_type": "shall have jurisdiction to entertain any suit or proceeding in respect of any matter which the Tribunal or the Appellate Tribunal is empowered to determine by or under this Act or any other law for the time being in force",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No civil court",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No civil court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which the Tribunal or the Appellate Tribunal is empowered to determine by or under this Act or any other law for the time being in force and no injunction shall be granted by any court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act or any other law for the time being in force, by the Tribunal or the Appellate Tribunal.",
+          "plain_language_summary": "Civil courts are barred from hearing any case or legal action concerning matters that the National Company Law Tribunal (NCLT) or the Appellate Tribunal (NCLAT) are authorized to decide under the Companies Act. Furthermore, no court can issue an injunction to stop any action that the NCLT or NCLAT is empowered to take.",
+          "specific_actions": [
+            "1. Identify if a legal matter falls under the jurisdiction of the NCLT or NCLAT as per the Companies Act.",
+            "2. Refrain from filing any suit or proceeding related to such matters in a civil court.",
+            "3. Understand that any attempt to get an injunction from a civil court against NCLT/NCLAT actions is legally invalid."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "431",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "432",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "437",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

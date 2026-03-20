@@ -1,0 +1,101 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R11_chunk3of3",
+  "rule_no": "11",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "11",
+    "rule_title": "Instrument of transfer",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) An instrument of transfer of securities held in physical form shall\nbe in Form No. SH.4 and every instrument of transfer with the date of\nits execution specified thereon shall be delivered to the company\nwithin sixty days from the date of such execution.\n(2) In the case of a company not having share capital, provisions of\nsub-rule (1) shall apply as if the references therein to securities were\nreferences instead to the interest of the member in the company.\n(3) A company shall not register a transfer of partly paid shares, unless\nthe company has given a notice in Form No. SH.5 to the transferee\nand the transferee has given no objection to the transfer within two\nweeks from the date of receipt of notice.",
+    "compliance_signals": [
+      "(1) An instrument of transfer of securities held in physical form shall",
+      "its execution specified thereon shall be delivered to the company",
+      "sub-rule (1) shall apply as if the references therein to securities were",
+      "(3) A company shall not register a transfer of partly paid shares, unless"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within sixty days",
+        "amount": "sixty",
+        "unit": "day",
+        "basis": "from the date of such execution."
+      }
+    ],
+    "form_references": [
+      "SHALL",
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "71_CA_3",
+      "action_type": "shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where debentures are issued by a company under this section, the company shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend and the"
+    },
+    {
+      "activity_id": "71_CA_4",
+      "action_type": "shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": "before such issue or offer",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No company shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such is"
+    },
+    {
+      "activity_id": "71_CA_5",
+      "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A debenture trustee",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed."
+    },
+    {
+      "activity_id": "71_CA_6",
+      "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": "in accordance with the terms and conditions of their issue",
+      "form_reference": null,
+      "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+```json
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R11",
+  "rule_no": "11",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "56_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 11(1) explicitly states that the instrument of transfer shall be in Form No. SH.4 and must be delivered within sixty days of execution. This directly operationalizes the requirement in Section 56(1) and its corresponding candidate activity 56_CA_1, which states a company shall not register a transfer unless a proper instrument is delivered within sixty days. The rule provides the specific form and reiterates the deadline mentioned in the Act.",
+      "enrichment": {
+        "form_no": "Form No. SH.4",
+        "filing_mode": null,
+        "deadline_days": 60,
+        "deadline_text": "within sixty days from the date of such execution",
+        "deadline_basis": "from the date of execution",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Use Form No. SH.4 for the instrument of transfer of securities held in physical form.",
+          "2. Specify the date of execution on the instrument of transfer.",
+          "3. Deliver the instrument of transfer to the company within sixty days from the date of execution."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Securities held in physical form",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "56_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 11(3) states a company shall not register a transfer of partly paid shares unless it gives notice in Form No. SH.5 to the transferee, who has two weeks to object. This directly operationalizes candidate activity 56_CA_2, which requires the company to give notice as prescribed and for the transferee to have two weeks to object for transfers of partly paid shares. The rule specifies the exact form to be used.",
+      "enrichment": {
+        "form_no": "Form No. SH.5",
+        "filing_mode": null,
+        "deadline_days": 14,
+        "deadline_text": "within two weeks from the date of receipt of notice",
+        "deadline_basis": "from the date of receipt of notice by transferee",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. For a transfer of partly paid shares, the company must give a notice to the transferee in Form No. SH.5.",
+          "2. The company can only register the transfer if the transferee has given no objection within two weeks from the date of receipt of the notice."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Transfer of partly paid shares",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

@@ -1,0 +1,101 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_meetings_of_board_and_its__R14",
+  "rule_no": "14",
+  "document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "total_candidates": 6,
+  "rule": {
+    "rule_no": "14",
+    "rule_title": "Investments of company to be held in its own name",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+    "authorising_sections": [
+      "173",
+      "191",
+      "469"
+    ],
+    "rule_text_summary": "(1) Every\ncompany shall, from the date of its registration, maintain a register in\nForm MBP3 and enter therein, chronologically, the particulars of\n\ninvestments in shares or other securities beneficially held by the\ncompany but which are not held in its own name and the company\nshall also record the reasons for not holding the investments in its\nown name and the relationship or contract under which the\ninvestment is held in the name of any other person.\n(2) The company shall also record whether such investments are held\nin a third party’s name for the time being or otherwise.\n(3) The register shall be maintained at the registered office of the\ncompany. The register shall be preserved permanently and shall be\nkept in the custody of the company secretary of the company or if\nthere is no company secretary, any director or any other officer\nauthorised by the Board for the purpose.\n(4) The entries in the register shall be authenticated by the company\nsecretary of the company or by any other person authorised by the\nBoard for the purpose.",
+    "compliance_signals": [
+      "company shall, from the date of its registration, maintain a register in",
+      "shall also record the reasons for not holding the investments in its",
+      "(2) The company shall also record whether such investments are held",
+      "(3) The register shall be maintained at the registered office of the",
+      "company. The register shall be preserved permanently and shall be",
+      "(4) The entries in the register shall be authenticated by the company"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "MBP"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "173_CA_1",
+      "action_type": "shall hold the first meeting of the Board of Directors within thirty days of the date of its incorporation",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of the date of its incorporation",
+      "form_reference": null,
+      "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors"
+    },
+    {
+      "activity_id": "173_CA_2",
+      "action_type": "hold a minimum number of four meetings of its Board of Directors every year in such a manner that not more than one hundred and twenty days shall intervene between two consecutive meetings of the Board",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": "not more than one hundred and twenty days shall intervene between two consecutive meetings",
+      "form_reference": null,
+      "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors"
+    },
+    {
+      "activity_id": "173_CA_3",
+      "action_type": "shall be called by giving not less than seven days‘ notice in writing to every director at his address registered with the company and such notice shall be sent by hand delivery or by post or by electronic means",
+      "obligated_party": "company",
+      "applicable_to": "A meeting of the Board",
+      "compliance_type": "event_based",
+      "deadline_text": "not less than seven days‘ notice",
+      "form_reference": null,
+      "obligation_text": "A meeting of the Board shall be called by giving not less than seven days‘ notice in writing to\nevery director at his address registered with the company and such notice shall be sent by hand delivery"
+    },
+    {
+      "activity_id": "173_CA_4",
+      "action_type": "shall be deemed to have complied with the provisions of this section if at least one meeting of the Board of Directors has been conducted in each half of a calendar year and the gap between the two meetings is not less than ninety days",
+      "obligated_party": "company",
+      "applicable_to": "A One Person Company, small company and dormant company",
+      "compliance_type": "periodic",
+      "deadline_text": "the gap between the two meetings is not less than ninety days",
+      "form_reference": null,
+      "obligation_text": "A One Person Company, small company and dormant company shall be deemed to have complied\nwith the provisions of this section if at least one meeting of the Board of Directors has been conducted in\neac"
+    },
+    {
+      "activity_id": "191_CA_1",
+      "action_type": "unless particulars as may be prescribed with respect to the payment proposed to be made by such transferee or person, including the amount thereof, have been disclosed to the members of the company and the proposal has been approved by the company in general meeting",
+      "obligated_party": "company",
+      "applicable_to": "No director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No director of a company shall, in connection with— (a) the transfer of the whole or any part of any undertaking or property of the company; or (b) the transfer to any person of all or any of the shar"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

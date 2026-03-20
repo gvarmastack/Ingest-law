@@ -1,0 +1,66 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R15_chunk3of3",
+  "rule_no": "15",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "15",
+    "rule_title": "Notice to Registrar for alteration of share capital",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(None) Where a company alters its share capital in any manner specified in\nsub-section (1) of section 61, or an order is passed by the Government\nincreasing the authorized capital of the company in pursuance of subsection (4) read with sub-section (6) of section 62 or a company\nredeems any redeemable preference shares [or a company not having\nshare capital increases number of its members], the notice of such\nalteration, increase or redemption shall be filed by the company with\nthe Registrar in Form No. SH.7 along with the fee.",
+    "compliance_signals": [
+      "alteration, increase or redemption shall be filed by the company with"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "71_CA_5",
+      "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A debenture trustee",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed."
+    },
+    {
+      "activity_id": "71_CA_6",
+      "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": "in accordance with the terms and conditions of their issue",
+      "form_reference": null,
+      "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue."
+    }
+  ]
+}

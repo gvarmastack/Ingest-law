@@ -1,0 +1,208 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R20_chunk23of48",
+  "rule_no": "20",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 23,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "20",
+    "rule_title": "Prudential norms",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) Every Nidhi shall adhere to the prudential\nnorms for revenue recognition and classification of assets in respect of\nmortgage loans or jewel loans as contained hereunder.\n(2) Income including interest or any other charges on non-performing\nassets shall be recognised only when it is actually realised and any\nsuch income recognised before the asset became non-performing and\nwhich remains unrealised in a year shall be reversed in the profit and\nloss account of the immediately succeeding year.\n  (a) In respect of mortgage loans, the classification of assets and the\nprovisioning required shall be as under:\nNATURE OF ASSET PROVISION REQUIRED\nStandard Asset No provision\nSub-standard Asset 10% of the aggregate outstanding amount\nDoubtful Asset 25% of the aggregate outstanding amount\nLoss Asset 100% of the aggregate outstanding amount\nProvided that a Nidhi may make provision for exceeding the\npercentage specific herein.\n  (b) The estimated realisable value of the collateral security to which a\nNidhi has valid recourse may be reduced from the aggregate\noutstanding amount, if the proceedings for the sale of the mortgaged\nproperty have been initiated in a court of law within the previous two\nyears of the interest, income or instalment remaining unrealised.\n(4) In case of companies which were incorporated on or before\n26-07-2001, such companies shall make provisions in respect of loans\n\ndisbursed and outstanding as on 31-03-2002 for income reversal and\nnon-performing assets as per tabl",
+    "compliance_signals": [
+      "(1) Every Nidhi shall adhere to the prudential",
+      "assets shall be recognised only when it is actually realised and any",
+      "which remains unrealised in a year shall be reversed in the profit and",
+      "provisioning required shall be as under:",
+      "26-07-2001, such companies shall make provisions in respect of loans",
+      "(5) (a) The Notes on the financial statements of a year shall disclose-",
+      "(b) Such disclosure shall continue to be made until the entire amount",
+      "of gold [or silver] or jewellery shall either be recovered or",
+      "shall make provision in the current year’s financial statements to",
+      "(c) no income shall be recognised on such loans outstanding after",
+      "(d) the loan to value ratio shall not exceed 80 per cent."
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within the previous two\nyears",
+        "amount": "the previous two",
+        "unit": "year",
+        "basis": "of the interest, income or instalment remaining unrealised."
+      },
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within three months",
+        "amount": "three",
+        "unit": "month",
+        "basis": "from the due date of repayment;"
+      },
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within the aforesaid period of three months",
+        "amount": "the aforesaid period of three",
+        "unit": "month",
+        "basis": "the company\nshall make provision in the current year’s financial statements to\nt"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that a Nidhi may make provision for exceeding the percentage specific herein. (b) The estimated realisable value of the collateral security to which a Nidhi has valid recourse may be reduced from the aggregate outstanding amount, if the proceedings for the sale of the mortgaged property have been initiated in a court of law within the previous two years of the interest, income or instalment remaining unrealised. (4) In case of companies which were incorporated on or before 26-07-2001, such companies shall make provisions in respect of loans"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "168_CA_2",
+      "action_type": "shall on receipt of such notice take note of the same",
+      "obligated_party": "board",
+      "applicable_to": "the Board",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the Board shall on receipt of such notice take note of the same"
+    },
+    {
+      "activity_id": "168_CA_3",
+      "action_type": "shall also forward a copy of his resignation along with detailed reasons for the resignation to the Registrar within thirty days of resignation in such manner as may be prescribed.",
+      "obligated_party": "director",
+      "applicable_to": "a director",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of resignation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that a director shall also forward a copy of his resignation along with detailed reasons for the resignation to the Registrar within thirty days of resignation in such manner as may be prescr"
+    },
+    {
+      "activity_id": "168_CA_4",
+      "action_type": "shall intimate the Registrar in such manner, within such time and in such form as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such form as may be prescribed",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "the company shall intimate the Registrar in such manner, within such time and in such form as may be prescribed"
+    },
+    {
+      "activity_id": "168_CA_5",
+      "action_type": "shall also place the fact of such resignation in the report of directors laid in the immediately following general meeting by the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "periodic",
+      "deadline_text": "in the immediately following general meeting",
+      "form_reference": null,
+      "obligation_text": "shall also place the fact of such resignation in the report of directors laid in the immediately following general meeting by the company"
+    },
+    {
+      "activity_id": "168_CA_6",
+      "action_type": "shall appoint the required number of directors who shall hold office till the directors are appointed by the company in general meeting.",
+      "obligated_party": "promoter",
+      "applicable_to": "the promoter or, in his absence, the Central Government",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where all the directors of a company resign from their offices, or vacate their offices under section 167, the promoter or, in his absence, the Central Government shall appoint the required number of "
+    },
+    {
+      "activity_id": "169_CA_1",
+      "action_type": "remove a director...after giving him a reasonable opportunity of being heard",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company may, by ordinary resolution, remove a director, not being a director appointed by the Tribunal under section 242, before the expiry of the period of his office after giving him a reasonable "
+    },
+    {
+      "activity_id": "169_CA_2",
+      "action_type": "shall be required of any resolution, to remove a director under this section, or to appoint somebody in place of a director so removed, at the meeting at which he is removed",
+      "obligated_party": "company",
+      "applicable_to": "A special notice",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A special notice shall be required of any resolution, to remove a director under this section, or to appoint somebody in place of a director so removed, at the meeting at which he is removed."
+    },
+    {
+      "activity_id": "169_CA_3",
+      "action_type": "shall forthwith send a copy thereof to the director concerned",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "forthwith",
+      "form_reference": null,
+      "obligation_text": "On receipt of notice of a resolution to remove a director under this section, the company shall forthwith send a copy thereof to the director concerned, and the director, whether or not he is a member"
+    },
+    {
+      "activity_id": "169_CA_4",
+      "action_type": "in any notice of the resolution given to members of the company, state the fact of the representation having been made",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the company shall, if the time permits it to do so,— (a) in any notice of the resolution given to members of the company, state the fact of the representation having been made; and"
+    },
+    {
+      "activity_id": "169_CA_5",
+      "action_type": "send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the representation by the company)",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the company shall, if the time permits it to do so,— (b) send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the "
+    },
+    {
+      "activity_id": "170_CA_1",
+      "action_type": "shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securities held by each of them in the company or its holding, subsidiary, subsidiary of company‘s holding company or associate companies.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securiti"
+    },
+    {
+      "activity_id": "170_CA_2",
+      "action_type": "shall be filed with the Registrar within thirty days from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+      "obligated_party": "company",
+      "applicable_to": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel shall be filed with the Registrar within thirty days from the appointment of "
+    },
+    {
+      "activity_id": "171_CA_1",
+      "action_type": "shall be open for inspection during business hours",
+      "obligated_party": "company",
+      "applicable_to": "The register kept under sub-section (1) of section 170",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "shall be open for inspection during business hours and the members shall have a right to take extracts therefrom and copies thereof, on a request by the members, be provided to them free of cost withi"
+    }
+  ]
+}

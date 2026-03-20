@@ -1,0 +1,58 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R66",
+  "rule_no": "66",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_65",
+    "activity_title": "Individual — Produce Certified Resolution for Corporate Representation — At meeting of creditors or contributories",
+    "action_type": "shall produce to the Company Liquidator or and chairman of the meeting, as the case may be, a copy of the resolution so authorising him",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A person authorised under section 113 to represent a body corporate at any meeting of creditors or contributories",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Company Liquidator or chairman of the meeting",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "physical"
+    },
+    "events": "Representing a body corporate at a meeting of creditors or contributories during winding up.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "113"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A resolution must be passed by the body corporate under Section 113 authorising the person to represent it. ENABLES: This allows the authorised person to vote on behalf of the body corporate at the meeting of creditors or contributories.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "where a person is authorised in the manner provided by section 113 to represent a body corporate at any meeting of creditors or contributories, such person shall produce to the Company Liquidator or and chairman of the meeting, as the case may be, a copy of the resolution so authorising him and such copy must be certified to be a true copy by a director, manager, secretary or other officer of the company duly authorised in that behalf, who shall certify that he is so authorised.",
+    "plain_language_summary": "An individual authorised to represent a company at a meeting of creditors or contributories must present a certified true copy of the authorising board resolution to the Company Liquidator or the meeting's chairman. This copy must be certified by an authorised officer of the company.",
+    "specific_actions": [
+      "1. Obtain a copy of the resolution passed under Section 113 that authorises representation.",
+      "2. Ensure the copy is certified as a true copy by a director, manager, secretary, or other duly authorised officer of the company.",
+      "3. Ensure the certifying officer also certifies their own authority to do so.",
+      "4. Produce the certified copy to the Company Liquidator or the chairman of the meeting of creditors or contributories."
+    ],
+    "source": "rules",
+    "source_rule": "66",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "An individual authorised to represent a company at a meeting of creditors or contributories must present a certified true copy of the authorising board resolution to the Company Liquidator or the meeting's chairman. This copy must be certified by an authorised officer of the company."
+}

@@ -1,0 +1,54 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R96",
+  "rule_no": "96",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — File Audit Certificate and Audited Accounts with Registrar — After audit of accounts",
+    "action_type": "shall file copy of the audit certificate together with a copy of audited accounts with the Registrar of Companies",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator whose accounts have been audited",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Completion of audit of the Company Liquidator's accounts",
+    "authority": "Registrar of Companies",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Audit of the Company Liquidator's accounts is completed",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The auditor must have completed the audit of the Company Liquidator's accounts and forwarded the audit certificate to the Company Liquidator. ENABLES: This filing completes the compliance loop for the audited accounts with the Registrar of Companies.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "the Company Liquidator shall file copy of the audit certificate together with a copy of audited accounts with the Registrar of Companies",
+    "plain_language_summary": "After the audit of the liquidator's accounts is finished, the Company Liquidator must file a copy of the audit certificate and the audited accounts with the Registrar of Companies.",
+    "specific_actions": [
+      "1. Receive a copy of the audit certificate and audited accounts from the auditor.",
+      "2. Prepare the documents for filing with the Registrar of Companies.",
+      "3. File the copy of the audit certificate and the copy of the audited accounts with the Registrar of Companies."
+    ],
+    "source": "rules",
+    "source_rule": "96",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

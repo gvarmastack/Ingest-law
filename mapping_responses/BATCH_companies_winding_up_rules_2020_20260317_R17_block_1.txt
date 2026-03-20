@@ -1,0 +1,107 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R17",
+  "rule_no": "17",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "20_CA_1",
+    "277_CA_1",
+    "277_CA_2",
+    "277_CA_3",
+    "277_CA_4",
+    "277_CA_5",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 17 creates two new obligations for the Company Liquidator that are not present in the candidate activities. The candidates relate to the winding-up committee (277_CA_1 to 277_CA_5), which is a different process. Rule 17 is about the procedural steps immediately following the Tribunal's winding-up order: serving the order on the company and filing it with the Registrar. These are distinct, new obligations.",
+  "creates_new_activity": true,
+  "new_activity": [
+    {
+      "activity_id": null,
+      "activity_title": "Company Liquidator — Serve Winding Up Order on Company — After receipt from Tribunal",
+      "action_type": "shall cause a sealed copy of the order to be served upon the company",
+      "compliance_type": "event_based",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator appointed for a company subject to a winding up order.",
+      "deadline_text": null,
+      "deadline_days": null,
+      "frequency": "one_time",
+      "schedule_anchor": "Receipt of sealed winding up order from the Tribunal.",
+      "authority": "Tribunal",
+      "form_reference": {
+        "form_no": null,
+        "filing_mode": "physical"
+      },
+      "events": "Tribunal issues a winding up order under section 277.",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "277",
+        "20"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: A winding up order must be made by the Tribunal under Section 277. ENABLES: This action formally notifies the company that it is under a winding up order, triggering subsequent liquidation procedures.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "The Company Liquidator shall cause a sealed copy of the order to be served upon the company in accordance with the provisions of section 20, at its registered office or if there is no registered office, at its principal or last known principal place of business, or upon such other person or persons or in such manner as the Tribunal may direct.",
+      "plain_language_summary": "After receiving the winding up order from the Tribunal, the Company Liquidator must formally serve a sealed copy of that order on the company. Service must follow the methods specified in Section 20 of the Act, typically at the company's registered office.",
+      "specific_actions": [
+        "1. Receive the sealed copy of the winding up order from the Tribunal.",
+        "2. Identify the company's registered office or principal place of business.",
+        "3. Serve the sealed copy of the order upon the company in compliance with the service methods outlined in Section 20.",
+        "4. If directed by the Tribunal, serve the order on other specified persons or in a specific manner."
+      ],
+      "source": "rules",
+      "source_rule": "17",
+      "source_document": "The Companies (Winding Up) Rules, 2020",
+      "authorising_section": "277",
+      "jurisdiction": "central",
+      "state_name": null
+    },
+    {
+      "activity_id": null,
+      "activity_title": "Company Liquidator — File Tribunal's Winding Up Order with Registrar — Within 30 days of receipt",
+      "action_type": "shall also be filed by the liquidator with the Registrar of Companies in Form INC-28",
+      "compliance_type": "event_based",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator appointed for a company subject to a winding up order.",
+      "deadline_text": "within thirty days of the receipt",
+      "deadline_days": 30,
+      "frequency": "one_time",
+      "schedule_anchor": "Receipt of the winding up order from the Tribunal.",
+      "authority": "Registrar of Companies",
+      "form_reference": {
+        "form_no": "Form INC-28",
+        "filing_mode": "electronic"
+      },
+      "events": "Receipt of a winding up order made by the Tribunal.",
+      "event_type": "unscheduled",
+      "depends_on_rules": [],
+      "depends_on_act_sections": [
+        "277"
+      ],
+      "enables_rules": [],
+      "dependency_explanation": "REQUIRES: A winding up order must be made by the Tribunal and received by the Liquidator. ENABLES: This filing officially records the winding up status of the company in the public registry maintained by the Registrar of Companies.",
+      "urgency_level": "high",
+      "exceptions": [],
+      "obligation_text": "A copy of the order made by the Tribunal shall also be filed by the liquidator within thirty days of the receipt with the Registrar of Companies in Form INC-28 of the Companies (Incorporation) Rules, 2014.",
+      "plain_language_summary": "The Company Liquidator must file a copy of the Tribunal's winding up order with the Registrar of Companies using Form INC-28. This must be done within 30 days of receiving the order.",
+      "specific_actions": [
+        "1. Obtain a copy of the winding up order made by the Tribunal.",
+        "2. Prepare e-Form INC-28.",
+        "3. Attach a copy of the Tribunal's order to the form.",
+        "4. File the completed Form INC-28 with the Registrar of Companies within 30 days of receiving the order."
+      ],
+      "source": "rules",
+      "source_rule": "17",
+      "source_document": "The Companies (Winding Up) Rules, 2020",
+      "authorising_section": "277",
+      "jurisdiction": "central",
+      "state_name": null
+    }
+  ]
+}
+```

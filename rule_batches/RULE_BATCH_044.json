@@ -1,0 +1,829 @@
+{
+  "BATCH_ID": "RULE_BATCH_044",
+  "BATCH_NO": 44,
+  "TOTAL_BATCHES": 135,
+  "document_name": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+  "doc_stem": "nclt-procedure-for-reduction-of-share-capital-of-company-rules-2016-20260317-161758",
+  "authorising_sections": [
+    "469",
+    "66"
+  ],
+  "rule_count": 7,
+  "rules": [
+    {
+      "rule_no": "1",
+      "rule_title": "Short title and Commencement",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "These rules may be called the\nNational Company Law Tribunal (Procedure for reduction of share\ncapital of Company) Rules, 2016."
+        },
+        {
+          "subsection_no": "2",
+          "text": "They shall come into force on the date of their publication in the\nOfficial Gazette."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The words and expressions used in these rules but not defined and\ndefined in the Companies Act, 2013 (hereinafter referred to as the Act)\nor in the Companies (Specification of Definitions Details) Rules, 2014\nor the National Company Law Tribunal Rules, 2016 shall have the\nmeanings respectively assigned to them in the Act or the said rules."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "or the National Company Law Tribunal Rules, 2016 shall have the"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "skip"
+    },
+    {
+      "rule_no": "2",
+      "rule_title": "Form of application or petition for Reduction of share capital under section 66",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "An application to the Tribunal to confirm a\nreduction of share capital of a company shall be in Form No. RSC-1\nand fee shall be, as prescribed in the Schedule of fee to these rules."
+        },
+        {
+          "subsection_no": "2",
+          "text": "An application to confirm a reduction of share capital of a company\nshall be accompanied with ─",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "the list of creditors duly certified by the Managing Director, or\nin his absence, by two directors, as true and correct, which is\nmade as on a date not earlier than fifteen days prior to the date of\n\nfiling of an application showing the details of the creditors of the\ncompany, class-wise, indicating their names, addresses and\namounts owed to them;"
+            },
+            {
+              "clause_no": "b",
+              "text": "a certificate from the auditor of the company to the effect that\nthe list of creditors referred to in clause (a) is correct as per the\nrecords of the company verified by the auditor;"
+            },
+            {
+              "clause_no": "c",
+              "text": "a certificate by the auditor and declaration by a director of the\ncompany that the company is not, as on the date of filing of the\napplication, in arrears in the repayment of the deposits or the\ninterest thereon; and"
+            },
+            {
+              "clause_no": "d",
+              "text": "a certificate by the company’s auditor to the effect that the\naccounting treatment proposed by the company for the reduction\nof share capital is in conformity with the accounting standards\nspecified in section 133 or any other provisions of Act."
+            }
+          ]
+        },
+        {
+          "subsection_no": "3",
+          "text": "Copies of the list of creditors shall be kept at the registered office of\nthe company and any person desirous of inspecting the same may, at\nany time during the ordinary hours of business, inspect and take\nextracts from the same on payment of the sum of rupees fifty for\ninspection and for taking extracts on payment of the sum of rupees ten\nper page to the company."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "133"
+        ],
+        "form_references": [
+          "NO"
+        ],
+        "fee_schedule": [
+          {
+            "amount_text": "fifty for\ninspection and for taking extracts on payment of the sum of rupees",
+            "payer": "applicant",
+            "purpose": "application_fee"
+          }
+        ],
+        "compliance_signals": [
+          "reduction of share capital of a company shall be in Form No. RSC-1",
+          "and fee shall be, as prescribed in the Schedule of fee to these rules.",
+          "shall be accompanied with ─",
+          "(3) Copies of the list of creditors shall be kept at the registered office of"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "66_CA_1",
+          "activity_title": "Company - Pass Special Resolution for Reduction of Share Capital",
+          "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share ",
+          "plain_language_summary": "A company wanting to reduce its share capital must first pass a special resolution authorizing the reduction. This action is a prerequisite for applyi",
+          "specific_actions": [
+            "1. Verify that the company is not in arrears on repayment of deposits or interest.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed reduction of share capital."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_2",
+          "activity_title": "Company - Publish Tribunal's Order Confirming Capital Reduction",
+          "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+          "plain_language_summary": "Once the Tribunal issues an order confirming the reduction of share capital, the company must publish this order. The publication must be done in the ",
+          "specific_actions": [
+            "1. Receive the confirmation order for capital reduction from the Tribunal.",
+            "2. Review the order for any specific directions on the manner of publication.",
+            "3. Publish the order as directed (e.g., in newspapers, on the company website)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_3",
+          "activity_title": "Company - File Tribunal Order and Minute with Registrar",
+          "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of share",
+          "plain_language_summary": "Within 30 days of receiving the Tribunal's order confirming the capital reduction, the company must file a certified copy of that order with the Regis",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order and the approved minute.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. File the documents with the Registrar of Companies within the 30-day window."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "66_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "66",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "66"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "3",
+      "rule_title": "Issue of notice and directions by the National Company Law Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The Tribunal shall, within fifteen days of submission of\nthe application under rule 2, give notice, or direct that notice be given\nto ─",
+          "clauses": [
+            {
+              "clause_no": "i",
+              "text": "the Central Government, Registrar of Companies, in all cases,\nin Form No. RSC-2;"
+            },
+            {
+              "clause_no": "ii",
+              "text": "the Securities and Exchange Board of India, in the case of\nlisted companies in Form No. RSC-2;",
+              "sub_clauses": [
+                {
+                  "sub_clause_no": "iii",
+                  "text": "the creditors of the company, in all cases in Form No. RSC-3;\nseeking their representations and objections, if any."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "The notice under clause (iii) of sub-rule (1) shall be sent, within\nseven days of the direction given under that sub-rule or such other\nperiod as may be directed by the Tribunal, to each creditor whose\nname is entered in the list of creditors submitted by the company\nabout the presentation of the application and of the said list, stating\nthe amount of the proposed reduction of share capital and the amount\nor estimated value of the debt or the contingent debt or claim or both\nfor which such creditor’s name is entered in the said list, and the time\nwithin which the creditor may send his representations and\nobjections."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The Tribunal shall along with directions under sub-rule (1) give\ndirections for the notice to be published, in Form No. RSC-4 within\nseven days from the date on which the directions are given, in English\nlanguage in a leading English newspaper and in a leading vernacular\nlanguage newspaper, both having wide circulation in the State in\nwhich the registered office of the company is situated, or such\nnewspapers as may be directed by the Tribunal and for uploading on\nthe website of the company (if any) seeking objections from the\ncreditors and intimating about the date of hearing."
+        },
+        {
+          "subsection_no": "4",
+          "text": "The notice under sub-rule (3) shall state the amount of the\nproposed reduction of share capital, and the places, where the\naforesaid list of creditors may be inspected, and the time as fixed by\nthe Tribunal within which creditors of the company may send their\nobjections:\nProvided that the objections, if any, shall be filed in the Tribunal\nwithin three months from the date of publication of the notice with a\ncopy served on the company."
+        },
+        {
+          "subsection_no": "5",
+          "text": "The company or the person who was directed to issue notices and\nthe publication in the newspaper under this rule shall, as soon as may\nbe, but not later than seven days from the date of issue of such notices,\nfile an affidavit in Form No. RSC- 5 confirming the despatch and\npublication of the notice."
+        },
+        {
+          "subsection_no": "6",
+          "text": "Where the Tribunal is satisfied that the debt or claim of every\ncreditor has been discharged or determined or has been secured or his\nconsent is obtained, it may dispense with the requirement of giving of\nnotice to creditors or publication of notice under this rule or both."
+        }
+      ],
+      "provisos": [
+        "Provided that the objections, if any, shall be filed in the Tribunal within three months from the date of publication of the notice with a copy served on the company."
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "1",
+            "deadline_text": "within fifteen days",
+            "amount": "fifteen",
+            "unit": "day",
+            "basis": "of submission of\nthe application under rule 2, give notice, or direct that notic"
+          },
+          {
+            "sub_rule_no": "2",
+            "deadline_text": "within\nseven days",
+            "amount": "seven",
+            "unit": "day",
+            "basis": "of the direction given under that sub-rule or such other\nperiod as may be direct"
+          },
+          {
+            "sub_rule_no": "4",
+            "deadline_text": "within three months",
+            "amount": "three",
+            "unit": "month",
+            "basis": "from the date of publication of the notice with a\ncopy served on the company."
+          }
+        ],
+        "form_references": [
+          "NO"
+        ],
+        "compliance_signals": [
+          "(1) The Tribunal shall, within fifteen days of submission of",
+          "(2) The notice under clause (iii) of sub-rule (1) shall be sent, within",
+          "(3) The Tribunal shall along with directions under sub-rule (1) give",
+          "(4) The notice under sub-rule (3) shall state the amount of the",
+          "Provided that the objections, if any, shall be filed in the Tribunal",
+          "the publication in the newspaper under this rule shall, as soon as may"
+        ],
+        "provisos": [
+          "Provided that the objections, if any, shall be filed in the Tribunal within three months from the date of publication of the notice with a copy served on the company."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "66_CA_1",
+          "activity_title": "Company - Pass Special Resolution for Reduction of Share Capital",
+          "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share ",
+          "plain_language_summary": "A company wanting to reduce its share capital must first pass a special resolution authorizing the reduction. This action is a prerequisite for applyi",
+          "specific_actions": [
+            "1. Verify that the company is not in arrears on repayment of deposits or interest.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed reduction of share capital."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_2",
+          "activity_title": "Company - Publish Tribunal's Order Confirming Capital Reduction",
+          "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+          "plain_language_summary": "Once the Tribunal issues an order confirming the reduction of share capital, the company must publish this order. The publication must be done in the ",
+          "specific_actions": [
+            "1. Receive the confirmation order for capital reduction from the Tribunal.",
+            "2. Review the order for any specific directions on the manner of publication.",
+            "3. Publish the order as directed (e.g., in newspapers, on the company website)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_3",
+          "activity_title": "Company - File Tribunal Order and Minute with Registrar",
+          "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of share",
+          "plain_language_summary": "Within 30 days of receiving the Tribunal's order confirming the capital reduction, the company must file a certified copy of that order with the Regis",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order and the approved minute.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. File the documents with the Registrar of Companies within the 30-day window."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "66_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "66",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "66"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "4",
+      "rule_title": "Representation by Central Government, Registrar etc",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "2",
+          "text": "of section 66, the same shall be sent to the Tribunal within a period\nof three months from the date of receipt of notice and copy of such\nrepresentation shall simultaneously be sent to the company and in\ncase no representation has been received within the said period by the\nTribunal it shall be presumed that they have no objection to the\nreduction."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "66"
+        ],
+        "deadlines": [
+          {
+            "sub_rule_no": "2",
+            "deadline_text": "within a period\nof three months",
+            "amount": "a period\nof three",
+            "unit": "month",
+            "basis": "from the date of receipt of notice and copy of such\nrepresentation shall simulta"
+          }
+        ],
+        "compliance_signals": [
+          "(2) of section 66, the same shall be sent to the Tribunal within a period",
+          "representation shall simultaneously be sent to the company and in",
+          "Tribunal it shall be presumed that they have no objection to the"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "66_CA_1",
+          "activity_title": "Company - Pass Special Resolution for Reduction of Share Capital",
+          "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share ",
+          "plain_language_summary": "A company wanting to reduce its share capital must first pass a special resolution authorizing the reduction. This action is a prerequisite for applyi",
+          "specific_actions": [
+            "1. Verify that the company is not in arrears on repayment of deposits or interest.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed reduction of share capital."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_2",
+          "activity_title": "Company - Publish Tribunal's Order Confirming Capital Reduction",
+          "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+          "plain_language_summary": "Once the Tribunal issues an order confirming the reduction of share capital, the company must publish this order. The publication must be done in the ",
+          "specific_actions": [
+            "1. Receive the confirmation order for capital reduction from the Tribunal.",
+            "2. Review the order for any specific directions on the manner of publication.",
+            "3. Publish the order as directed (e.g., in newspapers, on the company website)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_3",
+          "activity_title": "Company - File Tribunal Order and Minute with Registrar",
+          "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of share",
+          "plain_language_summary": "Within 30 days of receiving the Tribunal's order confirming the capital reduction, the company must file a certified copy of that order with the Regis",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order and the approved minute.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. File the documents with the Registrar of Companies within the 30-day window."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "66_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "66",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "66"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "5",
+      "rule_title": "Procedure with regard to representations and objections received",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The company shall submit to the Tribunal, within seven\ndays of expiry of period upto which representations or objections\nwere sought, the representations or objections so received along with\nthe responses of the company thereto."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The Tribunal may give such directions as it may think fit with\nrespect to holding of any enquiry or adjudication of claims or for\nhearing the objection or otherwise."
+        },
+        {
+          "subsection_no": "3",
+          "text": "At the hearing of the application, the Tribunal may, if it thinks fit,\ngive such directions as may deem proper with reference to securing\nthe debts or claims of creditors who do not consent to the proposed\n\nreduction, and the further hearing of the petition may be adjourned to\nenable the company to comply with such directions."
+        }
+      ],
+      "compliance_data": {
+        "deadlines": [
+          {
+            "sub_rule_no": "1",
+            "deadline_text": "within seven\ndays",
+            "amount": "seven",
+            "unit": "day",
+            "basis": "of expiry of period upto which representations or objections\nwere sought, the re"
+          }
+        ],
+        "compliance_signals": [
+          "(1) The company shall submit to the Tribunal, within seven"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "66_CA_1",
+          "activity_title": "Company - Pass Special Resolution for Reduction of Share Capital",
+          "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share ",
+          "plain_language_summary": "A company wanting to reduce its share capital must first pass a special resolution authorizing the reduction. This action is a prerequisite for applyi",
+          "specific_actions": [
+            "1. Verify that the company is not in arrears on repayment of deposits or interest.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed reduction of share capital."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_2",
+          "activity_title": "Company - Publish Tribunal's Order Confirming Capital Reduction",
+          "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+          "plain_language_summary": "Once the Tribunal issues an order confirming the reduction of share capital, the company must publish this order. The publication must be done in the ",
+          "specific_actions": [
+            "1. Receive the confirmation order for capital reduction from the Tribunal.",
+            "2. Review the order for any specific directions on the manner of publication.",
+            "3. Publish the order as directed (e.g., in newspapers, on the company website)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_3",
+          "activity_title": "Company - File Tribunal Order and Minute with Registrar",
+          "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of share",
+          "plain_language_summary": "Within 30 days of receiving the Tribunal's order confirming the capital reduction, the company must file a certified copy of that order with the Regis",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order and the approved minute.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. File the documents with the Registrar of Companies within the 30-day window."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "66_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "66",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "66"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "6",
+      "rule_title": "Order on application and Minute thereof",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Where the\nTribunal makes an order confirming a reduction, the order confirming\nthe reduction and approving the minute may include such directions\nor terms and conditions as the Tribunal deems fit."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The order confirming the reduction of share capital and approving\nthe minute shall be in Form No. RSC – 6 on such terms and conditions\nas may be deemed fit."
+        },
+        {
+          "subsection_no": "3",
+          "text": "The Certificate issued by the Registrar under sub-section (5) of\nsection 66 shall be in Form No. RSC -7.\nSCHEDULE OF FEES\nSl. Sections of the Nature of application/petition Fees in Rs.\nNo. Companies Act, 2013\n1 Sub-Section (1) of Section Application for reduction of share 5,000/-"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "66",
+          "5"
+        ],
+        "form_references": [
+          "NO"
+        ],
+        "compliance_signals": [
+          "the minute shall be in Form No. RSC – 6 on such terms and conditions",
+          "section 66 shall be in Form No. RSC -7."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "66_CA_1",
+          "activity_title": "Company - Pass Special Resolution for Reduction of Share Capital",
+          "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share ",
+          "plain_language_summary": "A company wanting to reduce its share capital must first pass a special resolution authorizing the reduction. This action is a prerequisite for applyi",
+          "specific_actions": [
+            "1. Verify that the company is not in arrears on repayment of deposits or interest.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed reduction of share capital."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_2",
+          "activity_title": "Company - Publish Tribunal's Order Confirming Capital Reduction",
+          "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+          "plain_language_summary": "Once the Tribunal issues an order confirming the reduction of share capital, the company must publish this order. The publication must be done in the ",
+          "specific_actions": [
+            "1. Receive the confirmation order for capital reduction from the Tribunal.",
+            "2. Review the order for any specific directions on the manner of publication.",
+            "3. Publish the order as directed (e.g., in newspapers, on the company website)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_3",
+          "activity_title": "Company - File Tribunal Order and Minute with Registrar",
+          "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of share",
+          "plain_language_summary": "Within 30 days of receiving the Tribunal's order confirming the capital reduction, the company must file a certified copy of that order with the Regis",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order and the approved minute.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. File the documents with the Registrar of Companies within the 30-day window."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "66_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "5_CA_1",
+          "activity_title": "Company — Include regulations for management in Articles of Association — At incorporation",
+          "obligation_text": "The articles of a company shall contain the regulations for management of the company.",
+          "plain_language_summary": "A company's Articles of Association must include the rules and regulations for its internal management. This is a foundational requirement at the time",
+          "specific_actions": [
+            "1. Draft the Articles of Association (AoA) for the company.",
+            "2. Ensure the AoA includes all necessary regulations for the company's management.",
+            "3. Ensure the AoA is in the format specified in Schedule I (Tables F, G, H, I, J) as applicable."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "5",
+          "_broken": false
+        },
+        {
+          "activity_id": "5_CA_2",
+          "activity_title": "Company — Give notice of entrenchment provisions to Registrar — On formation or amendment",
+          "obligation_text": "Where the articles contain provisions for entrenchment, whether made on formation or by amendment, the company shall give notice to the Registrar of such provisions in such form and manner as may be p",
+          "plain_language_summary": "If a company includes 'entrenchment' provisions in its Articles of Association, which make certain articles harder to change than a special resolution",
+          "specific_actions": [
+            "1. Identify if the company's Articles contain entrenchment provisions.",
+            "2. If yes, prepare a notice to the Registrar in the prescribed form.",
+            "3. File the notice with the Registrar."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "5",
+          "_broken": false
+        },
+        {
+          "activity_id": "5_CA_3",
+          "activity_title": "Company — Ensure Articles are in prescribed format from Schedule I — At incorporation",
+          "obligation_text": "The articles of a company shall be in respective forms specified in Tables, F, G, H, I and J in Schedule I as may be applicable to such company.",
+          "plain_language_summary": "A company's Articles of Association must follow the specific format laid out in the tables (F, G, H, I, or J) of Schedule I of the Companies Act. The ",
+          "specific_actions": [
+            "1. Determine the type of company being formed (e.g., limited by shares, limited by guarantee).",
+            "2. Select the corresponding model articles table (F, G, H, I, or J) from Schedule I.",
+            "3. Draft the company's Articles of Association based on the selected model form."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "5",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "10_CA_1",
+        "17_CA_1",
+        "15_CA_1",
+        "7_CA_1",
+        "7_CA_2",
+        "7_CA_3"
+      ],
+      "_sections_used": [
+        "66",
+        "5"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "66",
+      "rule_title": "capital",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Access complete Bare Act here. To research Section and sub-section\n\nwise judgments, visit here.\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\nSubscribe Now\nCorporate Plan\nDashboard/OnePage\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\nWeekly Bulletins\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\nFacebook\n\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\nSubscribe Daily Email Newsletter\nReferences:\n1. No amendment[↩]"
+        }
+      ],
+      "_candidates": [
+        {
+          "activity_id": "66_CA_1",
+          "activity_title": "Company - Pass Special Resolution for Reduction of Share Capital",
+          "obligation_text": "Subject to confirmation by the Tribunal on an application by the company, a company limited by shares or limited by guarantee and having a share capital may, by a special resolution, reduce the share ",
+          "plain_language_summary": "A company wanting to reduce its share capital must first pass a special resolution authorizing the reduction. This action is a prerequisite for applyi",
+          "specific_actions": [
+            "1. Verify that the company is not in arrears on repayment of deposits or interest.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed reduction of share capital."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_2",
+          "activity_title": "Company - Publish Tribunal's Order Confirming Capital Reduction",
+          "obligation_text": "The order of confirmation of the reduction of share capital by the Tribunal under sub-section (3) shall be published by the company in such manner as the Tribunal may direct.",
+          "plain_language_summary": "Once the Tribunal issues an order confirming the reduction of share capital, the company must publish this order. The publication must be done in the ",
+          "specific_actions": [
+            "1. Receive the confirmation order for capital reduction from the Tribunal.",
+            "2. Review the order for any specific directions on the manner of publication.",
+            "3. Publish the order as directed (e.g., in newspapers, on the company website)."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "66_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "66",
+          "_broken": false
+        },
+        {
+          "activity_id": "66_CA_3",
+          "activity_title": "Company - File Tribunal Order and Minute with Registrar",
+          "obligation_text": "The company shall deliver a certified copy of the order of the Tribunal under sub-section (3) and of a minute approved by the Tribunal showing— (a) the amount of share capital; (b) the number of share",
+          "plain_language_summary": "Within 30 days of receiving the Tribunal's order confirming the capital reduction, the company must file a certified copy of that order with the Regis",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order and the approved minute.",
+            "2. Note the date of receipt to calculate the 30-day deadline.",
+            "3. File the documents with the Registrar of Companies within the 30-day window."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "66_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "66",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [],
+      "_sections_used": [
+        "66"
+      ],
+      "_pool_source": "doc_refs"
+    }
+  ]
+}

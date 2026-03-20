@@ -1,0 +1,54 @@
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R8B",
+  "rule_no": "8B",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "4_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 8B directly operationalises Section 4(3)(b) by listing the specific words and expressions that require previous approval of the Central Government before being used in a company's name. Candidate activity 4_CA_3 is the obligation from Section 4(3) that a company shall not be registered with a name containing such words or expressions without approval. The rule provides the explicit list of these words, making it a direct and primary match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Identify if the proposed company name contains any of the following words or combinations thereof: Board, Commission, Authority, Undertaking, National, Union, Central, Federal, Republic, President, Rashtrapati, Small Scale Industries, Khadi and Village Industries Corporation, Financial Corporation and the like, Municipal, Panchayat, Development Authority, Prime Minister or Chief Minister, Minister, Nation.",
+          "2. If any of the specified words are intended to be used, obtain previous approval from the Central Government before using the name."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

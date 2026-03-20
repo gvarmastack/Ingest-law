@@ -1,0 +1,56 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_mediation_and_conciliation_R19",
+  "rule_no": "19",
+  "document": "The Companies (Mediation and Conciliation) Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "19",
+    "rule_title": "Time limit for completion of mediation or conciliation",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Mediation and Conciliation) Rules, 2016",
+    "authorising_sections": [
+      "442",
+      "469"
+    ],
+    "rule_text_summary": "(1) The\nprocess for any mediation or conciliation under these rules shall be\ncompleted within a period of three months from the date of\nappointment of expert or experts from the Panel.\n(2) On the expiry of three months from the date of appointment of\n\nexpert from the Panel, the mediation or conciliation process shall\nstand terminated.\n(3) In case of mediation or conciliation in relation to any proceeding\nbefore Tribunal or Appellate Tribunal which could not be completed\nwithin three months, the Tribunal or as the case may be, the Appellate\nTribunal, may on the application of mediator or conciliator or any of\nthe party to the proceedings, extend the period for mediation or\nconciliation by such period not exceeding three months.",
+    "compliance_signals": [
+      "process for any mediation or conciliation under these rules shall be",
+      "expert from the Panel, the mediation or conciliation process shall"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of three months",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of\nappointment of expert or experts from the Panel."
+      },
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within three months",
+        "amount": "three",
+        "unit": "month",
+        "basis": "the Tribunal or as the case may be, the Appellate\nTribunal, may on the applicati"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

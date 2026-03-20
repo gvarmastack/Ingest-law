@@ -1,0 +1,149 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R8",
+  "rule_no": "8",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "sections_searched": [
+    "380",
+    "381",
+    "385",
+    "386",
+    "389",
+    "390",
+    "469"
+  ],
+  "total_candidates": 6,
+  "rule": {
+    "rule_no": "8",
+    "rule_title": "Office where documents to be delivered and fee for registration of documents",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_sections": [
+      "380",
+      "381",
+      "385",
+      "386",
+      "389",
+      "390",
+      "469"
+    ],
+    "full_text": "(1) Any document which any foreign company is\nrequired to deliver to the Registrar shall be delivered to the Registrar\nhaving jurisdiction over New Delhi, and references to the Registrar in\nChapter XXII of the Act i.e. Companies Incorporated Outside India and\nthese rules shall be construed accordingly.\n[Provided that the documents for registration by a foreign company\nreferred to in sub-rule (3) of rule (3) shall be delivered in Form FC-1 to\nthe Registrar, Central Registration Centre.]\n(2) The fee to be paid to the Registrar for registering any document\nrelating to a foreign company shall be such as provided in the\n\nCompanies (Registration Offices and Fees) Rules, 20I4.\n(3) If any foreign company ceases to have a place of business in India,\nit shall forthwith give notice of the fact to the Registrar, and as from\nthe date on which notice is so given, the obligation of the company to\ndeliver any document to the Registrar shall cease, provided it has no\nother place of business in India.\n    Proviso: Provided that the documents for registration by a foreign company referred to in sub-rule (3) of rule (3) shall be delivered in Form FC-1 to the Registrar, Central Registration Centre.] (2) The fee to be paid to the Registrar for registering any document relating to a foreign company shall be such as provided in the",
+    "compliance_signals": [
+      "required to deliver to the Registrar shall be delivered to the Registrar",
+      "referred to in sub-rule (3) of rule (3) shall be delivered in Form FC-1 to",
+      "relating to a foreign company shall be such as provided in the",
+      "it shall forthwith give notice of the fact to the Registrar, and as from",
+      "deliver any document to the Registrar shall cease, provided it has no"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "FC-1"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the documents for registration by a foreign company referred to in sub-rule (3) of rule (3) shall be delivered in Form FC-1 to the Registrar, Central Registration Centre.] (2) The fee to be paid to the Registrar for registering any document relating to a foreign company shall be such as provided in the"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "380_CA_1",
+      "action_type": "shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles...",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles, of the company or other instr",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "380_CA_2",
+      "action_type": "shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of the alteration in the prescribed form",
+      "obligated_party": "company",
+      "applicable_to": "the foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section, the foreign company shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of",
+      "depends_on": [
+        "380_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "381_CA_1",
+      "action_type": "shall, in every calendar year,— (a) make out a balance sheet and profit and loss account... and (b) deliver a copy of those documents to the Registrar",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, in every calendar year,— (a) make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached thereto such documents as may be prescribed; and (b) ",
+      "depends_on": [],
+      "enables": [
+        "381_CA_2"
+      ]
+    },
+    {
+      "activity_id": "381_CA_2",
+      "action_type": "shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company in India as at the date wit",
+      "depends_on": [
+        "381_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "385_CA_1",
+      "action_type": "shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "There",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "There shall be paid to the Registrar for registering any document required by the provisions of this Chapter to be registered by him, such fee, as may be prescribed.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1818
+}

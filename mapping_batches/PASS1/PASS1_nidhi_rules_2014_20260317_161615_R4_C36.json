@@ -1,0 +1,191 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R4_chunk36of48",
+  "rule_no": "4",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "company",
+  "chunk_no": 36,
+  "total_chunks": 48,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Incorporation and incidental matters",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi [**] shall be a\npublic company and shall have a minimum paid up equity share\ncapital of [ten lakh rupees].\n[Provided that every Nidhi existing as on the date of commencement\nof the Nidhi Amendment Rules,2022, shall comply with this\nrequirement within a period of eighteen months from the date of such\ncommencement.]\n(2) On and after the commencement of the Act, no Nidhi shall issue\npreference shares.\n(3) If preference shares had been issued by a Nidhi before the\ncommencement of this Act, such preference shares shall be redeemed\nin accordance with the terms of issue of such shares.\n(4) Except as provided under the proviso to sub-rule (e) to rule 6, no\nNidhi shall have any object in its Memorandum of Association other\nthan the object of cultivating the habit of thrift and savings amongst\nits members, receiving deposits from, and lending to, its members\nonly, for their mutual benefit.\n(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part\nof its name.\n[Provided that a company shall not use the words “Nidhi Limited” in\nits name unless it is declared as such under sub-section (1) of section\n406 of the Act.]",
+    "compliance_signals": [
+      "(1) A Nidhi [**] shall be a",
+      "public company and shall have a minimum paid up equity share",
+      "of the Nidhi Amendment Rules,2022, shall comply with this",
+      "(2) On and after the commencement of the Act, no Nidhi shall issue",
+      "commencement of this Act, such preference shares shall be redeemed",
+      "Nidhi shall have any object in its Memorandum of Association other",
+      "(5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part",
+      "[Provided that a company shall not use the words “Nidhi Limited” in"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of eighteen months",
+        "amount": "a period of eighteen",
+        "unit": "month",
+        "basis": "from the date of such\ncommencement.]"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that every Nidhi existing as on the date of commencement of the Nidhi Amendment Rules,2022, shall comply with this requirement within a period of eighteen months from the date of such commencement.] (2) On and after the commencement of the Act, no Nidhi shall issue preference shares. (3) If preference shares had been issued by a Nidhi before the commencement of this Act, such preference shares shall be redeemed in accordance with the terms of issue of such shares. (4) Except as provided under the proviso to sub-rule (e) to rule 6, no Nidhi shall have any object in its Memorandum of Association other than the object of cultivating the habit of thrift and savings amongst its members, receiving deposits from, and lending to, its members only, for their mutual benefit. (5) Every [**] “Nidhi” shall have the last words ‘Nidhi Limited’ as part of its name. [Provided that a company shall not use the words “Nidhi Limited” in its name unless it is declared as such under sub-section (1) of section 406 of the Act.]"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "242_CA_1",
+      "action_type": "shall be filed by the company with the Registrar within thirty days of the order of the Tribunal",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of the order of the Tribunal",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A certified copy of the order of the Tribunal under sub-section (1) shall be filed by the company with the Registrar within thirty days of the order of the Tribunal."
+    },
+    {
+      "activity_id": "242_CA_2",
+      "action_type": "shall not have power, except to the extent, if any, permitted in the order, to make, without the leave of the Tribunal, any alteration whatsoever which is inconsistent with the order, either in the memorandum or in the articles",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where an order of the Tribunal under sub-section (1) makes any alteration in the memorandum or articles of a company, then, notwithstanding any other provision of this Act, the company shall not have "
+    },
+    {
+      "activity_id": "242_CA_3",
+      "action_type": "shall within thirty days after the making thereof, be filed by the company with the Registrar who shall register the same",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days after the making thereof",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A certified copy of every order altering, or giving leave to alter, a company‘s memorandum or articles, shall within thirty days after the making thereof, be filed by the company with the Registrar wh"
+    },
+    {
+      "activity_id": "243_CA_1",
+      "action_type": "shall, for a period of five years from the date of the order terminating or setting aside the agreement, without the leave of the Tribunal, be appointed, or act, as the managing director or other director or manager of the company",
+      "obligated_party": "director",
+      "applicable_to": "no managing director or other director or manager whose agreement is so terminated or set aside",
+      "compliance_type": "event_based",
+      "deadline_text": "for a period of five years from the date of the order",
+      "form_reference": null,
+      "obligation_text": "no managing director or other director or manager whose agreement is so terminated or set aside shall, for a period of five years from the date of the order terminating or setting aside the agreement,"
+    },
+    {
+      "activity_id": "243_CA_2",
+      "action_type": "shall not grant leave under this clause unless notice of the intention to apply for leave has been served on the Central Government and that Government has been given a reasonable opportunity of being heard in the matter",
+      "obligated_party": "other",
+      "applicable_to": "the Tribunal",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the Tribunal shall not grant leave under this clause unless notice of the intention to apply for leave has been served on the Central Government and that Government has been given a reas"
+    },
+    {
+      "activity_id": "247_CA_1",
+      "action_type": "shall make an impartial, true and fair valuation of any assets which may be required to be valued",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— make an impartial, true and fair valuation of any assets which may be required to be valued;"
+    },
+    {
+      "activity_id": "247_CA_2",
+      "action_type": "shall exercise due diligence while performing the functions as valuer",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— exercise due diligence while performing the functions as valuer;"
+    },
+    {
+      "activity_id": "247_CA_3",
+      "action_type": "shall make the valuation in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— make the valuation in accordance with such rules as may be prescribed;"
+    },
+    {
+      "activity_id": "247_CA_4",
+      "action_type": "shall not undertake valuation of any assets in which he has a direct or indirect interest or becomes so interested at any time during or after the valuation of assets",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— not undertake valuation of any assets in which he has a direct or indirect interest or becomes so interested at any time during or after the valuatio"
+    },
+    {
+      "activity_id": "247_CA_5",
+      "action_type": "shall be liable to refund the remuneration received by him to the company",
+      "obligated_party": "other",
+      "applicable_to": "Where a valuer has been convicted under sub-section (3), he",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where a valuer has been convicted under sub-section (3), he shall be liable to— refund the remuneration received by him to the company;"
+    },
+    {
+      "activity_id": "247_CA_6",
+      "action_type": "shall be liable to pay for damages to the company or to any other person for loss arising out of incorrect or misleading statements of particulars made in his report",
+      "obligated_party": "other",
+      "applicable_to": "Where a valuer has been convicted under sub-section (3), he",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where a valuer has been convicted under sub-section (3), he shall be liable to— pay for damages to the company or to any other person for loss arising out of incorrect or misleading statements of part"
+    },
+    {
+      "activity_id": "248_CA_1",
+      "action_type": "file an application in the prescribed manner to the Registrar for removing the name of the company from the register of companies on all or any of the grounds specified in sub-section (1)",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Without prejudice to the provisions of sub-section (1), a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up"
+    },
+    {
+      "activity_id": "248_CA_2",
+      "action_type": "shall also be obtained and enclosed with the application",
+      "obligated_party": "company",
+      "applicable_to": "a company regulated under a special Act",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that in the case of a company regulated under a special Act, approval of the regulatory body constituted or established under that Act shall also be obtained and enclosed with the application"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+```json
+{
+  "batch_id": "the_companies_accounts_rules_2014_202603_R12",
+  "rule_no": "12",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "128_CA_1",
+    "128_CA_2",
+    "128_CA_3",
+    "128_CA_4",
+    "128_CA_5",
+    "129_CA_1",
+    "129_CA_2",
+    "129_CA_3",
+    "129_CA_4",
+    "134_CA_1",
+    "134_CA_2",
+    "134_CA_3",
+    "134_CA_4",
+    "134_CA_5",
+    "134_CA_6"
+  ],
+  "no_match_reason": "Rule 12(2) creates a new obligation for a specific class of companies to file financial statements in XBRL format. This is a specific filing format requirement not covered by any of the general candidate activities related to preparation, approval, or laying of financial statements. Sub-rule (3) only refers to the fee schedule, which is detailed in another set of rules, and does not create a primary obligation itself.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Financial Statement in XBRL Format — As notified by Central Government",
+    "action_type": "shall mandatorily file their financial statement in Extensible Business Reporting Language (XBRL) format",
+    "compliance_type": "periodic",
+    "obligated_party": "company",
+    "applicable_to": "The class of companies as may be notified by the Central Government from time to time",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "periodic",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "AOC-4 XBRL",
+      "filing_mode": "electronic"
+    },
+    "events": "Filing of annual financial statements by companies notified for XBRL filing.",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "137"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Completion and approval of financial statements as per Section 134. This rule applies to a specific class of companies notified by the government for mandatory XBRL filing. ENABLES: Compliance with the annual filing requirements under Section 137 for the specified companies.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The class of companies as may be notified by the Central Government from time to time, shall mandatorily file their financial statement in Extensible Business Reporting Language (XBRL) format and the Central Government may specify the manner of such filing under such notification for such class of companies.",
+    "plain_language_summary": "Certain classes of companies, as specified by the Central Government, are required to file their annual financial statements with the Registrar using the XBRL (Extensible Business Reporting Language) electronic format. The government will also specify the exact manner of this filing.",
+    "specific_actions": [
+      "1. Determine if the company falls under the class of companies notified by the Central Government for mandatory XBRL filing.",
+      "2. Convert the company's approved financial statements into the XBRL format.",
+      "3. Attach a copy of the signed financial statements in PDF format with the XBRL form, as per the proviso.",
+      "4. File the financial statements in XBRL format with the Registrar."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Companies (Accounts) Rules, 2014",
+    "authorising_section": "137",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R19",
+  "rule_no": "19",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Nidhi Company — Adhere to Auditor Term Limits — When appointing or re-appointing an auditor",
+    "action_type": "shall not appoint or re-appoint an individual as auditor for more than one term of five consecutive years or an audit firm for more than two terms of five consecutive years",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Nidhi Company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Appointment or re-appointment of auditor",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Appointment or re-appointment of an individual auditor or an audit firm.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision by the Nidhi company to appoint or re-appoint an auditor. ENABLES: Compliance with the specific auditor rotation requirements applicable only to Nidhi companies.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that an auditor (whether an individual or an audit firm) shall be eligible for subsequent appointment after the expiration of two years from the completion of his or its term."
+    ],
+    "obligation_text": "No Nidhi shall appoint or re-appoint an individual as auditor for more than one term of five consecutive years. No Nidhi shall appoint or re-appoint an audit firm as auditor for more than two terms of five consecutive years.",
+    "plain_language_summary": "A Nidhi company cannot appoint an individual auditor for more than one 5-year term, or an audit firm for more than two consecutive 5-year terms. An auditor can be re-appointed only after a cooling-off period of two years has passed since their last term ended.",
+    "specific_actions": [
+      "1. Track the tenure of the current individual auditor or audit firm, including any period served before these rules commenced.",
+      "2. When considering auditor appointment, verify that an individual auditor has not served for more than one term of five consecutive years.",
+      "3. When considering auditor appointment, verify that an audit firm has not served for more than two terms of five consecutive years.",
+      "4. If a previous auditor's term has ended, ensure a cooling-off period of at least two years has expired before considering them for re-appointment."
+    ],
+    "source": "rules",
+    "source_rule": "19",
+    "source_document": "Nidhi Rules, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

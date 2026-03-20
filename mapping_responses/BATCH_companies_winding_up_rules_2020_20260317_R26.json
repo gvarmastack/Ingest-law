@@ -1,0 +1,67 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R26",
+  "rule_no": "26",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "272_CA_1",
+    "272_CA_2",
+    "272_CA_3",
+    "274_CA_1",
+    "274_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_48",
+    "activity_title": "Creditor or Contributory — Inspect Statement of Affairs and Liquidator's Report — After submission",
+    "action_type": "shall be entitled to inspect the statement of affairs and the report of the Company Liquidator",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Every creditor or contributory, by himself, or by his agent",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Submission of statement of affairs under section 272(4) or 274(1), or submission of Company Liquidator's report under rule 25(1).",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_25"
+    ],
+    "depends_on_act_sections": [
+      "272",
+      "274"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The statement of affairs must first be submitted under Section 272 or 274, and the Company Liquidator's report must be submitted under Rule 25. ENABLES: This inspection right allows creditors and contributories to access key documents in the winding-up process.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "Every creditor or contributory, by himself, or by his agent, shall be entitled to inspect the statement of affairs submitted under sub-section (4) of section 272 or sub-section (1) of section 274 and the report of the Company Liquidator submitted under sub-rule (1) of rule 25, on payment of a fee of one thousand rupees and to obtain copies thereof or extracts therefrom on payment of a fee of five rupees per page.",
+    "plain_language_summary": "Any creditor or contributory (or their agent) has the right to inspect the company's statement of affairs and the Company Liquidator's report. A fee of Rs 1,000 is required for inspection, and copies or extracts can be obtained for a fee of Rs 5 per page.",
+    "specific_actions": [
+      "1. Identify as a creditor or contributory of the company being wound up.",
+      "2. Pay a fee of one thousand rupees to exercise the right of inspection.",
+      "3. Inspect the statement of affairs and the Company Liquidator's report.",
+      "4. If required, request copies or extracts from the documents.",
+      "5. Pay a fee of five rupees per page for any copies or extracts obtained."
+    ],
+    "source": "rules",
+    "source_rule": "26",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Any creditor or contributory (or their agent) has the right to inspect the company's statement of affairs and the Company Liquidator's report. A fee of Rs 1,000 is required for inspection, and copies or extracts can be obtained for a fee of Rs 5 per page."
+}

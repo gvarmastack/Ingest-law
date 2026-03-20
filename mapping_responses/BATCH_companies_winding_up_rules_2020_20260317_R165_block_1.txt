@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R165",
+  "rule_no": "165",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Obtain Tribunal Sanction and Confirmation — Before selling company property",
+    "action_type": "shall be sold by the Company Liquidator without the previous sanction of the Tribunal, and every sale shall be subject to confirmation by the Tribunal",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator of a company being wound up by the Tribunal",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Sale of property or asset belonging to a company being wound up by the Tribunal",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up order by the Tribunal must be in effect and a Company Liquidator appointed. ENABLES: The sale of the company's property or assets.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Unless the Tribunal otherwise orders"
+    ],
+    "obligation_text": "Unless the Tribunal otherwise orders, no property or asset belonging to company which is being wound up by the Tribunal shall be sold by the Company Liquidator without the previous sanction of the Tribunal, and every sale shall be subject to confirmation by the Tribunal.",
+    "plain_language_summary": "For a company being wound up by the Tribunal, the Company Liquidator must get prior approval (sanction) from the Tribunal before selling any company property. After the sale, it must also be confirmed by the Tribunal, unless the Tribunal has given different instructions.",
+    "specific_actions": [
+      "1. Identify property or assets of the company to be sold.",
+      "2. Apply to the Tribunal for previous sanction to conduct the sale.",
+      "3. Once sanction is received, proceed with the sale of the property.",
+      "4. After the sale is complete, apply to the Tribunal for confirmation of the sale.",
+      "5. Do not complete the transfer of property until confirmation is received from the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "165",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

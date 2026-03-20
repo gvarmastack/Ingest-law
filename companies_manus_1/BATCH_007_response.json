@@ -1,0 +1,229 @@
+{
+  "batch_id": "BATCH_007",
+  "batch_no": 7,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "26",
+      "compliance_activities": [
+        {
+          "activity_id": "26_CA_1",
+          "activity_title": "Public Company — Prepare, Date, and Sign Prospectus — Before public issue",
+          "action_type": "shall be dated and signed and shall— (a) state the following information... (b) set out the following reports... (c) make a declaration... (d) state such other matters and set out such other reports, as may be prescribed.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the formation of a public company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "issue of prospectus",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "26_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "to the issue to existing members or debenture-holders of a company, of a prospectus or form of application relating to shares in or debentures of the company, whether an applicant has a right to renounce the shares or not under sub-clause (ii) of clause (a) of sub-section (1) of section 62 in favour of any other person; or",
+            "to the issue of a prospectus or form of application relating to shares or debentures which are, or are to be, in all respects uniform with shares or debentures previously issued and for the time being dealt in or quoted on a recognised stock exchange."
+          ],
+          "obligation_text": "Every prospectus issued by or on behalf of a public company either with reference to its formation or subsequently, or by or on behalf of any person who is or has been engaged or interested in the formation of a public company, shall be dated and signed and shall— (a) state the following information... (b) set out the following reports... (c) make a declaration... (d) state such other matters and set out such other reports, as may be prescribed.",
+          "plain_language_summary": "Before a public company issues a prospectus for raising funds, it must ensure the prospectus is dated, signed, and contains all specified information. This includes details about the company, the issue, financial reports, and a declaration of compliance with relevant laws. This is a foundational step for any public offer.",
+          "specific_actions": [
+            "1. Draft the prospectus including all information required under Section 26(1)(a), such as company details, issue dates, and capital structure.",
+            "2. Compile and include all necessary financial reports as specified in Section 26(1)(b), including auditor's reports.",
+            "3. Include a declaration of compliance with the Companies Act, SEBI Act, and SCRA as per Section 26(1)(c).",
+            "4. Ensure the final prospectus is dated and signed by all required parties before proceeding to file with the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of all internal approvals and data compilation for the public issue. ENABLES: The filing of the prospectus with the Registrar (26_CA_2), which is a mandatory step before issuing it to the public."
+        },
+        {
+          "activity_id": "26_CA_2",
+          "activity_title": "Company — File Signed Prospectus with Registrar — Before publication",
+          "action_type": "shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registration, a copy thereof signed by every person who is named therein as a director or proposed director of the company or by his duly authorised attorney.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company or in relation to an intended company",
+          "deadline_text": "on or before the date of its publication",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "publication of prospectus",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "26_CA_1"
+          ],
+          "enables": [
+            "26_CA_4"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No prospectus shall be issued by or on behalf of a company or in relation to an intended company unless on or before the date of its publication, there has been delivered to the Registrar for registration, a copy thereof signed by every person who is named therein as a director or proposed director of the company or by his duly authorised attorney.",
+          "plain_language_summary": "A company cannot issue a prospectus to the public until a copy, signed by every director or proposed director (or their authorized attorney), has been delivered to the Registrar of Companies for registration. This must happen on or before the date the prospectus is published. This is a standing prohibition to prevent the circulation of unregistered prospectuses.",
+          "specific_actions": [
+            "1. Obtain signatures from every person named as a director or proposed director on the final copy of the prospectus.",
+            "2. Deliver the signed copy to the Registrar of Companies for registration.",
+            "3. Ensure delivery to the Registrar happens on or before the date the prospectus is made public.",
+            "4. Do not issue the prospectus to the public until this filing is complete."
+          ],
+          "dependency_explanation": "REQUIRES: The prospectus must be finalized, dated, and signed (26_CA_1). ENABLES: The legal issuance of the prospectus to the public, and triggers the requirement to state the fact of this filing on the prospectus itself (26_CA_4)."
+        },
+        {
+          "activity_id": "26_CA_3",
+          "activity_title": "Company — Include Expert Consent Statement in Prospectus — Before issue",
+          "action_type": "shall be included in the prospectus.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "A prospectus issued under sub-section (1)",
+          "deadline_text": "before the delivery of a copy of the prospectus to the Registrar for registration",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "issue of prospectus containing an expert statement",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A prospectus issued under sub-section (1) shall not include a statement purporting to be made by an expert unless the expert is a person who is not, and has not been, engaged or interested in the formation or promotion or management, of the company and has given his written consent to the issue of the prospectus and has not withdrawn such consent before the delivery of a copy of the prospectus to the Registrar for registration and a statement to that effect shall be included in the prospectus.",
+          "plain_language_summary": "If a prospectus includes a statement from an expert, the company must ensure several conditions are met. The expert must be independent, must have given written consent to include their statement, and must not have withdrawn that consent before the prospectus is filed with the Registrar. Crucially, the prospectus itself must contain a statement confirming that these conditions have been met.",
+          "specific_actions": [
+            "1. Verify that any expert quoted is not and has not been involved in the company's formation, promotion, or management.",
+            "2. Obtain written consent from the expert for the inclusion of their statement in the prospectus.",
+            "3. Confirm with the expert that their consent has not been withdrawn before filing the prospectus with the Registrar.",
+            "4. Draft and include a specific statement in the prospectus confirming that the expert's consent was obtained and not withdrawn."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to include an expert's statement in the prospectus. ENABLES: The legal inclusion of an expert's opinion, which adds credibility to the prospectus."
+        },
+        {
+          "activity_id": "26_CA_4",
+          "activity_title": "Company — State Filing and Document Details on Prospectus — Before issue",
+          "action_type": "shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify any documents required by this section to be attached to the copy so delivered or refer to statements included in the prospectus which specify these documents.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every prospectus issued under sub-section (1)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "issue of prospectus",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "26_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every prospectus issued under sub-section (1) shall, on the face of it,— (a) state that a copy has been delivered for registration to the Registrar as required under subsection (4); and (b) specify any documents required by this section to be attached to the copy so delivered or refer to statements included in the prospectus which specify these documents.",
+          "plain_language_summary": "Every prospectus issued to the public must clearly state on its face two things: first, that a copy has been filed with the Registrar as legally required, and second, it must list the documents that were attached to that filed copy (or refer to the part of the prospectus where those documents are listed).",
+          "specific_actions": [
+            "1. After filing the prospectus with the Registrar (26_CA_2), add a statement to the front page of the prospectus confirming this filing.",
+            "2. Add a section to the front page that specifies all documents attached to the filed copy.",
+            "3. Alternatively, ensure the prospectus contains a clear reference to an internal section that lists these documents.",
+            "4. Review the final public version of the prospectus to ensure these statements are present on its face."
+          ],
+          "dependency_explanation": "REQUIRES: The prospectus must have been delivered to the Registrar for registration (26_CA_2). ENABLES: This provides transparency to investors that the prospectus has been formally filed with the regulatory authority."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "26_UE_1",
+          "trigger": "Issuance of a public prospectus",
+          "category": "Regulatory Filing",
+          "urgency_level": "critical",
+          "trigger_phrase": "Every prospectus issued by or on behalf of a public company",
+          "linked_activity_id": "26_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "26_PEN_1",
+          "related_activity_id": "26_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a prospectus is issued in contravention of the provisions of this section, the company shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to three lakh rupees...",
+          "penalty_summary": "If the company issues a prospectus that violates this section, it will be fined a minimum of ₹50,000, which can extend up to ₹3,00,000."
+        },
+        {
+          "penalty_id": "26_PEN_2",
+          "related_activity_id": "26_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": "punishable with imprisonment for a term which may extend to three years or with fine or with both.",
+          "cross_batch": false,
+          "penalty_text": "...and every person who is knowingly a party to the issue of such prospectus shall be punishable with imprisonment for a term which may extend to three years or with fine which shall not be less than fifty thousand rupees but which may extend to three lakh rupees, or with both.",
+          "penalty_summary": "Any person knowingly involved in issuing a non-compliant prospectus faces imprisonment up to 3 years, or a fine between ₹50,000 and ₹3,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "37",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "215",
+      "compliance_activities": [
+        {
+          "activity_id": "215_CA_1",
+          "activity_title": "Appointing Authority — Prohibition on Appointing Firm/Body Corporate as Inspector — Ongoing",
+          "action_type": "shall be appointed as an inspector.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "No firm, body corporate or other association",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No firm, body corporate or other association shall be appointed as an inspector.",
+          "plain_language_summary": "This section establishes a clear prohibition: a firm, a company, or any other association cannot be appointed as an inspector to conduct an investigation under the Companies Act. Only individuals can be appointed.",
+          "specific_actions": [
+            "1. When appointing an inspector for an investigation, ensure the appointee is an individual person.",
+            "2. Do not issue an appointment letter for an inspector to any entity that is a firm, body corporate, or association.",
+            "3. Maintain a record confirming that any appointed inspector is a natural person, not an entity."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section. This rule applies to any appointment of an inspector under this Chapter."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

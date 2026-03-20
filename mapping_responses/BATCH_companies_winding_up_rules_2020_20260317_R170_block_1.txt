@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R170",
+  "rule_no": "170",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Lodge Authority to Pay Dividend to Another Person — Before dividend payment",
+    "action_type": "may lodge with the Company Liquidator an authority in writing to pay such dividend to another person named therein",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A person to whom dividend is payable",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Company Liquidator",
+    "form_reference": {
+      "form_no": "Form WIN 91",
+      "filing_mode": null
+    },
+    "events": "Person entitled to a dividend wishes to have it paid to another person",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A dividend must be declared and payable to the person. ENABLES: The Company Liquidator to pay the dividend to the nominated third party.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "A person to whom dividend is payable may lodge with the Company Liquidator an authority in writing to pay such dividend to another person named therein and such authority shall be in Form WIN 91.",
+    "plain_language_summary": "If a person is owed a dividend during a company's winding-up, they can authorize the Company Liquidator to pay that dividend to someone else by submitting a written authority in Form WIN 91.",
+    "specific_actions": [
+      "1. Obtain Form WIN 91.",
+      "2. Complete the form, naming the other person to whom the dividend should be paid.",
+      "3. Sign the authority form.",
+      "4. Lodge the completed Form WIN 91 with the Company Liquidator."
+    ],
+    "source": "rules",
+    "source_rule": "170",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_auditors_report_order_2020_R3",
+  "rule_no": "3",
+  "document": "The Companies (Auditor’s Report) Order, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4"
+  ],
+  "no_match_reason": "Rule 3 creates a new obligation for the Auditor to include a detailed statement on specific matters in their report. None of the candidate activities relate to the content of the auditor's report itself. The candidates cover topics like financial year alignment, OPC nomination, private placements, and acceptance of deposits, which are unrelated to the auditor's reporting duties under this Order.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Auditor — Include a Statement on Specified Matters in the Auditor's Report — Annually",
+    "action_type": "shall include a statement on the following matters",
+    "compliance_type": "periodic",
+    "obligated_party": "auditor",
+    "applicable_to": "The auditor of a company to which this Order applies",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "annual",
+    "schedule_anchor": "date of auditor's report on annual accounts",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Preparation of the auditor's report on the annual accounts of the company.",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "143"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Completion of the company's annual audit under Section 143. ENABLES: Finalization and signing of the auditor's report for issuance to the members of the company.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The auditor’s report on the accounts of a company to which this Order applies shall include a statement on the following matters, namely:-\n    (i) (a) (A) whether the company is maintaining proper records showing\nfull particulars, including quantitative details and situation of\nProperty, Plant and Equipment;\n(B) whether the company is maintaining proper records showing\nfull particulars of intangible assets;\n    (b) whether these Property, Plant and Equipment have been physically\nverified by the management at reasonable intervals; whether any\nmaterial discrepancies were noticed on such verification and if so,\nwhether the same have been properly dealt with in the books of\naccount;\n    (c) whether the title deeds of all the immovable properties (other than\nproperties where the company ",
+    "plain_language_summary": "The auditor must include a specific statement in their audit report covering matters like the maintenance of records for Property, Plant, and Equipment (PPE) and intangible assets, physical verification of PPE by management, and the status of title deeds for immovable properties.",
+    "specific_actions": [
+      "1. Verify if the company maintains proper records for Property, Plant, and Equipment, including quantitative details and location.",
+      "2. Verify if the company maintains proper records for intangible assets.",
+      "3. Confirm whether management has physically verified the Property, Plant, and Equipment at reasonable intervals.",
+      "4. Report any material discrepancies found during physical verification and whether they have been properly accounted for.",
+      "5. Report on the status of title deeds for all immovable properties held by the company.",
+      "6. Draft the statement covering all points specified in the Order and include it within the main auditor's report."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Auditor’s Report) Order, 2020",
+    "authorising_section": "143",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

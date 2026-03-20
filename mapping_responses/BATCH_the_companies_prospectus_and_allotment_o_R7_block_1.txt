@@ -1,0 +1,84 @@
+```json
+{
+  "batch_id": "the_companies_prospectus_and_allotment_o_R7",
+  "rule_no": "7",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "27_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 7 directly operationalises Section 27(1) by prescribing the specific procedure for varying the terms of contracts or objects of a prospectus. The Act (27_CA_1) establishes the requirement for shareholder approval via a general meeting, and Rule 7 specifies that this must be done via a special resolution through postal ballot and details the contents of the notice. It provides the 'how' for the 'what' established in the Act.",
+      "enrichment": {
+        "form_no": "Form PAS-1",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Pass a special resolution through postal ballot to approve the variation.",
+          "2. Ensure the notice of the proposed special resolution contains the original purpose, total money raised, money utilised, extent of achievement of objects, unutilised amount, and particulars of the proposed variation.",
+          "3. Publish an advertisement detailing the justification for altering the objects in Form PAS-1.",
+          "4. Publish the advertisement simultaneously with the dispatch of the postal ballot notices to shareholders.",
+          "5. Place the notice on the company's website, if any."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Company that has raised money from public through prospectus and has any unutilized amount",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    },
+    {
+      "activity_id": "27_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 7(2) directly operationalises the requirement in the proviso of Section 27(1) (represented by 27_CA_2) to publish details of the notice in newspapers. The Act says the details 'as may be prescribed' shall be published; Rule 7(2) prescribes these details by specifying the advertisement must be in Form PAS-1 and published simultaneously with the dispatch of postal ballot notices.",
+      "enrichment": {
+        "form_no": "Form PAS-1",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": "simultaneously with the dispatch of postal ballot notices to shareholders",
+        "deadline_basis": "dispatch of postal ballot notices",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare an advertisement in Form PAS-1 containing particulars of the justification for the alteration.",
+          "2. Publish the advertisement in a newspaper circulating in the city where the registered office is located.",
+          "3. Publish the advertisement simultaneously with the dispatch of postal ballot notices to shareholders."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Company that has raised money from public through prospectus and has any unutilized amount",
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "26_CA_1",
+    "26_CA_2",
+    "26_CA_3",
+    "26_CA_4",
+    "27_CA_3",
+    "27_CA_4",
+    "28_CA_1",
+    "29_CA_1",
+    "31_CA_1",
+    "31_CA_2",
+    "39_CA_1",
+    "39_CA_2",
+    "39_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

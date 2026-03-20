@@ -1,0 +1,68 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R24",
+  "rule_no": "24",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Records for Related Party Transactions — Ongoing",
+    "action_type": "shall be maintained showing contracts entered into, agreements or understanding reached",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "A company entering into transactions with a related party",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Entering into a transaction with a related party",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "2"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The definition of 'Related party' is determined by Section 2(76) of the Companies Act, 2013. ENABLES: This record-keeping is essential for the cost auditor to verify and report on related party transactions during the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "In respect of related party transactions or supplies made or services rendered by a company to a company termed “related party relationship” and vice-a-versa, records shall be maintained showing contracts entered into, agreements or understanding reached...",
+    "plain_language_summary": "A company must maintain specific records for all transactions with related parties. These records must detail the contracts, agreements, and the basis for pricing to demonstrate reasonableness, covering areas like sale of goods, use of facilities, consultancy, and sale of capital assets.",
+    "specific_actions": [
+      "1. Identify all transactions with parties defined as 'related party' under Section 2(76) of the Companies Act, 2013.",
+      "2. For each transaction, maintain records of the contracts entered into, agreements, or understanding reached.",
+      "3. Document records for purchase and sale of raw materials, finished goods, rendering of services, process materials, and rejected goods.",
+      "4. Document records for the utilisation of plant facilities and technical know-how.",
+      "5. Document records for any administrative, technical, managerial or other consultancy services.",
+      "6. Document records for the purchase and sale of capital goods, including plant and machinery.",
+      "7. Document any other payment related to the production of goods or rendering of services.",
+      "8. Indicate the basis followed for arriving at the rates charged or paid for such goods or services to enable determination of reasonableness."
+    ],
+    "source": "rules",
+    "source_rule": "24",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

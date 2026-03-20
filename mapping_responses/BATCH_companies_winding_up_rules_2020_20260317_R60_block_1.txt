@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R60",
+  "rule_no": "60",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Secured Creditor — State Particulars of Security for Voting — Before voting at a meeting in a winding up by the Tribunal",
+    "action_type": "shall, unless he surrenders his security, state in his aforesaid proof, the particulars of his security, the date when it was given and the value at which it is assessed by a registered valuer",
+    "compliance_type": "event_based",
+    "obligated_party": "other",
+    "applicable_to": "a secured creditor",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "meeting in a winding up by the Tribunal",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Voting at a meeting in a winding up by the Tribunal",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A registered valuer must assess the value of the security. The secured creditor must have submitted proof of debt. ENABLES: Allows the secured creditor to vote in respect of the balance due after deducting the security's value.",
+    "urgency_level": "high",
+    "exceptions": [
+      "unless he surrenders his security"
+    ],
+    "obligation_text": "For the purposes of voting at a meeting, in a winding up by the Tribunal, a secured creditor shall, unless he surrenders his security, state in his aforesaid proof, the particulars of his security, the date when it was given and the value at which it is assessed by a registered valuer, and shall be entitled to vote only in respect of the balance due to him, if any, after deducting the value of his security.",
+    "plain_language_summary": "For a secured creditor to vote at a meeting during a winding up by the Tribunal, they must declare the details of their security, its date, and its assessed value (determined by a registered valuer) in their proof of debt. They can only vote on the remaining debt amount after subtracting the value of their security. This requirement is waived if the creditor surrenders their security.",
+    "specific_actions": [
+      "1. Obtain an assessment of the security's value from a registered valuer.",
+      "2. In the proof of debt, state the particulars of the security.",
+      "3. In the proof of debt, state the date the security was given.",
+      "4. In the proof of debt, state the value at which the security is assessed by the registered valuer.",
+      "5. Submit the proof containing these details before or at the meeting."
+    ],
+    "source": "rules",
+    "source_rule": "60",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

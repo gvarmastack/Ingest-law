@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R15",
+  "rule_no": "15",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Reduce Interest Rate — On premature repayment of deposit",
+    "action_type": "shall reduce the rate of interest payable on such deposit by one per cent",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company that makes a repayment of deposits, on the request of the depositor, after the expiry of a period of six months from the date of such deposit but before the expiry of the period for which such deposit was accepted.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Premature repayment of deposit by depositor",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A depositor requests repayment of a deposit after 6 months but before the original maturity date.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_3"
+    ],
+    "depends_on_act_sections": [
+      "73"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: This rule is triggered by a premature repayment event. Its exemptions reference compliance with Rule 3 and companies under Section 73(2). ENABLES: This rule enables the company to legally pay a reduced interest rate on premature withdrawals.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Provided that nothing contained in this rule shall apply to the repayment of any deposit before the expiry of the period for which such deposit was accepted by the company, if such repayment is made solely for the purpose of— (a) complying with the provisions of rule 3; or (b) providing war risk or other related benefits to the personnel of the naval, military or air forces or to their families, on an application made by the associations or societies formed by such personnel, during the period of emergency declared under article 352 of the Constitution :",
+      "Provided further that where a company referred to in under subsection (2) of section 73 or any eligible company permits a depositor to renew his deposit, before the expiry of the period for which such deposit was accepted by the company, for availing of a higher rate of interest, the company shall pay interest to such depositor at the higher rate if such deposit is renewed in accordance with the other provisions of these rules and for a period longer than the unexpired period of the deposit."
+    ],
+    "obligation_text": "Where a company makes a repayment of deposits, on the request of the depositor, after the expiry of a period of six months from the date of such deposit but before the expiry of the period for which such deposit was accepted, the rate of interest payable on such deposit shall be reduced by one per cent. from the rate which the company would have paid had the deposit been accented for the period for which such deposit had actually run and the company shall not pay interest at any rate higher than the rate so reduced.",
+    "plain_language_summary": "If a company repays a deposit prematurely at the depositor's request (after 6 months but before maturity), it must reduce the interest rate by 1% from what would have been paid for the actual run period. The company cannot pay a higher rate than this reduced amount.",
+    "specific_actions": [
+      "1. Receive a request from a depositor for premature repayment of a deposit.",
+      "2. Verify that the repayment is requested after six months from the deposit date but before the original maturity date.",
+      "3. Calculate the interest rate the company would have paid for the period the deposit actually ran.",
+      "4. Reduce the calculated interest rate by one per cent.",
+      "5. Pay the deposit amount along with interest calculated at the new, reduced rate."
+    ],
+    "source": "rules",
+    "source_rule": "15",
+    "source_document": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_section": "73",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

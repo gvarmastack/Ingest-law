@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R149",
+  "rule_no": "149",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "300_CA_1",
+    "300_CA_2",
+    "300_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Apply to be exculpated from charges — After being ordered to be examined",
+    "action_type": "shall be made upon notice to the Company Liquidator and to such other persons as the Tribunal may direct",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any person ordered to be examined",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Person ordered to be examined under section 300 seeks to be exculpated from charges.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "300"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order for examination must have been made against the person under section 300. ENABLES: This application triggers a hearing where the Company Liquidator must appear and the Tribunal can consider exculpating the person from charges.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "An application under sub-section (5) of section 300 by any person ordered to be examined to be exculpated from any charges made or suggested against him, shall be made upon notice to the Company Liquidator and to such other persons as the Tribunal may direct.",
+    "plain_language_summary": "A person who has been ordered for a public examination and wants to be cleared of any charges made against them must file an application. This application requires giving notice to the Company Liquidator and anyone else the Tribunal specifies.",
+    "specific_actions": [
+      "1. Prepare an application to be exculpated from charges made or suggested against you.",
+      "2. Provide notice of this application to the Company Liquidator.",
+      "3. Provide notice of this application to any other persons as directed by the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "149",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "300",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

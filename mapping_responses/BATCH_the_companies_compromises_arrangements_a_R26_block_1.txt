@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R26",
+  "rule_no": "26",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2016",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "235_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 26 prescribes the detailed procedure for sending a notice to dissenting shareholders to acquire their shares. This directly operationalises the activity in Section 235(1), which is captured by candidate activity 235_CA_1: 'give notice in the prescribed manner to any dissenting shareholder that it desires to acquire his shares'. The rule specifies the method of sending the notice (post, courier, email), the content (cut-off date), and subsequent publication requirements, which are all part of the 'prescribed manner' mentioned in the Act.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": "cut-off date, which shall not be earlier than one month after the date of sending of the notice",
+        "deadline_basis": "date of sending of the notice",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. After verification, send notice to minority shareholders by registered post, speed post, courier, or email.",
+          "2. The notice must specify a cut-off date, which shall not be earlier than one month after the date of sending the notice.",
+          "3. The notice must state that on the cut-off date, the shares of minority shareholders will be debited from their account and credited to the company's designated DEMAT account.",
+          "4. Simultaneously publish a copy of the notice in two widely circulated newspapers (one in English and one in a vernacular language) in the district of the company's registered office.",
+          "5. Inform the depository immediately after the notice is sent.",
+          "6. Pay the minority shareholders after deducting applicable stamp duty.",
+          "7. Upon successful payment, inform the depository to transfer the shares to the acquirer's account."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

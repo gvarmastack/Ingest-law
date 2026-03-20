@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "nclt_procedure_for_reduction_of_share_ca_R2",
+  "rule_no": "2",
+  "document": "or in the Companies (Specification of Definitions Details) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "66_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 2 specifies the exact form (RSC-1), fee, and required attachments for making an application to the Tribunal to confirm a reduction of share capital. This directly operationalises the activity in 66_CA_1, which is the company's action to 'reduce the share capital' subject to Tribunal confirmation. The rule details the 'how' for the 'what' described in 66_CA_1.",
+      "enrichment": {
+        "form_no": "Form No. RSC-1",
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "the list of creditors duly certified by the Managing Director, or in his absence, by two directors, as true and correct",
+          "a certificate from the auditor of the company to the effect that the list of creditors is correct",
+          "a certificate by the auditor and declaration by a director of the company that the company is not in arrears in the repayment of the deposits or the interest thereon",
+          "a certificate by the company’s auditor to the effect that the accounting treatment proposed is in conformity with the accounting standards specified in section 133"
+        ],
+        "procedure_steps": [
+          "1. Prepare an application to the Tribunal to confirm a reduction of share capital in Form No. RSC-1.",
+          "2. Pay the fee as prescribed in the Schedule of fee to these rules.",
+          "3. Prepare a list of creditors as on a date not earlier than fifteen days prior to the date of filing of an application.",
+          "4. Have the list of creditors certified by the Managing Director or two directors.",
+          "5. Obtain a certificate from the company's auditor confirming the correctness of the list of creditors.",
+          "6. Obtain a certificate from the auditor and a declaration from a director stating the company is not in arrears on deposit repayments.",
+          "7. Obtain a certificate from the company's auditor confirming the proposed accounting treatment conforms with accounting standards under section 133.",
+          "8. Accompany the application with all certified lists and certificates.",
+          "9. Keep copies of the list of creditors at the registered office for inspection."
+        ],
+        "fee_amount": null,
+        "fee_payer": "applicant",
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 133"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "66_CA_2",
+    "66_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

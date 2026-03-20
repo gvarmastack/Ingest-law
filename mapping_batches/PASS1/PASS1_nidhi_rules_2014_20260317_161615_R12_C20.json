@@ -1,0 +1,204 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R12_chunk20of42",
+  "rule_no": "12",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 20,
+  "total_chunks": 42,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "12",
+    "rule_title": "Application form for deposit",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) Every application form for\nplacing a deposit with a Nidhi shall contain the following particulars,\nnamely:—\n  (a) Name of Nidhi;\n  (b) Date of incorporation of Nidhi;\n[(ba) The date of declaration or notification as Nidhi;]\n  (c) The business carried on by Nidhi with details of branches, if\nany;\n  (d) Brief particulars of the management of Nidhi (name, addresses\nand occupation of the directors, including DIN);\n  (e) Net profits of Nidhi before and after making provision for tax\nfor the preceding three financial years;\n  (f) Dividend declared by Nidhi during the preceding three\nfinancial years;\n  (g) Mode of repayment of the deposit;\n  (h) Maturity period of the deposit;\n  (i) Interest payable on the deposit;\n  (j) The rate of interest payable to the depositor in case the\ndepositor withdraws the deposit prematurely;\n  (k) The terms and conditions subject to which the deposit may be\naccepted or renewed;\n  (l) A summary of the financials of the company as per the latest\ntwo audited financial statements as given below:\n  (i) Net Owned Funds\n  (ii) Deposits accepted\n  (iv) Deposits claimed but remaining unpaid\n  (v) Loans disbursed against—\n  (a) immovable property;\n  (b) deposits; and\n  (c) gold [silver] and jewellery\n  (vi) Profit before tax\n  (ix) Dividend per share\n  (m) any other special features or terms and conditions subject to\nwhich the deposit is accepted or renewed.\n(2) The application form shall also contain the following statements,\nnamely:—\n  (a) in case of Non-p",
+    "compliance_signals": [
+      "placing a deposit with a Nidhi shall contain the following particulars,",
+      "(2) The application form shall also contain the following statements,",
+      "(3) Every Nidhi shall obtain proper introduction of new depositors",
+      "(4) For the purposes of introduction of depositors, a Nidhi shall obtain",
+      "(documents referred to serial numbers (vi), (vii) and (viii) above shall"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "FOR",
+      "SHALL",
+      "ARE",
+      "AND",
+      "OF"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "168_CA_1",
+      "action_type": "may resign from his office by giving a notice in writing to the company",
+      "obligated_party": "director",
+      "applicable_to": "A director",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A director may resign from his office by giving a notice in writing to the company and the Board shall on receipt of such notice take note of the same and the company shall intimate the Registrar in s"
+    },
+    {
+      "activity_id": "168_CA_2",
+      "action_type": "shall on receipt of such notice take note of the same",
+      "obligated_party": "board",
+      "applicable_to": "the Board",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the Board shall on receipt of such notice take note of the same"
+    },
+    {
+      "activity_id": "168_CA_3",
+      "action_type": "shall also forward a copy of his resignation along with detailed reasons for the resignation to the Registrar within thirty days of resignation in such manner as may be prescribed.",
+      "obligated_party": "director",
+      "applicable_to": "a director",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of resignation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that a director shall also forward a copy of his resignation along with detailed reasons for the resignation to the Registrar within thirty days of resignation in such manner as may be prescr"
+    },
+    {
+      "activity_id": "168_CA_4",
+      "action_type": "shall intimate the Registrar in such manner, within such time and in such form as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such form as may be prescribed",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "the company shall intimate the Registrar in such manner, within such time and in such form as may be prescribed"
+    },
+    {
+      "activity_id": "168_CA_5",
+      "action_type": "shall also place the fact of such resignation in the report of directors laid in the immediately following general meeting by the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "periodic",
+      "deadline_text": "in the immediately following general meeting",
+      "form_reference": null,
+      "obligation_text": "shall also place the fact of such resignation in the report of directors laid in the immediately following general meeting by the company"
+    },
+    {
+      "activity_id": "168_CA_6",
+      "action_type": "shall appoint the required number of directors who shall hold office till the directors are appointed by the company in general meeting.",
+      "obligated_party": "promoter",
+      "applicable_to": "the promoter or, in his absence, the Central Government",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where all the directors of a company resign from their offices, or vacate their offices under section 167, the promoter or, in his absence, the Central Government shall appoint the required number of "
+    },
+    {
+      "activity_id": "169_CA_1",
+      "action_type": "remove a director...after giving him a reasonable opportunity of being heard",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A company may, by ordinary resolution, remove a director, not being a director appointed by the Tribunal under section 242, before the expiry of the period of his office after giving him a reasonable "
+    },
+    {
+      "activity_id": "169_CA_2",
+      "action_type": "shall be required of any resolution, to remove a director under this section, or to appoint somebody in place of a director so removed, at the meeting at which he is removed",
+      "obligated_party": "company",
+      "applicable_to": "A special notice",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "A special notice shall be required of any resolution, to remove a director under this section, or to appoint somebody in place of a director so removed, at the meeting at which he is removed."
+    },
+    {
+      "activity_id": "169_CA_3",
+      "action_type": "shall forthwith send a copy thereof to the director concerned",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "forthwith",
+      "form_reference": null,
+      "obligation_text": "On receipt of notice of a resolution to remove a director under this section, the company shall forthwith send a copy thereof to the director concerned, and the director, whether or not he is a member"
+    },
+    {
+      "activity_id": "169_CA_4",
+      "action_type": "in any notice of the resolution given to members of the company, state the fact of the representation having been made",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the company shall, if the time permits it to do so,— (a) in any notice of the resolution given to members of the company, state the fact of the representation having been made; and"
+    },
+    {
+      "activity_id": "169_CA_5",
+      "action_type": "send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the representation by the company)",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the company shall, if the time permits it to do so,— (b) send a copy of the representation to every member of the company to whom notice of the meeting is sent (whether before or after receipt of the "
+    },
+    {
+      "activity_id": "170_CA_1",
+      "action_type": "shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securities held by each of them in the company or its holding, subsidiary, subsidiary of company‘s holding company or associate companies.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securiti"
+    },
+    {
+      "activity_id": "170_CA_2",
+      "action_type": "shall be filed with the Registrar within thirty days from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+      "obligated_party": "company",
+      "applicable_to": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel shall be filed with the Registrar within thirty days from the appointment of "
+    },
+    {
+      "activity_id": "171_CA_1",
+      "action_type": "shall be open for inspection during business hours",
+      "obligated_party": "company",
+      "applicable_to": "The register kept under sub-section (1) of section 170",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "shall be open for inspection during business hours and the members shall have a right to take extracts therefrom and copies thereof, on a request by the members, be provided to them free of cost withi"
+    },
+    {
+      "activity_id": "171_CA_2",
+      "action_type": "be provided to them free of cost within thirty days",
+      "obligated_party": "company",
+      "applicable_to": "The register kept under sub-section (1) of section 170",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": null,
+      "obligation_text": "copies thereof, on a request by the members, be provided to them free of cost within thirty days"
+    }
+  ]
+}

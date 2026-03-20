@@ -1,0 +1,69 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R16",
+  "rule_no": "16",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to inviting, accepting, repaying deposits, creating security, or general financial year alignment. Rule 16(3) creates a distinct, one-time filing obligation for outstanding receipts of money/loans *not* considered deposits, which is not covered by any existing candidate activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File a one-time return of outstanding money or loan not considered as deposits — Within 90 days from 31st March 2019",
+    "action_type": "shall file a onetime return of outstanding receipt of money or loan by a company but not considered as deposits",
+    "compliance_type": "one_time",
+    "obligated_party": "company",
+    "applicable_to": "Every company other than Government company",
+    "deadline_text": "within [ninety days from 31st March, 2019]",
+    "deadline_days": 90,
+    "frequency": "one_time",
+    "schedule_anchor": "31st March, 2019",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form DPT-3",
+      "filing_mode": "electronic"
+    },
+    "events": "One-time compliance requirement for the period from 01st April, 2014 to 31st March, 2019.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_2"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Determination of what constitutes an outstanding receipt of money or loan not considered as a deposit, as defined under Rule 2(1)(c). ENABLES: This filing provides a comprehensive declaration to the Registrar regarding such outstanding amounts for a specific historical period.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Government company"
+    ],
+    "obligation_text": "Every company other than Government company shall file a onetime return of outstanding receipt of money or loan by a company but not considered as deposits, in terms of clause (c) of sub-rule 1 of rule 2 from the 01st April, 2014 to [31st March, 2019], as specified in Form DPT-3 within [ninety days from 31st March, 2019] along with fee as provided in the Companies (Registration Offices and Fees) Rules, 2014.",
+    "plain_language_summary": "Every company, except a Government company, must file a one-time return in Form DPT-3 for all outstanding money or loans received between April 1, 2014, and March 31, 2019, that are not classified as deposits. This return must be filed within 90 days from March 31, 2019, along with the prescribed fee.",
+    "specific_actions": [
+      "1. Identify all outstanding receipts of money or loans received from April 1, 2014, to March 31, 2019, that are not considered deposits under Rule 2(1)(c).",
+      "2. Prepare the one-time return using Form DPT-3.",
+      "3. Pay the applicable fee as specified in the Companies (Registration Offices and Fees) Rules, 2014.",
+      "4. File Form DPT-3 with the Registrar within ninety days from March 31, 2019."
+    ],
+    "source": "rules",
+    "source_rule": "16",
+    "source_document": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_section": "73",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

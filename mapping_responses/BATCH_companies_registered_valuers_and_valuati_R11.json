@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R11",
+  "rule_no": "11",
+  "document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_247_(VV_1",
+    "activity_title": "Valuer — Complete Pending Valuations — Within 3 months of 31st January 2019",
+    "action_type": "shall complete such valuation or such part within three months thereafter",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "Any person who may be rendering valuation services under the Act, on the date of commencement of these rules",
+    "deadline_text": "within three months thereafter",
+    "deadline_days": 90,
+    "frequency": "one_time",
+    "schedule_anchor": "31st January, 2019",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A company has appointed a valuer before the commencement of the rules and the valuation is not completed before 31st January, 2019.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A valuer must have been appointed by a company before the commencement of the rules, with the valuation still pending as of 31st January 2019. ENABLES: Completion of pre-existing valuation assignments under the transitional arrangement.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "if a company has appointed any valuer before such date and the valuation or any part of it has not been completed before [31st January, 2019], the valuer shall complete such valuation or such part within three months thereafter.",
+    "plain_language_summary": "This is a transitional rule. If a valuer was appointed for a job before the new valuation rules started, and the job wasn't finished by January 31, 2019, they must complete it within the next three months. This allowed for the completion of ongoing work during the transition to the new regulatory framework.",
+    "specific_actions": [
+      "1. Identify any valuation assignments that were appointed before the commencement of the rules.",
+      "2. Verify if the valuation or any part of it was incomplete as of 31st January, 2019.",
+      "3. Complete the pending valuation or the remaining part of it.",
+      "4. Ensure completion occurs within three months after 31st January, 2019."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "This is a transitional rule. If a valuer was appointed for a job before the new valuation rules started, and the job wasn't finished by January 31, 2019, they must complete it within the next three months. This allowed for the completion of ongoing work during the transition to the new regulatory framework."
+}

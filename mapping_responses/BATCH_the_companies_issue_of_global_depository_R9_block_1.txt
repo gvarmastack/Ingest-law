@@ -1,0 +1,46 @@
+```json
+{
+  "batch_id": "the_companies_issue_of_global_depository_R9",
+  "rule_no": "9",
+  "document": "The Companies (Issue of Global Depository Receipts) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "88_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 9(3) explicitly states that 'until the redemption of depository receipts, the name of the overseas depository bank shall be entered in the Register of Members of the company.' This directly operationalises the requirement in 88_CA_1 to 'keep and maintain' the register of members by specifying what must be entered in it for GDRs. Sub-rules (1) and (2) are exemptions and do not create obligations, so they are not mapped.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": "until the redemption of depository receipts",
+        "deadline_basis": "Ongoing until redemption",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Enter the name of the overseas depository bank in the Register of Members.",
+          "2. Maintain this entry until the depository receipts are redeemed."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Company that has issued Global Depository Receipts",
+        "exemptions": [
+          "The provisions of the Act and any rules issued thereunder insofar as they relate to public issue of shares or debentures shall not apply to issue of depository receipts.",
+          "The offer document, by whatever name called and if prepared for the issue of depository receipts, shall not be treated as a prospectus or an offer document within the meaning of this Act and all the provisions as applicable to a prospectus or an offer document shall not apply to a depository receipts offer document."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "41_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

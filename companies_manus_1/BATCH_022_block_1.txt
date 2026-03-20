@@ -1,0 +1,397 @@
+```json
+{
+  "batch_id": "BATCH_022",
+  "batch_no": 22,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "111",
+      "compliance_activities": [
+        {
+          "activity_id": "111_CA_1",
+          "activity_title": "Company — Give notice of member's resolution — On valid requisition",
+          "action_type": "shall, on requisition in writing of such number of members, as required in section 100,— give notice to members of any resolution which may properly be moved and is intended to be moved at a meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "not less than six weeks before the meeting",
+          "deadline_days": 42,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "on requisition in writing of such number of members, as required in section 100",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "100_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that if, after a copy of a requisition requiring notice of a resolution has been deposited at the registered office of the company, an annual general meeting is called on a date within six weeks after the copy has been deposited, the copy, although not deposited within the time required by this sub-section, shall be deemed to have been properly deposited for the purposes thereof."
+          ],
+          "obligation_text": "A company shall, on requisition in writing of such number of members, as required in section 100,— give notice to members of any resolution which may properly be moved and is intended to be moved at a meeting; and",
+          "plain_language_summary": "Upon receiving a valid written request from a specified number of members (as per Section 100), the company must issue a notice to all members about a resolution intended to be moved at a meeting. This is required only if the requisition is deposited at the registered office at least six weeks before the meeting, along with funds to cover expenses.",
+          "specific_actions": [
+            "1. Receive a written requisition from members who meet the threshold defined in Section 100.",
+            "2. Verify the requisition was deposited at the registered office at least six weeks before the meeting.",
+            "3. Confirm that a sum sufficient to cover expenses has been deposited by the requisitionists.",
+            "4. Issue a notice to all members containing the proposed resolution."
+          ],
+          "dependency_explanation": "REQUIRES: A valid requisition must be submitted by members as per the requirements of Section 100 (100_CA_1). ENABLES: This action ensures that a member-proposed resolution is formally placed on the meeting's agenda."
+        },
+        {
+          "activity_id": "111_CA_2",
+          "activity_title": "Company — Circulate member's statement — On valid requisition",
+          "action_type": "shall, on requisition in writing of such number of members, as required in section 100,— circulate to members any statement with respect to the matters referred to in proposed resolution or business to be dealt with at that meeting.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "not less than two weeks before the meeting",
+          "deadline_days": 14,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "on requisition in writing of such number of members, as required in section 100",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "100_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A company shall, on requisition in writing of such number of members, as required in section 100,— circulate to members any statement with respect to the matters referred to in proposed resolution or business to be dealt with at that meeting.",
+          "plain_language_summary": "Upon receiving a valid written request from a specified number of members, the company must circulate a statement provided by them regarding a proposed resolution. This is required if the requisition is deposited at the registered office at least two weeks before the meeting, along with funds to cover expenses. The company is not obligated to circulate defamatory material.",
+          "specific_actions": [
+            "1. Receive a written requisition and statement from members meeting the Section 100 threshold.",
+            "2. Verify the requisition was deposited at the registered office at least two weeks before the meeting.",
+            "3. Confirm that a sum sufficient to cover expenses has been deposited.",
+            "4. Circulate the members' statement to all other members before the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: A valid requisition must be submitted by members as per the requirements of Section 100 (100_CA_1). ENABLES: Allows requisitioning members to explain their position on a resolution to the entire membership base."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "111_UE_1",
+          "trigger": "Requisition for resolution received from members",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "on requisition in writing of such number of members, as required in section 100",
+          "linked_activity_id": "111_CA_1",
+          "response_window": "not less than six weeks before the meeting"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "111_PEN_1",
+          "related_activity_id": "111_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the provisions of this section, the company and every officer of the company who is in default shall be liable to a penalty of twenty-five thousand rupees.",
+          "penalty_summary": "The company and every defaulting officer are liable for a penalty of ₹25,000 for non-compliance."
+        }
+      ]
+    },
+    {
+      "section_no": "112",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "113",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "114",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "115",
+      "compliance_activities": [
+        {
+          "activity_id": "115_CA_1",
+          "activity_title": "Member — Give special notice to company for certain resolutions — As required",
+          "action_type": "notice of the intention to move such resolution shall be given to the company by such number of members holding not less than one per cent. of total voting power or holding shares on which such aggregate sum not exceeding five lakh rupees, as may be prescribed, has been paid-up",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "such number of members holding not less than one per cent. of total voting power or holding shares on which such aggregate sum not exceeding five lakh rupees, as may be prescribed, has been paid-up",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "Where, by any provision contained in this Act or in the articles of a company, special notice is required of any resolution",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "115_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where, by any provision contained in this Act or in the articles of a company, special notice is required of any resolution, notice of the intention to move such resolution shall be given to the company by such number of members holding not less than one per cent. of total voting power or holding shares on which such aggregate sum not exceeding five lakh rupees, as may be prescribed, has been paid-up and the company shall give its members notice of the resolution in such manner as may be prescribed.",
+          "plain_language_summary": "When a resolution requires 'special notice' under the Act or Articles, members intending to move it must first notify the company. This notice must come from members holding at least 1% of total voting power or paid-up shares worth up to five lakh rupees. This action triggers the company's duty to then notify all other members.",
+          "specific_actions": [
+            "1. Identify that a proposed resolution requires special notice.",
+            "2. Ensure the members proposing the resolution meet the required shareholding/voting power threshold.",
+            "3. Draft a formal notice of the intention to move the resolution.",
+            "4. Deliver the notice to the company."
+          ],
+          "dependency_explanation": "REQUIRES: The Act or Articles must specify that the resolution needs special notice. ENABLES: Triggers the company's obligation to circulate this notice to all members (115_CA_2)."
+        },
+        {
+          "activity_id": "115_CA_2",
+          "activity_title": "Company — Give members notice of a special notice resolution — On receipt from members",
+          "action_type": "shall give its members notice of the resolution in such manner as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "notice of the intention to move such resolution shall be given to the company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "115_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where, by any provision contained in this Act or in the articles of a company, special notice is required of any resolution, notice of the intention to move such resolution shall be given to the company by such number of members holding not less than one per cent. of total voting power or holding shares on which such aggregate sum not exceeding five lakh rupees, as may be prescribed, has been paid-up and the company shall give its members notice of the resolution in such manner as may be prescribed.",
+          "plain_language_summary": "After receiving a valid 'special notice' for a resolution from qualifying members, the company must then circulate this notice to its entire membership. The circulation must be done in the manner prescribed by the rules.",
+          "specific_actions": [
+            "1. Receive and validate the special notice from members (115_CA_1).",
+            "2. Identify the prescribed manner for giving notice to all members.",
+            "3. Send the notice of the resolution to every member of the company."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have first received a valid special notice from qualifying members (115_CA_1). ENABLES: Ensures all members are aware of the resolution to be voted upon, fulfilling statutory requirements for transparency."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "115_UE_1",
+          "trigger": "Receipt of special notice for a resolution from members",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "notice of the intention to move such resolution shall be given to the company",
+          "linked_activity_id": "115_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "116",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "118",
+      "compliance_activities": [
+        {
+          "activity_id": "118_CA_1",
+          "activity_title": "Company — Prepare and sign minutes of meetings and postal ballots — Within 30 days of conclusion",
+          "action_type": "shall cause minutes of the proceedings of every general meeting of any class of shareholders or creditors, and every resolution passed by postal ballot and every meeting of its Board of Directors or of every committee of the Board, to be prepared and signed in such manner as may be prescribed and kept within thirty days of the conclusion of every such meeting concerned, or passing of resolution by postal ballot in books kept for that purpose with their pages consecutively numbered.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "within thirty days of the conclusion of every such meeting concerned, or passing of resolution by postal ballot",
+          "deadline_days": 30,
+          "frequency": "per_meeting",
+          "schedule_anchor": "conclusion of meeting or passing of postal ballot resolution",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "conclusion of every such meeting concerned, or passing of resolution by postal ballot",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall cause minutes of the proceedings of every general meeting of any class of shareholders or creditors, and every resolution passed by postal ballot and every meeting of its Board of Directors or of every committee of the Board, to be prepared and signed in such manner as may be prescribed and kept within thirty days of the conclusion of every such meeting concerned, or passing of resolution by postal ballot in books kept for that purpose with their pages consecutively numbered.",
+          "plain_language_summary": "Every company must create and sign minutes for all general meetings, board meetings, committee meetings, and postal ballots. This must be completed within 30 days of the meeting's conclusion or the passing of the resolution. The minutes must be kept in books with consecutively numbered pages. Failure to comply results in a penalty for the company and its officers.",
+          "specific_actions": [
+            "1. Conduct the general meeting, board meeting, committee meeting, or postal ballot.",
+            "2. Draft the minutes, ensuring they are a fair and correct summary and include all appointments made.",
+            "3. Get the minutes signed in the prescribed manner within 30 days of the event.",
+            "4. Enter the signed minutes into a minute book with pages consecutively numbered."
+          ],
+          "dependency_explanation": "REQUIRES: A meeting must have been concluded or a postal ballot resolution passed. ENABLES: Creates a legal record of the proceedings, which serves as evidence in legal and corporate matters."
+        },
+        {
+          "activity_id": "118_CA_2",
+          "activity_title": "Company — Ensure minutes contain a fair and correct summary — Per meeting",
+          "action_type": "shall contain a fair and correct summary of the proceedings thereat.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The minutes of each meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "conclusion of meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "118_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The minutes of each meeting shall contain a fair and correct summary of the proceedings thereat.",
+          "plain_language_summary": "The minutes prepared for any company meeting must be a fair and accurate summary of what occurred during the proceedings. This is a qualitative requirement for the content of the minutes.",
+          "specific_actions": [
+            "1. Draft the minutes based on notes taken during the meeting.",
+            "2. Review the draft to ensure it accurately reflects the discussions and decisions.",
+            "3. Exclude any defamatory, irrelevant, or detrimental matter as per the Chairman's discretion."
+          ],
+          "dependency_explanation": "REQUIRES: This is a content requirement for the minutes being prepared under 118_CA_1. ENABLES: Ensures the legal validity and evidentiary value of the minute book."
+        },
+        {
+          "activity_id": "118_CA_3",
+          "activity_title": "Company — Include all appointments in minutes — Per meeting",
+          "action_type": "shall be included in the minutes of the meeting.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "All appointments made at any of the meetings aforesaid",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "conclusion of meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "118_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "All appointments made at any of the meetings aforesaid shall be included in the minutes of the meeting.",
+          "plain_language_summary": "Any appointments made during a general meeting, board meeting, or committee meeting must be recorded in the minutes of that meeting. This ensures a formal record of the appointment.",
+          "specific_actions": [
+            "1. Note all appointments (e.g., directors, KMPs, auditors) made during the meeting.",
+            "2. Explicitly record the name and details of each appointee in the draft minutes.",
+            "3. Ensure the final signed minutes reflect these appointments accurately."
+          ],
+          "dependency_explanation": "REQUIRES: This is a content requirement for the minutes being prepared under 118_CA_1. ENABLES: Provides legal proof of the appointment and its effective date."
+        },
+        {
+          "activity_id": "118_CA_4",
+          "activity_title": "Company — Observe Secretarial Standards for meetings — Ongoing",
+          "action_type": "shall observe secretarial standards with respect to general and Board meetings specified by the Institute of Company Secretaries of India constituted under section 3 of the Company Secretaries Act, 1980 (56 of 1980), and approved as such by the Central Government.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Institute of Company Secretaries of India",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall observe secretarial standards with respect to general and Board meetings specified by the Institute of Company Secretaries of India constituted under section 3 of the Company Secretaries Act, 1980 (56 of 1980), and approved as such by the Central Government.",
+          "plain_language_summary": "Every company is required to follow the Secretarial Standards (SS-1 for Board Meetings and SS-2 for General Meetings) issued by the Institute of Company Secretaries of India (ICSI) and approved by the Central Government. This is a continuous obligation covering all aspects of conducting meetings.",
+          "specific_actions": [
+            "1. Procure the latest approved Secretarial Standards from ICSI.",
+            "2. Ensure all notices, agendas, and meeting procedures for Board and General meetings comply with these standards.",
+            "3. Ensure the preparation, signing, and maintenance of minutes are done as per the standards.",
+            "4. Train directors and relevant officers on the requirements of the Secretarial Standards."
+          ],
+          "dependency_explanation": "REQUIRES: No specific prerequisite, this is a standing obligation. ENABLES: Ensures good corporate governance and procedural compliance, reducing the risk of meetings being declared invalid."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "118_SE_1",
+          "event_name": "Conclusion of meeting or passing of postal ballot",
+          "category": "Board Meeting",
+          "calendar_anchor": "Date of meeting conclusion or resolution passing",
+          "recurrence_rule": "Within 30 days of each meeting or postal ballot",
+          "trigger_phrase": "conclusion of every such meeting concerned, or passing of resolution by postal ballot",
+          "linked_activity_id": "118_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "118_PEN_1",
+          "related_activity_id": "118_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the provisions of this section in respect of any meeting, the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees.",
+          "penalty_summary": "The company is liable for a penalty of ₹25,000, and every defaulting officer is liable for a penalty of ₹5,000."
+        },
+        {
+          "penalty_id": "118_PEN_2",
+          "related_activity_id": "118_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 24,
+          "other_consequence": "punishable with imprisonment for a term which may extend to two years",
+          "cross_batch": false,
+          "penalty_text": "If a person is found guilty of tampering with the minutes of the proceedings of meeting, he shall be punishable with imprisonment for a term which may extend to two years and with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "A person found guilty of tampering with minutes faces imprisonment up to 2 years and a fine between ₹25,000 and ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "228",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

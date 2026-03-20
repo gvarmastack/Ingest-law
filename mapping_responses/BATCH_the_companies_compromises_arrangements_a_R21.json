@@ -1,0 +1,58 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R21",
+  "rule_no": "21",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "232_CA_5",
+      "confidence": "high",
+      "match_reason": "Rule 21 directly operationalises the activity described in 232_CA_5. The Act section requires a company to file a statement 'in such form and within such time as may be prescribed'. Rule 21 prescribes this exact form (Form No. CAA. 8) and the time (within 210 days from the end of each financial year). This is a direct and specific match.",
+      "enrichment": {
+        "form_no": "Form No. CAA. 8",
+        "filing_mode": "electronic",
+        "deadline_days": 210,
+        "deadline_text": "within two hundred and ten days from the end of each financial year",
+        "deadline_basis": "from the end of each financial year",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the statement in Form No. CAA. 8.",
+          "2. Pay the fee as specified in the Companies (Registration Offices and Fees) Rules, 2014.",
+          "3. File the form with the Registrar of Companies within two hundred and ten days from the end of each financial year.",
+          "4. Repeat this filing for each financial year until the scheme is fully implemented."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 232"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "232_CA_1",
+    "232_CA_2",
+    "232_CA_3",
+    "232_CA_4",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

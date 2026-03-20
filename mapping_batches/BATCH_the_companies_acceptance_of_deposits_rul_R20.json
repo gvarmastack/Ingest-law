@@ -1,0 +1,232 @@
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R20",
+  "rule_no": "20",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "sections_searched": [
+    "2",
+    "73",
+    "74",
+    "76",
+    "469"
+  ],
+  "total_candidates": 13,
+  "rule": {
+    "rule_no": "20",
+    "rule_title": "Statement regarding deposits existing as on the date of commencement of the Act",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_sections": [
+      "2",
+      "73",
+      "76",
+      "469"
+    ],
+    "full_text": "(None) For the purposes of clause (a) of subsection (1) of section 74, the statement shall be in Form DPT-4.",
+    "compliance_signals": [
+      "For the purposes of clause (a) of subsection (1) of section 74, the statement shall be in Form DPT-4."
+    ],
+    "deadlines": [],
+    "form_references": [
+      "DPT-4"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "2_CA_1",
+      "action_type": "shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause",
+      "obligated_party": "company",
+      "applicable_to": "a company or body corporate, existing on the commencement of this Act,",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of two years from such commencement",
+      "deadline_days": 730,
+      "form_reference": null,
+      "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause;",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "73_CA_1",
+      "action_type": "shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter",
+      "obligated_party": "company",
+      "applicable_to": "no company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "73_CA_2",
+      "action_type": "accept deposits from its members on such terms and conditions, including the provision of security, if any, or for the repayment of such deposits with interest, as may be agreed upon between the compa",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members on such terms and conditions, including the provi",
+      "depends_on": [],
+      "enables": [
+        "73_CA_3",
+        "73_CA_4",
+        "73_CA_5"
+      ]
+    },
+    {
+      "activity_id": "73_CA_3",
+      "action_type": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards deposits in respect of any previous deposits acce",
+      "depends_on": [
+        "73_CA_2"
+      ],
+      "enables": [
+        "73_CA_4"
+      ]
+    },
+    {
+      "activity_id": "73_CA_4",
+      "action_type": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days before the date of issue of the circular",
+      "deadline_days": 30,
+      "form_reference": null,
+      "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+      "depends_on": [
+        "73_CA_3"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "73_CA_5",
+      "action_type": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in a separate bank account to be called as deposit r",
+      "depends_on": [
+        "73_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "73_CA_6",
+      "action_type": "shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+      "obligated_party": "company",
+      "applicable_to": "Every deposit accepted by a company under sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+      "depends_on": [
+        "73_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "73_CA_7",
+      "action_type": "shall not be used by the company for any purpose other than repayment of deposits.",
+      "obligated_party": "company",
+      "applicable_to": "The deposit repayment reserve account referred to in clause (c) of sub-section (2)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+      "depends_on": [
+        "73_CA_5"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "74_CA_1",
+      "action_type": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remai",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of three months from such commencement or from the date on which such payments, are due",
+      "deadline_days": 90,
+      "form_reference": null,
+      "obligation_text": "file, within a period of three months from such commencement or from the date on which such payments, are due, with the Registrar a statement of all the deposits accepted by the company and sums remaining unpaid on such amount with the interest payab",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "74_CA_2",
+      "action_type": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": "within one year from such commencement or from the date on which such payments are due, whichever is earlier",
+      "deadline_days": 365,
+      "form_reference": null,
+      "obligation_text": "repay within one year from such commencement or from the date on which such payments are due, whichever is earlier.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "76_CA_1",
+      "action_type": "shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing the public the rating given ",
+      "obligated_party": "company",
+      "applicable_to": "such a company",
+      "compliance_type": "periodic",
+      "deadline_text": "for every year during the tenure of deposits",
+      "deadline_days": 365,
+      "form_reference": null,
+      "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing the public the rating given to the company at the",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "76_CA_2",
+      "action_type": "shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of deposits accepted in favour of the deposit holders in accordance with such rules as ",
+      "obligated_party": "company",
+      "applicable_to": "every company accepting secured deposits from the public",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days of such acceptance",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of deposits accepted in favour of the deposit holders in a",
+      "depends_on": [],
+      "enables": [
+        "77_CA_1"
+      ]
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 2510
+}

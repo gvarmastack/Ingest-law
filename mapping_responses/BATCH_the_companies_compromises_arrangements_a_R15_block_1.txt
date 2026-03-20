@@ -1,0 +1,73 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R15",
+  "rule_no": "15",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "232_CA_1",
+    "232_CA_2",
+    "232_CA_3",
+    "232_CA_4",
+    "232_CA_5",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3"
+  ],
+  "no_match_reason": "The candidate activities from Section 230 relate to the initial application for calling a meeting (230_CA_1), sending the notice of the meeting (230_CA_2, 230_CA_3, 230_CA_4, 230_CA_5), the auditor's certificate (230_CA_6), and filing the final sanctioned order (230_CA_7). Rule 15 creates a new, distinct obligation: to petition the Tribunal for sanction *after* the meeting has approved the scheme but *before* the final order is issued. This specific petitioning step does not exist in the provided candidate activities.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Petition Tribunal for Sanction of Compromise or Arrangement — After approval by members/creditors",
+    "action_type": "shall, within seven days of the filing of the report by the Chairperson, present a petition to the Tribunal in Form No. CAA. 5 for sanction of the scheme of compromise or arrangement",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "The company (or its liquidator)",
+    "deadline_text": "within seven days of the filing of the report by the Chairperson",
+    "deadline_days": 7,
+    "frequency": "one_time",
+    "schedule_anchor": "Filing of the report by the Chairperson of the meeting",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form No. CAA. 5",
+      "filing_mode": "physical"
+    },
+    "events": "The proposed compromise or arrangement is agreed to by the members or creditors or both.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "230",
+      "232"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The compromise or arrangement must first be agreed to by members/creditors in a meeting, and the Chairperson of that meeting must have filed their report. ENABLES: This petition is the necessary step to get the Tribunal to sanction the scheme, leading to a final order which can then be filed with the Registrar.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Where the proposed compromise or arrangement is agreed to by the members or creditors or both as the case may be, with or without modification, the company (or its liquidator), shall, within seven days of the filing of the report by the Chairperson, present a petition to the Tribunal in Form No. CAA. 5 for sanction of the scheme of compromise or arrangement.",
+    "plain_language_summary": "After a compromise or arrangement scheme is approved by members and/or creditors in a meeting, the company must file a petition with the National Company Law Tribunal (NCLT) to get the scheme sanctioned. This petition must be in Form CAA. 5 and must be filed within 7 days of the meeting's Chairperson submitting their report.",
+    "specific_actions": [
+      "1. Wait for the Chairperson of the members'/creditors' meeting to file their report on the outcome of the meeting.",
+      "2. Prepare the petition for sanction of the scheme in Form No. CAA. 5.",
+      "3. If the scheme involves reconstruction or amalgamation, ensure the petition includes prayers for orders under Section 230 read with Section 232.",
+      "4. Present the completed petition to the Tribunal.",
+      "5. Ensure the petition is presented within seven days from the date the Chairperson filed their report."
+    ],
+    "source": "rules",
+    "source_rule": "15",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

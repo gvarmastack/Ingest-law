@@ -1,0 +1,535 @@
+```json
+{
+  "batch_id": "BATCH_076_A_A",
+  "batch_no": "76.1.1",
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "376",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "377",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "378",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "379",
+      "compliance_activities": [
+        {
+          "activity_id": "379_CA_1",
+          "activity_title": "Specified Foreign Company — Comply with Chapter XXII and other prescribed provisions — Ongoing",
+          "action_type": "shall comply with the provisions of this Chapter and such other provisions of this Act as may be prescribed with regard to the business carried on by it in India as if it were a company incorporated in India",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a foreign company is held by one or more citizens of India or by one or more companies or bodies corporate incorporated in India, or by one or more citizens of India and one or more companies or bodies corporate incorporated in India, whether singly or in the aggregate",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where not less than fifty per cent. of the paid-up share capital, whether equity or preference or partly equity and partly preference, of a foreign company is held by one or more citizens of India or by one or more companies or bodies corporate incorporated in India, or by one or more citizens of India and one or more companies or bodies corporate incorporated in India, whether singly or in the aggregate",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where not less than fifty per cent. of the paid-up share capital, whether equity or preference or partly equity and partly preference, of a foreign company is held by one or more citizens of India or by one or more companies or bodies corporate incorporated in India, or by one or more citizens of India and one or more companies or bodies corporate incorporated in India, whether singly or in the aggregate, such company shall comply with the provisions of this Chapter and such other provisions of this Act as may be prescribed with regard to the business carried on by it in India as if it were a company incorporated in India.",
+          "plain_language_summary": "If 50% or more of a foreign company's paid-up share capital is held by Indian citizens or entities, that company must comply with the provisions of Chapter XXII and other prescribed sections of the Companies Act as if it were an Indian company. This triggers a wide range of compliance duties related to its business in India.",
+          "specific_actions": [
+            "1. Determine if Indian shareholding meets the 50% threshold.",
+            "2. Identify all applicable provisions of the Companies Act, 2013 as prescribed.",
+            "3. Establish internal systems to ensure compliance with all identified provisions.",
+            "4. Treat all business activities in India as if the company were incorporated in India for compliance purposes."
+          ],
+          "dependency_explanation": "REQUIRES: The condition of 50% or more Indian shareholding must be met. ENABLES: This obligation triggers the applicability of numerous other compliance requirements under the Act for the foreign company's Indian operations."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "379_UE_1",
+          "trigger": "Indian shareholding in foreign company reaches 50% or more",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "Where not less than fifty per cent. of the paid-up share capital, whether equity or preference or partly equity and partly preference, of a foreign company is held by one or more citizens of India or by one or more companies or bodies corporate incorporated in India, or by one or more citizens of India and one or more companies or bodies corporate incorporated in India, whether singly or in the aggregate",
+          "linked_activity_id": "379_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "380",
+      "compliance_activities": [
+        {
+          "activity_id": "380_CA_1",
+          "activity_title": "Foreign Company — Register place of business with Registrar — Within 30 days of establishment",
+          "action_type": "shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles... (b) the full address of the registered or principal office... (c) a list of the directors and secretary... (d) the name and address...of one or more persons resident in India authorised to accept on behalf of the company service of process... (e) the full address of the office of the company in India... (f) particulars of opening and closing of a place of business in India on earlier occasion or occasions; (g) declaration that none of the directors...has ever been convicted or debarred... (h) any other information as may be prescribed.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "Every foreign company",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "establishment of its place of business in India",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "establishment of its place of business in India",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every foreign company shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles, of the company or other instrument constituting or defining the constitution of the company and, if the instrument is not in the English language, a certified translation thereof in the English language; (b) the full address of the registered or principal office of the company; (c) a list of the directors and secretary of the company containing such particulars as may be prescribed; (d) the name and address or the names and addresses of one or more persons resident in India authorised to accept on behalf of the company service of process and any notices or other documents required to be served on the company; (e) the full address of the office of the company in India which is deemed to be its principal place of business in India; (f) particulars of opening and closing of a place of business in India on earlier occasion or occasions; (g) declaration that none of the directors of the company or the authorised representative in India has ever been convicted or debarred from formation of companies and management in India or abroad; and (h) any other information as may be prescribed.",
+          "plain_language_summary": "A foreign company must register its presence in India by delivering a comprehensive set of documents to the Registrar of Companies within 30 days of establishing a place of business. This includes constitutional documents, addresses, director details, and a declaration of good standing. This is a critical first step for a foreign company to operate legally in India.",
+          "specific_actions": [
+            "1. Identify the date of establishment of the first place of business in India.",
+            "2. Compile all required documents, including certified copies of charter/articles, director/secretary list, and authorized representative details.",
+            "3. Prepare and sign the declaration regarding non-conviction of directors.",
+            "4. Deliver the complete set of documents to the Registrar for registration within the 30-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: A place of business must be established in India. ENABLES: This registration is a foundational requirement for the foreign company to legally conduct business in India and is a prerequisite for many other compliance obligations."
+        },
+        {
+          "activity_id": "380_CA_2",
+          "activity_title": "Foreign Company — File return of alterations with Registrar — Within 30 days of alteration",
+          "action_type": "shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of the alteration in the prescribed form",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the foreign company",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "as_prescribed",
+          "schedule_anchor": "alteration is made or occurs",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section",
+          "event_type": "unscheduled",
+          "depends_on": ["380_CA_1"],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section, the foreign company shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of the alteration in the prescribed form.",
+          "plain_language_summary": "If any changes occur in the documents originally filed with the Registrar (such as company address, directors, or articles), the foreign company must inform the Registrar by filing a return of alteration within 30 days. This ensures the Registrar's records remain up-to-date.",
+          "specific_actions": [
+            "1. Monitor for any alterations in the documents previously filed under this section.",
+            "2. Upon an alteration, prepare a return detailing the changes in the prescribed form.",
+            "3. File the return with the Registrar within 30 days of the alteration."
+          ],
+          "dependency_explanation": "REQUIRES: Initial registration documents must have been delivered to the Registrar (380_CA_1). ENABLES: Keeps the company's public file accurate and compliant."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "380_UE_1",
+          "trigger": "Establishment of a place of business in India",
+          "category": "Incorporation",
+          "urgency_level": "critical",
+          "trigger_phrase": "establishment of its place of business in India",
+          "linked_activity_id": "380_CA_1",
+          "response_window": "within thirty days"
+        },
+        {
+          "event_id": "380_UE_2",
+          "trigger": "Alteration in documents delivered to Registrar",
+          "category": "Regulatory Filing",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section",
+          "linked_activity_id": "380_CA_2",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "381",
+      "compliance_activities": [
+        {
+          "activity_id": "381_CA_1",
+          "activity_title": "Foreign Company — Prepare and file financial documents with Registrar — Every calendar year",
+          "action_type": "shall, in every calendar year,— (a) make out a balance sheet and profit and loss account... and (b) deliver a copy of those documents to the Registrar",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "calendar year",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "in every calendar year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": ["381_CA_2"],
+          "urgency_level": "high",
+          "exceptions": ["Provided that the Central Government may, by notification, direct that, in the case of any foreign company or class of foreign companies, the requirements of clause (a) shall not apply, or shall apply subject to such exceptions and modifications as may be specified in that notification."],
+          "obligation_text": "Every foreign company shall, in every calendar year,— (a) make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached thereto such documents as may be prescribed; and (b) deliver a copy of those documents to the Registrar:",
+          "plain_language_summary": "Every foreign company must prepare a balance sheet and profit and loss account each calendar year and file a copy with the Registrar. This is a key annual compliance requirement to ensure financial transparency of its Indian operations. The Central Government has the power to grant exemptions or modifications to this rule.",
+          "specific_actions": [
+            "1. At the end of each calendar year, prepare the balance sheet and profit & loss account as per prescribed format.",
+            "2. If the documents are not in English, prepare a certified English translation.",
+            "3. Deliver a copy of the financial documents to the Registrar of Companies."
+          ],
+          "dependency_explanation": "REQUIRES: The calendar year must have concluded. ENABLES: This filing is a prerequisite for filing the list of business places in India (381_CA_2), which must be sent along with these documents."
+        },
+        {
+          "activity_id": "381_CA_2",
+          "activity_title": "Foreign Company — File list of business places in India with Registrar — Annually with financial documents",
+          "action_type": "shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company in India",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "calendar year",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "along with the documents required to be delivered to him under sub-section (1)",
+          "event_type": "scheduled",
+          "depends_on": ["381_CA_1"],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every foreign company shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company in India as at the date with reference to which the balance sheet referred to in sub-section (1) is made out.",
+          "plain_language_summary": "When filing its annual financial documents, a foreign company must also submit a list of all its places of business in India. This list should be in the prescribed form and reflect the business locations as of the balance sheet date.",
+          "specific_actions": [
+            "1. Prepare a list of all places of business in India as of the balance sheet date.",
+            "2. Use the prescribed form for this list.",
+            "3. Send the list to the Registrar at the same time as the annual financial documents (from 381_CA_1)." 
+          ],
+          "dependency_explanation": "REQUIRES: The annual financial documents must be ready for filing (381_CA_1). ENABLES: Completes the annual financial and operational reporting for the foreign company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "381_SE_1",
+          "event_name": "Annual Financial Reporting for Foreign Company",
+          "category": "Financial Year Close",
+          "calendar_anchor": "Every calendar year",
+          "recurrence_rule": "Every calendar year",
+          "trigger_phrase": "in every calendar year",
+          "linked_activity_id": "381_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "382",
+      "compliance_activities": [
+        {
+          "activity_id": "382_CA_1",
+          "activity_title": "Foreign Company — Display name and country of incorporation outside every office — Ongoing",
+          "action_type": "shall conspicuously exhibit on the outside of every office or place where it carries on business in India, the name of the company and the country in which it is incorporated, in letters easily legible in English characters, and also in the characters of the language or one of the languages in general use in the locality in which the office or place is situate",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every foreign company shall conspicuously exhibit on the outside of every office or place where it carries on business in India, the name of the company and the country in which it is incorporated, in letters easily legible in English characters, and also in the characters of the language or one of the languages in general use in the locality in which the office or place is situate;",
+          "plain_language_summary": "Every foreign company must prominently display its name and country of incorporation outside every office or place of business in India. The sign must be easily readable in both English and a local language.",
+          "specific_actions": [
+            "1. For every office in India, create a sign with the company name and country of incorporation.",
+            "2. Ensure the sign is in legible English and a local language.",
+            "3. Install the sign in a conspicuous place outside the office.",
+            "4. Maintain the sign to ensure it remains legible at all times."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "382_CA_2",
+          "activity_title": "Foreign Company — State name and country on official publications — Ongoing",
+          "action_type": "shall cause the name of the company and of the country in which the company is incorporated, to be stated in legible English characters in all business letters, billheads and letter paper, and in all notices, and other official publications of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every foreign company shall cause the name of the company and of the country in which the company is incorporated, to be stated in legible English characters in all business letters, billheads and letter paper, and in all notices, and other official publications of the company; and",
+          "plain_language_summary": "A foreign company must include its name and country of incorporation in legible English on all its official documents in India, including business letters, billheads, and notices. This ensures transparency in all its business communications.",
+          "specific_actions": [
+            "1. Update templates for all business letters, billheads, letter paper, and notices.",
+            "2. Include the company's full name and country of incorporation in legible English characters.",
+            "3. Ensure all official publications also contain this information."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "382_CA_3",
+          "activity_title": "Foreign Company (Limited Liability) — State limited liability status on documents and signs — Ongoing",
+          "action_type": "shall, if the liability of the members of the company is limited, cause notice of that fact— (i) to be stated in every such prospectus issued and in all business letters, bill-heads, letter paper, notices, advertisements and other official publications of the company, in legible English characters; and (ii) to be conspicuously exhibited on the outside of every office or place where it carries on business in India, in legible English characters and also in legible characters of the language or one of the languages in general use in the locality in which the office or place is situate.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "if the liability of the members of the company is limited",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "if the liability of the members of the company is limited, cause notice of that fact— (i) to be stated in every such prospectus issued and in all business letters, bill-heads, letter paper, notices, advertisements and other official publications of the company, in legible English characters; and (ii) to be conspicuously exhibited on the outside of every office or place where it carries on business in India, in legible English characters and also in legible characters of the language or one of the languages in general use in the locality in which the office or place is situate.",
+          "plain_language_summary": "If a foreign company has limited liability, it must disclose this fact. The notice of limited liability must appear on all official publications (letters, notices, etc.) and also be displayed prominently on a sign outside every office in India, in both English and a local language.",
+          "specific_actions": [
+            "1. Confirm that the company has limited liability status.",
+            "2. Add a notice of this fact to all official documents and publications.",
+            "3. Add the same notice to the external signs at all Indian offices, in both English and a local language."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have limited liability. ENABLES: Provides transparency to stakeholders about the liability structure of the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "383",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "384",
+      "compliance_activities": [
+        {
+          "activity_id": "384_CA_1",
+          "activity_title": "Foreign Company — Comply with provisions for Debentures (Sec 71) — Ongoing",
+          "action_type": "shall apply mutatis mutandis to a foreign company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The provisions of section 71 shall apply mutatis mutandis to a foreign company.",
+          "plain_language_summary": "A foreign company must follow the same rules as an Indian company regarding debentures, as laid out in Section 71 of the Companies Act. This includes all obligations related to the issuance, terms, and redemption of debentures.",
+          "specific_actions": [
+            "1. Review all provisions of Section 71 of the Companies Act, 2013.",
+            "2. Apply these provisions to any debenture issuance or related activity.",
+            "3. Ensure compliance with all obligations as if the company were incorporated in India."
+          ],
+          "dependency_explanation": "REQUIRES: This section cross-references all compliance activities within Section 71. The specific obligations depend on the activities undertaken by the company related to debentures. ENABLES: Allows the foreign company to legally issue and manage debentures in relation to its Indian business."
+        },
+        {
+          "activity_id": "384_CA_2",
+          "activity_title": "Foreign Company — Comply with provisions for Annual Return (Sec 92) — Yearly",
+          "action_type": "shall, subject to such exceptions, modifications and adaptations as may be made therein by rules made under this Act, apply to a foreign company as they apply to a company incorporated in India",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The provisions of section 92 shall, subject to such exceptions, modifications and adaptations as may be made therein by rules made under this Act, apply to a foreign company as they apply to a company incorporated in India.",
+          "plain_language_summary": "A foreign company is required to comply with the annual return filing requirements outlined in Section 92, just like an Indian company. This means preparing and filing an annual return, subject to any specific modifications provided in the rules.",
+          "specific_actions": [
+            "1. Review all provisions of Section 92 and any related rules applicable to foreign companies.",
+            "2. Prepare the annual return (Form MGT-7) as required.",
+            "3. File the annual return with the Registrar within the specified deadlines."
+          ],
+          "dependency_explanation": "REQUIRES: This section cross-references all compliance activities within Section 92, including 92_CA_1 (Prepare Annual Return) and 92_CA_2 (File Annual Return). ENABLES: Fulfills a key annual compliance requirement for the foreign company."
+        },
+        {
+          "activity_id": "384_CA_3",
+          "activity_title": "Foreign Company — Maintain books of account for Indian business (Sec 128) — Ongoing",
+          "action_type": "shall apply to a foreign company to the extent of requiring it to keep at its principal place of business in India, the books of account referred to in that section, with respect to monies received and spent, sales and purchases made, and assets and liabilities, in the course of or in relation to its business in India",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The provisions of section 128 shall apply to a foreign company to the extent of requiring it to keep at its principal place of business in India, the books of account referred to in that section, with respect to monies received and spent, sales and purchases made, and assets and liabilities, in the course of or in relation to its business in India.",
+          "plain_language_summary": "A foreign company must maintain books of account for its Indian business operations at its principal place of business in India. These books must record all money received and spent, sales and purchases, and assets and liabilities related to its Indian business, as required by Section 128.",
+          "specific_actions": [
+            "1. Establish and maintain books of account at the principal place of business in India.",
+            "2. Ensure these books accurately reflect all financial transactions of the Indian business.",
+            "3. Comply with all other applicable provisions of Section 128 regarding the maintenance of accounts."
+          ],
+          "dependency_explanation": "REQUIRES: This section cross-references the compliance activities within Section 128. ENABLES: Ensures proper financial record-keeping for the Indian operations, which is fundamental for audits and financial reporting."
+        },
+        {
+          "activity_id": "384_CA_4",
+          "activity_title": "Foreign Company — Comply with provisions for Registration of Charges (Chapter VI) — Event-based",
+          "action_type": "shall apply mutatis mutandis to charges on properties which are created or acquired by any foreign company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "any foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "event_based",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "charges on properties which are created or acquired",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The provisions of Chapter VI shall apply mutatis mutandis to charges on properties which are created or acquired by any foreign company.",
+          "plain_language_summary": "When a foreign company creates or acquires a charge (like a mortgage or lien) on its properties in India, it must follow all the rules for registering that charge as specified in Chapter VI (Sections 77-87) of the Companies Act. This is the same process that Indian companies must follow.",
+          "specific_actions": [
+            "1. Upon creating or acquiring a charge on property, review the provisions of Chapter VI (Sections 77-87).",
+            "2. Prepare and file the necessary forms (e.g., CHG-1) with the Registrar within the specified deadlines.",
+            "3. Comply with all requirements for modification and satisfaction of charges as applicable."
+          ],
+          "dependency_explanation": "REQUIRES: This section cross-references all compliance activities within Chapter VI (Sections 77-87), which form the Charge Lifecycle chain (CHAIN_3). The specific obligation is triggered when a charge is created or acquired. ENABLES: Ensures that charges are properly registered, providing security to lenders and transparency to the public."
+        },
+        {
+          "activity_id": "384_CA_5",
+          "activity_title": "Foreign Company — Comply with provisions for Inspection and Investigation (Chapter XIV) — Event-based",
+          "action_type": "shall apply mutatis mutandis to the Indian business of a foreign company as they apply to a company incorporated in India",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a foreign company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "event_based",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The provisions of Chapter XIV shall apply mutatis mutandis to the Indian business of a foreign company as they apply to a company incorporated in India.",
+          "plain_language_summary": "The Indian business of a foreign company is subject to the same rules on inspection, inquiry, and investigation (Chapter XIV, Sections 206-229) as an Indian company. This means regulatory authorities can inspect their books and investigate their affairs if necessary.",
+          "specific_actions": [
+            "1. Be aware of the powers of inspectors and investigators under Chapter XIV.",
+            "2. In the event of an inspection or investigation, cooperate fully and provide all required documents and information.",
+            "3. Comply with any orders or directions issued by the authorities during the process."
+          ],
+          "dependency_explanation": "REQUIRES: This section cross-references all compliance activities within Chapter XIV (Sections 206-229). The obligations are triggered by an inspection or investigation order. ENABLES: Facilitates regulatory oversight of the foreign company's Indian operations."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_ADHOC_384",
+          "chain_name": "Application of Annual Compliance Cycle to Foreign Companies",
+          "step_no": 1,
+          "activity_id": "384_CA_2",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        },
+        {
+          "chain_id": "CHAIN_ADHOC_384",
+          "chain_name": "Application of Charge Lifecycle to Foreign Companies",
+          "step_no": 1,
+          "activity_id": "384_CA_4",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "386",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

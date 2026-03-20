@@ -1,0 +1,66 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R15",
+  "rule_no": "15",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 15, however, does not deal with the audit process itself but prescribes the specific principles and methods for the valuation and maintenance of records for packing expenses. This is a substantive record-keeping requirement not covered by the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_6",
+    "activity_title": "Company — Maintain Records for Packing Expenses — Ongoing",
+    "action_type": "shall maintain proper records for packing expenses",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under Section 148",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Incurring packing expenses for domestic and export purposes.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148 of the Companies Act, 2013. ENABLES: Proper maintenance of these records is essential for the preparation of accurate cost statements and for the subsequent cost audit.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records shall be maintained separately for domestic and export packing showing the quantity and cost of various packing materials and other expenses incurred on primary or secondary packing indicating the basis of valuation.",
+    "plain_language_summary": "A company must keep detailed and separate records for packing materials used for domestic and export sales. These records must show the quantity, cost, and valuation basis for all packing materials and related expenses.",
+    "specific_actions": [
+      "1. Maintain separate records for domestic and export packing expenses.",
+      "2. Record the quantity and cost of all packing materials used.",
+      "3. Document the basis of valuation for packing materials, following the principles outlined in the rule (e.g., valuing receipts at purchase price including duties and taxes, excluding finance costs).",
+      "4. Value self-manufactured packing materials by including direct costs, factory overheads, and relevant administrative/R&D costs.",
+      "5. Ensure costs like demurrage, penalties, and certain exchange rate fluctuations are not included in the packing material cost.",
+      "6. Reduce the cost by any subsidies or grants received related to the packing material."
+    ],
+    "source": "rules",
+    "source_rule": "15",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company must keep detailed and separate records for packing materials used for domestic and export sales. These records must show the quantity, cost, and valuation basis for all packing materials and related expenses."
+}

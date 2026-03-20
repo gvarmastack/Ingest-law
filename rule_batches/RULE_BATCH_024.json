@@ -1,0 +1,652 @@
+{
+  "BATCH_ID": "RULE_BATCH_024",
+  "BATCH_NO": 24,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Winding Up) Rules, 2020",
+  "doc_stem": "companies-winding-up-rules-2020-20260317-161516",
+  "authorising_sections": [
+    "469"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "177",
+      "rule_title": "Conclusion of winding up",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The winding up of a company shall,\nfor purposes of section 302, be deemed to be concluded at the date on\nwhich the order dissolving the company has been reported by the\nCompany Liquidator to the Registrar of Companies unless any fund or\nassets of the company remaining unclaimed or undistributed in the\nhands or under the control of the Company Liquidator, have been\ndistributed, or paid into the Company Liquidation Dividend and\nUndistributed Assets Account as provided in section 352."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "302",
+          "352"
+        ],
+        "compliance_signals": [
+          "The winding up of a company shall,"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "302_CA_1",
+          "activity_title": "Company Liquidator — Apply to Tribunal for Dissolution — After complete winding up",
+          "obligation_text": "When the affairs of a company have been completely wound up, the Company Liquidator shall make an application to the Tribunal for dissolution of such company.",
+          "plain_language_summary": "Once the winding-up process of a company is fully complete, the Company Liquidator must file an application with the Tribunal to formally dissolve the",
+          "specific_actions": [
+            "1. Ensure all affairs of the company are completely wound up.",
+            "2. Prepare an application for dissolution.",
+            "3. File the application with the National Company Law Tribunal (NCLT)."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "302_CA_2"
+          ],
+          "form_reference": null,
+          "section_no": "302",
+          "_broken": false
+        },
+        {
+          "activity_id": "302_CA_2",
+          "activity_title": "Company Liquidator — Forward Dissolution Order to Registrar — Within 30 days of order",
+          "obligation_text": "A copy of the order shall, within thirty days from the date thereof, be forwarded by the Company Liquidator to the Registrar who shall record in the register relating to the company a minute of the di",
+          "plain_language_summary": "After the Tribunal issues an order for the company's dissolution, the Company Liquidator must send a copy of this order to the Registrar of Companies ",
+          "specific_actions": [
+            "1. Obtain a certified copy of the dissolution order from the Tribunal.",
+            "2. Forward the copy to the relevant Registrar of Companies within the 30-day deadline.",
+            "3. Ensure the Registrar records the dissolution of the company."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "302_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "302",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_1",
+          "activity_title": "Liquidator — Deposit unpaid dividends and undistributed assets — Forthwith after 6 months",
+          "obligation_text": "the liquidator shall forthwith deposit the said money into a separate special account to be known as the\nCompany Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+          "plain_language_summary": "If any declared dividends or refundable assets remain unpaid or undistributed for six months, the liquidator must immediately deposit these funds into",
+          "specific_actions": [
+            "1. Track dividends declared and assets that have become refundable.",
+            "2. Identify any amounts that remain unpaid or undistributed for six months from their due date.",
+            "3. Immediately deposit these specific amounts into the 'Company Liquidation Dividend and Undistributed Assets Account'."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_2",
+          "activity_title": "Liquidator — Deposit final unpaid dividends/assets — On dissolution",
+          "obligation_text": "The liquidator shall, on the dissolution of the company, pay into the Company Liquidation\nDividend and Undistributed Assets Account any money representing unpaid dividends or undistributed\nassets in h",
+          "plain_language_summary": "At the time of the company's dissolution, the liquidator must pay any remaining money from unpaid dividends or undistributed assets into the 'Company ",
+          "specific_actions": [
+            "1. At the date of dissolution, identify any remaining funds representing unpaid dividends or undistributed assets.",
+            "2. Pay these funds into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+            "3. Obtain a receipt from the bank for this final payment."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_3",
+          "activity_title": "Liquidator — Furnish statement to Registrar — When making payment to special account",
+          "obligation_text": "The liquidator shall, when making any payment referred to in sub-sections (1) and (2), furnish to\nthe Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in s",
+          "plain_language_summary": "Whenever the liquidator deposits money into the 'Company Liquidation Dividend and Undistributed Assets Account', they must also provide the Registrar ",
+          "specific_actions": [
+            "1. Prepare a statement in the prescribed form.",
+            "2. For each sum being deposited, detail the nature of the sum, the name and address of the entitled person, the amount, and the claim details.",
+            "3. Furnish this statement to the Registrar at the same time the payment is made to the special account."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "352_CA_1",
+            "352_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_4",
+          "activity_title": "Company Liquidator (Voluntary) — Indicate and pay sum into special account — Within 14 days of filing statement",
+          "obligation_text": "Where a company is being wound up voluntarily, the Company Liquidator shall, when filing a\nstatement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable\nunder su",
+          "plain_language_summary": "In a voluntary winding up, when the liquidator files the periodic statement under Section 348, they must specify the total amount of unpaid dividends ",
+          "specific_actions": [
+            "1. When preparing the statement under Section 348, calculate the total sum of money payable as unpaid dividends or undistributed assets from the previous six months.",
+            "2. Indicate this sum in the statement being filed.",
+            "3. After filing the statement, pay the calculated sum into the 'Company Liquidation Dividend and Undistributed Assets Account' within 14 days."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "348_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "300_CA_1",
+        "300_CA_2",
+        "300_CA_3",
+        "304_CA_1",
+        "304_CA_2",
+        "305_CA_1",
+        "305_CA_2",
+        "356_CA_1",
+        "309_CA_1",
+        "350_CA_1"
+      ],
+      "_sections_used": [
+        "302",
+        "352"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "178",
+      "rule_title": "Application to declare dissolution void",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "An application under\nsection 356 shall be made upon notice to the Central Government and\nthe Registrar of Companies and where the Tribunal declares the\ndissolution to have been void, the order shall direct that the applicant\nshall file a certified copy of the order with the Registrar of Companies\nnot later than twenty-one days from the date of the order.\nPAYMENT OF UNCLAIMED DIVIDENDS OR UNDISTRIBUTED\nASSETS INTO THE COMPANY\nLIQUIDATION DIVIDEND AND UNDISTRIBUTED ASSETS ACCOUNT\nIN A WINDING UP"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "356"
+        ],
+        "compliance_signals": [
+          "section 356 shall be made upon notice to the Central Government and",
+          "dissolution to have been void, the order shall direct that the applicant",
+          "shall file a certified copy of the order with the Registrar of Companies"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "356_CA_1",
+          "activity_title": "Applicant — File certified copy of void dissolution order with Registrar — Within 30 days",
+          "obligation_text": "It shall be the duty of the Company Liquidator or the person on whose application the order was\nmade, within thirty days after the making of the order or such further time as the Tribunal may allow, t",
+          "plain_language_summary": "When the Tribunal makes an order declaring a company's dissolution void, it is the duty of the person who applied for the order (either the Company Li",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order declaring the dissolution void.",
+            "2. File the certified copy with the Registrar of Companies.",
+            "3. Ensure the filing is completed within 30 days of the order date, or within the extended period allowed by the Tribunal."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "356",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "352_CA_1",
+        "352_CA_2",
+        "352_CA_3",
+        "352_CA_4",
+        "350_CA_1"
+      ],
+      "_sections_used": [
+        "356"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "179",
+      "rule_title": "Statement to accompany payment",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The statement to be\nfurnished, under section sub-section (3) of 352 to the Registrar of\nCompanies, by the liquidator when making any payment of unclaimed\ndividends or undistributed assets into the Company Liquidation\nDividend and Undistributed Assets Account in a scheduled bank under\nsub-sections (1) and (2) of the said section, shall be in Form WIN 94."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The liquidator shall, whenever called upon by the Registrar of\nCompanies so to do , certify whether a person claiming payment from\nthe Company Liquidation Dividend and Undistributed Assets Account\nunder subsection (7) of section 352 is or is not entitled to the whole or\nany part of the amount claimed."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "352"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "sub-sections (1) and (2) of the said section, shall be in Form WIN 94.",
+          "(2) The liquidator shall, whenever called upon by the Registrar of"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "352_CA_1",
+          "activity_title": "Liquidator — Deposit unpaid dividends and undistributed assets — Forthwith after 6 months",
+          "obligation_text": "the liquidator shall forthwith deposit the said money into a separate special account to be known as the\nCompany Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+          "plain_language_summary": "If any declared dividends or refundable assets remain unpaid or undistributed for six months, the liquidator must immediately deposit these funds into",
+          "specific_actions": [
+            "1. Track dividends declared and assets that have become refundable.",
+            "2. Identify any amounts that remain unpaid or undistributed for six months from their due date.",
+            "3. Immediately deposit these specific amounts into the 'Company Liquidation Dividend and Undistributed Assets Account'."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_2",
+          "activity_title": "Liquidator — Deposit final unpaid dividends/assets — On dissolution",
+          "obligation_text": "The liquidator shall, on the dissolution of the company, pay into the Company Liquidation\nDividend and Undistributed Assets Account any money representing unpaid dividends or undistributed\nassets in h",
+          "plain_language_summary": "At the time of the company's dissolution, the liquidator must pay any remaining money from unpaid dividends or undistributed assets into the 'Company ",
+          "specific_actions": [
+            "1. At the date of dissolution, identify any remaining funds representing unpaid dividends or undistributed assets.",
+            "2. Pay these funds into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+            "3. Obtain a receipt from the bank for this final payment."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_3",
+          "activity_title": "Liquidator — Furnish statement to Registrar — When making payment to special account",
+          "obligation_text": "The liquidator shall, when making any payment referred to in sub-sections (1) and (2), furnish to\nthe Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in s",
+          "plain_language_summary": "Whenever the liquidator deposits money into the 'Company Liquidation Dividend and Undistributed Assets Account', they must also provide the Registrar ",
+          "specific_actions": [
+            "1. Prepare a statement in the prescribed form.",
+            "2. For each sum being deposited, detail the nature of the sum, the name and address of the entitled person, the amount, and the claim details.",
+            "3. Furnish this statement to the Registrar at the same time the payment is made to the special account."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "352_CA_1",
+            "352_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_4",
+          "activity_title": "Company Liquidator (Voluntary) — Indicate and pay sum into special account — Within 14 days of filing statement",
+          "obligation_text": "Where a company is being wound up voluntarily, the Company Liquidator shall, when filing a\nstatement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable\nunder su",
+          "plain_language_summary": "In a voluntary winding up, when the liquidator files the periodic statement under Section 348, they must specify the total amount of unpaid dividends ",
+          "specific_actions": [
+            "1. When preparing the statement under Section 348, calculate the total sum of money payable as unpaid dividends or undistributed assets from the previous six months.",
+            "2. Indicate this sum in the statement being filed.",
+            "3. After filing the statement, pay the calculated sum into the 'Company Liquidation Dividend and Undistributed Assets Account' within 14 days."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "348_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "356_CA_1",
+        "350_CA_1"
+      ],
+      "_sections_used": [
+        "352"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "180",
+      "rule_title": "Unclaimed dividends or undistributed assets under investment",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "For purposes of payment of unclaimed dividends and\nundistributed assets into the Company Liquidation Dividend and\nUndistributed Assets Account, money invested or deposited at interest\nby the liquidator shall be deemed to be money in his hand, and when\nsuch money forms part of the unclaimed dividends or undistributed\nassets of the company, the liquidator shall realise the investment or\nwithdraw the deposit and shall pay the proceeds into the Company\nLiquidation Dividend and Undistributed Assets Account.\n\n181. Application by person for payment of money paid into the\nCompany Liquidation Dividend and Undistributed Assets\nAccount.– An application under sub-section (6) of section 352 by any\nperson claiming to be entitled to any money paid into the Company\nLiquidation Dividend and Undistributed Assets Account for payment\nof such money shall state whether the applicant had made an\napplication to the Central Government for the payment, and, if so, the\nresult of the application."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "352"
+        ],
+        "compliance_signals": [
+          "assets of the company, the liquidator shall realise the investment or",
+          "withdraw the deposit and shall pay the proceeds into the Company",
+          "of such money shall state whether the applicant had made an"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "352_CA_1",
+          "activity_title": "Liquidator — Deposit unpaid dividends and undistributed assets — Forthwith after 6 months",
+          "obligation_text": "the liquidator shall forthwith deposit the said money into a separate special account to be known as the\nCompany Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+          "plain_language_summary": "If any declared dividends or refundable assets remain unpaid or undistributed for six months, the liquidator must immediately deposit these funds into",
+          "specific_actions": [
+            "1. Track dividends declared and assets that have become refundable.",
+            "2. Identify any amounts that remain unpaid or undistributed for six months from their due date.",
+            "3. Immediately deposit these specific amounts into the 'Company Liquidation Dividend and Undistributed Assets Account'."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_2",
+          "activity_title": "Liquidator — Deposit final unpaid dividends/assets — On dissolution",
+          "obligation_text": "The liquidator shall, on the dissolution of the company, pay into the Company Liquidation\nDividend and Undistributed Assets Account any money representing unpaid dividends or undistributed\nassets in h",
+          "plain_language_summary": "At the time of the company's dissolution, the liquidator must pay any remaining money from unpaid dividends or undistributed assets into the 'Company ",
+          "specific_actions": [
+            "1. At the date of dissolution, identify any remaining funds representing unpaid dividends or undistributed assets.",
+            "2. Pay these funds into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+            "3. Obtain a receipt from the bank for this final payment."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_3",
+          "activity_title": "Liquidator — Furnish statement to Registrar — When making payment to special account",
+          "obligation_text": "The liquidator shall, when making any payment referred to in sub-sections (1) and (2), furnish to\nthe Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in s",
+          "plain_language_summary": "Whenever the liquidator deposits money into the 'Company Liquidation Dividend and Undistributed Assets Account', they must also provide the Registrar ",
+          "specific_actions": [
+            "1. Prepare a statement in the prescribed form.",
+            "2. For each sum being deposited, detail the nature of the sum, the name and address of the entitled person, the amount, and the claim details.",
+            "3. Furnish this statement to the Registrar at the same time the payment is made to the special account."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "352_CA_1",
+            "352_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_4",
+          "activity_title": "Company Liquidator (Voluntary) — Indicate and pay sum into special account — Within 14 days of filing statement",
+          "obligation_text": "Where a company is being wound up voluntarily, the Company Liquidator shall, when filing a\nstatement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable\nunder su",
+          "plain_language_summary": "In a voluntary winding up, when the liquidator files the periodic statement under Section 348, they must specify the total amount of unpaid dividends ",
+          "specific_actions": [
+            "1. When preparing the statement under Section 348, calculate the total sum of money payable as unpaid dividends or undistributed assets from the previous six months.",
+            "2. Indicate this sum in the statement being filed.",
+            "3. After filing the statement, pay the calculated sum into the 'Company Liquidation Dividend and Undistributed Assets Account' within 14 days."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "348_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "356_CA_1",
+        "350_CA_1"
+      ],
+      "_sections_used": [
+        "352"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "182",
+      "rule_title": "Cost and expenses payable out of the assets in a winding up by Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The assets of a company in a winding up by the\nTribunal remaining after payment of the fees and expenses properly\nincurred in preserving, realising or getting in the assets shall, subject\nto any order of the Tribunal and to the rights of secured creditors if\nany, be liable to the following payments which shall be made in the\nfollowing order of priority, namely :-\nFirst- the taxed costs of the petition including the taxed costs of any\nperson appearing on the petition, whose costs are allowed by the\nTribunal;\nNext-the costs and expenses of any person who makes, or concurs in\nmaking, the company’s statement of affairs;\nNext-the necessary disbursements of the Company Liquidator other\nthan expenses properly incurred in preserving, realising or getting in\nthe properties of the company;\nNext-the cost of any person properly employed by the Company\nLiquidators;\nNext-the cost, charges and expenses incurred by the liquidator;\nNext-the actual out of pocket expenses necessarily incurred by the\nmembers of the advisory committee, and sanctioned by the Tribunal."
+        },
+        {
+          "subsection_no": "2",
+          "text": "Save as otherwise ordered by the Tribunal, no payments in respect\nof bills of authorised representatives, shall be allowed out of the assets\nof the company without proof that the same have been considered and\nallowed by the taxing officer of the Tribunal and the taxing officer\nshall before passing the bills or charges of an authorised\nrepresentative, satisfy himself that the appointment of an authorised\nrepresentative to assist the liquidator in the performance of his duties\nhas been duly sanctioned."
+        },
+        {
+          "subsection_no": "3",
+          "text": "Nothing contained in this rule shall apply to or affect costs which,\nin the course of legal proceedings by or against the company which is\nbeing wound up by the Tribunal, are ordered by the Tribunal in which\nsuch proceedings are pending, to be paid by the company or the\nliquidator, or the rights of the person to whom such costs are payable.\nPART IV\nCOSTS, ETC."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "incurred in preserving, realising or getting in the assets shall, subject",
+          "any, be liable to the following payments which shall be made in the",
+          "of bills of authorised representatives, shall be allowed out of the assets",
+          "shall before passing the bills or charges of an authorised"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "183",
+      "rule_title": "Costs in the discretion of Tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Costs shall be in the\ndiscretion of the Tribunal and no costs of, or incidental to, a\nproceeding shall be allowed between party and party, unless the same\nare expressly awarded by an order of the Tribunal."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "Costs shall be in the",
+          "proceeding shall be allowed between party and party, unless the same"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "184",
+      "rule_title": "Bill of costs by authorised representative, etc",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "employed by\nCompany Liquidator.– Every authorised representative, accountant,\nauctioneer or other person employed by the Company Liquidator in a\nwinding up by the Tribunal, shall, on request by the Company\nLiquidator (to be made in sufficient time before the declaration of a\ndividend) deliver his bill of costs or charges to the Company\nLiquidator, and if he fails to do so within four weeks of the receipt of\nthe request or such extended time as the Tribunal may allow, the\nCompany Liquidator shall declare and distribute the dividend without\nregard to such person’s claim and the claim shall be forfeited :\nProvided that the Tribunal may, at any time before the declaration of\n\nthe final dividend, for good cause shown, restore the claim and order\nthe bill to be received without prejudice to the distribution of\ndividends declared prior to the making of the order, and the request\nby the Company Liquidator shall be in Form WIN 95 and shall be\nserved personally or by registered post or speed post."
+        }
+      ],
+      "provisos": [
+        "Provided that the Tribunal may, at any time before the declaration of"
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "winding up by the Tribunal, shall, on request by the Company",
+          "Company Liquidator shall declare and distribute the dividend without",
+          "regard to such person’s claim and the claim shall be forfeited :",
+          "by the Company Liquidator shall be in Form WIN 95 and shall be"
+        ],
+        "provisos": [
+          "Provided that the Tribunal may, at any time before the declaration of"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "185",
+      "rule_title": "Fees in misfeasance proceeding",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "In a proceeding against the\npersons referred to in sections 339 or 340, the fees to authorised\nrepresentatives shall be allowed as decided by the Tribunal having\nregard to the nature and complexity of the case."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "339"
+        ],
+        "compliance_signals": [
+          "representatives shall be allowed as decided by the Tribunal having"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "186",
+      "rule_title": "Fees when proceeding is compromised",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Where a proceeding is\ncompromised prior to its being set down for hearing, the fees to be\nallowed to authorised representatives of the parties shall be as\ndecided by the Tribunal having regard to the nature and complexity of\nthe case."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "allowed to authorised representatives of the parties shall be as"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "187",
+      "rule_title": "Costs of parties having common interest",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "Where two or\nmore petitions or applications raise a common issue and are heard\ntogether and decided by a common judgment, unless the Tribunal\notherwise orders, only one set of costs shall be allowed to all the\nparties together in the said petitions or applications who have a\ncommon interest.\n2) Where different parties in the same proceeding have a common\ninterest, only one set of fees shall be allowed to all of them together,\nthough they may be represented by different authorised\nrepresentatives, unless the Tribunal otherwise orders."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "otherwise orders, only one set of costs shall be allowed to all the",
+          "interest, only one set of fees shall be allowed to all of them together,"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    }
+  ]
+}

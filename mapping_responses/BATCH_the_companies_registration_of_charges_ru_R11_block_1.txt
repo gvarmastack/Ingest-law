@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_companies_registration_of_charges_ru_R11",
+  "rule_no": "11",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "77_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided rule text for Rule 11 does not contain any obligation. The text appears to be a collection of amendment notes and snippets from other rules (like Rule 4 and Rule 12), not the actual text of Rule 11. The title of Rule 11 is 'Register open for inspection', but the text provided is about filing charges by the charge-holder (Form CHG-1/CHG-9) and condonation of delay. Since the actual text of Rule 11 is missing and the provided text is a jumble of other rules, it cannot be matched to any candidate. The obligation found in the provided text ('charge-holder... may be filed') is a new activity for the charge-holder, not the company.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Charge-holder — File Particulars of Charge with Registrar — If company fails to register within 30 days",
+    "action_type": "may be filed by the charge-holder, in Form No.CHG-1 or Form No.CHG-9, as the case may be, duly signed along with fee",
+    "compliance_type": "event_based",
+    "obligated_party": "charge-holder",
+    "applicable_to": "A charge-holder where the company has failed to register the charge within 30 days of its creation or modification.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Failure of the company to register the charge within 30 days of creation/modification.",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No.CHG-1 or Form No.CHG-9",
+      "filing_mode": "electronic"
+    },
+    "events": "Company fails to register a charge within 30 days.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "77"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have failed to fulfill its obligation under Section 77 to register the charge within 30 days. ENABLES: This allows the charge-holder to secure their interest by registering the charge themselves.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "If the company fails to register the particulars of the charge with the Registrar within the period of thirty days of its creation or modification, the particulars of the charge together with a copy of the instrument, if any, creating or modifying such charge may be filed by the charge-holder, in Form No.CHG-1 or Form No.CHG-9, as the case may be, duly signed along with fee.",
+    "plain_language_summary": "If a company does not register a charge within 30 days, the charge-holder has the option to file the charge details with the Registrar using Form CHG-1 or CHG-9 to protect their interests.",
+    "specific_actions": [
+      "1. Verify that the company has not registered the charge within 30 days of its creation or modification.",
+      "2. Prepare the particulars of the charge in either Form No.CHG-1 or Form No.CHG-9, as applicable.",
+      "3. Obtain a copy of the instrument creating or modifying the charge.",
+      "4. Ensure the form is duly signed.",
+      "5. File the form and the instrument copy with the Registrar, along with the required fee."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_section": "77",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

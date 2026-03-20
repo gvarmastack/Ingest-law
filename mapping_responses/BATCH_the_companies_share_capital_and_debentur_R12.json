@@ -1,0 +1,72 @@
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R12",
+  "rule_no": "12",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "Rule 12 creates multiple new obligations related to the procedure for issuing Employee Stock Options (ESOS), such as obtaining shareholder approval, making specific disclosures, defining vesting periods, and maintaining a register. None of the provided candidate activities from sections 3, 42, or 56 cover the specific subject of ESOS. Therefore, this rule creates new, distinct compliance activities.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_62_(CD_1",
+    "activity_title": "Company — Maintain a Register of Employee Stock Options — Ongoing",
+    "action_type": "shall maintain a Register of Employee Stock Options in Form No. SH.6",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "A company issuing an Employee Stock Option Scheme",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. SH.6",
+      "filing_mode": null
+    },
+    "events": "Upon granting employee stock options",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "62"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have an approved Employee Stock Option Scheme under Section 62. ENABLES: This register serves as the official record of all granted options, which is necessary for managing vesting, exercise, and reporting in the Directors' Report.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The company shall maintain a Register of Employee Stock Options in Form No. SH.6 and shall forthwith enter therein the particulars of option granted under clause (b) of sub-section (1) of section 62.",
+    "plain_language_summary": "A company that has an Employee Stock Option Scheme must keep an official record called the 'Register of Employee Stock Options'. This register must be in Form SH.6, kept at the company's registered office, and all entries must be authenticated by the company secretary or another authorized person.",
+    "specific_actions": [
+      "1. Procure or create a register in the format of Form No. SH.6.",
+      "2. As soon as options are granted, enter the required particulars into the register.",
+      "3. Ensure the register is maintained at the registered office of the company or another place approved by the Board.",
+      "4. Have the entries in the register authenticated by the company secretary or another person authorized by the Board for this purpose."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "62",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company that has an Employee Stock Option Scheme must keep an official record called the 'Register of Employee Stock Options'. This register must be in Form SH.6, kept at the company's registered office, and all entries must be authenticated by the company secretary or another authorized person."
+}

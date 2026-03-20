@@ -1,0 +1,278 @@
+```json
+{
+  "batch_id": "BATCH_009",
+  "batch_no": 9,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "42",
+      "compliance_activities": [
+        {
+          "activity_id": "42_CA_1",
+          "activity_title": "Company — Ensure Private Placement Subscription is via Banking Channels — Ongoing",
+          "action_type": "shall be paid through cheque or demand draft or other banking channels but not by cash",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "All monies payable towards subscription of securities under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "All monies payable towards subscription of securities under this section shall be paid through cheque or demand draft or other banking channels but not by cash.",
+          "plain_language_summary": "When a company raises funds through a private placement, all subscription payments from investors must be made through traceable banking channels like cheques, demand drafts, or online transfers. Cash payments are strictly prohibited for private placement subscriptions.",
+          "specific_actions": [
+            "1. Instruct all identified persons in the private placement offer that payment must be made via banking channels only.",
+            "2. Ensure the company's bank account details are correctly provided in the offer letter.",
+            "3. Do not accept any cash payments for the subscription of securities.",
+            "4. Reconcile all incoming funds to ensure they originate from the specified investors' bank accounts."
+          ],
+          "dependency_explanation": "REQUIRES: A private placement offer must be in progress. ENABLES: Legal acceptance of subscription money, which is a prerequisite for allotment."
+        },
+        {
+          "activity_id": "42_CA_2",
+          "activity_title": "Company — Allot Securities or Refund Money — Within 60 days of receiving application money",
+          "action_type": "shall allot its securities within sixty days from the date of receipt of the application money for such securities",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company making an offer or invitation under this section",
+          "deadline_text": "within sixty days",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "receipt of the application money for such securities",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "42_CA_5"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company making an offer or invitation under this section shall allot its securities within sixty days from the date of receipt of the application money for such securities and if the company is not able to allot the securities within that period, it shall repay the application money to the subscribers within fifteen days from the date of completion of sixty days and if the company fails to repay the application money within the aforesaid period, it shall be liable to repay that money with interest at the rate of twelve per cent. per annum from the expiry of the sixtieth day:",
+          "plain_language_summary": "A company must allot securities to private placement applicants within 60 days of receiving their application money. If the company cannot allot the securities within this 60-day period, it must refund the entire application money within the next 15 days. Failure to refund on time results in a liability to repay the money with 12% annual interest.",
+          "specific_actions": [
+            "1. Track the date of receipt of application money from each subscriber.",
+            "2. Complete the allotment of securities within 60 days from that date.",
+            "3. If allotment is not possible, identify all subscribers who need a refund.",
+            "4. Initiate the refund process to ensure money is returned within 15 days after the 60-day period expires.",
+            "5. If a refund is delayed past the 75th day, calculate and pay 12% annual interest."
+          ],
+          "dependency_explanation": "REQUIRES: Receipt of application money from subscribers. ENABLES: The legal allotment of securities, which then triggers the requirement to file a return of allotment (42_CA_5)."
+        },
+        {
+          "activity_id": "42_CA_3",
+          "activity_title": "Company — Maintain Separate Bank Account for Private Placement Monies — During offer period",
+          "action_type": "shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment against allotment of securities; or (b) for the repayment of monies where the company is unable to allot securities.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "monies received on application under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "monies received on application under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that monies received on application under this section shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment against allotment of securities; or (b) for the repayment of monies where the company is unable to allot securities.",
+          "plain_language_summary": "All money received from private placement applicants must be deposited into a separate bank account opened with a scheduled bank. These funds cannot be used for any general corporate purpose; they can only be used to adjust against the allotment of securities or to refund the money to applicants if the allotment fails.",
+          "specific_actions": [
+            "1. Open a new, separate bank account with a scheduled bank specifically for the private placement issue.",
+            "2. Deposit all application monies received from subscribers into this separate account.",
+            "3. Do not use these funds for any operational or other expenses.",
+            "4. Utilize the funds only after allotment is finalized, or use them to process refunds if the allotment is cancelled."
+          ],
+          "dependency_explanation": "REQUIRES: The company has started receiving application money for a private placement. ENABLES: Proper and legally compliant handling of subscriber funds until allotment is complete."
+        },
+        {
+          "activity_id": "42_CA_4",
+          "activity_title": "Company — File Private Placement Offer Information with Registrar — Within 30 days of circulation",
+          "action_type": "shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "complete information about such offer",
+          "deadline_text": "within a period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "circulation of relevant private placement offer letter",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "and complete information about such offer shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter.",
+          "plain_language_summary": "A company must file complete details of its private placement offer with the Registrar of Companies. This filing must be done within 30 days of circulating the private placement offer letter to the identified persons.",
+          "specific_actions": [
+            "1. Note the date on which the private placement offer letter is first circulated.",
+            "2. Prepare the complete information about the offer in the prescribed format.",
+            "3. File this information with the Registrar within the 30-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: The private placement offer letter has been circulated to potential investors. ENABLES: This action informs the Registrar that the company has initiated a private placement offer."
+        },
+        {
+          "activity_id": "42_CA_5",
+          "activity_title": "Company — File Return of Allotment with Registrar — After allotment",
+          "action_type": "shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company makes any allotment of securities under this section",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "makes any allotment of securities under this section",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "42_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Whenever a company makes any allotment of securities under this section, it shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed.",
+          "plain_language_summary": "After a company allots securities under a private placement, it must file a 'return of allotment' with the Registrar. This return must include a complete list of the new security-holders, their details, and the number of securities each has been allotted.",
+          "specific_actions": [
+            "1. Finalize the list of allottees, including their full names, addresses, and the number of securities allotted.",
+            "2. Prepare the return of allotment in the prescribed form (typically Form PAS-3).",
+            "3. File the completed form with the Registrar of Companies after the allotment is made."
+          ],
+          "dependency_explanation": "REQUIRES: The company has successfully completed the allotment of securities (42_CA_2). ENABLES: Officially records the new shareholding with the Registrar, which is a prerequisite for updating the register of members (Section 88)."
+        },
+        {
+          "activity_id": "42_CA_6",
+          "activity_title": "Company — Refund Monies to Subscribers — Within 30 days of penalty order",
+          "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within a period of thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "order imposing the penalty",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty.",
+          "plain_language_summary": "If a company, its promoters, and directors are penalized for contravening private placement rules, the company must refund all subscription monies to the subscribers. This refund must be completed within 30 days of the date of the order that imposed the penalty.",
+          "specific_actions": [
+            "1. Receive the order imposing the penalty for contravention of Section 42.",
+            "2. Immediately arrange to refund all monies collected from subscribers under the non-compliant offer.",
+            "3. Ensure the refund is completed within 30 days from the date of the penalty order."
+          ],
+          "dependency_explanation": "REQUIRES: An order has been passed imposing a penalty on the company for violating private placement rules. ENABLES: Fulfills the restorative justice part of the penalty, returning funds to subscribers."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_4",
+          "chain_name": "Share Allotment",
+          "step_no": 2,
+          "activity_id": "42_CA_5",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "42_UE_1",
+          "trigger": "Receipt of application money for securities",
+          "category": "Share Allotment",
+          "urgency_level": "critical",
+          "trigger_phrase": "from the date of receipt of the application money for such securities",
+          "linked_activity_id": "42_CA_2",
+          "response_window": "within sixty days"
+        },
+        {
+          "event_id": "42_UE_2",
+          "trigger": "Circulation of private placement offer letter",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "of circulation of relevant private placement offer letter",
+          "linked_activity_id": "42_CA_4",
+          "response_window": "within a period of thirty days"
+        },
+        {
+          "event_id": "42_UE_3",
+          "trigger": "Allotment of securities under private placement",
+          "category": "Share Allotment",
+          "urgency_level": "critical",
+          "trigger_phrase": "makes any allotment of securities under this section",
+          "linked_activity_id": "42_CA_5",
+          "response_window": null
+        },
+        {
+          "event_id": "42_UE_4",
+          "trigger": "Receipt of order imposing penalty for non-compliance",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "of the order imposing the penalty",
+          "linked_activity_id": "42_CA_6",
+          "response_window": "within a period of thirty days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "42_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 20000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "penalty which may extend to the amount involved in the offer or invitation or two crore rupees, whichever is higher",
+          "cross_batch": false,
+          "penalty_text": "If a company makes an offer or accepts monies in contravention of this section, the company, its promoters and directors shall be liable for a penalty which may extend to the amount involved in the offer or invitation or two crore rupees, whichever is higher, and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty.",
+          "penalty_summary": "The company, promoters, and directors face a penalty up to the amount raised or ₹2 crore, whichever is higher, for any contravention of this section."
+        }
+      ]
+    },
+    {
+      "section_no": "43",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "47",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

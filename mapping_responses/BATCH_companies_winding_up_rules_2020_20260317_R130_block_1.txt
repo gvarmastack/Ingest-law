@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R130",
+  "rule_no": "130",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Contributory — Surrender Company Property to Company Liquidator — Upon receiving notice",
+    "action_type": "shall on notice from the Company Liquidator and within such time as he shall by notice require, pay, deliver, convey, surrender or transfer to or into the hands of the Company Liquidator any money, property or books and papers in his custody or under his control to which the company is or appears to be entitled",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any contributory for the time being on the list of contributories, trustee, receiver, banker, agent, officer or other employee of a company which is being wound up under order of the Tribunal",
+    "deadline_text": "within such time as he shall by notice require",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Receipt of notice from Company Liquidator",
+    "authority": "Company Liquidator",
+    "form_reference": {
+      "form_no": "Form WIN 51",
+      "filing_mode": null
+    },
+    "events": "Receipt of a notice from the Company Liquidator to surrender company property.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up order must be in place and the Company Liquidator must have issued a notice in Form WIN 51. The person must be a contributory, trustee, receiver, banker, agent, officer or employee of the company. ENABLES: The Company Liquidator to take control of the company's assets for the purpose of winding up.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Any contributory for the time being on the list of contributories, trustee, receiver, banker, agent, officer or other employee of a company which is being wound up under order of the Tribunal, shall on notice from the Company Liquidator and within such time as he shall by notice require, pay, deliver, convey, surrender or transfer to or into the hands of the Company Liquidator any money, property or books and papers in his custody or under his control to which the company is or appears to be entitled...",
+    "plain_language_summary": "Upon receiving a notice (in Form WIN 51) from the Company Liquidator, any contributory, trustee, receiver, banker, agent, or employee of a company being wound up must surrender any company money, property, or documents in their control to the liquidator within the time specified in the notice.",
+    "specific_actions": [
+      "1. Receive notice in Form WIN 51 from the Company Liquidator.",
+      "2. Identify all money, property, or books and papers belonging to the company that are in your custody or control.",
+      "3. Pay, deliver, convey, surrender, or transfer the identified items to the Company Liquidator.",
+      "4. Complete the surrender within the timeframe specified in the notice."
+    ],
+    "source": "rules",
+    "source_rule": "130",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

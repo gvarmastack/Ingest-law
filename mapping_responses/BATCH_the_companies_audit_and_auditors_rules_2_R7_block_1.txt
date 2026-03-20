@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_audit_and_auditors_rules_2_R7",
+  "rule_no": "7",
+  "document": "The Companies (Audit and Auditors) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "140_CA_1",
+    "140_CA_2",
+    "140_CA_3",
+    "140_CA_4",
+    "140_CA_5",
+    "140_CA_6",
+    "141_CA_1",
+    "143_CA_1",
+    "143_CA_2",
+    "143_CA_3",
+    "143_CA_4",
+    "143_CA_5",
+    "143_CA_6",
+    "143_CA_7",
+    "143_CA_8"
+  ],
+  "no_match_reason": "The candidate activities from Section 140 relate to the auditor's rights (opportunity to be heard, resignation filing) or the company's duty to circulate the auditor's representation. Rule 7 creates a new, distinct obligation for the company to make a specific application (Form ADT-2) to the Central Government to *initiate* the removal process, which is not covered by any existing candidate activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Apply to Central Government for Removal of Auditor — Before expiry of term",
+    "action_type": "shall make an application to the Central Government for removal of auditor",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company seeking to remove an auditor before the expiry of their term.",
+    "deadline_text": "within thirty days of the resolution passed by the Board",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "date of the Board resolution for removal",
+    "authority": "Central Government",
+    "form_reference": {
+      "form_no": "Form ADT-2",
+      "filing_mode": "electronic"
+    },
+    "events": "Board of Directors passes a resolution to remove the auditor before the expiry of their term.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "140"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A resolution must be passed by the Board of Directors to initiate the auditor removal process. ENABLES: This application, if approved by the Central Government, allows the company to hold a general meeting to pass a special resolution for the auditor's removal.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The application to the Central Government for removal of auditor shall be made in Form ADT-2 and shall be accompanied with fees as provided for this purpose under the Companies (Registration Offices and Fees) Rules, 2014.",
+    "plain_language_summary": "To remove an auditor before their term ends, the company must first apply to the Central Government using Form ADT-2. This application must be filed within 30 days of the Board passing a resolution for the removal and must include the prescribed fees. After getting government approval, the company has 60 days to hold a general meeting to pass the final special resolution.",
+    "specific_actions": [
+      "1. Pass a resolution by the Board of Directors for the removal of the auditor.",
+      "2. Prepare the application in Form ADT-2.",
+      "3. Pay the fees as prescribed under the Companies (Registration Offices and Fees) Rules, 2014.",
+      "4. Make the application to the Central Government within 30 days of the Board's resolution.",
+      "5. Upon receiving approval from the Central Government, hold a general meeting within 60 days to pass a special resolution for the removal."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Audit and Auditors) Rules, 2014",
+    "authorising_section": "140",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,431 @@
+```json
+{
+  "batch_id": "BATCH_059",
+  "batch_no": 59,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "260",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "261",
+      "compliance_activities": [
+        {
+          "activity_id": "261_CA_1",
+          "activity_title": "Company Administrator — Prepare Revival and Rehabilitation Scheme — After appointment",
+          "action_type": "shall prepare or cause to be prepared a scheme of revival and rehabilitation of the sick company after considering the draft scheme filed along with the application under section 254",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The company administrator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "after considering the draft scheme filed along with the application under section 254",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "254_CA_1"
+          ],
+          "enables": [
+            "262_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The company administrator shall prepare or cause to be prepared a scheme of revival and rehabilitation of the sick company after considering the draft scheme filed along with the application under section 254.",
+          "plain_language_summary": "The appointed company administrator must prepare a scheme for the revival and rehabilitation of the sick company. This preparation must take into account the draft scheme that was originally filed with the Tribunal when the application for revival was made under section 254.",
+          "specific_actions": [
+            "1. Review the draft revival scheme submitted with the initial application under Section 254.",
+            "2. Consider various measures for revival such as financial reconstruction, amalgamation, or sale of assets as listed in subsection (2).",
+            "3. Formulate a comprehensive scheme of revival and rehabilitation for the sick company.",
+            "4. Prepare the scheme for presentation to the company's creditors."
+          ],
+          "dependency_explanation": "REQUIRES: An application with a draft scheme must have been filed under Section 254, and a company administrator must be appointed. ENABLES: This prepared scheme can then be placed before the creditors for approval as required by Section 262."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_9",
+          "chain_name": "Sick Company Revival",
+          "step_no": 3,
+          "activity_id": "261_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "261_UE_1",
+          "trigger": "Appointment of Company Administrator and consideration of draft scheme",
+          "category": "Insolvency",
+          "urgency_level": "critical",
+          "trigger_phrase": "after considering the draft scheme filed along with the application under section 254",
+          "linked_activity_id": "261_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "262",
+      "compliance_activities": [
+        {
+          "activity_id": "262_CA_1",
+          "activity_title": "Company Administrator — Convene Creditors' Meeting for Scheme Approval — Within 60-120 days of appointment",
+          "action_type": "shall be placed before the creditors of the sick company in a meeting convened for their approval by the company administrator within the period of sixty days from his appointment, which may be extended by the Tribunal up to a period not exceeding one hundred twenty days",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The company administrator",
+          "deadline_text": "within the period of sixty days from his appointment, which may be extended by the Tribunal up to a period not exceeding one hundred twenty days",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": "company administrator appointment date",
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "from his appointment",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "261_CA_1"
+          ],
+          "enables": [
+            "262_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The scheme prepared by the company administrator under section 261 shall be placed before the creditors of the sick company in a meeting convened for their approval by the company administrator within the period of sixty days from his appointment, which may be extended by the Tribunal up to a period not exceeding one hundred twenty days.",
+          "plain_language_summary": "The company administrator must present the revival scheme to the sick company's creditors for their approval. This must be done by convening a meeting within 60 days of the administrator's appointment, a period which the Tribunal can extend to a maximum of 120 days.",
+          "specific_actions": [
+            "1. Prepare the revival scheme as per Section 261.",
+            "2. Convene a meeting of the sick company's creditors.",
+            "3. Place the scheme before the creditors for their approval at the meeting.",
+            "4. Ensure the meeting is held within 60 days of appointment, or apply to the Tribunal for an extension if needed."
+          ],
+          "dependency_explanation": "REQUIRES: The revival scheme must have been prepared under Section 261. ENABLES: Approval by creditors allows the administrator to submit the scheme to the Tribunal for sanctioning."
+        },
+        {
+          "activity_id": "262_CA_2",
+          "activity_title": "Company Administrator — Convene Separate Creditor Meetings & Submit Scheme to Tribunal — After creditor approval",
+          "action_type": "shall convene separate meetings of secured and unsecured creditors of the sick company and if the scheme is approved by the unsecured creditors representing one-fourth in value of the amount owed by the company to such creditors and the secured creditors, representing threefourths in value of the amount outstanding against financial assistance disbursed by such creditors to the sick company, the company administrator shall submit the scheme before the Tribunal for sanctioning the scheme",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The company administrator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "if the scheme is approved by the unsecured creditors... and the secured creditors",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "262_CA_1"
+          ],
+          "enables": [
+            "262_CA_5"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that where the scheme relates to amalgamation of the sick company with any other company, such scheme shall, in addition to the approval of the creditors of the sick company under this sub-section, be laid before the general meeting of both the companies for approval by their respective shareholders and no such scheme shall be proceeded with unless it has been approved, with or without modification, by a special resolution passed by the shareholders of that company."
+          ],
+          "obligation_text": "The company administrator shall convene separate meetings of secured and unsecured creditors of the sick company and if the scheme is approved by the unsecured creditors representing one-fourth in value of the amount owed by the company to such creditors and the secured creditors, representing threefourths in value of the amount outstanding against financial assistance disbursed by such creditors to the sick company, the company administrator shall submit the scheme before the Tribunal for sanctioning the scheme:",
+          "plain_language_summary": "The company administrator must hold separate meetings for secured and unsecured creditors. If the scheme is approved by at least one-fourth in value of unsecured creditors and three-fourths in value of secured creditors, the administrator must then submit the approved scheme to the Tribunal for its official sanction.",
+          "specific_actions": [
+            "1. Convene a meeting specifically for secured creditors.",
+            "2. Convene a separate meeting for unsecured creditors.",
+            "3. Tabulate the votes to confirm if the required approval thresholds (1/4 for unsecured, 3/4 for secured) have been met.",
+            "4. If approved, submit the scheme to the Tribunal for sanctioning.",
+            "5. If the scheme involves amalgamation, ensure it is also approved by special resolution in the general meetings of both companies involved."
+          ],
+          "dependency_explanation": "REQUIRES: The scheme must have been presented to creditors as per 262_CA_1. ENABLES: Submission to the Tribunal is the next step towards getting the scheme sanctioned and implemented."
+        },
+        {
+          "activity_id": "262_CA_3",
+          "activity_title": "Company — Lay Amalgamation Scheme before General Meeting — After creditor approval",
+          "action_type": "shall, in addition to the approval of the creditors of the sick company under this sub-section, be laid before the general meeting of both the companies for approval by their respective shareholders",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the sick company with any other company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Shareholders",
+          "form_reference": null,
+          "events": "where the scheme relates to amalgamation of the sick company with any other company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "262_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Provided that where the scheme relates to amalgamation of the sick company with any other company, such scheme shall, in addition to the approval of the creditors of the sick company under this sub-section, be laid before the general meeting of both the companies for approval by their respective shareholders and no such scheme shall be proceeded with unless it has been approved, with or without modification, by a special resolution passed by the shareholders of that company.",
+          "plain_language_summary": "If the revival scheme involves merging the sick company with another company, the scheme must be presented at a general meeting of both companies. It requires approval from the shareholders of both entities via a special resolution before it can proceed.",
+          "specific_actions": [
+            "1. After securing creditor approval, convene a general meeting for the sick company's shareholders.",
+            "2. Coordinate with the other company involved in the amalgamation to convene their general meeting.",
+            "3. Present the amalgamation scheme for approval at both meetings.",
+            "4. Ensure a special resolution is passed by the shareholders of both companies to approve the scheme."
+          ],
+          "dependency_explanation": "REQUIRES: The scheme must first be approved by the requisite majority of creditors (262_CA_2). ENABLES: Shareholder approval is a mandatory prerequisite for the Tribunal to sanction an amalgamation scheme."
+        },
+        {
+          "activity_id": "262_CA_4",
+          "activity_title": "Company — Keep Draft Scheme available at Registered Office — During objection period",
+          "action_type": "shall be kept at the place where registered office of the company is situated or at such places as mentioned in the advertisement",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "The Tribunal may publish or cause to be published the draft scheme in brief in such daily newspapers",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "262_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The complete draft scheme shall be kept at the place where registered office of the company is situated or at such places as mentioned in the advertisement.",
+          "plain_language_summary": "After the Tribunal examines the revival scheme and potentially publishes it for public feedback, the company must make the complete draft scheme available for inspection. It must be kept at the company's registered office or any other locations mentioned in the public advertisement.",
+          "specific_actions": [
+            "1. Await the Tribunal's examination of the scheme and any public notice.",
+            "2. Once the notice is published, ensure a complete copy of the draft scheme is physically available at the registered office.",
+            "3. If the advertisement specifies other locations, ensure copies are available there as well.",
+            "4. Keep the scheme available for inspection throughout the period specified by the Tribunal for suggestions and objections."
+          ],
+          "dependency_explanation": "REQUIRES: The scheme must have been submitted to the Tribunal, and the Tribunal must have decided to publish it for feedback. ENABLES: Allows shareholders, creditors, and employees to access the full details of the scheme to provide informed suggestions or objections."
+        },
+        {
+          "activity_id": "262_CA_5",
+          "activity_title": "Sick Company — File Sanctioned Scheme with Registrar — Within 30 days of receipt",
+          "action_type": "shall be filed with the Registrar by the sick company within a period of thirty days from the date of receipt of a copy thereof",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the sick company",
+          "deadline_text": "within a period of thirty days from the date of receipt of a copy thereof",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "receipt of sanctioned scheme copy",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of a copy thereof",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "262_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A copy of the sanctioned scheme referred to in sub-section (4) shall be filed with the Registrar by the sick company within a period of thirty days from the date of receipt of a copy thereof.",
+          "plain_language_summary": "Once the Tribunal officially sanctions the revival scheme, the sick company must file a copy of this sanctioned scheme with the Registrar of Companies. This filing must be completed within 30 days from the date the company receives its copy of the sanctioned scheme.",
+          "specific_actions": [
+            "1. Receive the certified copy of the sanctioned scheme from the Tribunal.",
+            "2. Note the date of receipt, as the 30-day deadline starts from this date.",
+            "3. Prepare the necessary filing in the prescribed form for the Registrar of Companies.",
+            "4. File the sanctioned scheme with the Registrar within the 30-day window."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have passed an order sanctioning the scheme under sub-section (4). ENABLES: This filing officially records the sanctioned revival plan in the company's public records with the Registrar."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_9",
+          "chain_name": "Sick Company Revival",
+          "step_no": 4,
+          "activity_id": "262_CA_2",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        },
+        {
+          "chain_id": "CHAIN_9",
+          "chain_name": "Sick Company Revival",
+          "step_no": 5,
+          "activity_id": "262_CA_5",
+          "is_chain_start": false,
+          "is_chain_end": true,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "262_UE_1",
+          "trigger": "Creditor approval of revival scheme",
+          "category": "Insolvency",
+          "urgency_level": "critical",
+          "trigger_phrase": "if the scheme is approved by the unsecured creditors... and the secured creditors",
+          "linked_activity_id": "262_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "262_UE_2",
+          "trigger": "Receipt of sanctioned scheme from Tribunal",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of receipt of a copy thereof",
+          "linked_activity_id": "262_CA_5",
+          "response_window": "within a period of thirty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "265",
+      "compliance_activities": [
+        {
+          "activity_id": "265_CA_1",
+          "activity_title": "Company Administrator — Report to Tribunal if Scheme Not Approved — Within 15 days",
+          "action_type": "shall submit a report to the Tribunal within fifteen days",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "the company administrator",
+          "deadline_text": "within fifteen days",
+          "deadline_days": 15,
+          "frequency": "one_time",
+          "schedule_anchor": "creditor meeting where scheme is not approved",
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "If the scheme is not approved by the creditors in the manner specified in sub-section (2) of section 262",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "262_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "If the scheme is not approved by the creditors in the manner specified in sub-section (2) of section 262, the company administrator shall submit a report to the Tribunal within fifteen days and the Tribunal shall order for the winding up of the sick company.",
+          "plain_language_summary": "If the revival scheme fails to get the required approval from the creditors, the company administrator has a duty to report this failure to the Tribunal. This report must be submitted within 15 days of the failed approval, which will then lead the Tribunal to order the winding up of the company.",
+          "specific_actions": [
+            "1. Conclude the creditor meetings and confirm that the scheme was not approved as per the thresholds in Section 262(2).",
+            "2. Prepare a report for the Tribunal detailing the outcome of the creditor meetings.",
+            "3. Submit this report to the Tribunal within 15 days of the non-approval.",
+            "4. Await the Tribunal's order for winding up the company."
+          ],
+          "dependency_explanation": "REQUIRES: A creditors' meeting must have been held where the revival scheme was rejected (as per Section 262). ENABLES: This report triggers the Tribunal to initiate winding-up proceedings against the sick company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "265_UE_1",
+          "trigger": "Revival scheme not approved by creditors",
+          "category": "Insolvency",
+          "urgency_level": "critical",
+          "trigger_phrase": "If the scheme is not approved by the creditors in the manner specified in sub-section (2) of section 262",
+          "linked_activity_id": "265_CA_1",
+          "response_window": "within fifteen days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "267",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "267_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": 1000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 84,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Whoever violates the provisions of this Chapter or any scheme, or any order, of the Tribunal or the Appellate Tribunal or makes a false statement or gives false evidence before the Tribunal or the Appellate Tribunal or attempts to tamper with the records of reference or appeal filed under this Act, he shall be punishable with imprisonment for a term which may extend to seven years and with fine which may extend to ten lakh rupees.",
+          "penalty_summary": "Any person who violates the chapter's provisions, a scheme, or a Tribunal order, or provides false information, faces imprisonment up to 7 years and a fine up to ₹10,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "269",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "270",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "288",
+      "compliance_activities": [
+        {
+          "activity_id": "288_CA_1",
+          "activity_title": "Company Liquidator — Submit Quarterly Progress Report to Tribunal — Every quarter",
+          "action_type": "shall make periodical reports to the Tribunal and in any case make a report at the end of each quarter with respect to the progress of the winding up of the company in such form and manner as may be prescribed",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": "at the end of each quarter",
+          "deadline_days": null,
+          "frequency": "quarterly",
+          "schedule_anchor": "end of each quarter",
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "at the end of each quarter",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall make periodical reports to the Tribunal and in any case make a report at the end of each quarter with respect to the progress of the winding up of the company in such form and manner as may be prescribed.",
+          "plain_language_summary": "The Company Liquidator is required to submit periodic reports to the Tribunal on the progress of the company's winding up. A report must be submitted, at a minimum, at the end of every quarter, in the format prescribed by the rules.",
+          "specific_actions": [
+            "1. Track all actions taken during the quarter related to the winding-up process.",
+            "2. At the end of each quarter, compile a progress report in the prescribed form.",
+            "3. Detail the current status of asset realization, creditor payments, and other winding-up activities.",
+            "4. Submit the quarterly report to the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The liquidator must be appointed and the winding-up process must be underway. ENABLES: Keeps the Tribunal informed about the progress and allows for oversight of the liquidation."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "288_SE_1",
+          "event_name": "End of Quarter during Winding Up",
+          "category": "Quarterly Interval",
+          "calendar_anchor": "End of each quarter",
+          "recurrence_rule": "Every quarter during the winding up process",
+          "trigger_phrase": "at the end of each quarter",
+          "linked_activity_id": "288_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

@@ -1,0 +1,76 @@
+```json
+{
+  "batch_id": "the_companies_prospectus_and_allotment_o_R8",
+  "rule_no": "8",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "26_CA_1",
+    "26_CA_2",
+    "26_CA_3",
+    "26_CA_4",
+    "27_CA_1",
+    "27_CA_2",
+    "27_CA_3",
+    "27_CA_4",
+    "28_CA_1",
+    "29_CA_1",
+    "31_CA_1",
+    "31_CA_2",
+    "39_CA_1",
+    "39_CA_2",
+    "39_CA_3"
+  ],
+  "no_match_reason": "Rule 8(2) creates a new disclosure obligation for the prospectus in an offer for sale under Section 28, which is not present in any of the candidate activities. The candidates relate to general prospectus contents, filing, variation of terms, or allotment, but none specifically cover the disclosure of who is bearing the cost of an offer for sale.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Disclose Cost Bearer in Offer for Sale Prospectus — Before issuing prospectus",
+    "action_type": "shall disclose the name of the person or persons or entity bearing the cost of making the offer of sale along with reasons",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company issuing a prospectus for an offer of sale by members under Section 28",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Issuance of a prospectus for an offer of sale by members",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "28"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An offer of sale by members is being made under Section 28, requiring a prospectus. ENABLES: Compliant issuance of the prospectus for the offer of sale.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "the provisions relating to minimum subscription;",
+      "the provisions for minimum application value;",
+      "the provisions requiring any statement to be made by the Board of directors in respect of the utilization of money; and",
+      "any other provision or information which cannot be compiled or gathered by the offeror, with detailed justifications for not being able to comply with such provisions."
+    ],
+    "obligation_text": "The prospectus issued under section 28 shall disclose the name of the person or persons or entity bearing the cost of making the offer of sale along with reasons",
+    "plain_language_summary": "When a prospectus is issued for an offer of sale by existing members under Section 28, it must state the name of the person or entity who is paying for the costs of that offer, and provide the reasons why.",
+    "specific_actions": [
+      "1. Identify the person(s) or entity bearing the costs of the offer for sale.",
+      "2. Document the reasons for this arrangement.",
+      "3. Draft the disclosure statement including the name(s) and the reasons.",
+      "4. Insert the disclosure statement into the prospectus being prepared for the offer of sale under Section 28."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+    "authorising_section": "28",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

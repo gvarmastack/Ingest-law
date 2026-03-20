@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_companies_creation_and_maintenance_o_R3",
+  "rule_no": "3",
+  "document": "The Companies (Creation and Maintenance of databank of",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "150_CA_1",
+    "150_CA_2",
+    "164_CA_1",
+    "164_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Update Particulars in Independent Director Databank — Within 30 days of change",
+    "action_type": "shall make changes in his particulars within thirty days of such change",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any individual whose name appears in the data bank",
+    "deadline_text": "within thirty days of such change",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "date of change in particulars",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "electronic"
+    },
+    "events": "A change occurs in the personal or professional details of an individual listed in the independent director databank.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The individual's name must already be included in the databank of independent directors. ENABLES: Ensures the databank remains accurate, allowing companies to conduct effective due diligence.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "Any individual whose name appears in the data bank, shall make changes in his particulars within thirty days of such change through web based framework made available by the institute for this purpose.",
+    "plain_language_summary": "An individual whose name is in the independent director databank must update their details within 30 days of any change. This update is done online through the web portal provided by the institute.",
+    "specific_actions": [
+      "1. Identify any change in personal or professional particulars listed in the databank.",
+      "2. Access the web-based framework provided by the institute for updating databank information.",
+      "3. Enter the new or changed particulars.",
+      "4. Submit the changes within 30 days from the date the change occurred."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Creation and Maintenance of databank of",
+    "authorising_section": "150",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

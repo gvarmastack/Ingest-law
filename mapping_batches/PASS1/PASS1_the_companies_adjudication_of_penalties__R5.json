@@ -1,0 +1,72 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_adjudication_of_penalties__R5",
+  "rule_no": "5",
+  "document": "The Companies (Adjudication of Penalties) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Registration of appeal",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Adjudication of Penalties) Rules, 2014",
+    "authorising_sections": [
+      "454",
+      "469"
+    ],
+    "rule_text_summary": "(1) On the receipt of an appeal, office of\nthe Regional Director shall endorse the date on such appeal and shall\nsign such endorsement.\n(2) If, on scrutiny, the appeal is found to be in order, it shall be duly\nregistered and given a serial number:\nProvided that where the appeal is found to be defective, the Regional\nDirector may allow the appellant such time, not being less than\nfourteen days following the date of receipt of intimation by the\nappellant from the Regional Director about the nature of the defects,\nto rectify the defects and if the appellant fails to rectify such defects\nwithin the time period allowed as above, the Regional Director may by\norder and for reasons to be recorded in writing, decline to register\nsuch appeal and communicate such refusal to the appellant within a\nperiod of seven days thereof:\nProvided further that the Regional Director may, for reasons to be\nrecorded in writing, extend the period referred to in the first proviso\nabove by a further period of fourteen days if an appellant satisfies the\nRegional Director that the appellant had sufficient cause for not\nrectifying the defects within the period of fourteen days referred to in\nthe first proviso.",
+    "compliance_signals": [
+      "the Regional Director shall endorse the date on such appeal and shall",
+      "(2) If, on scrutiny, the appeal is found to be in order, it shall be duly"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within a\nperiod of seven days",
+        "amount": "a\nperiod of seven",
+        "unit": "day",
+        "basis": "thereof:\nProvided further that the Regional Director may, for reasons to be\nreco"
+      },
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within the period of fourteen days",
+        "amount": "the period of fourteen",
+        "unit": "day",
+        "basis": "referred to in\nthe first proviso."
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that where the appeal is found to be defective, the Regional Director may allow the appellant such time, not being less than fourteen days following the date of receipt of intimation by the appellant from the Regional Director about the nature of the defects, to rectify the defects and if the appellant fails to rectify such defects within the time period allowed as above, the Regional Director may by order and for reasons to be recorded in writing, decline to register such appeal and communicate such refusal to the appellant within a period of seven days thereof:",
+      "Provided further that the Regional Director may, for reasons to be recorded in writing, extend the period referred to in the first proviso above by a further period of fourteen days if an appellant satisfies the Regional Director that the appellant had sufficient cause for not rectifying the defects within the period of fourteen days referred to in the first proviso."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "454_CA_1",
+      "action_type": "shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person and shall be in such form, manner and be accompanied by such fees as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "Every appeal under sub-section (5)",
+      "compliance_type": "event_based",
+      "deadline_text": "within sixty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every appeal under sub-section (5) shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person and shall be in su"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

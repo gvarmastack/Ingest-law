@@ -1,0 +1,64 @@
+```json
+{
+  "batch_id": "the_companies_management_and_administrat_R14",
+  "rule_no": "14",
+  "document": "The Companies (Management and Administration) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "94_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 14(1) directly operationalises the obligation in Section 94(2) to keep registers and returns open for inspection. It specifies the timing ('business hours', 'not less than two hours'), the fee ('not exceeding fifty rupees'), and the parties who can inspect. This is the most specific and direct match among the candidates. 94_CA_2 is about making documents 'open for inspection', and Rule 14 details exactly how that inspection process works.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": 7,
+        "deadline_text": "within seven days",
+        "deadline_basis": "of deposit of such fee",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Make registers (Sec 88) and copies of returns (Sec 92) open for inspection during business hours.",
+          "2. Ensure the inspection time is for a reasonable duration, not less than two hours on every working day, as decided by the board.",
+          "3. Allow inspection by any member, debenture holder, other security holder or beneficial owner without payment of a fee.",
+          "4. Allow inspection by any other person on payment of a fee as specified in the articles, not exceeding fifty rupees for each inspection.",
+          "5. If a copy is requested, provide it within seven days of the deposit of the required fee."
+        ],
+        "fee_amount": 50,
+        "fee_payer": "any other person",
+        "applicable_to_override": null,
+        "exemptions": [
+          "Notwithstanding anything contained in sub-rules (1), the list of members or debenture-holders or other security holders of a company shall not be made available for any inspection under sub-section (2) of section 94 or for taking extracts or copies under sub-section (3) of section 94, if such inspection or making of extracts or copies is for any purpose other than the purposes of the Act or any other law."
+        ],
+        "dependencies_revealed": [
+          "section 88",
+          "section 92"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "88_CA_1",
+    "89_CA_1",
+    "89_CA_2",
+    "89_CA_3",
+    "89_CA_4",
+    "91_CA_1",
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "93_CA_1",
+    "94_CA_1",
+    "100_CA_1",
+    "100_CA_2"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

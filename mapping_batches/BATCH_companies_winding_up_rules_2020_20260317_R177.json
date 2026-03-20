@@ -1,0 +1,139 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R177",
+  "rule_no": "177",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "302",
+    "352",
+    "469"
+  ],
+  "total_candidates": 7,
+  "rule": {
+    "rule_no": "177",
+    "rule_title": "Conclusion of winding up",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(None) The winding up of a company shall,\nfor purposes of section 302, be deemed to be concluded at the date on\nwhich the order dissolving the company has been reported by the\nCompany Liquidator to the Registrar of Companies unless any fund or\nassets of the company remaining unclaimed or undistributed in the\nhands or under the control of the Company Liquidator, have been\ndistributed, or paid into the Company Liquidation Dividend and\nUndistributed Assets Account as provided in section 352.",
+    "compliance_signals": [
+      "The winding up of a company shall,"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "302_CA_1",
+      "action_type": "shall make an application to the Tribunal for dissolution of such company",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "When the affairs of a company have been completely wound up, the Company Liquidator shall make an application to the Tribunal for dissolution of such company.",
+      "depends_on": [],
+      "enables": [
+        "302_CA_2"
+      ]
+    },
+    {
+      "activity_id": "302_CA_2",
+      "action_type": "shall, within thirty days from the date thereof, be forwarded by the Company Liquidator to the Registrar",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days from the date thereof",
+      "deadline_days": 30,
+      "form_reference": null,
+      "obligation_text": "A copy of the order shall, within thirty days from the date thereof, be forwarded by the Company Liquidator to the Registrar who shall record in the register relating to the company a minute of the dissolution of the company.",
+      "depends_on": [
+        "302_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "352_CA_1",
+      "action_type": "shall forthwith deposit the said money into a separate special account to be known as the Company Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+      "obligated_party": "liquidator",
+      "applicable_to": "the liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "forthwith",
+      "deadline_days": 0,
+      "form_reference": null,
+      "obligation_text": "the liquidator shall forthwith deposit the said money into a separate special account to be known as the\nCompany Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+      "depends_on": [],
+      "enables": [
+        "352_CA_3"
+      ]
+    },
+    {
+      "activity_id": "352_CA_2",
+      "action_type": "shall, on the dissolution of the company, pay into the Company Liquidation Dividend and Undistributed Assets Account any money representing unpaid dividends or undistributed assets in his hands at the",
+      "obligated_party": "liquidator",
+      "applicable_to": "The liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "on the dissolution of the company",
+      "deadline_days": 0,
+      "form_reference": null,
+      "obligation_text": "The liquidator shall, on the dissolution of the company, pay into the Company Liquidation\nDividend and Undistributed Assets Account any money representing unpaid dividends or undistributed\nassets in his hands at the date of dissolution.",
+      "depends_on": [],
+      "enables": [
+        "352_CA_3"
+      ]
+    },
+    {
+      "activity_id": "352_CA_3",
+      "action_type": "shall, when making any payment referred to in sub-sections (1) and (2), furnish to the Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in such payment, th",
+      "obligated_party": "liquidator",
+      "applicable_to": "The liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "when making any payment referred to in sub-sections (1) and (2)",
+      "deadline_days": 0,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The liquidator shall, when making any payment referred to in sub-sections (1) and (2), furnish to\nthe Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in such\npayment, the nature of the sums, the names and",
+      "depends_on": [
+        "352_CA_1",
+        "352_CA_2"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "352_CA_4",
+      "action_type": "shall, when filing a statement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable under sub-sections (1) and (2) of this section during the six months preceding",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "within fourteen days of the date of filing the said statement",
+      "deadline_days": 14,
+      "form_reference": null,
+      "obligation_text": "Where a company is being wound up voluntarily, the Company Liquidator shall, when filing a\nstatement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable\nunder sub-sections (1) and (2) of this section during the ",
+      "depends_on": [
+        "348_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1534
+}

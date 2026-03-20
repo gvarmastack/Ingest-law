@@ -1,0 +1,183 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R5_chunk2of3",
+  "rule_no": "5",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 2,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Certificate of shares (where shares are not in demat form)",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) Where a company issues any share capital, no certificate of any\nshare or shares held in the company shall be issued, except-\n  (a) in pursuance of a resolution passed by the Board; and\n  (b) on surrender to the company of the letter of allotment or\nfractional coupons of requisite value, save in cases of issues\nagainst letters of acceptance or of renunciation, or in cases of\nissue of bonus shares:\nProvided that if the letter of allotment is lost or destroyed, the\nBoard may impose such reasonable terms, if any, as to seek\nsupporting evidence and indemnity and the payment of out-ofpocket expenses incurred by the company in investigating\nevidence, as it may think fit.\n(2) Every certificate of share or shares shall be in Form No. SH.1 or as\nnear thereto as possible and shall specify the name(s) of the person(s)\nin whose favor the certificate is issued, the shares to which it relates\nand the amount paid-up thereon.\n[(3) Every certificate shall specify the shares to which it relates and\nthe amount paid-up thereon and shall be signed by two directors or by\na director and the company secretary, wherever the company has\nappointed company secretary:\nProvided that in case the company has a common seal it shall be\naffixed in the presence of persons required to sign the certificate.\nExplanation. – For the purposes of this sub-rule, it is hereby clarified\n\nthat,-\n  (a) in case of an One Person Company, it shall be sufficient if the\ncertificate is signed by a director and the company sec",
+    "compliance_signals": [
+      "share or shares held in the company shall be issued, except-",
+      "(2) Every certificate of share or shares shall be in Form No. SH.1 or as",
+      "near thereto as possible and shall specify the name(s) of the person(s)",
+      "[(3) Every certificate shall specify the shares to which it relates and",
+      "the amount paid-up thereon and shall be signed by two directors or by",
+      "Provided that in case the company has a common seal it shall be",
+      "(a) in case of an One Person Company, it shall be sufficient if the",
+      "the [director or company secretary] shall be personally",
+      "sub-rule (1) shall be entered in the Register of Members maintained in"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that if the letter of allotment is lost or destroyed, the Board may impose such reasonable terms, if any, as to seek supporting evidence and indemnity and the payment of out-ofpocket expenses incurred by the company in investigating evidence, as it may think fit. (2) Every certificate of share or shares shall be in Form No. SH.1 or as near thereto as possible and shall specify the name(s) of the person(s) in whose favor the certificate is issued, the shares to which it relates and the amount paid-up thereon. [(3) Every certificate shall specify the shares to which it relates and the amount paid-up thereon and shall be signed by two directors or by a director and the company secretary, wherever the company has appointed company secretary:",
+      "Provided that in case the company has a common seal it shall be affixed in the presence of persons required to sign the certificate. Explanation. – For the purposes of this sub-rule, it is hereby clarified",
+      "provided that the [director or company secretary] shall be personally responsible for permitting the affixation of his signature thus and the safe custody of any machine, equipment or other material used for the purpose.] (4) The particulars of every share certificate issued in accordance with sub-rule (1) shall be entered in the Register of Members maintained in accordance with the provisions of section 88 along with the name(s) of person(s) to whom it has been issued, indicating the date of issue."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "42_CA_6",
+      "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty."
+    },
+    {
+      "activity_id": "63_CA_1",
+      "action_type": "shall be made by capitalising reserves created by the revaluation of assets",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that no issue of bonus shares shall be made by capitalising reserves created by the revaluation of assets."
+    },
+    {
+      "activity_id": "63_CA_2",
+      "action_type": "shall capitalise its profits or reserves for the purpose of issuing fully paid-up bonus shares under sub-section (1), unless—",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No company shall capitalise its profits or reserves for the purpose of issuing fully paid-up bonus shares under sub-section (1), unless—"
+    },
+    {
+      "activity_id": "63_CA_3",
+      "action_type": "shall not be issued in lieu of dividend",
+      "obligated_party": "company",
+      "applicable_to": "The bonus shares",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The bonus shares shall not be issued in lieu of dividend."
+    },
+    {
+      "activity_id": "64_CA_1",
+      "action_type": "shall file a notice in the prescribed form with the Registrar within a period of thirty days of such alteration or increase or redemption, as the case may be, along with an altered memorandum.",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "the company shall file a notice in the prescribed form with the Registrar within a period of thirty days of such alteration or increase or redemption, as the case may be, along with an altered memoran"
+    },
+    {
+      "activity_id": "3_CA_1",
+      "action_type": "shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death or his incapacity to contract become the member of the company",
+      "obligated_party": "promoter",
+      "applicable_to": "the memorandum of One Person Company",
+      "compliance_type": "one_time",
+      "deadline_text": "at the time of incorporation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death"
+    },
+    {
+      "activity_id": "3_CA_2",
+      "action_type": "shall also be filed with the Registrar at the time of incorporation of the One Person Company along with its memorandum and articles",
+      "obligated_party": "promoter",
+      "applicable_to": "the written consent of such person",
+      "compliance_type": "one_time",
+      "deadline_text": "at the time of incorporation",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided that the memorandum of One Person Company shall indicate the name of the other person, with his prior written consent in the prescribed form, who shall, in the event of the subscriber‘s death"
+    },
+    {
+      "activity_id": "3_CA_3",
+      "action_type": "to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum or otherwise within such time and in such manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "the member of One Person Company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such manner as may be prescribed",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum"
+    },
+    {
+      "activity_id": "3_CA_4",
+      "action_type": "shall intimate the Registrar any such change within such time and in such manner as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time and in such manner as may be prescribed",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided also that it shall be the duty of the member of One Person Company to intimate the company the change, if any, in the name of the other person nominated by him by indicating in the memorandum"
+    },
+    {
+      "activity_id": "68_CA_1",
+      "action_type": "a special resolution has been passed at a general meeting of the company authorising the buyback",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "a special resolution has been passed at a general meeting of the company authorising the buyback:"
+    },
+    {
+      "activity_id": "68_CA_2",
+      "action_type": "shall be completed within a period of one year from the date of passing of the special resolution, or as the case may be, the resolution passed by the Board under clause (b) of subsection (2).",
+      "obligated_party": "company",
+      "applicable_to": "Every buy-back",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of one year",
+      "form_reference": null,
+      "obligation_text": "Every buy-back shall be completed within a period of one year from the date of passing of the special resolution, or as the case may be, the resolution passed by the Board under clause (b) of subsecti"
+    }
+  ]
+}

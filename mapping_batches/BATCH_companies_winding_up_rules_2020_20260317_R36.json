@@ -1,0 +1,57 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R36",
+  "rule_no": "36",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "287",
+    "469"
+  ],
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "36",
+    "rule_title": "Meeting of creditors and contributories",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(None) The meeting of the\ncreditors and contributories in accordance with the provisions of subsection (3) of section 287 to determine the persons who may be the\nmembers of the advisory committee, shall be convened, held and\nconducted in the manner hereinafter provided in these rules for the\nholding and conducting of meeting of creditors and contributories.",
+    "compliance_signals": [
+      "members of the advisory committee, shall be convened, held and"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "287_CA_1",
+      "action_type": "shall convene a meeting of creditors and contributories, as ascertained from the books and documents, of the company within thirty days from the date of order of winding up for enabling the Tribunal t",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days from the date of order of winding up",
+      "deadline_days": 30,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall convene a meeting of creditors and contributories, as ascertained from the books and documents, of the company within thirty days from the date of order of winding up for enabling the Tribunal to determine the persons who",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 637
+}

@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R8",
+  "rule_no": "8",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": "No candidate activities were provided for matching.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Nidhi Company — Maintain Minimum Membership and Adherence to Membership Rules — Ongoing",
+    "action_type": "shall not admit a body corporate or trust as a member; shall ensure that its membership is not reduced to less than two hundred members at any time; shall not admit a minor as a member",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Nidhi Company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing operations of a Nidhi company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_7"
+    ],
+    "depends_on_act_sections": [
+      "406"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with minimum shareholding requirements under Rule 7 for members who have taken loans or made deposits. ENABLES: This rule underpins the fundamental membership structure required for a Nidhi company to operate legally.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Deposits may be accepted in the name of a minor, if they are made by the natural or legal guardian who is a member of Nidhi."
+    ],
+    "obligation_text": "A Nidhi shall not admit a body corporate or trust as a member. Except as otherwise permitted under these rules, every Nidhi shall ensure that its membership is not reduced to less than two hundred members at any time. A minor shall not be admitted as a member of Nidhi. A member shall not transfer more than fifty percent of his shareholding (as on the date of availing of loan or making of deposit) during the subsistence of such loan or deposit, as the case may be.",
+    "plain_language_summary": "A Nidhi company must maintain at least 200 members at all times. It cannot have corporations or trusts as members. Minors cannot be members, but a member who is a guardian can make a deposit in a minor's name. A member with an active loan or deposit cannot transfer more than 50% of their shares.",
+    "specific_actions": [
+      "1. Implement a member verification process to ensure no body corporate or trust is admitted as a member.",
+      "2. Continuously monitor the total number of members to ensure it does not fall below two hundred.",
+      "3. Prohibit the admission of minors as members, while allowing for deposits in a minor's name by a guardian who is a member.",
+      "4. Enforce restrictions on share transfers by members who have outstanding loans or subsisting deposits, ensuring they do not transfer more than 50% of their shareholding and always retain the minimum required shares under Rule 7."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

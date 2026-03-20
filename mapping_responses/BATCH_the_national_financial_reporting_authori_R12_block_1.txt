@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "the_national_financial_reporting_authori_R12",
+  "rule_no": "12",
+  "document": "The National Financial Reporting Authority Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "132_CA_1",
+    "132_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Auditor — Deposit Monetary Penalty with Authority — Within 30 days of order",
+    "action_type": "shall deposit the amount of penalty with the Authority",
+    "compliance_type": "event_based",
+    "obligated_party": "auditor",
+    "applicable_to": "any auditor on whom a monetary penalty is imposed",
+    "deadline_text": "within thirty days of the order",
+    "deadline_days": 30,
+    "frequency": null,
+    "schedule_anchor": "date of order under rule 11",
+    "authority": "National Financial Reporting Authority",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "An order imposing a monetary penalty is passed under rule 11",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_11"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order must be passed under Rule 11 imposing a monetary penalty on the auditor. ENABLES: Compliance avoids further action by the Authority, such as informing all companies where the auditor is appointed.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that where the auditor prefers an appeal against the order of the Authority, it shall deposit ten per cent. of the mount of the monetary penalty with the Appellate Tribunal."
+    ],
+    "obligation_text": "Where the order passed under rule 11 relates to imposition of a monetary penalty on any auditor, the auditor shall deposit the amount of penalty with the Authority within thirty days of the order:",
+    "plain_language_summary": "If an auditor is ordered to pay a monetary penalty by the NFRA, they must deposit the full penalty amount with the Authority within 30 days of the order. If they appeal the order, they must deposit 10% of the penalty with the Appellate Tribunal instead.",
+    "specific_actions": [
+      "1. Receive the order passed under rule 11 imposing a monetary penalty.",
+      "2. Decide whether to appeal the order or pay the penalty.",
+      "3. If not appealing, deposit the full penalty amount with the Authority within 30 days of the order.",
+      "4. If appealing, deposit ten per cent of the monetary penalty with the Appellate Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "The National Financial Reporting Authority Rules, 2018",
+    "authorising_section": "132",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

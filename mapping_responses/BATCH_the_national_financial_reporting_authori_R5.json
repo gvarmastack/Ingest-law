@@ -1,0 +1,60 @@
+{
+  "batch_id": "the_national_financial_reporting_authori_R5",
+  "rule_no": "5",
+  "document": "The National Financial Reporting Authority Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "132_CA_1",
+    "132_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to declarations by NFRA chairperson/members (132_CA_1, 132_CA_2) or laying rules before Parliament (469_CA_1). Rule 5 imposes a new, distinct obligation on auditors to file an annual return (Form NFRA-2), which is not covered by any of the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_132_NFR_3",
+    "activity_title": "Auditor — File Annual Return with NFRA — On or before 30th November annually",
+    "action_type": "shall file a return with the Authority on or before 30th November every year in Form NFRA-2",
+    "compliance_type": "periodic",
+    "obligated_party": "auditor",
+    "applicable_to": "Every auditor referred to in rule 3",
+    "deadline_text": "on or before 30th November every year",
+    "deadline_days": null,
+    "frequency": "annual",
+    "schedule_anchor": "30th November",
+    "authority": "National Financial Reporting Authority",
+    "form_reference": {
+      "form_no": "Form NFRA-2",
+      "filing_mode": "electronic"
+    },
+    "events": "Annual compliance cycle for auditors covered by NFRA rules.",
+    "event_type": "scheduled",
+    "depends_on_rules": [
+      "rule_3"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The auditor must be an auditor referred to in Rule 3, which defines the classes of companies whose auditors are governed by the Authority. ENABLES: This filing ensures the auditor remains in good standing with the NFRA.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every auditor referred to in rule 3 shall file a return with the Authority on or before [30th November every year in Form NFRA-2].",
+    "plain_language_summary": "Every auditor of companies covered by NFRA must file an annual return using Form NFRA-2 with the Authority. This return is due on or before November 30th of each year.",
+    "specific_actions": [
+      "1. Determine if you are an auditor for a class of company covered by Rule 3.",
+      "2. Obtain and complete Form NFRA-2 with the required annual information.",
+      "3. File the completed Form NFRA-2 with the National Financial Reporting Authority.",
+      "4. Ensure the filing is completed on or before the 30th of November each year."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The National Financial Reporting Authority Rules, 2018",
+    "authorising_section": "132",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Every auditor of companies covered by NFRA must file an annual return using Form NFRA-2 with the Authority. This return is due on or before November 30th of each year."
+}

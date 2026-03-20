@@ -1,0 +1,133 @@
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R14A",
+  "rule_no": "14A",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "sections_searched": [
+    "247",
+    "458"
+  ],
+  "total_candidates": 7,
+  "rule": {
+    "rule_no": "14A",
+    "rule_title": "Intimation of changes in composition of governing board, etc",
+    "chapter_no": "III",
+    "chapter_title": "Recognition of Registered Valuers Organisations",
+    "document_name": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_sections": [
+      "247",
+      "458"
+    ],
+    "full_text": "(None) by the registered valuers organisations to the authority.\n[14A. A registered valuers organisation shall intimate the authority\nfor change in composition of its governing board, or its committees or\n\nappellate panel, or other details, after payment of fee as per the Table\nII in Annexure V.]",
+    "compliance_signals": [
+      "[14A. A registered valuers organisation shall intimate the authority"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [
+      {
+        "amount_text": "as per Table\nII in Annexure V",
+        "payer": "applicant",
+        "purpose": "details_change_intimation",
+        "table_ref": "Table\nII in Annexure V"
+      }
+    ],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "247_CA_1",
+      "action_type": "shall make an impartial, true and fair valuation of any assets which may be required to be valued",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— make an impartial, true and fair valuation of any assets which may be required to be valued;",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "247_CA_2",
+      "action_type": "shall exercise due diligence while performing the functions as valuer",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— exercise due diligence while performing the functions as valuer;",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "247_CA_3",
+      "action_type": "shall make the valuation in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— make the valuation in accordance with such rules as may be prescribed;",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "247_CA_4",
+      "action_type": "shall not undertake valuation of any assets in which he has a direct or indirect interest or becomes so interested at any time during or after the valuation of assets",
+      "obligated_party": "other",
+      "applicable_to": "The valuer appointed under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The valuer appointed under sub-section (1) shall,— not undertake valuation of any assets in which he has a direct or indirect interest or becomes so interested at any time during or after the valuation of assets.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "247_CA_5",
+      "action_type": "shall be liable to refund the remuneration received by him to the company",
+      "obligated_party": "other",
+      "applicable_to": "Where a valuer has been convicted under sub-section (3), he",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Where a valuer has been convicted under sub-section (3), he shall be liable to— refund the remuneration received by him to the company;",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "247_CA_6",
+      "action_type": "shall be liable to pay for damages to the company or to any other person for loss arising out of incorrect or misleading statements of particulars made in his report",
+      "obligated_party": "other",
+      "applicable_to": "Where a valuer has been convicted under sub-section (3), he",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Where a valuer has been convicted under sub-section (3), he shall be liable to— pay for damages to the company or to any other person for loss arising out of incorrect or misleading statements of particulars made in his report.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "458_CA_1",
+      "action_type": "shall, as soon as may be after it is issued, be laid before each House of Parliament.",
+      "obligated_party": "other",
+      "applicable_to": "A copy of every notification issued under sub-section (1)",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is issued",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "A copy of every notification issued under sub-section (1) shall, as soon as may be after it is issued, be laid before each House of Parliament.",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1311
+}

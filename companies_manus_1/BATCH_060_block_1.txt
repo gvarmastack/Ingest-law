@@ -1,0 +1,247 @@
+```json
+{
+  "batch_id": "BATCH_060",
+  "batch_no": 60,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "264",
+      "compliance_activities": [
+        {
+          "activity_id": "264_CA_1",
+          "activity_title": "Company Administrator — File periodic reports on scheme implementation — As required by Tribunal",
+          "action_type": "to file periodic reports on the implementation of the sanctioned scheme",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the company administrator appointed under section 259",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "on such terms and conditions as may be specified in the order",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "259_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Tribunal may, if it deems necessary or expedient so to do, by order in writing, authorise the company administrator appointed under section 259 to implement a sanctioned scheme till its successful implementation on such terms and conditions as may be specified in the order and may for that purpose require him to file periodic reports on the implementation of the sanctioned scheme.",
+          "plain_language_summary": "When the Tribunal authorizes a company administrator to implement a sanctioned revival scheme, it may require the administrator to file periodic reports on the scheme's progress. This ensures the Tribunal is kept informed about the implementation status.",
+          "specific_actions": [
+            "1. Receive order from the Tribunal authorizing implementation of the scheme.",
+            "2. Note the terms and conditions specified in the order, including any reporting requirements.",
+            "3. Prepare and file periodic reports with the Tribunal as directed.",
+            "4. Continue filing reports until the scheme is successfully implemented."
+          ],
+          "dependency_explanation": "REQUIRES: The company administrator must first be appointed by the Tribunal under Section 259. ENABLES: Provides the Tribunal with the necessary information to oversee the implementation of the revival scheme."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "264_UE_1",
+          "trigger": "Tribunal order specifying reporting terms",
+          "category": "Court Order",
+          "urgency_level": "medium",
+          "trigger_phrase": "on such terms and conditions as may be specified in the order",
+          "linked_activity_id": "264_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "266",
+      "compliance_activities": [
+        {
+          "activity_id": "266_CA_1",
+          "activity_title": "Tribunal — Provide reasonable opportunity of being heard before passing order — Prior to order",
+          "action_type": "shall be made by the Tribunal under this section against any person unless such person has been given a reasonable opportunity of being heard",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Tribunal",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "before an order is made by the Tribunal under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "No order shall be made by the Tribunal under this section against any person unless such person has been given a reasonable opportunity of being heard.",
+          "plain_language_summary": "The Tribunal is obligated to provide any person with a reasonable opportunity to present their case before passing an adverse order against them for misapplication of funds, misfeasance, or other breaches of trust related to a sick company. This ensures the principles of natural justice are followed.",
+          "specific_actions": [
+            "1. Identify the person against whom an order under this section is contemplated.",
+            "2. Issue a notice to the person detailing the charges.",
+            "3. Provide a fair and reasonable chance for the person to submit their defense and be heard.",
+            "4. Only after the hearing, proceed to make an order."
+          ],
+          "dependency_explanation": "REQUIRES: This is a procedural safeguard that must be completed before the Tribunal can issue any order under this section. ENABLES: The passing of a legally valid order against a delinquent director or officer."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "266_UE_1",
+          "trigger": "Tribunal intends to pass an order against a person for damages",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "No order shall be made by the Tribunal under this section against any person unless",
+          "linked_activity_id": "266_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "271",
+      "compliance_activities": [
+        {
+          "activity_id": "271_CA_1",
+          "activity_title": "Company — Pass Special Resolution for Winding Up by Tribunal — Before filing petition",
+          "action_type": "has, by special resolution, resolved that the company be wound up by the Tribunal",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "if the company has, by special resolution, resolved that the company be wound up by the Tribunal",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "272_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "if the company has, by special resolution, resolved that the company be wound up by the Tribunal;",
+          "plain_language_summary": "If a company decides to be wound up by the Tribunal, it must first pass a special resolution to this effect. This resolution is a prerequisite for filing a winding-up petition with the Tribunal on these grounds.",
+          "specific_actions": [
+            "1. The Board must convene a general meeting of shareholders.",
+            "2. A special resolution proposing the winding up of the company by the Tribunal must be passed at the meeting.",
+            "3. File the passed special resolution with the Registrar of Companies in Form MGT-14.",
+            "4. Use this resolution as the basis for a winding-up petition to the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the company's members to wind up. ENABLES: The company can now petition the Tribunal for its own winding up under Section 272."
+        },
+        {
+          "activity_id": "271_CA_2",
+          "activity_title": "Company — Respond to Creditor's Demand for Debt Payment — Within 21 days of receipt",
+          "action_type": "has failed to pay the sum within twenty-one days after the receipt of such demand or to provide adequate security or re-structure or compound the debt to the reasonable satisfaction of the creditor",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within twenty-one days after the receipt of such demand",
+          "deadline_days": 21,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "a creditor... has served on the company... a demand requiring the company to pay the amount so due",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "if a creditor, by assignment or otherwise, to whom the company is indebted for an amount exceeding one lakh rupees then due, has served on the company, by causing it to be delivered at its registered office, by registered post or otherwise, a demand requiring the company to pay the amount so due and the company has failed to pay the sum within twenty-one days after the receipt of such demand or to provide adequate security or re-structure or compound the debt to the reasonable satisfaction of the creditor;",
+          "plain_language_summary": "If a company receives a formal demand from a creditor for a due debt exceeding one lakh rupees, it must respond within 21 days. The company must either pay the amount, provide adequate security, or arrange a settlement with the creditor. Failure to do so allows the creditor to petition for the company's winding up on the grounds of being unable to pay its debts.",
+          "specific_actions": [
+            "1. Upon receipt of a creditor's statutory demand, immediately verify the debt.",
+            "2. Within 21 days, either pay the full amount demanded.",
+            "3. Alternatively, negotiate and provide adequate security for the debt to the creditor's satisfaction.",
+            "4. Or, enter into a formal agreement to restructure or compound the debt.",
+            "5. Failure to take any of these actions within the 21-day window establishes a legal presumption of insolvency."
+          ],
+          "dependency_explanation": "REQUIRES: Receipt of a valid statutory demand from a creditor for a debt over ₹1,00,000. ENABLES: If the company fails to comply, it provides the creditor with grounds to file a winding-up petition against the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "271_UE_1",
+          "trigger": "Company resolves to be wound up by Tribunal",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "if the company has, by special resolution, resolved that the company be wound up by the Tribunal",
+          "linked_activity_id": "271_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "271_UE_2",
+          "trigger": "Receipt of statutory demand from creditor",
+          "category": "Dispute of Title",
+          "urgency_level": "critical",
+          "trigger_phrase": "has served on the company, by causing it to be delivered at its registered office, by registered post or otherwise, a demand requiring the company to pay the amount so due",
+          "linked_activity_id": "271_CA_2",
+          "response_window": "within twenty-one days after the receipt of such demand"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "273",
+      "compliance_activities": [
+        {
+          "activity_id": "273_CA_1",
+          "activity_title": "Tribunal — Provide Notice to Company Before Appointing Provisional Liquidator — Prior to appointment",
+          "action_type": "shall give notice to the company and afford a reasonable opportunity to it to make its representations, if any",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the Tribunal",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "before appointing a provisional liquidator under clause (c)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "unless for special reasons to be recorded in writing, the Tribunal thinks fit to dispense with such notice"
+          ],
+          "obligation_text": "Provided further that before appointing a provisional liquidator under clause (c), the Tribunal shall give notice to the company and afford a reasonable opportunity to it to make its representations, if any, unless for special reasons to be recorded in writing, the Tribunal thinks fit to dispense with such notice:",
+          "plain_language_summary": "Before appointing a provisional liquidator for a company, the Tribunal must give the company prior notice and a reasonable chance to present its case. This procedural safeguard ensures the company can object to the appointment, unless the Tribunal records specific written reasons for dispensing with the notice.",
+          "specific_actions": [
+            "1. Before making an order to appoint a provisional liquidator, the Tribunal must prepare a notice for the company.",
+            "2. Serve the notice to the company's registered office.",
+            "3. Provide a reasonable timeframe and opportunity for the company to submit its representations or objections.",
+            "4. Consider the company's representations before making a final decision on the appointment."
+          ],
+          "dependency_explanation": "REQUIRES: A winding-up petition must be before the Tribunal. ENABLES: A fair hearing for the company before the drastic step of appointing a provisional liquidator is taken."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "273_UE_1",
+          "trigger": "Tribunal considers appointing a provisional liquidator",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "before appointing a provisional liquidator under clause (c)",
+          "linked_activity_id": "273_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

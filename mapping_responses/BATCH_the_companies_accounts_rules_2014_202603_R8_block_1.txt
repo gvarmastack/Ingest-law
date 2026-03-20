@@ -1,0 +1,79 @@
+```json
+{
+  "batch_id": "the_companies_accounts_rules_2014_202603_R8",
+  "rule_no": "8",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "92_CA_1",
+    "92_CA_2",
+    "92_CA_3",
+    "92_CA_4",
+    "128_CA_1",
+    "128_CA_2",
+    "128_CA_3",
+    "128_CA_4",
+    "128_CA_5",
+    "129_CA_1",
+    "129_CA_2",
+    "129_CA_3",
+    "129_CA_4",
+    "134_CA_1",
+    "134_CA_2"
+  ],
+  "no_match_reason": "Rule 8 specifies the detailed contents to be included in the Board's Report. While the Board's Report is a concept from Section 134, none of the provided candidate activities from Section 134 or other sections cover the specific obligation of *what content* to include in the report. The candidates relate to approval and signing of financial statements, not the preparation and content of the Board's Report itself. Therefore, this rule creates a new, distinct compliance obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Board — Prepare Board's Report with specified contents — Annually",
+    "action_type": "shall be prepared based on the stand alone financial statements of the company and shall contain specified particulars",
+    "compliance_type": "periodic",
+    "obligated_party": "board",
+    "applicable_to": "The Board of Directors of a company.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "periodic",
+    "schedule_anchor": "End of financial year",
+    "authority": null,
+    "form_reference": {
+      "form_no": "e-Form AOC-2",
+      "filing_mode": "electronic"
+    },
+    "events": "Preparation of annual financial statements and reports for the AGM.",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "134",
+      "188",
+      "150"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with Section 134 (Financial Statement, Board's Report, etc.), Section 188 (Related Party Transactions), and Section 150 (Independent Director databank). The report is based on the company's standalone financial statements. ENABLES: The completed Board's Report is attached to the financial statements laid before the AGM (Section 134) and filed with the Registrar (Section 137).",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that the requirement of furnishing information and details under this sub-rule shall not apply to a Government company engaged in producing defence equipment.]",
+      "[(6) This rule shall not apply to One Person Company or Small Company]"
+    ],
+    "obligation_text": "The Board’s Report shall be prepared based on the stand alone financial statements of the company and shall report on the highlights of performance of subsidiaries, associates and joint venture companies and their contribution to the overall performance of the company during the period under report. The Report of the Board shall contain the particulars of contracts or arrangements with related parties referred to in sub-section (1) of section 188 in the e-Form AOC-2. The report of the Board shall contain the following information and details, namely:- (A) Conservation of energy- (i) the steps taken or impact on conservation of energy; (ii) the steps taken by the company for utilising alternate sources of energy; (i) the efforts made towards technology absorption.",
+    "plain_language_summary": "The Board of Directors must prepare a detailed Board's Report based on the company's standalone financial statements. This report must include performance highlights of subsidiaries, details of related party contracts in Form AOC-2, information on energy conservation, technology absorption, and for certain companies, a statement on the board's annual performance evaluation.",
+    "specific_actions": [
+      "1. Prepare the Board's Report based on the standalone financial statements.",
+      "2. Include a report on the performance of subsidiaries, associates, and joint venture companies.",
+      "3. Disclose particulars of related party contracts and arrangements (as per Section 188) in Form AOC-2.",
+      "4. Include details on energy conservation and technology absorption.",
+      "5. For listed and specified public companies, include a statement on the board's formal annual evaluation.",
+      "6. Include a financial summary, changes in business nature, and details of director/KMP appointments or resignations.",
+      "7. For companies appointing independent directors, include a board opinion on their integrity, expertise, and experience."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Accounts) Rules, 2014",
+    "authorising_section": "134",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

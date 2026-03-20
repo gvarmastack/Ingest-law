@@ -1,0 +1,60 @@
+```json
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R9",
+  "rule_no": "9",
+  "document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Registered Valuer — Inform Authority of Temporary Surrender of Registration — Upon surrender",
+    "action_type": "shall inform the authority for taking such information on record",
+    "compliance_type": "event_based",
+    "obligated_party": "registered_valuer",
+    "applicable_to": "A registered valuer",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Temporary surrender of registration certificate",
+    "authority": "IBBI",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Registered valuer temporarily surrenders their registration certificate.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The registered valuer must have first temporarily surrendered their registration certificate in accordance with the bye-laws of their Registered Valuers Organisation. ENABLES: This action informs the authority, ensuring the official record of registered valuers is accurate.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "A registered valuer may temporarily surrender his registration certificate in accordance with the bye-laws or regulations, as the case may be, of the registered valuers organisation and on such surrender, the valuer shall inform the authority for taking such information on record.",
+    "plain_language_summary": "When a registered valuer temporarily surrenders their registration with their RVO, they must inform the authority (IBBI) so the official records can be updated.",
+    "specific_actions": [
+      "1. Follow the procedure for temporary surrender of the registration certificate as per the bye-laws of the relevant Registered Valuers Organisation.",
+      "2. Upon successful surrender with the RVO, prepare an intimation to the authority (IBBI).",
+      "3. Inform the authority about the temporary surrender to have the information taken on record."
+    ],
+    "source": "rules",
+    "source_rule": "9",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules, 2017",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

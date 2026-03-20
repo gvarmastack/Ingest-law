@@ -1,0 +1,217 @@
+{
+  "BATCH_ID": "RULE_BATCH_004",
+  "BATCH_NO": 4,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Registered Valuers and Valuation) Rules,",
+  "doc_stem": "companies-registered-valuers-and-valuation-rules-2017-companies-act-2013-20260317-161454",
+  "authorising_sections": [
+    "247",
+    "458"
+  ],
+  "rule_count": 3,
+  "rules": [
+    {
+      "rule_no": "19",
+      "rule_title": "Committee to advise on valuation matters",
+      "chapter_no": "V",
+      "chapter_title": "Valuation Standards",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The Central Government may constitute a Committee to be known\nas “Committee to advise on valuation matters” to make\nrecommendations on formulation and laying down of valuation\nstandards and policies for compliance by companies and registered\nvaluers."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The Committee shall comprise of-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "a Chairperson who shall be a person of eminence and well\nversed in valuation, accountancy, finance, business\nadministration, business law, corporate law, economics;"
+            },
+            {
+              "clause_no": "b",
+              "text": "one member nominated by the Ministry of Corporate Affairs;"
+            },
+            {
+              "clause_no": "c",
+              "text": "one member nominated by the Insolvency and Bankruptcy\nBoard of India;"
+            },
+            {
+              "clause_no": "d",
+              "text": "one member nominated by the Legislative Department;"
+            },
+            {
+              "clause_no": "e",
+              "text": "up to four members nominated by Central Government\nrepresenting authorities which are allowing valuations by\nregistered valuers;"
+            },
+            {
+              "clause_no": "f",
+              "text": "up to four members who are representatives of registered\nvaluers organisations, nominated by Central Government."
+            },
+            {
+              "clause_no": "g",
+              "text": "Up to two members to represent industry and other\nstakeholder nominated by the Central Government in\nconsultation with the authority;\n[(h) Presidents of, the Institute of Chartered Accountants of\nIndia, the Institute of Company Secretaries of India, the Institute\nof Cost Accountants of India as ex-officio members.]"
+            }
+          ]
+        },
+        {
+          "subsection_no": "3",
+          "text": "The Chairperson and Members of the Committee shall have a\ntenure of three years and they shall not have more than two tenures."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "(2) The Committee shall comprise of-",
+          "(a) a Chairperson who shall be a person of eminence and well",
+          "(3) The Chairperson and Members of the Committee shall have a",
+          "tenure of three years and they shall not have more than two tenures."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "247_CA_1",
+          "activity_title": "Audit Committee/Board — Appoint Registered Valuer for Asset Valuation — When valuation is required",
+          "obligation_text": "Where a valuation is required to be made in respect of any property, stocks, shares, debentures, securities or goodwill or any other assets (herein referred to as the assets) or net worth of a company",
+          "plain_language_summary": "When the Companies Act requires a valuation of any company assets or liabilities, the company's Audit Committee (or the Board of Directors if there is",
+          "specific_actions": [
+            "1. Identify that a valuation is required under a provision of the Companies Act.",
+            "2. Verify that the chosen valuer is registered and meets the prescribed qualifications.",
+            "3. The Audit Committee, or the Board if no committee exists, must formally appoint the valuer."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "247",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "263_CA_1",
+        "245_CA_1"
+      ],
+      "_sections_used": [
+        "247"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "20",
+      "rule_title": "Punishment for contravention",
+      "chapter_no": "VI",
+      "chapter_title": "Miscellaneous",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Without prejudice to any other liabilities where a person contravenes\nany of the provision of these rules he shall be punishable in\naccordance with sub-section (3) of section 469 of the Act."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "469"
+        ],
+        "penalties": [
+          "any of the provision of these rules he shall be punishable in"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "469_CA_1",
+          "activity_title": "Government/SEBI — Lay rules and regulations before Parliament — After making",
+          "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while ",
+          "plain_language_summary": "After the Central Government makes a rule or SEBI makes a regulation under this Act, it must be presented to both Houses of Parliament as soon as poss",
+          "specific_actions": [
+            "1. After a new rule or regulation is made, prepare it for submission to Parliament.",
+            "2. Lay the rule or regulation before each House of Parliament while it is in session.",
+            "3. Track the thirty-day review period across parliamentary sessions."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "469",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "468_CA_1"
+      ],
+      "_sections_used": [
+        "469"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "21",
+      "rule_title": "Punishment for false statement",
+      "chapter_no": "VI",
+      "chapter_title": "Miscellaneous",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "If in any report, certificate or other document required by, or for, the\n\npurposes of any of the provisions of the Act or the rules made\nthereunder or these rules, any person makes a statement,—",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "which is false in any material particulars, knowing it to be\nfalse; or"
+            },
+            {
+              "clause_no": "b",
+              "text": "which omits any material fact, knowing it to be material,\nhe shall be liable under section 448 of the Act."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "448"
+        ],
+        "penalties": [
+          "he shall be liable under section 448 of the Act."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "247_CA_1",
+          "activity_title": "Audit Committee/Board — Appoint Registered Valuer for Asset Valuation — When valuation is required",
+          "obligation_text": "Where a valuation is required to be made in respect of any property, stocks, shares, debentures, securities or goodwill or any other assets (herein referred to as the assets) or net worth of a company",
+          "plain_language_summary": "When the Companies Act requires a valuation of any company assets or liabilities, the company's Audit Committee (or the Board of Directors if there is",
+          "specific_actions": [
+            "1. Identify that a valuation is required under a provision of the Companies Act.",
+            "2. Verify that the chosen valuer is registered and meets the prescribed qualifications.",
+            "3. The Audit Committee, or the Board if no committee exists, must formally appoint the valuer."
+          ],
+          "obligated_party": "board",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "247",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "263_CA_1",
+        "245_CA_1"
+      ],
+      "_sections_used": [
+        "247"
+      ],
+      "_pool_source": "doc_refs"
+    }
+  ]
+}

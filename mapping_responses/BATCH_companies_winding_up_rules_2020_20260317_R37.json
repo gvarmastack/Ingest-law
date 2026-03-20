@@ -1,0 +1,60 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R37",
+  "rule_no": "37",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "287_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "287_CA_1 is about convening the meeting, while Rule 37 is about reporting the *result* of that meeting. 469_CA_1 is a government obligation to lay rules before Parliament, not a private party obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_52",
+    "activity_title": "Company Liquidator — Report Result of Creditor and Contributory Meeting to Tribunal — Within 7 days of meeting",
+    "action_type": "shall report the result thereof to the Tribunal",
+    "compliance_type": "event_based",
+    "obligated_party": "company_liquidator",
+    "applicable_to": "The Company Liquidator",
+    "deadline_text": "not later than seven days after the holding of the meeting of the creditors and contributories",
+    "deadline_days": 7,
+    "frequency": null,
+    "schedule_anchor": "date of the meeting of creditors and contributories",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 23",
+      "filing_mode": null
+    },
+    "events": "Holding of a meeting of creditors and contributories",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "287"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A meeting of creditors and contributories must have been held as per Section 287. ENABLES: This report allows the Tribunal to be informed of the meeting's outcome and to issue directions on the constitution of the advisory committee if no agreement was reached.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "As soon as possible but not later than seven days after the holding of the meeting of the creditors and contributories, the Company Liquidator shall report the result thereof to the Tribunal and such report shall be in Form WIN 23.",
+    "plain_language_summary": "The Company Liquidator must report the results of the creditor and contributory meeting to the Tribunal using Form WIN 23. This report must be submitted within seven days of the meeting.",
+    "specific_actions": [
+      "1. Hold the meeting of creditors and contributories.",
+      "2. Prepare the report on the result of the meeting in Form WIN 23.",
+      "3. If an advisory committee was agreed upon, set out the names of the members in the report.",
+      "4. If no agreement was reached on the advisory committee, apply to the Tribunal for directions within the same report.",
+      "5. Submit the report in Form WIN 23 to the Tribunal no later than seven days after the meeting."
+    ],
+    "source": "rules",
+    "source_rule": "37",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Company Liquidator must report the results of the creditor and contributory meeting to the Tribunal using Form WIN 23. This report must be submitted within seven days of the meeting."
+}

@@ -1,0 +1,51 @@
+2026-03-19 16:33:49,075  INFO      ════════════════════════════════════════════════════════════
+2026-03-19 16:33:49,075  INFO      Manus Batch Compliance Extractor
+2026-03-19 16:33:49,076  INFO      ════════════════════════════════════════════════════════════
+2026-03-19 16:33:49,116  INFO      --only: processing 425 batch(es)
+2026-03-19 16:33:49,116  INFO      ============================================================
+2026-03-19 16:33:49,116  INFO      Mode: mapping_pass1  |  Batches to process: 425
+2026-03-19 16:33:49,116  INFO      ============================================================
+2026-03-19 16:33:49,116  INFO      
+────────────────────────────────────────────────────────────
+2026-03-19 16:33:49,116  INFO      Mapping: PASS1_nidhi_rules_2014_20260317_161615_R2_C3
+2026-03-19 16:33:49,117  INFO        Pass:1  Rule:2  Candidates:622
+2026-03-19 16:33:49,117  INFO        Creating Manus task for nidhi_rules_2014_20260317_161615_R2_chunk3of37 (pass 1, rule 2)...
+2026-03-19 16:33:52,370  INFO        [nidhi_rules_2014_20260317_161615_R2_chunk3of37] Task: Tvt7wDrZmEyFkZiQDrgy7o  -> https://manus.im/app/Tvt7wDrZmEyFkZiQDrgy7o
+2026-03-19 16:34:10,098  INFO        [PASS1_nidhi_rules_2014_20260317_161615_R2_C3] ✓ Completed in 17s | Credits: 3
+2026-03-19 16:34:10,113  INFO        [PASS1_nidhi_rules_2014_20260317_161615_R2_C3] Saved -> C:\Users\Dell\Desktop\complkaro_ai\mapping_responses\PASS1\PASS1_nidhi_rules_2014_20260317_161615_R2_C3.json
+2026-03-19 16:34:10,114  INFO        ✓ PASS1_nidhi_rules_2014_20260317_161615_R2_C3 done (1 total)
+2026-03-19 16:34:10,615  INFO      
+────────────────────────────────────────────────────────────
+2026-03-19 16:34:10,615  INFO      Mapping: PASS1_nidhi_rules_2014_20260317_161615_R2_C30
+2026-03-19 16:34:10,616  INFO        Pass:1  Rule:2  Candidates:622
+2026-03-19 16:34:10,616  INFO        Creating Manus task for nidhi_rules_2014_20260317_161615_R2_chunk30of37 (pass 1, rule 2)...
+2026-03-19 16:34:13,736  INFO        [nidhi_rules_2014_20260317_161615_R2_chunk30of37] Task: 3CudVeAjfHJ99BVNCwnQeL  -> https://manus.im/app/3CudVeAjfHJ99BVNCwnQeL
+2026-03-19 16:34:32,990  INFO        [PASS1_nidhi_rules_2014_20260317_161615_R2_C30] ✓ Completed in 19s | Credits: 3
+2026-03-19 16:34:32,998  INFO        [PASS1_nidhi_rules_2014_20260317_161615_R2_C30] Saved -> C:\Users\Dell\Desktop\complkaro_ai\mapping_responses\PASS1\PASS1_nidhi_rules_2014_20260317_161615_R2_C30.json
+2026-03-19 16:34:32,998  INFO        ✓ PASS1_nidhi_rules_2014_20260317_161615_R2_C30 done (2 total)
+2026-03-19 16:34:33,499  INFO      
+────────────────────────────────────────────────────────────
+2026-03-19 16:34:33,499  INFO      Mapping: PASS1_nidhi_rules_2014_20260317_161615_R2_C31
+2026-03-19 16:34:33,501  INFO        Pass:1  Rule:2  Candidates:622
+2026-03-19 16:34:33,501  INFO        Creating Manus task for nidhi_rules_2014_20260317_161615_R2_chunk31of37 (pass 1, rule 2)...
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1517, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1348, in main
+    run_mapping_mode(args, system_prompt, api_key)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1308, in run_mapping_mode
+    result = process_mapping_batch(
+        batch_file    = bf,
+    ...<3 lines>...
+        responses_dir = responses_dir,
+    )
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1217, in process_mapping_batch
+    task_id = create_mapping_task(batch_data, system_prompt, agent_profile, api_key)
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 358, in create_mapping_task
+    resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.manus.ai/v1/tasks

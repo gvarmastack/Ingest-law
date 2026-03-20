@@ -1,0 +1,63 @@
+```json
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R4",
+  "rule_no": "4",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_3",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Possess prescribed qualifications and experience — Before applying for registration as a valuer",
+    "action_type": "shall have the following qualifications and experience to be eligible for registration under rule 3",
+    "compliance_type": "one_time",
+    "obligated_party": "individual",
+    "applicable_to": "An individual seeking to be eligible for registration as a registered valuer under rule 3",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Seeking eligibility for registration as a valuer",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [
+      "rule_3"
+    ],
+    "dependency_explanation": "REQUIRES: Possession of a specified post-graduate degree, bachelor's degree, or professional membership. ENABLES: Meeting these criteria makes an individual eligible for registration under Rule 3.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An individual shall have the following qualifications and experience to be eligible for registration under rule 3, namely:-\n    (a) post-graduate degree or post-graduate diploma, in the specified discipline, from a University or Institute established, recognised or incorporated by law in India and at least three years of experience in the specified discipline thereafter; or\n    (b) a Bachelor’s degree or equivalent, in the specified discipline, from a University or Institute established, recognised or incorporated by law in India and at least five years of experience in the specified discipline thereafter; or\n    (c) membership of a professional institute established by an Act of Parliament enacted for the purpose of regulation of a profession with at least three years’ experience after such membership [**].",
+    "plain_language_summary": "To be eligible for registration as a valuer, an individual must meet specific educational and experience requirements. This includes having either a post-graduate degree with 3 years of experience, a bachelor's degree with 5 years of experience, or membership in a professional institute with 3 years of experience.",
+    "specific_actions": [
+      "1. Obtain a post-graduate degree/diploma in the specified discipline and gain at least three years of subsequent experience.",
+      "2. Alternatively, obtain a Bachelor’s degree or equivalent in the specified discipline and gain at least five years of subsequent experience.",
+      "3. Alternatively, obtain membership of a relevant professional institute (e.g., ICAI, ICSI, ICAI-CMA) and gain at least three years of post-membership experience.",
+      "4. Ensure the qualifications and experience align with the asset class for which registration is sought, as detailed in Annexure-IV."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Registered Valuers and Valuation) Rules,",
+    "authorising_section": "247",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

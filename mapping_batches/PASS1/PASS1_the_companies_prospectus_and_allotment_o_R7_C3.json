@@ -1,0 +1,101 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_prospectus_and_allotment_o_R7_chunk3of3",
+  "rule_no": "7",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 25,
+  "rule": {
+    "rule_no": "7",
+    "rule_title": "Variation in terms of contracts referred to in the prospectus or objects for which prospectus was issued",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+    "authorising_sections": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "31",
+      "39",
+      "40",
+      "42",
+      "469"
+    ],
+    "rule_text_summary": "(1) where the company has raised money from public through\nprospectus and has any unutilized amount out of the money so raised,\nit shall not vary the terms of contracts referred to in the prospectus or\nobjects for which the prospectus was issued except by passing a\nspecial resolution through postal ballot and the notice of the proposed\nspecial resolution shall contain the following particulars, namely:—\n  (a) the original purpose or object of the Issue;\n  (b) the total money raised;\n  (c) the money utilised for the objects of the company stated in the\nprospectus;\n  (d) the extent of achievement of proposed objects(that is fifty\npercent, sixty percent, etc);\n  (e) the unutilised amount out of the money so raised through\nprospectus,\n  (f) the particulars of the proposed variation in the terms of\ncontracts referred to in the prospectus or objects for which\nprospectus was issued;\n  (g) the reason and justification for seeking variation;\n  (h) the proposed time limit within which the proposed varied\nobjects would be achieved;\n  (i) the clause-wise details as specified in sub-rule (3) of rule 3 as\nwas required with respect to the originally proposed objects of\nthe issue;\n  (j) the risk factors pertaining to the new objects; and\n  (k) the other relevant information which is necessary for the\nmembers to take an informed decision on the proposed\nresolution.\n(2) The advertisement of the notice for getting the resolution passed\nfor varying the terms of any contract referred to in the pr",
+    "compliance_signals": [
+      "it shall not vary the terms of contracts referred to in the prospectus or",
+      "special resolution shall contain the following particulars, namely:—",
+      "altering the objects for which the prospectus was issued, shall be in",
+      "Form PAS-1 and such advertisement shall be published",
+      "(3) The notice shall also be placed on the web-site of the company, if"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "PAS-1"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "42_CA_3",
+      "action_type": "shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment against allotment of securities; or (b) for the repayment of monies where the company is unable to allot securities.",
+      "obligated_party": "company",
+      "applicable_to": "monies received on application under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that monies received on application under this section shall be kept in a separate bank account in a scheduled bank and shall not be utilised for any purpose other than— (a) for adjustment ag"
+    },
+    {
+      "activity_id": "42_CA_4",
+      "action_type": "shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter",
+      "obligated_party": "company",
+      "applicable_to": "complete information about such offer",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "and complete information about such offer shall be filed with the Registrar within a period of thirty days of circulation of relevant private placement offer letter."
+    },
+    {
+      "activity_id": "42_CA_5",
+      "action_type": "shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all security-holders, with their full names, addresses, number of securities allotted and such other relevant information as may be prescribed",
+      "obligated_party": "company",
+      "applicable_to": "a company makes any allotment of securities under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Whenever a company makes any allotment of securities under this section, it shall file with the Registrar a return of allotment in such manner as may be prescribed, including the complete list of all "
+    },
+    {
+      "activity_id": "42_CA_6",
+      "action_type": "shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of thirty days",
+      "form_reference": null,
+      "obligation_text": "and the company shall also refund all monies to subscribers within a period of thirty days of the order imposing the penalty."
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

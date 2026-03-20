@@ -1,0 +1,211 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R13_chunk42of45",
+  "rule_no": "13",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 42,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Deposits",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) The fixed deposits shall be accepted for a minimum\nperiod of six months and a maximum period of sixty months.\n(2) Recurring deposits shall be accepted for a minimum period of\ntwelve months and a maximum period of sixty months.\n(3) In case of recurring deposits relating to mortgage loans, the\nmaximum period of recurring deposits shall correspond to the\nrepayment period of such loans granted by Nidhi.\n(4) The maximum balance in a savings deposit account at any given\ntime qualifying for interest shall not exceed one lakh rupees at any\npoint of time and the rate of interest shall not exceed two per cent\nabove the rate of interest payable on savings bank account by\nnationalised banks.\n(5) A Nidhi may offer interest on fixed and recurring deposits at a rate\nnot exceeding the maximum rate of interest prescribed by the Reserve\nBank of India which the Non-Banking Financial Companies can pay on\ntheir public deposits.\n(6) A fixed deposit account or a recurring deposit account shall be\nforeclosed by the depositor subject to the following conditions,\nnamely:—\n  (a) a Nidhi shall not repay any deposit within a period of three\nmonths from the date of its acceptance;\n  (b) where at the request of the depositor, a Nidhi repays any\n\ndeposit after a period of three months, the depositor shall not be\nentitled to any interest up to six months from the date of deposit;\n  (c) where at the request of the depositor, a Nidhi makes\nrepayment of a deposit before the expiry of the period for which\nsu",
+    "compliance_signals": [
+      "(1) The fixed deposits shall be accepted for a minimum",
+      "(2) Recurring deposits shall be accepted for a minimum period of",
+      "maximum period of recurring deposits shall correspond to the",
+      "time qualifying for interest shall not exceed one lakh rupees at any",
+      "point of time and the rate of interest shall not exceed two per cent",
+      "(6) A fixed deposit account or a recurring deposit account shall be",
+      "(a) a Nidhi shall not repay any deposit within a period of three",
+      "deposit after a period of three months, the depositor shall not be",
+      "by Nidhi on such deposit shall be reduced by two per cent from"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "6",
+        "deadline_text": "within a period of three\nmonths",
+        "amount": "a period of three",
+        "unit": "month",
+        "basis": "from the date of its acceptance;"
+      }
+    ],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that in the event of death of a depositor, the deposit may be repaid prematurely to the surviving depositor or depositors in the case of joint holding with survivor clause, or to the nominee or to legal heir with interest up to the date of repayment at the rate which the company would have ordinarily paid, had such deposit been accepted for the period for which such deposit had run."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "374_CA_2",
+      "action_type": "publish in a newspaper, advertisement one in English and one in vernacular language in such form as may be prescribed giving notice about registration under this Part, seeking objections and address them suitably;",
+      "obligated_party": "company",
+      "applicable_to": "Every company which is seeking registration under this Part",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company which is seeking registration under this Part shall,— publish in a newspaper, advertisement one in English and one in vernacular language in such form as may be prescribed giving notice "
+    },
+    {
+      "activity_id": "374_CA_3",
+      "action_type": "file an affidavit, duly notarised, from all the members or partners to provide that in the event of registration under this Part, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as partnership firm, limited liability partnership, cooperative society, society or any other business entity, as the case may be.",
+      "obligated_party": "other",
+      "applicable_to": "all the members or partners",
+      "compliance_type": "one_time",
+      "deadline_text": "in the event of registration under this Part",
+      "form_reference": null,
+      "obligation_text": "Every company which is seeking registration under this Part shall,— file an affidavit, duly notarised, from all the members or partners to provide that in the event of registration under this Part, ne"
+    },
+    {
+      "activity_id": "374_CA_4",
+      "action_type": "comply with such other conditions as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Every company which is seeking registration under this Part",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company which is seeking registration under this Part shall,— comply with such other conditions as may be prescribed."
+    },
+    {
+      "activity_id": "375_CA_1",
+      "action_type": "shall be wound up under this Act voluntarily",
+      "obligated_party": "company",
+      "applicable_to": "No unregistered company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No unregistered company shall be wound up under this Act voluntarily."
+    },
+    {
+      "activity_id": "379_CA_1",
+      "action_type": "shall comply with the provisions of this Chapter and such other provisions of this Act as may be prescribed with regard to the business carried on by it in India as if it were a company incorporated in India",
+      "obligated_party": "company",
+      "applicable_to": "a foreign company is held by one or more citizens of India or by one or more companies or bodies corporate incorporated in India, or by one or more citizens of India and one or more companies or bodies corporate incorporated in India, whether singly or in the aggregate",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where not less than fifty per cent. of the paid-up share capital, whether equity or preference or partly equity and partly preference, of a foreign company is held by one or more citizens of India or "
+    },
+    {
+      "activity_id": "380_CA_1",
+      "action_type": "shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memorandum and articles... (b) the full address of the registered or principal office... (c) a list of the directors and secretary... (d) the name and address...of one or more persons resident in India authorised to accept on behalf of the company service of process... (e) the full address of the office of the company in India... (f) particulars of opening and closing of a place of business in India on earlier occasion or occasions; (g) declaration that none of the directors...has ever been convicted or debarred... (h) any other information as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, within thirty days of the establishment of its place of business in India, deliver to the Registrar for registration— (a) a certified copy of the charter, statutes or memo"
+    },
+    {
+      "activity_id": "380_CA_2",
+      "action_type": "shall, within thirty days of such alteration, deliver to the Registrar for registration, a return containing the particulars of the alteration in the prescribed form",
+      "obligated_party": "company",
+      "applicable_to": "the foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Where any alteration is made or occurs in the documents delivered to the Registrar under this section, the foreign company shall, within thirty days of such alteration, deliver to the Registrar for re"
+    },
+    {
+      "activity_id": "381_CA_1",
+      "action_type": "shall, in every calendar year,— (a) make out a balance sheet and profit and loss account... and (b) deliver a copy of those documents to the Registrar",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall, in every calendar year,— (a) make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached the"
+    },
+    {
+      "activity_id": "381_CA_2",
+      "action_type": "shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business established by the company in India",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every foreign company shall send to the Registrar along with the documents required to be delivered to him under sub-section (1), a copy of a list in the prescribed form of all places of business esta"
+    },
+    {
+      "activity_id": "382_CA_1",
+      "action_type": "shall conspicuously exhibit on the outside of every office or place where it carries on business in India, the name of the company and the country in which it is incorporated, in letters easily legible in English characters, and also in the characters of the language or one of the languages in general use in the locality in which the office or place is situate",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every foreign company shall conspicuously exhibit on the outside of every office or place where it carries on business in India, the name of the company and the country in which it is incorporated, in"
+    },
+    {
+      "activity_id": "382_CA_2",
+      "action_type": "shall cause the name of the company and of the country in which the company is incorporated, to be stated in legible English characters in all business letters, billheads and letter paper, and in all notices, and other official publications of the company",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every foreign company shall cause the name of the company and of the country in which the company is incorporated, to be stated in legible English characters in all business letters, billheads and let"
+    },
+    {
+      "activity_id": "382_CA_3",
+      "action_type": "shall, if the liability of the members of the company is limited, cause notice of that fact— (i) to be stated in every such prospectus issued and in all business letters, bill-heads, letter paper, notices, advertisements and other official publications of the company, in legible English characters; and (ii) to be conspicuously exhibited on the outside of every office or place where it carries on business in India, in legible English characters and also in legible characters of the language or one of the languages in general use in the locality in which the office or place is situate.",
+      "obligated_party": "company",
+      "applicable_to": "Every foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "if the liability of the members of the company is limited, cause notice of that fact— (i) to be stated in every such prospectus issued and in all business letters, bill-heads, letter paper, notices, a"
+    },
+    {
+      "activity_id": "384_CA_1",
+      "action_type": "shall apply mutatis mutandis to a foreign company",
+      "obligated_party": "company",
+      "applicable_to": "a foreign company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The provisions of section 71 shall apply mutatis mutandis to a foreign company."
+    },
+    {
+      "activity_id": "384_CA_2",
+      "action_type": "shall, subject to such exceptions, modifications and adaptations as may be made therein by rules made under this Act, apply to a foreign company as they apply to a company incorporated in India",
+      "obligated_party": "company",
+      "applicable_to": "a foreign company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The provisions of section 92 shall, subject to such exceptions, modifications and adaptations as may be made therein by rules made under this Act, apply to a foreign company as they apply to a company"
+    }
+  ]
+}

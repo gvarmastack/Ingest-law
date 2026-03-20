@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R139",
+  "rule_no": "139",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Make Application for Examination of a Person — During winding up proceedings",
+    "action_type": "shall make an application to the authority in Form WIN 61",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator, or any other person seeking examination of a person under section 299",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 61",
+      "filing_mode": null
+    },
+    "events": "When an examination of a person is required under section 299 during winding up.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "299"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up proceeding must be active and a need for examination under Section 299 must be identified. ENABLES: This application, if successful, allows the Tribunal to order the examination of a person.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "where the application is made by any person other than the Company Liquidator, notice of the application shall be given to the Company Liquidator.",
+      "where the application is made by a person other than the Company Liquidator, the application shall be supported by an affidavit of the applicant setting forth the matters in respect of which the examination is sought and the grounds, relied on in support of the application."
+    ],
+    "obligation_text": "The application referred to in sub-rule (1) shall be in Form WIN 61 and where the application is by the Company Liquidator, it shall be accompanied by a statement signed by him setting forth the facts on which the application is based...",
+    "plain_language_summary": "To examine a person under Section 299 during a company's winding up, the Company Liquidator must file an application using Form WIN 61. This application must include a signed statement detailing the facts justifying the examination. If someone else files the application, they must notify the Liquidator and support their application with an affidavit.",
+    "specific_actions": [
+      "1. Prepare the application for examination in Form WIN 61.",
+      "2. If the applicant is the Company Liquidator, prepare and sign a statement setting forth the facts on which the application is based.",
+      "3. If the applicant is not the Company Liquidator, provide notice of the application to the Company Liquidator.",
+      "4. If the applicant is not the Company Liquidator, support the application with an affidavit detailing the matters for examination and the grounds for the application.",
+      "5. Submit the application to the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "139",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

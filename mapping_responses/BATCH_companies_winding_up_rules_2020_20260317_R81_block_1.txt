@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R81",
+  "rule_no": "81",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Deposit all received moneys into a special bank account — Not later than the next working day",
+    "action_type": "shall deposit into a special bank account in his official name opened in any scheduled bank or any other bank as may be permitted by the Tribunal",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator of the company",
+    "deadline_text": "not later than the next working day of the bank",
+    "deadline_days": 1,
+    "frequency": null,
+    "schedule_anchor": "receipt of moneys",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Receipt of moneys, including cheques and demand drafts, by the Company Liquidator",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must be appointed and have received moneys on behalf of the company. The Tribunal may need to permit the bank or a higher petty cash amount. ENABLES: This rule facilitates the management of company funds during winding up and enables the liquidator to make payments and report on funds to the Tribunal.",
+    "urgency_level": "high",
+    "exceptions": [
+      "The Company Liquidator may maintain a petty cash of five thousand rupees or such higher amount as may be permitted by the Tribunal to meet day to day expenses.",
+      "All payments out of the aforesaid account by the Company Liquidator above two thousand rupees shall be made by cheque drawn against the said account."
+    ],
+    "obligation_text": "The Company Liquidator shall deposit into a special bank account in his official name opened in any scheduled bank or any other bank as may be permitted by the Tribunal (hereinafter referred to as the bank), all moneys including cheques and demand drafts received by him as the Company Liquidator of the company, and the realisations of each day shall be deposited in the bank without deduction, not later than the next working day of the bank...",
+    "plain_language_summary": "The Company Liquidator must deposit all money received for the company into a dedicated special bank account by the next business day. Payments over Rs 2,000 from this account must be by cheque. The liquidator can keep a petty cash of Rs 5,000, or more if the Tribunal allows.",
+    "specific_actions": [
+      "1. Open a special bank account in the Company Liquidator's official name in a scheduled bank or other bank permitted by the Tribunal.",
+      "2. Deposit all moneys, including cheques and demand drafts, received each day into this account.",
+      "3. Ensure the deposit is made no later than the next working day of the bank.",
+      "4. Make all payments above two thousand rupees from this account using a cheque.",
+      "5. Maintain a petty cash of up to five thousand rupees (or a higher amount if permitted by the Tribunal) for day-to-day expenses."
+    ],
+    "source": "rules",
+    "source_rule": "81",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

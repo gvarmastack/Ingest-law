@@ -1,0 +1,110 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R9_chunk3of3",
+  "rule_no": "9",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "company",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "9",
+    "rule_title": "Issue and redemption of preference shares",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) A company having a share capital may, if so authorised by its\narticles, issue preference shares subject to the following conditions,\nnamely:-\n  (a) the issue of such shares has been authorized by passing a\nspecial resolution in the general meeting of the company\n  (b) the company, at the time of such issue of preference shares,\nhas no subsisting default in the redemption of preference shares\nissued either before or after the commencement of this Act or in\npayment of dividend due on any preference shares.\n(2) A company issuing preference shares shall set out in the resolution,\nparticulars in respect of the following matters relating to such shares,\nnamely:-\n  (a) the priority with respect to payment of dividend or repayment\nof capital vis-a-vis equity shares;\n  (b) the participation in surplus fund;\n  (c) the participation in surplus assets and profits, on winding-up\nwhich may remain after the entire capital has been repaid;\n  (d) the payment of dividend on cumulative or non-cumulative\nbasis.\n  (e) the conversion of preference shares into equity shares.\n  (f) the voting rights;\n  (g) the redemption of preference shares.\n(3) The explanatory statement to be annexed to the notice of the\ngeneral meeting pursuant to section 102 shall, inter-alia, provide the\ncomplete material facts concerned with and relevant to the issue of\nsuch shares, including-\n  (a) the size of the issue and number of preference shares to be\nissued and nominal value of each share;\n  (b) the nature of such ",
+    "compliance_signals": [
+      "(2) A company issuing preference shares shall set out in the resolution,",
+      "general meeting pursuant to section 102 shall, inter-alia, provide the",
+      "Members maintained under section 88 shall contain the particulars in",
+      "stock exchange shall issue such shares in accordance with the"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "71_CA_1",
+      "action_type": "shall be approved by a special resolution passed at a general meeting",
+      "obligated_party": "company",
+      "applicable_to": "the issue of debentures with an option to convert such debentures into shares, wholly or partly,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the issue of debentures with an option to convert such debentures into shares, wholly or partly, shall be approved by a special resolution passed at a general meeting."
+    },
+    {
+      "activity_id": "71_CA_2",
+      "action_type": "shall issue any debentures carrying any voting rights",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "No company shall issue any debentures carrying any voting rights."
+    },
+    {
+      "activity_id": "71_CA_3",
+      "action_type": "shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where debentures are issued by a company under this section, the company shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend and the"
+    },
+    {
+      "activity_id": "71_CA_4",
+      "action_type": "shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": "before such issue or offer",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No company shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such is"
+    },
+    {
+      "activity_id": "71_CA_5",
+      "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A debenture trustee",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed."
+    },
+    {
+      "activity_id": "71_CA_6",
+      "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": "in accordance with the terms and conditions of their issue",
+      "form_reference": null,
+      "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue."
+    }
+  ]
+}

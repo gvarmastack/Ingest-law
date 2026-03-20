@@ -1,0 +1,501 @@
+{
+  "batch_id": "BATCH_034",
+  "batch_no": 34,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "152",
+      "compliance_activities": [
+        {
+          "activity_id": "152_CA_1",
+          "activity_title": "Director Appointee — Furnish DIN and Declaration of non-disqualification — Before appointment",
+          "action_type": "shall furnish his Director Identification Number and a declaration that he is not disqualified to become a director under this Act.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "Every person proposed to be appointed as a director by the company in general meeting or otherwise,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "proposed to be appointed as a director",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "153_CA_1"
+          ],
+          "enables": [
+            "152_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every person proposed to be appointed as a director by the company in general meeting or otherwise, shall furnish his Director Identification Number and a declaration that he is not disqualified to become a director under this Act.",
+          "plain_language_summary": "Any person who is proposed to be appointed as a director must provide the company with their Director Identification Number (DIN) and a formal declaration stating they are not disqualified from being a director under the Companies Act. This is a mandatory prerequisite for their appointment.",
+          "specific_actions": [
+            "1. Obtain a Director Identification Number (DIN) under Section 153/154.",
+            "2. Draft a declaration confirming no disqualifications are applicable as per the Companies Act.",
+            "3. Submit the DIN and the signed declaration to the company before the appointment process is initiated."
+          ],
+          "dependency_explanation": "REQUIRES: The person must have first been allotted a Director Identification Number (DIN) as per Section 154. ENABLES: This action is a precondition for the company to proceed with the appointment and for the appointee to give their consent (152_CA_2)."
+        },
+        {
+          "activity_id": "152_CA_2",
+          "activity_title": "Director Appointee — File Consent to Act as Director (Form DIR-2) with Registrar — Within 30 days of appointment",
+          "action_type": "he gives his consent to hold the office as director and such consent has been filed with the Registrar within thirty days of his appointment in such manner as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "A person appointed as a director",
+          "deadline_text": "within thirty days of his appointment",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "of his appointment",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "152_CA_1"
+          ],
+          "enables": [
+            "170_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that in the case of appointment of an independent director in the general meeting, an explanatory statement for such appointment, annexed to the notice for the general meeting, shall include a statement that in the opinion of the Board, he fulfils the conditions specified in this Act for such an appointment."
+          ],
+          "obligation_text": "A person appointed as a director shall not act as a director unless he gives his consent to hold the office as director and such consent has been filed with the Registrar within thirty days of his appointment in such manner as may be prescribed:",
+          "plain_language_summary": "A newly appointed director cannot act in their role until they have formally given their consent to the company, and that consent has been filed with the Registrar of Companies. This filing must be completed within 30 days of the appointment date.",
+          "specific_actions": [
+            "1. Provide written consent to the company to act as a director (typically in Form DIR-2).",
+            "2. Ensure the company files this consent with the Registrar of Companies.",
+            "3. Complete the filing within the 30-day deadline from the date of appointment.",
+            "4. Do not perform any duties as a director until this consent is filed."
+          ],
+          "dependency_explanation": "REQUIRES: The person must have been formally appointed as a director. ENABLES: Filing this consent allows the person to legally act as a director and triggers the company's duty to update its register of directors (170_CA_2)."
+        },
+        {
+          "activity_id": "152_CA_3",
+          "activity_title": "Public Company — Retire one-third of rotational directors — At every AGM",
+          "action_type": "one-third of such of the directors for the time being as are liable to retire by rotation, or if their number is neither three nor a multiple of three, then, the number nearest to one-third, shall retire from office.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a public company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "At the first annual general meeting of a public company held next after the date of the general meeting at which the first directors are appointed in accordance with clauses (a) and (b) and at every subsequent annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "96_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "At the first annual general meeting of a public company held next after the date of the general meeting at which the first directors are appointed in accordance with clauses (a) and (b) and at every subsequent annual general meeting, one-third of such of the directors for the time being as are liable \nto retire by rotation, or if their number is neither three nor a multiple of three, then, the number nearest to one-third, shall retire from office.",
+          "plain_language_summary": "At every Annual General Meeting (AGM), a public company must retire a specific portion of its directors. The number to retire is one-third of the directors who are subject to retirement by rotation. This ensures a systematic rotation of the board over time.",
+          "specific_actions": [
+            "1. Identify the directors liable to retire by rotation (excluding independent directors).",
+            "2. Determine which of these directors have been in office the longest since their last appointment.",
+            "3. Calculate one-third of the rotational directors (or the nearest number) to identify who must retire at the upcoming AGM.",
+            "4. Include the retirement and potential re-appointment as an agenda item for the AGM."
+          ],
+          "dependency_explanation": "REQUIRES: The company must hold an Annual General Meeting (96_CA_1). ENABLES: This retirement creates a vacancy that the company may fill at the same AGM."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_6",
+          "chain_name": "Director Appointment",
+          "step_no": 2,
+          "activity_id": "152_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "152_SE_1",
+          "event_name": "Annual retirement of directors",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Annual General Meeting",
+          "recurrence_rule": "Every subsequent annual general meeting",
+          "trigger_phrase": "at every subsequent annual general meeting, one-third of such of the directors for the time being as are liable \nto retire by rotation...shall retire from office.",
+          "linked_activity_id": "152_CA_3"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "152_UE_1",
+          "trigger": "Proposal to appoint a director",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "Every person proposed to be appointed as a director by the company in general meeting or otherwise,",
+          "linked_activity_id": "152_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "152_UE_2",
+          "trigger": "Appointment of a director",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "A person appointed as a director",
+          "linked_activity_id": "152_CA_2",
+          "response_window": "within thirty days of his appointment"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "161",
+      "compliance_activities": [
+        {
+          "activity_id": "161_CA_1",
+          "activity_title": "Alternate Director — Vacate office upon original director's return to India — Immediately",
+          "action_type": "shall vacate the office if and when the director in whose place he has been appointed returns to India",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "an alternate director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "if and when the director in whose place he has been appointed returns to India",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that an alternate director shall not hold office for a period longer than that permissible to the director in whose place he has been appointed and shall vacate the office if and when the director in whose place he has been appointed returns to India:",
+          "plain_language_summary": "An alternate director, appointed to fill in for a director who is abroad, must immediately vacate their position as soon as the original director returns to India. Their term is automatically terminated by the original director's return.",
+          "specific_actions": [
+            "1. Monitor the travel status of the original director.",
+            "2. Upon confirmation of the original director's return to India, formally cease to act as an alternate director.",
+            "3. Inform the company that the office of alternate director has been vacated."
+          ],
+          "dependency_explanation": "REQUIRES: The original director for whom the alternate was appointed must return to India. ENABLES: This action restores the original director to their full duties on the Board."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "161_UE_1",
+          "trigger": "Original director returns to India",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "if and when the director in whose place he has been appointed returns to India",
+          "linked_activity_id": "161_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "166",
+      "compliance_activities": [
+        {
+          "activity_id": "166_CA_1",
+          "activity_title": "Director — Act in accordance with company's articles — Ongoing",
+          "action_type": "shall act in accordance with the articles of the company.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "a director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of this Act, a director of a company shall act in accordance with the articles of the company.",
+          "plain_language_summary": "A director has a continuous duty to ensure all their actions on behalf of the company comply with the company's Articles of Association. This is a fundamental duty, subject to the overall provisions of the Companies Act.",
+          "specific_actions": [
+            "1. Be familiar with the company's Articles of Association.",
+            "2. Before taking any action or voting on a resolution, verify that it is permitted by the Articles.",
+            "3. Ensure that powers are exercised within the limits defined in the Articles."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "166_CA_2",
+          "activity_title": "Director — Act in good faith and for stakeholder benefit — Ongoing",
+          "action_type": "shall act in good faith in order to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, the shareholders, the community and for the protection of environment.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "A director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A director of a company shall act in good faith in order to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, the shareholders, the community and for the protection of environment.",
+          "plain_language_summary": "A director must always act in good faith to advance the company's objectives for the collective benefit of its members. This duty extends to considering the best interests of the company, its employees, shareholders, the community, and environmental protection.",
+          "specific_actions": [
+            "1. Evaluate decisions based on their impact on all stakeholders, not just shareholders.",
+            "2. Prioritize the company's long-term interests and sustainability.",
+            "3. Document the rationale for decisions to demonstrate good faith and consideration of all relevant interests."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "166_CA_3",
+          "activity_title": "Director — Exercise duties with care, skill, and diligence — Ongoing",
+          "action_type": "shall exercise his duties with due and reasonable care, skill and diligence and shall exercise independent judgment.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "A director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A director of a company shall exercise his duties with due and reasonable care, skill and diligence and shall exercise independent judgment.",
+          "plain_language_summary": "A director is required to perform their duties with a reasonable level of care, skill, and diligence. They must also apply their own independent judgment when making decisions, rather than simply following others without question.",
+          "specific_actions": [
+            "1. Stay informed about the company's business and financial performance.",
+            "2. Seek expert advice when necessary on complex matters.",
+            "3. Actively participate in board meetings and challenge management's proposals when appropriate."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "166_CA_4",
+          "activity_title": "Director — Avoid conflicts of interest — Ongoing",
+          "action_type": "shall not involve in a situation in which he may have a direct or indirect interest that conflicts, or possibly may conflict, with the interest of the company.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "A director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A director of a company shall not involve in a situation in which he may have a direct or indirect interest that conflicts, or possibly may conflict, with the interest of the company.",
+          "plain_language_summary": "A director has a strict duty to avoid any situation where their personal interests, whether direct or indirect, could potentially conflict with the interests of the company. This is a continuous obligation to maintain loyalty to the company.",
+          "specific_actions": [
+            "1. Proactively identify potential conflicts of interest.",
+            "2. Disclose any potential or actual conflicts to the Board immediately as required by Section 184.",
+            "3. Recuse oneself from discussions and voting on matters where a conflict exists."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "166_CA_5",
+          "activity_title": "Director — Do not achieve undue gain or advantage — Ongoing",
+          "action_type": "shall not achieve or attempt to achieve any undue gain or advantage either to himself or to his relatives, partners, or associates",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "A director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A director of a company shall not achieve or attempt to achieve any undue gain or advantage either to himself or to his relatives, partners, or associates and if such director is found guilty of making any undue gain, he shall be liable to pay an amount equal to that gain to the company.",
+          "plain_language_summary": "A director is prohibited from using their position to obtain any improper gain or advantage for themselves, their relatives, partners, or associates. If a director is found to have made such a gain, they must repay the full amount to the company.",
+          "specific_actions": [
+            "1. Do not use company property, information, or opportunities for personal benefit.",
+            "2. Avoid transactions that could be perceived as providing an undue advantage.",
+            "3. If an undue gain is made, immediately repay the amount to the company."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "166_CA_6",
+          "activity_title": "Director — Do not assign office — Ongoing",
+          "action_type": "shall not assign his office and any assignment so made shall be void.",
+          "compliance_type": "event_based",
+          "obligated_party": "director",
+          "applicable_to": "A director of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A director of a company shall not assign his office and any assignment so made shall be void.",
+          "plain_language_summary": "A director cannot transfer or assign their position to another person. The office of a director is personal to the individual appointed, and any attempt to assign it is legally void.",
+          "specific_actions": [
+            "1. Understand that the directorship cannot be delegated or transferred.",
+            "2. Do not enter into any agreement that purports to assign the office of director.",
+            "3. If unable to serve, follow the formal resignation process."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "166_PEN_1",
+          "related_activity_id": "166_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a director of the company contravenes the provisions of this section such director shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "A director who contravenes these duties is liable for a fine between ₹1,00,000 and ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "170",
+      "compliance_activities": [
+        {
+          "activity_id": "170_CA_1",
+          "activity_title": "Company — Maintain Register of Directors and KMP — Ongoing at Registered Office",
+          "action_type": "shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securities held by each of them in the company or its holding, subsidiary, subsidiary of company‘s holding company or associate companies.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "170_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Every company shall keep at its registered office a register containing such particulars of its directors and key managerial personnel as may be prescribed, which shall include the details of securities held by each of them in the company or its holding, subsidiary, subsidiary of company‘s holding company or associate companies.",
+          "plain_language_summary": "Every company must maintain a formal register of its directors and Key Managerial Personnel (KMP) at its registered office. This register must contain prescribed details, including information about the securities they hold in the company and its related entities.",
+          "specific_actions": [
+            "1. Create and maintain a physical or electronic register of directors and KMP.",
+            "2. Ensure the register is kept at the company's registered office.",
+            "3. Update the register whenever there is a change in directors, KMP, or their securities holdings.",
+            "4. Include all prescribed particulars, such as personal details, appointment dates, and shareholding information."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have a registered office. ENABLES: This register is the source for preparing and filing returns of changes in directorship with the Registrar (170_CA_2)."
+        },
+        {
+          "activity_id": "170_CA_2",
+          "activity_title": "Company — File Return of Directors/KMP with Registrar — Within 30 days of appointment or change",
+          "action_type": "shall be filed with the Registrar within thirty days from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel",
+          "deadline_text": "within thirty days",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "152_CA_2",
+            "170_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A return containing such particulars and documents as may be prescribed, of the directors and the key managerial personnel shall be filed with the Registrar within thirty days from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+          "plain_language_summary": "A company must file a return with the Registrar of Companies within 30 days of any new appointment of a director or KMP, or any change in their particulars. This return (typically Form DIR-12) officially notifies the authorities of the change.",
+          "specific_actions": [
+            "1. Upon the appointment or change related to a director or KMP, gather all required particulars and documents.",
+            "2. Prepare the prescribed return (e.g., Form DIR-12).",
+            "3. File the return with the Registrar within the 30-day deadline.",
+            "4. Ensure the company's internal register of directors is also updated."
+          ],
+          "dependency_explanation": "REQUIRES: An appointment or change must have occurred, and the director's consent must have been filed (152_CA_2). The information is drawn from the company's internal register (170_CA_1). ENABLES: This filing officially updates the public record of the company's management at the MCA."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_6",
+          "chain_name": "Director Appointment",
+          "step_no": 4,
+          "activity_id": "170_CA_2",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "170_UE_1",
+          "trigger": "Appointment of or change in Director/KMP",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "from the appointment of every director and key managerial personnel, as the case may be, and within thirty days of any change taking place.",
+          "linked_activity_id": "170_CA_2",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "176",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

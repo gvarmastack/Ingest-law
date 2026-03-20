@@ -1,0 +1,539 @@
+```json
+{
+  "batch_id": "BATCH_044",
+  "batch_no": 44,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "196",
+      "compliance_activities": [
+        {
+          "activity_id": "196_CA_1",
+          "activity_title": "Company — Prohibition on simultaneous appointment of MD and Manager — Ongoing",
+          "action_type": "shall appoint or employ at the same time a managing director and a manager.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "No company shall appoint or employ at the same time a managing director and a manager.",
+          "plain_language_summary": "A company is prohibited from having both a Managing Director and a Manager at the same time. This is a continuous rule to ensure a clear line of executive authority.",
+          "specific_actions": [
+            "1. Review the company's current managerial structure.",
+            "2. Ensure that the roles of Managing Director and Manager are not held by two different individuals simultaneously.",
+            "3. If a change in designation is required, pass the necessary Board resolutions to regularize the position."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "196_CA_2",
+          "activity_title": "Company — Appoint MD/WTD/Manager for a maximum term of five years — Per Appointment",
+          "action_type": "shall appoint or re-appoint any person as its managing director, whole-time director or manager for a term exceeding five years at a time:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment or re-appointment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that no re-appointment shall be made earlier than one year before the expiry of his term."
+          ],
+          "obligation_text": "No company shall appoint or re-appoint any person as its managing director, whole-time director or manager for a term exceeding five years at a time:",
+          "plain_language_summary": "A company cannot appoint a Managing Director, Whole-Time Director, or Manager for a term longer than five years at once. Any re-appointment can only be made within the last year of their current term.",
+          "specific_actions": [
+            "1. When drafting an appointment or re-appointment resolution, specify a term of five years or less.",
+            "2. For re-appointments, ensure the process is initiated no earlier than one year before the current term expires.",
+            "3. Record the term of appointment in the Board resolution and service contract."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "196_CA_3",
+          "activity_title": "Board — Approve appointment and remuneration of MD/WTD/Manager — At Board Meeting",
+          "action_type": "shall be appointed and the terms and conditions of such appointment and remuneration payable be approved by the Board of Directors at a meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "a managing director, whole-time director or manager",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment of a managing director, whole-time director or manager",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "196_CA_4"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that a notice convening Board or general meeting for considering such appointment shall include the terms and conditions of such appointment, remuneration payable and such other matters including interest, of a director or directors in such appointments, if any:"
+          ],
+          "obligation_text": "Subject to the provisions of section 197 and Schedule V, a managing director, whole-time director or manager shall be appointed and the terms and conditions of such appointment and remuneration payable be approved by the Board of Directors at a meeting which shall be subject to approval by a resolution at the next general meeting of the company and by the Central Government in case such appointment is at variance to the conditions specified in that Schedule:",
+          "plain_language_summary": "The Board of Directors must approve the appointment, terms, conditions, and remuneration of any Managing Director, Whole-Time Director, or Manager at a formal Board meeting. This approval is the first step before seeking shareholder and, if required, Central Government approval.",
+          "specific_actions": [
+            "1. Convene a Board meeting to consider the appointment.",
+            "2. Ensure the meeting notice includes all proposed terms, conditions, and remuneration details.",
+            "3. Pass a Board resolution to approve the appointment and its terms.",
+            "4. Document the approval in the meeting minutes."
+          ],
+          "dependency_explanation": "REQUIRES: Compliance with Section 197 and Schedule V regarding remuneration limits. ENABLES: The company can proceed to seek shareholder approval at the next general meeting (196_CA_4)."
+        },
+        {
+          "activity_id": "196_CA_4",
+          "activity_title": "Company — Get shareholder approval for MD/WTD/Manager appointment — At next General Meeting",
+          "action_type": "shall be subject to approval by a resolution at the next general meeting of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a managing director, whole-time director or manager",
+          "deadline_text": "at the next general meeting",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment of a managing director, whole-time director or manager",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_3"
+          ],
+          "enables": [
+            "196_CA_6"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of section 197 and Schedule V, a managing director, whole-time director or manager shall be appointed and the terms and conditions of such appointment and remuneration payable be approved by the Board of Directors at a meeting which shall be subject to approval by a resolution at the next general meeting of the company and by the Central Government in case such appointment is at variance to the conditions specified in that Schedule:",
+          "plain_language_summary": "After the Board approves the appointment of a Managing Director, Whole-Time Director, or Manager, the company must obtain approval from its shareholders via a resolution at the next general meeting. This step is mandatory to validate the appointment.",
+          "specific_actions": [
+            "1. Include the appointment as an agenda item in the notice for the next general meeting.",
+            "2. Provide an explanatory statement with all terms and conditions as required.",
+            "3. Pass the required resolution (ordinary or special) at the general meeting.",
+            "4. Record the shareholder approval in the meeting minutes."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have first approved the appointment (196_CA_3). ENABLES: Finalizes the appointment and triggers the requirement to file a return with the Registrar (196_CA_6)."
+        },
+        {
+          "activity_id": "196_CA_5",
+          "activity_title": "Company — Get Central Government approval for variant MD/WTD/Manager appointment — As required",
+          "action_type": "shall be subject to approval by... the Central Government in case such appointment is at variance to the conditions specified in that Schedule:",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a managing director, whole-time director or manager",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "MR-2",
+            "filing_mode": "electronic"
+          },
+          "events": "appointment is at variance to the conditions specified in that Schedule",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Subject to the provisions of section 197 and Schedule V, a managing director, whole-time director or manager shall be appointed and the terms and conditions of such appointment and remuneration payable be approved by the Board of Directors at a meeting which shall be subject to approval by a resolution at the next general meeting of the company and by the Central Government in case such appointment is at variance to the conditions specified in that Schedule:",
+          "plain_language_summary": "If the appointment of a Managing Director, Whole-Time Director, or Manager does not meet the conditions specified in Schedule V of the Companies Act, the company must seek and obtain approval from the Central Government. This is a mandatory step for non-standard appointments, often filed using Form MR-2.",
+          "specific_actions": [
+            "1. Determine if the proposed appointment terms vary from Schedule V.",
+            "2. If there is a variance, prepare and file an application (Form MR-2) to the Central Government.",
+            "3. Await Central Government approval before finalizing the appointment terms."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have approved the appointment (196_CA_3). ENABLES: Legitimizes an appointment that does not conform to the standard conditions of Schedule V."
+        },
+        {
+          "activity_id": "196_CA_6",
+          "activity_title": "Company — File return of MD/WTD/Manager appointment with Registrar — Within 60 days of appointment",
+          "action_type": "shall be filed within sixty days of such appointment with the Registrar.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a return in the prescribed form",
+          "deadline_text": "within sixty days of such appointment",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "MR-1",
+            "filing_mode": "electronic"
+          },
+          "events": "appointment",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "196_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that a return in the prescribed form shall be filed within sixty days of such appointment with the Registrar.",
+          "plain_language_summary": "Following the appointment of a Managing Director, Whole-Time Director, or Manager, the company must file a return with the Registrar of Companies within 60 days. This is typically done using Form MR-1 to officially record the appointment.",
+          "specific_actions": [
+            "1. Identify the effective date of appointment.",
+            "2. Prepare and file the prescribed form (MR-1) with the Registrar via the MCA portal.",
+            "3. Ensure filing is completed within the 60-day deadline to avoid penalties.",
+            "4. Retain a copy of the filed form and payment challan for records."
+          ],
+          "dependency_explanation": "REQUIRES: The appointment must be approved by the Board and shareholders (196_CA_4). ENABLES: Officially registers the appointment with the regulatory authorities."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "196_UE_1",
+          "trigger": "Appointment of MD, WTD, or Manager",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "appointment of a managing director, whole-time director or manager",
+          "linked_activity_id": "196_CA_3",
+          "response_window": null
+        },
+        {
+          "event_id": "196_UE_2",
+          "trigger": "Appointment of MD, WTD, or Manager at variance with Schedule V",
+          "category": "Director Change",
+          "urgency_level": "critical",
+          "trigger_phrase": "in case such appointment is at variance to the conditions specified in that Schedule",
+          "linked_activity_id": "196_CA_5",
+          "response_window": null
+        },
+        {
+          "event_id": "196_UE_3",
+          "trigger": "Filing of return after appointment of MD, WTD, or Manager",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "of such appointment",
+          "linked_activity_id": "196_CA_6",
+          "response_window": "within sixty days of such appointment"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "198",
+      "compliance_activities": [
+        {
+          "activity_id": "198_CA_1",
+          "activity_title": "Company — Compute Net Profits for Managerial Remuneration — Annually",
+          "action_type": "credit shall be given for the sums specified in sub-section (2), and credit shall not be given for those specified in sub-section (3); and the sums specified in sub-section (4) shall be deducted, and those specified in sub-section (5) shall not be deducted.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "In computing the net profits of a company in any financial year for the purpose of section 197",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "In computing the net profits of a company in any financial year for the purpose of section 197,— (a) credit shall be given for the sums specified in sub-section (2), and credit shall not be given for those specified in sub-section (3); and (b) the sums specified in sub-section (4) shall be deducted, and those specified in sub-section (5) shall not be deducted.",
+          "plain_language_summary": "When calculating net profits to determine managerial remuneration under Section 197, a company must follow specific accounting rules. It must include certain government subsidies, exclude capital profits and profits from share premiums, and deduct specific operational expenses while not deducting others like income tax.",
+          "specific_actions": [
+            "1. Start with the profit as per the statement of profit and loss.",
+            "2. Add back bounties and subsidies received from the government as per sub-section (2).",
+            "3. Exclude profits from share premiums, sale of forfeited shares, and capital profits as per sub-section (3).",
+            "4. Deduct all working charges, director's remuneration, taxes on abnormal profits, and other items listed in sub-section (4).",
+            "5. Do not deduct income tax or voluntary compensation payments as per sub-section (5).",
+            "6. The resulting figure is the net profit for calculating managerial pay ceilings."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the financial year's accounts. ENABLES: Determination of the maximum permissible managerial remuneration under Section 197."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "198_SE_1",
+          "event_name": "Computation of Net Profits for Managerial Remuneration",
+          "category": "Financial Year Close",
+          "calendar_anchor": "any financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "in any financial year for the purpose of section 197",
+          "linked_activity_id": "198_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "204",
+      "compliance_activities": [
+        {
+          "activity_id": "204_CA_1",
+          "activity_title": "Company — Annex Secretarial Audit Report to Board's Report — Yearly",
+          "action_type": "shall annex with its Board‘s report made in terms of sub-section (3) of section 134, a secretarial audit report, given by a company secretary in practice, in such form as may be prescribed.",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every listed company and a company belonging to other class of companies as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Board's report preparation",
+          "authority": null,
+          "form_reference": {
+            "form_no": "MR-3",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Board's report made in terms of sub-section (3) of section 134",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every listed company and a company belonging to other class of companies as may be prescribed shall annex with its Board‘s report made in terms of sub-section (3) of section 134, a secretarial audit report, given by a company secretary in practice, in such form as may be prescribed.",
+          "plain_language_summary": "Every listed company and other specified large companies must attach a Secretarial Audit Report to their annual Board's Report. This report, prepared by a practicing Company Secretary in Form MR-3, confirms the company's compliance with various laws and regulations.",
+          "specific_actions": [
+            "1. Appoint a Company Secretary in Practice to conduct the secretarial audit.",
+            "2. Provide all necessary assistance and records to the auditor (as per 204_CA_2).",
+            "3. Obtain the Secretarial Audit Report in the prescribed Form MR-3.",
+            "4. Attach the report as an annexure to the Board's Report before it is signed and circulated."
+          ],
+          "dependency_explanation": "REQUIRES: The Board's Report must be prepared under Section 134 (134_CA_1). ENABLES: Fulfills a key annual compliance requirement and provides assurance to stakeholders."
+        },
+        {
+          "activity_id": "204_CA_2",
+          "activity_title": "Company — Provide assistance to Secretarial Auditor — During Audit",
+          "action_type": "to give all assistance and facilities to the company secretary in practice, for auditing the secretarial and related records of the company.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "company secretary in practice",
+          "form_reference": null,
+          "events": "auditing the secretarial and related records of the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "204_CA_1"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "It shall be the duty of the company to give all assistance and facilities to the company secretary in practice, for auditing the secretarial and related records of the company.",
+          "plain_language_summary": "It is the company's duty to provide the practicing Company Secretary with all necessary help, information, and access to records required to conduct the secretarial audit effectively.",
+          "specific_actions": [
+            "1. Designate a point of contact within the company for the auditor.",
+            "2. Provide timely access to all statutory registers, minutes books, and other relevant documents.",
+            "3. Respond to queries from the auditor promptly and accurately.",
+            "4. Ensure cooperation from all relevant departments and officers."
+          ],
+          "dependency_explanation": "REQUIRES: A secretarial audit must be underway. ENABLES: The completion of the Secretarial Audit Report (204_CA_1)."
+        },
+        {
+          "activity_id": "204_CA_3",
+          "activity_title": "Board — Explain qualifications in Secretarial Audit Report — In Board's Report",
+          "action_type": "shall explain in full any qualification or observation or other remarks made by the company secretary in practice in his report under sub-section (1).",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Board of Directors, in their report made in terms of sub-section (3) of section 134,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Board's report preparation",
+          "authority": null,
+          "form_reference": null,
+          "events": "report made in terms of sub-section (3) of section 134",
+          "event_type": "scheduled",
+          "depends_on": [
+            "204_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board of Directors, in their report made in terms of sub-section (3) of section 134, shall explain in full any qualification or observation or other remarks made by the company secretary in practice in his report under sub-section (1).",
+          "plain_language_summary": "If the Secretarial Audit Report contains any negative comments, qualifications, or adverse remarks, the Board of Directors must provide a full explanation for each point in their own Board's Report.",
+          "specific_actions": [
+            "1. Review the Secretarial Audit Report for any qualifications, observations, or remarks.",
+            "2. For each remark, draft a clear and complete explanation from the Board's perspective.",
+            "3. Include these explanations in the Board's Report under the appropriate heading.",
+            "4. Ensure the Board approves the explanations before finalizing the report."
+          ],
+          "dependency_explanation": "REQUIRES: The Secretarial Audit Report must be received (204_CA_1) and the Board's Report must be in preparation (134_CA_1). ENABLES: Provides transparency to shareholders regarding any compliance issues identified by the secretarial auditor."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "204_SE_1",
+          "event_name": "Annexing Secretarial Audit Report to Board's Report",
+          "category": "Regulatory Filing",
+          "calendar_anchor": "Board's report preparation",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "with its Board‘s report made in terms of sub-section (3) of section 134",
+          "linked_activity_id": "204_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "204_PEN_1",
+          "related_activity_id": "204_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company or any officer of the company or the company secretary in practice, contravenes the provisions of this section, the company, every officer of the company or the company secretary in practice, who is in default, shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "The company, its officers, and the practicing company secretary in default are liable for a fine between ₹1,00,000 and ₹5,00,000 for non-compliance."
+        },
+        {
+          "penalty_id": "204_PEN_2",
+          "related_activity_id": "204_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company or any officer of the company or the company secretary in practice, contravenes the provisions of this section, the company, every officer of the company or the company secretary in practice, who is in default, shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "The company, its officers, and the practicing company secretary in default are liable for a fine between ₹1,00,000 and ₹5,00,000 for non-compliance."
+        },
+        {
+          "penalty_id": "204_PEN_3",
+          "related_activity_id": "204_CA_3",
+          "defaulting_party": "company_secretary",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company or any officer of the company or the company secretary in practice, contravenes the provisions of this section, the company, every officer of the company or the company secretary in practice, who is in default, shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "The company, its officers, and the practicing company secretary in default are liable for a fine between ₹1,00,000 and ₹5,00,000 for non-compliance."
+        }
+      ]
+    },
+    {
+      "section_no": "205",
+      "compliance_activities": [
+        {
+          "activity_id": "205_CA_1",
+          "activity_title": "Company Secretary — Report on legal compliance to the Board — Ongoing",
+          "action_type": "to report to the Board about compliance with the provisions of this Act, the rules made thereunder and other laws applicable to the company;",
+          "compliance_type": "event_based",
+          "obligated_party": "company_secretary",
+          "applicable_to": "the company secretary",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Board",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "to report to the Board about compliance with the provisions of this Act, the rules made thereunder and other laws applicable to the company;",
+          "plain_language_summary": "The Company Secretary is responsible for reporting to the Board of Directors on the company's compliance with the Companies Act, its associated rules, and any other laws that apply to the company. This is a continuous duty to keep the Board informed of the company's legal and regulatory standing.",
+          "specific_actions": [
+            "1. Maintain a compliance tracker for all applicable laws.",
+            "2. Prepare a periodic compliance report for the Board.",
+            "3. Present the compliance status at Board meetings.",
+            "4. Immediately report any significant non-compliance to the Board."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "205_CA_2",
+          "activity_title": "Company Secretary — Ensure compliance with Secretarial Standards — Ongoing",
+          "action_type": "to ensure that the company complies with the applicable secretarial standards;",
+          "compliance_type": "event_based",
+          "obligated_party": "company_secretary",
+          "applicable_to": "the company secretary",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "to ensure that the company complies with the applicable secretarial standards;",
+          "plain_language_summary": "The Company Secretary must ensure that the company adheres to all applicable Secretarial Standards issued by the Institute of Company Secretaries of India (ICSI). This involves overseeing procedures for board meetings, general meetings, and other governance matters.",
+          "specific_actions": [
+            "1. Stay updated on the latest Secretarial Standards (SS-1, SS-2, etc.).",
+            "2. Guide the Board and management on the procedures required by the standards.",
+            "3. Ensure that notices, agendas, and minutes for meetings comply with the standards.",
+            "4. Verify that company practices align with the mandated Secretarial Standards."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "205_CA_3",
+          "activity_title": "Company Secretary — Discharge other prescribed duties — As prescribed",
+          "action_type": "to discharge such other duties as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "company_secretary",
+          "applicable_to": "the company secretary",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "to discharge such other duties as may be prescribed.",
+          "plain_language_summary": "In addition to specified functions, the Company Secretary must perform any other duties that are prescribed under the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014, or other regulations.",
+          "specific_actions": [
+            "1. Monitor the MCA notifications and relevant rules for any newly prescribed duties.",
+            "2. Implement processes to fulfill any such additional responsibilities.",
+            "3. Report to the Board on the discharge of these duties."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

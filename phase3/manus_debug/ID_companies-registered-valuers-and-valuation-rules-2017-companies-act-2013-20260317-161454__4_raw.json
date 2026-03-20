@@ -1,0 +1,29 @@
+{
+  "task_id": "2nvQ78hTgnfQkRTajRuUhZ",
+  "output": [
+    {
+      "id": "nL5jtY5vx9O9vWVBUX257q",
+      "status": "completed",
+      "role": "user",
+      "type": "message",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "You are a senior legal compliance expert specialising in Indian corporate law.\n\nYou are given ONE RULE from the Companies Act 2013 Rules, and a numbered list of CANDIDATE COMPLIANCE ACTIVITIES from the Companies Act 2013.\n\nYOUR TASK: Identify which candidate activities this rule operationalises, elaborates, or provides procedure for.\n\nMATCHING LOGIC:\n- A rule MATCHES an activity if it prescribes the HOW, WHEN, or FORM for that activity\n- A rule about \"application for registration\" matches an activity about \"getting registered\"\n- A rule about \"conditions of registration\" matches an activity about \"maintaining registration\"\n- A rule may match MORE THAN ONE activity (e.g. procedure applies to individual AND entity)\n- A rule may match ZERO activities if it is purely procedural with no corresponding Act obligation\n\nSTRICT RULES:\n1. DO NOT hallucinate — only match if there is clear textual connection\n2. Return activity IDs EXACTLY as shown in the candidate list (e.g. \"247_CA_1\")\n3. If no activity matches, set matched_activity_ids to [] and set standalone to true\n4. Output ONLY valid JSON — no prose, no markdown\n\nOUTPUT FORMAT:\n{\n  \"rule_no\": \"\",\n  \"matched_activity_ids\": [],\n  \"standalone\": false,\n  \"standalone_reason\": \"\",\n  \"confidence\": \"high | medium | low\",\n  \"matching_rationale\": \"one sentence explaining the match\"\n}\n\n═══════════════════════════════════════════\nRULE: Rule 4 — Qualifications and experience\nCandidate pool: Section(s) ['247'] (doc_refs)\n═══════════════════════════════════════════\n\nRULE TEXT:\nRule 4. Qualifications and experience\n\nAn individual shall have the following qualifications and experience to\nbe eligible for registration under rule 3, namely:-\n    (a) post-graduate degree or post-graduate diploma, in the\nspecified discipline, from a University or Institute established,\nrecognised or incorporated by law in India and at least three\nyears of experience in the specified discipline thereafter; or\n    (b) a Bachelor’s degree or equivalent, in the specified discipline,\nfrom a University or Institute established, recognised or\nincorporated by law in India and at least five years of experience\nin the specified discipline thereafter; or\n    (c) membership of a professional institute established by an Act of\nParliament enacted for the purpose of regulation of a profession\nwith at least three years’ experience after such membership [**].\nExplanation-I.─ For the purposes of this clause the ‘specified discipline’\nshall mean the specific discipline which is relevant for valuation of an\nasset class for which the registration as a valuer or recognition as a\nregistered valuers organisation is sought under these rules.\nExplanation-II.─ Qualifying education and experience [**] for various\nasset classes, is given in an indicative manner in Annexure–IV of\nthese rules.\n[Explanation III.─ For the purposes of this rule and Annexure IV,\n‘equivalent’ shall mean professional and technical qualifications\nwhich are recognised by the Ministry of Human Resources and\nDevelopment as equivalent to professional and technical degree.]\n\n═══════════════════════════════════════════\nCANDIDATE ACTIVITIES (1 total):\n\n1. [247_CA_1]\n   Title   : Audit Committee/Board — Appoint Registered Valuer for Asset Valuation — When valuation is required\n   Party   : board | Type: event_based\n   Summary : When the Companies Act requires a valuation of any company assets or liabilities, the company's Audit Committee (or the \n\n═══════════════════════════════════════════\nCO-BATCHED SECTION ACTIVITIES (2) — dependency context only, do NOT match these:\n245_CA_1, 263_CA_1\n\nReturn ONLY the JSON object. Start with { end with }."
+        }
+      ]
+    },
+    {
+      "id": "qkmHkAzoMVKyClB2l1Qijw",
+      "status": "completed",
+      "role": "assistant",
+      "type": "message",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "```json\n{\n  \"rule_no\": \"Rule 4\",\n  \"matched_activity_ids\": [],\n  \"standalone\": true,\n  \"standalone_reason\": \"This rule specifies the eligibility criteria (qualifications and experience) for an individual to become a registered valuer. It does not directly operationalize the board's activity of appointing a valuer, but rather governs the pool of individuals who can be appointed.\",\n  \"confidence\": \"high\",\n  \"matching_rationale\": \"The rule sets preconditions for who can be a valuer, which is antecedent to the board's act of appointing one. It governs the valuer's registration, not the company's appointment process.\"\n}\n```"
+        }
+      ]
+    }
+  ]
+}

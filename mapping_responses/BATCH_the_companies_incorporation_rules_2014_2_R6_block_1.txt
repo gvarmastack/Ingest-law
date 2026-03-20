@@ -1,0 +1,69 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R6",
+  "rule_no": "6",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The rule text provided (labeled as Rule 6, but containing text from Rule 26(1)) creates a new obligation for a company with a website to disclose specific details on its homepage. This obligation does not exist in any of the candidate activities, which relate to incorporation, memorandum, articles, and nominee details for OPCs. The rule's obligation is distinct and new.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Disclose Corporate Information on Website — Ongoing",
+    "action_type": "shall disclose/publish its name, address of its registered office, the Corporate Identity Number, Telephone number, fax number if any, email and the name of the person who may be contacted in case of any queries or grievances on the landing/home page of the said website",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every company which has a website for conducting online business or otherwise",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company operating a website for business or other purposes",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have a website. ENABLES: This provides transparency and a point of contact for stakeholders interacting with the company online.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every company which has a website for conducting online business or otherwise, shall disclose/publish its name, address of its registered office, the Corporate Identity Number, Telephone number, fax number if any, email and the name of the person who may be contacted in case of any queries or grievances on the landing/home page of the said website.",
+    "plain_language_summary": "Any company with a website must display its name, registered office address, Corporate Identity Number (CIN), phone/fax, email, and a contact person for grievances on its website's homepage.",
+    "specific_actions": [
+      "1. Identify if the company maintains a website for online business or any other purpose.",
+      "2. Collate the required information: company name, registered office address, CIN, telephone number, fax number (if any), email address, and the name of a contact person for queries.",
+      "3. Ensure all the collected information is published and clearly visible on the landing/home page of the company's website.",
+      "4. Periodically review the website to ensure the information remains accurate and up-to-date."
+    ],
+    "source": "rules",
+    "source_rule": "26",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

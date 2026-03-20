@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R20",
+  "rule_no": "20",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to incorporation (Sec 3, 4, 5, 7) or alteration of MOA/AOA for a Section 8 company (Sec 8). Rule 20 creates a new, distinct obligation for an *existing limited company* to apply for a license to become a Section 8 company. This is a conversion process, not an initial incorporation or a post-incorporation alteration by an already-licensed company.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Apply for License to be registered as a Section 8 Company — Before conversion",
+    "action_type": "shall make an application in Form No. INC.12 to the Registrar for a licence under sub-section (5) of section 8",
+    "compliance_type": "one_time",
+    "obligated_party": "company",
+    "applicable_to": "A limited company registered under this Act or under any previous company law, with any of the objects specified in clause (a) of sub-section (1) of section 8",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. INC.12",
+      "filing_mode": "electronic"
+    },
+    "events": "Existing limited company desires to be registered under section 8",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "8"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be an existing limited company with objects compliant with Section 8(1)(a). ENABLES: This application is the first step for an existing company to convert into a Section 8 company and receive a license (Form INC.16 or INC.17).",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A limited company registered under this Act or under any previous company law, with any of the objects specified in clause (a) of subsection (1) of section 8 and the restrictions and prohibitions as mentioned respectively in clause (b) and (c) of that sub-section, and which is desirous of being registered under section 8, without the addition to its name of the word “Limited” or as the case may be, the words “Private Limited”, shall make an application in Form No. INC.12 along with the fee as provided in the Companies (Registration offices and fees) Rules, 2014 to the Registrar for a licence under subsection (5) of section 8.",
+    "plain_language_summary": "An existing limited or private limited company that wants to become a Section 8 (non-profit) company must apply to the Registrar for a license. This application must be made in Form INC.12 and include the required fee.",
+    "specific_actions": [
+      "1. Verify the company's objects align with Section 8(1)(a) of the Companies Act, 2013.",
+      "2. Prepare an application in Form No. INC.12.",
+      "3. Prepare the e-Memorandum of Association and e-Articles of Association to accompany the application.",
+      "4. Pay the application fee as specified in the Companies (Registration offices and fees) Rules, 2014.",
+      "5. Submit the completed Form No. INC.12 and accompanying documents to the Registrar."
+    ],
+    "source": "rules",
+    "source_rule": "20",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "8",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

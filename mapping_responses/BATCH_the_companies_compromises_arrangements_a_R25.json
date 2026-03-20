@@ -1,0 +1,73 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R25",
+  "rule_no": "25",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "8_CA_1",
+    "8_CA_2",
+    "8_CA_3",
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "232_CA_1",
+    "232_CA_2",
+    "232_CA_3",
+    "232_CA_4"
+  ],
+  "no_match_reason": "Rule 25 provides a detailed, self-contained procedure for fast-track mergers under Section 233. It creates multiple new obligations (notice, filing declaration of solvency, filing scheme with authorities, filing confirmation order) that are distinct from the general compromise and arrangement procedures in Section 230 and 232. The candidate activities relate to Tribunal-driven processes, whereas this rule governs a process primarily handled by the Regional Director (Central Government). Therefore, it creates new, specific activities rather than enriching the existing general ones.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_233_(_1",
+    "activity_title": "Company — File scheme and declaration of solvency with Registrar and Official Liquidator — For fast-track merger",
+    "action_type": "shall file a copy of the scheme so approved along with the declaration of solvency in Form No. CAA.10 with the Registrar of the State",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Each of the companies involved in a fast-track merger under Section 233",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "one_time",
+    "schedule_anchor": null,
+    "authority": "Registrar of Companies, Official Liquidator",
+    "form_reference": {
+      "form_no": "Form No. CAA.10",
+      "filing_mode": "electronic"
+    },
+    "events": "Approval of a scheme of merger or amalgamation by members and creditors under Section 233(1).",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "233"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The scheme of merger must be approved by respective members and creditors as per Section 233(1). ENABLES: Filing this declaration allows the Registrar and Official Liquidator to review the scheme and provide their objections or suggestions.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "For the purposes of sub-section (2) of section 233 of the Act the declaration of solvency shall be filed by each of the companies involved in the scheme of merger or amalgamation in Form No. CAA.10 with the Registrar of the State in which the registered office of the company is situated along with the fee as provided in the Companies (Registration Offices and Fees) Rules, 2014 before convening the meeting of members and creditors for approval of the scheme.",
+    "plain_language_summary": "For a fast-track merger, each company involved must prepare a declaration of solvency in Form CAA.10. This form, along with the required fee, must be filed with the Registrar of Companies before the company holds meetings of its members and creditors to approve the merger scheme.",
+    "specific_actions": [
+      "1. Prepare a declaration of solvency in Form No. CAA.10.",
+      "2. The declaration must be accompanied by a statement of assets and liabilities and a copy of the auditor's report on the latest financial statements.",
+      "3. File Form No. CAA.10 with the Registrar of Companies for the state where the registered office is located.",
+      "4. Pay the prescribed filing fee as per the Companies (Registration Offices and Fees) Rules, 2014.",
+      "5. Ensure this filing is completed before convening the meeting of members and creditors to approve the scheme."
+    ],
+    "source": "rules",
+    "source_rule": "25",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "233",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "For a fast-track merger, each company involved must prepare a declaration of solvency in Form CAA.10. This form, along with the required fee, must be filed with the Registrar of Companies before the company holds meetings of its members and creditors to approve the merger scheme."
+}

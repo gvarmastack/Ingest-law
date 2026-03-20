@@ -1,0 +1,485 @@
+```json
+{
+  "batch_id": "BATCH_017",
+  "batch_no": 17,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "73",
+      "compliance_activities": [
+        {
+          "activity_id": "73_CA_1",
+          "activity_title": "Company — Prohibition on accepting deposits from public — Ongoing",
+          "action_type": "shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "no company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that nothing in this sub-section shall apply to a banking company and nonbanking financial company as defined in the Reserve Bank of India Act, 1934 (2 of 1934) and to such other company as the Central Government may, after consultation with the Reserve Bank of India, specify in this behalf."
+          ],
+          "obligation_text": "On and after the commencement of this Act, no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter:",
+          "plain_language_summary": "Companies are generally prohibited from inviting, accepting, or renewing deposits from the public. This rule does not apply to banking companies, NBFCs, and other specified companies. To accept deposits from members, a specific procedure must be followed.",
+          "specific_actions": [
+            "1. Do not invite, accept, or renew any deposits from the general public unless permitted under Chapter V.",
+            "2. Verify if the company falls under the exempted categories (banking, NBFC) before considering public deposits.",
+            "3. If accepting deposits from members, ensure compliance with the conditions laid out in sub-section (2)."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "73_CA_2",
+          "activity_title": "Company — Pass resolution to accept deposits from members — Prior to acceptance",
+          "action_type": "accept deposits from its members on such terms and conditions, including the provision of security, if any, or for the repayment of such deposits with interest, as may be agreed upon between the company and its members, subject to the fulfilment of the following conditions, namely:—",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "passing of a resolution in general meeting",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "73_CA_3",
+            "73_CA_4",
+            "73_CA_5"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A company may, subject to the passing of a resolution in general meeting and subject to such rules as may be prescribed in consultation with the Reserve Bank of India, accept deposits from its members on such terms and conditions, including the provision of security, if any, or for the repayment of such deposits with interest, as may be agreed upon between the company and its members, subject to the fulfilment of the following conditions, namely:—",
+          "plain_language_summary": "Before a company can accept deposits from its own members, it must pass a resolution in a general meeting. This is the first step in a multi-condition process that includes issuing a circular, filing it with the Registrar, and maintaining a deposit repayment reserve.",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Pass a resolution to authorize the acceptance of deposits from members.",
+            "3. Ensure the terms and conditions for the deposits are agreed upon and documented."
+          ],
+          "dependency_explanation": "REQUIRES: Decision by the company to accept deposits from members. ENABLES: The legal basis to proceed with issuing a circular (73_CA_3) and filing it with the RoC (73_CA_4)."
+        },
+        {
+          "activity_id": "73_CA_3",
+          "activity_title": "Company — Issue circular to members for deposits — Before accepting deposits",
+          "action_type": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards deposits in respect of any previous deposits accepted by the company and such other particulars in such form and in such manner as may be prescribed;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "before the date of issue of the circular",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [
+            "73_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "issuance of a circular to its members including therein a statement showing the financial position of the company, the credit rating obtained, the total number of depositors and the amount due towards deposits in respect of any previous deposits accepted by the company and such other particulars in such form and in such manner as may be prescribed;",
+          "plain_language_summary": "When accepting deposits from members, the company must issue a circular to them. This circular must contain a statement detailing the company's financial position, its credit rating, the number of existing depositors, and amounts due on previous deposits.",
+          "specific_actions": [
+            "1. Prepare a statement with all required financial details and credit rating information.",
+            "2. Draft a circular in the prescribed format that includes this statement.",
+            "3. Ensure the circular is ready for filing with the Registrar before it is sent to members."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution must have been passed in a general meeting to accept deposits (73_CA_2). ENABLES: This circular must be filed with the Registrar before being issued to members (73_CA_4)."
+        },
+        {
+          "activity_id": "73_CA_4",
+          "activity_title": "Company — File deposit circular with Registrar — Within 30 days before issue",
+          "action_type": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "within thirty days before the date of issue of the circular",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "issue of the circular",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "filing a copy of the circular along with such statement with the Registrar within thirty days before the date of issue of the circular;",
+          "plain_language_summary": "A copy of the circular for accepting member deposits, along with the financial statement, must be filed with the Registrar. This filing must occur at least 30 days before the circular is actually issued to the members.",
+          "specific_actions": [
+            "1. Finalize the circular and the accompanying financial statement.",
+            "2. File a copy with the Registrar of Companies.",
+            "3. Do not issue the circular to members until at least 30 days have passed since the filing date."
+          ],
+          "dependency_explanation": "REQUIRES: The circular to members must be prepared (73_CA_3). ENABLES: Fulfills a key pre-condition for legally issuing the circular to members to accept deposits."
+        },
+        {
+          "activity_id": "73_CA_5",
+          "activity_title": "Company — Maintain Deposit Repayment Reserve Account — Ongoing",
+          "action_type": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in a separate bank account to be called as deposit repayment reserve account;",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "financial year",
+          "authority": null,
+          "form_reference": null,
+          "events": "deposits maturing during a financial year",
+          "event_type": "scheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "depositing such sum which shall not be less than fifteen per cent. of the amount of its deposits maturing during a financial year and the financial year next following, and kept in a scheduled bank in a separate bank account to be called as deposit repayment reserve account;",
+          "plain_language_summary": "A company that accepts deposits must maintain a 'deposit repayment reserve account' with a scheduled bank. It must deposit an amount equal to at least 15% of the deposits maturing in the current and next financial year into this account.",
+          "specific_actions": [
+            "1. Calculate the total amount of deposits maturing in the current and the next financial year.",
+            "2. Ensure at least 15% of this amount is deposited into a separate 'deposit repayment reserve account' in a scheduled bank.",
+            "3. Do not use the funds in this account for any purpose other than repaying deposits."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be in the process of accepting or have accepted deposits from members (73_CA_2). ENABLES: Ensures funds are available for repayment of deposits as they mature."
+        },
+        {
+          "activity_id": "73_CA_6",
+          "activity_title": "Company — Repay deposits with interest — As per agreement",
+          "action_type": "shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every deposit accepted by a company under sub-section (2)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "maturity of deposit",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "73_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Every deposit accepted by a company under sub-section (2) shall be repaid with interest in accordance with the terms and conditions of the agreement referred to in that sub-section.",
+          "plain_language_summary": "Every deposit accepted from members must be repaid, along with the agreed-upon interest, according to the terms and conditions of the deposit agreement. Failure to do so allows the depositor to apply to the Tribunal for recovery.",
+          "specific_actions": [
+            "1. Track the maturity dates of all deposits accepted from members.",
+            "2. Ensure sufficient funds are available to repay the principal and interest on the due date.",
+            "3. Make the payment to the depositor as per the agreed terms."
+          ],
+          "dependency_explanation": "REQUIRES: A deposit must have been accepted from a member under a valid agreement (73_CA_2). ENABLES: Fulfills the company's primary obligation to the depositor."
+        },
+        {
+          "activity_id": "73_CA_7",
+          "activity_title": "Company — Use Deposit Repayment Reserve Account only for repayment — Ongoing",
+          "action_type": "shall not be used by the company for any purpose other than repayment of deposits.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The deposit repayment reserve account referred to in clause (c) of sub-section (2)",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "73_CA_5"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The deposit repayment reserve account referred to in clause (c) of sub-section (2) shall not be used by the company for any purpose other than repayment of deposits.",
+          "plain_language_summary": "The funds kept in the 'deposit repayment reserve account' are restricted. The company is strictly prohibited from using this money for any purpose other than the repayment of deposits to its members.",
+          "specific_actions": [
+            "1. Establish clear internal controls to prevent the misuse of funds from the deposit repayment reserve account.",
+            "2. Authorize withdrawals from this account only for the specific purpose of repaying matured deposits.",
+            "3. Maintain records to demonstrate that the account has been used exclusively for deposit repayments."
+          ],
+          "dependency_explanation": "REQUIRES: A deposit repayment reserve account must have been created (73_CA_5). ENABLES: Protects the funds earmarked for depositors."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "73_SE_1",
+          "event_name": "Deposit maturing",
+          "category": "Financial Year Close",
+          "calendar_anchor": "financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "deposits maturing during a financial year",
+          "linked_activity_id": "73_CA_5"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "73_UE_1",
+          "trigger": "Accepting deposits from members",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "passing of a resolution in general meeting",
+          "linked_activity_id": "73_CA_2",
+          "response_window": null
+        },
+        {
+          "event_id": "73_UE_2",
+          "trigger": "Issuing circular for deposits",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "before the date of issue of the circular",
+          "linked_activity_id": "73_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "76",
+      "compliance_activities": [
+        {
+          "activity_id": "76_CA_1",
+          "activity_title": "Public Company — Obtain credit rating for public deposits — Annually",
+          "action_type": "shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing the public the rating given to the company at the time of invitation of deposits from the public which ensures adequate safety and the rating shall be obtained for every year during the tenure of deposits:",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "such a company",
+          "deadline_text": "for every year during the tenure of deposits",
+          "deadline_days": 365,
+          "frequency": "yearly",
+          "schedule_anchor": "tenure of deposits",
+          "authority": "recognised credit rating agency",
+          "form_reference": null,
+          "events": "invitation of deposits from the public",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that such a company shall be required to obtain the rating (including its networth, liquidity and ability to pay its deposits on due date) from a recognised credit rating agency for informing the public the rating given to the company at the time of invitation of deposits from the public which ensures adequate safety and the rating shall be obtained for every year during the tenure of deposits:",
+          "plain_language_summary": "An eligible public company inviting deposits from the public must obtain a credit rating from a recognized agency. This rating, which assesses the company's financial health and ability to repay, must be disclosed to the public. The rating must be renewed every year for as long as the deposits are held.",
+          "specific_actions": [
+            "1. Appoint a recognized credit rating agency before inviting public deposits.",
+            "2. Obtain a credit rating covering net worth, liquidity, and repayment ability.",
+            "3. Disclose this rating in all public invitations for deposits.",
+            "4. Ensure the rating is renewed annually throughout the tenure of the deposits."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be an eligible public company planning to accept deposits from the public. ENABLES: This is a mandatory pre-condition for legally inviting deposits from the public."
+        },
+        {
+          "activity_id": "76_CA_2",
+          "activity_title": "Company — Create charge for secured public deposits — Within 30 days of acceptance",
+          "action_type": "shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of deposits accepted in favour of the deposit holders in accordance with such rules as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "every company accepting secured deposits from the public",
+          "deadline_text": "within thirty days of such acceptance",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "acceptance of secured deposits",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "77_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that every company accepting secured deposits from the public shall within thirty days of such acceptance, create a charge on its assets of an amount not less than the amount of deposits accepted in favour of the deposit holders in accordance with such rules as may be prescribed.",
+          "plain_language_summary": "If a company accepts secured deposits from the public, it must create a charge on its assets within 30 days of acceptance. The value of the assets charged must be at least equal to the amount of deposits accepted, providing security to the deposit holders.",
+          "specific_actions": [
+            "1. Identify company assets sufficient to cover the amount of secured deposits accepted.",
+            "2. Execute the necessary legal instruments to create a charge on these assets in favor of the deposit holders.",
+            "3. Complete the creation of the charge within 30 days from the date the deposits were accepted.",
+            "4. Proceed to register the charge with the Registrar as required under Section 77."
+          ],
+          "dependency_explanation": "REQUIRES: Acceptance of secured deposits from the public. ENABLES: The creation of the charge is a prerequisite for registering it with the Registrar of Companies (Section 77)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "76_UE_1",
+          "trigger": "Inviting deposits from the public",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "invitation of deposits from the public",
+          "linked_activity_id": "76_CA_1",
+          "response_window": "for every year during the tenure of deposits"
+        },
+        {
+          "event_id": "76_UE_2",
+          "trigger": "Acceptance of secured deposits",
+          "category": "Charge Creation",
+          "urgency_level": "high",
+          "trigger_phrase": "acceptance of secured deposits",
+          "linked_activity_id": "76_CA_2",
+          "response_window": "within thirty days of such acceptance"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "76_PEN_1",
+          "related_activity_id": "73_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 10000000,
+          "fine_max_inr": 100000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "payment of the amount of deposit or part thereof and the interest due",
+          "cross_batch": false,
+          "penalty_text": "the company shall, in addition to the payment of the amount of deposit or part thereof and the interest due, be punishable with fine which shall not be less than one crore rupees but which may extend to ten crore rupees; and",
+          "penalty_summary": "For contravention of deposit rules, the company is liable for a fine between ₹1 crore and ₹10 crore, in addition to repaying the deposit and interest."
+        },
+        {
+          "penalty_id": "76_PEN_2",
+          "related_activity_id": "73_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 2500000,
+          "fine_max_inr": 20000000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 84,
+          "other_consequence": "punishable with imprisonment which may extend to seven years or with fine... or with both",
+          "cross_batch": false,
+          "penalty_text": "every officer of the company who is in default shall be punishable with imprisonment which may extend to seven years or with fine which shall not be less than twenty-five lakh rupees but which may extend to two crore rupees, or with both:",
+          "penalty_summary": "Every officer in default for contravention of deposit rules faces imprisonment up to 7 years, a fine between ₹25 lakh and ₹2 crore, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "78",
+      "compliance_activities": [
+        {
+          "activity_id": "78_CA_1",
+          "activity_title": "Charge Holder — Apply for charge registration if company fails — After initial period",
+          "action_type": "may apply to the Registrar for registration of the charge along with the instrument created for the charge, within such time and in such form and manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the person in whose favour the charge is created",
+          "deadline_text": "within such time",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where a company fails to register the charge within the period specified in section 77",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "77_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that where registration is effected on application of the person in whose favour the charge is created, that person shall be entitled to recover from the company the amount of any fees or additional fees paid by him to the Registrar for the purpose of registration of charge."
+          ],
+          "obligation_text": "Where a company fails to register the charge within the period specified in section 77, without prejudice to its liability in respect of any offence under this Chapter, the person in whose favour the charge is created may apply to the Registrar for registration of the charge along with the instrument created for the charge, within such time and in such form and manner as may be prescribed and the Registrar may, on such application, within a period of fourteen days after giving notice to the company, unless the company itself registers the charge or shows sufficient cause why such charge should not be registered, allow such registration on payment of such fees, as may be prescribed:",
+          "plain_language_summary": "If a company fails to register a charge within the time limit set by Section 77, the charge holder (the lender or creditor) has the right to apply directly to the Registrar to get the charge registered. The charge holder can then recover the registration fees from the company.",
+          "specific_actions": [
+            "1. Verify that the company has failed to register the charge within the period specified in Section 77.",
+            "2. Prepare the application for registration in the prescribed form, including the charge instrument.",
+            "3. File the application with the Registrar and pay the required fees.",
+            "4. Be prepared to respond to the Registrar, who will give the company 14 days' notice before allowing the registration."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have failed to meet its obligation to register the charge under Section 77 (77_CA_1). ENABLES: Secures the charge holder's interest by ensuring the charge is officially recorded, even if the company defaults on its filing duty."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "78_UE_1",
+          "trigger": "Company fails to register charge",
+          "category": "Charge Creation",
+          "urgency_level": "high",
+          "trigger_phrase": "Where a company fails to register the charge within the period specified in section 77",
+          "linked_activity_id": "78_CA_1",
+          "response_window": "within such time"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "83",
+      "compliance_activities": [
+        {
+          "activity_id": "83_CA_1",
+          "activity_title": "Registrar — Inform parties of satisfaction entry — Within 30 days of entry",
+          "action_type": "shall inform the affected parties within thirty days of making the entry in the register of charges kept under sub-section (1) of section 81.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Registrar",
+          "deadline_text": "within thirty days of making the entry",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "making the entry in the register of charges",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Registrar shall inform the affected parties within thirty days of making the entry in the register of charges kept under sub-section (1) of section 81.",
+          "plain_language_summary": "After the Registrar makes an entry in the register of charges about the satisfaction or release of a charge (even without the company's intimation), the Registrar must inform the affected parties. This notification must be sent within 30 days of making the entry.",
+          "specific_actions": [
+            "1. Make an entry of satisfaction or release in the register of charges.",
+            "2. Identify all affected parties (e.g., the company, the charge holder).",
+            "3. Send an official communication to these parties within 30 days of the entry date."
+          ],
+          "dependency_explanation": "REQUIRES: The Registrar must have made an entry of satisfaction or release of a charge in the register. ENABLES: Ensures that all relevant parties are aware of the change in the status of the registered charge."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "83_UE_1",
+          "trigger": "Registrar makes entry of charge satisfaction",
+          "category": "Charge Satisfaction",
+          "urgency_level": "medium",
+          "trigger_phrase": "making the entry in the register of charges",
+          "linked_activity_id": "83_CA_1",
+          "response_window": "within thirty days of making the entry"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

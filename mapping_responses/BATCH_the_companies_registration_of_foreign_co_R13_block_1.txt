@@ -1,0 +1,74 @@
+```json
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R13",
+  "rule_no": "13",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_1",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided candidate activities relate to initial registration of a foreign company (380_CA_1, 380_CA_2), annual filings (381_CA_1, 381_CA_2), fee payment (385_CA_1), financial year alignment (2_CA_1), and parliamentary procedure (469_CA_1). Rule 13 creates a comprehensive, self-contained procedure for a foreign company to issue Indian Depository Receipts (IDRs), an action not covered by any of the candidates. It imposes a series of obligations on the 'issuing company' that are entirely new and specific to the IDR issuance process.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Issue Indian Depository Receipts (IDRs) — Before making an issue",
+    "action_type": "shall make an issue of Indian Depository Receipts (IDRs) unless such company complies with the conditions mentioned under this rule",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "company incorporated or to be incorporated outside India, whether the company has or has not established, or may or may not establish, any place of business in India",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Securities and Exchange Board of India",
+    "form_reference": {
+      "form_no": "FC-5",
+      "filing_mode": "physical"
+    },
+    "events": "Company deciding to make an issue of Indian Depository Receipts (IDRs)",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "390"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with Section 390 of the Companies Act, 2013, the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2009, and any directions from the Reserve Bank of India. ENABLES: The ability for a foreign company to raise capital in India through the issuance of Indian Depository Receipts.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that the IDRs issued by an Issuing company may be purchased, possessed and transferred by a person other than a person resident in India if such Issuing company obtains specific approval from Reserve Bank of India in this regard or complies with any policy or guidelines that may be issued by Reserve Bank of India on the subject matter;",
+      "Provided that if the gap between such date of latest audited financial statements and the date of opening of issue is 180 days or less, the requirement under item (B) shall be deemed to be complied with, if a statement, as may be specified by the Securities and Exchange Board of India, in respect of material changes in the financial position of Issuing company for such gap is disclosed in the Prospectus:",
+      "Provided further that in case of an Issuing company which is a foreign bank incorporated outside India and which is regulated by a member of the Bank for International Settlements or a member of the International Organization of Securities",
+      "Provided that if the gap between such date of latest audited financial statements and the date of opening of issue is one hundred and eighty days or less, the requirement under item (B) shall be deemed to be complied with if a statement, as may be specified by the Securities And Exchange Board of India, in respect of changes in the financial position of issuing company for such gap is disclosed in the Prospectus."
+    ],
+    "obligation_text": "no company incorporated or to be incorporated outside India, whether the company has or has not established, or may or may not establish, any place of business in India (hereinafter in this rule called `issuing company’) shall make an issue of Indian Depository Receipts (IDRs) unless such company complies with the conditions mentioned under this rule, in addition to the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2009 and any directions issued by the Reserve Bank of India.",
+    "plain_language_summary": "A foreign company seeking to issue Indian Depository Receipts (IDRs) must follow a specific procedure. This involves obtaining necessary approvals from SEBI and RBI, appointing intermediaries like a Merchant Banker and Overseas Custodian Bank, and filing a certified prospectus with SEBI and the Registrar of Companies in New Delhi. The entire process is governed by this rule in addition to SEBI and RBI regulations.",
+    "specific_actions": [
+      "1. Obtain required approvals from the country of incorporation, if necessary.",
+      "2. Obtain prior written approval from the Securities and Exchange Board of India (SEBI) by making an application.",
+      "3. File a due diligence report with SEBI through a Merchant Banker along with the application.",
+      "4. On receiving approval from SEBI, file a prospectus with SEBI and the Registrar of Companies, New Delhi.",
+      "5. Ensure the prospectus is certified by two authorized signatories of the issuing company.",
+      "6. Attach a copy of the SEBI approval and statement of fees paid to the prospectus filed with the Registrar.",
+      "7. Appoint an overseas custodian bank, a Domestic Depository, and a Merchant Banker.",
+      "8. Deliver the underlying equity shares to the overseas custodian bank.",
+      "9. Obtain in-principle listing permission from one or more stock exchanges.",
+      "10. Comply with continuous disclosure requirements as specified by SEBI."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Registration of Foreign Companies) Rules,",
+    "authorising_section": "390",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

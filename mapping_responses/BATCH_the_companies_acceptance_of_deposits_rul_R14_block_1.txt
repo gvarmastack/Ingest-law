@@ -1,0 +1,69 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R14",
+  "rule_no": "14",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 14 creates a new obligation for companies to maintain a register of deposits with specific particulars and preservation period. None of the candidate activities from sections 2, 73, 76, or 469 cover the specific action of maintaining a register of deposits. The candidates relate to inviting/accepting deposits, filing circulars, creating security, or obtaining credit ratings, but not the maintenance of this specific register.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Register of Deposits — Ongoing",
+    "action_type": "shall maintain at its registered office one or more separate registers for deposits accepted or renewed",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every company accepting deposits",
+    "deadline_text": "The entries specified in sub-rule (1) shall be made within seven days from the date of issuance of the receipt",
+    "deadline_days": 7,
+    "frequency": null,
+    "schedule_anchor": "date of issuance of the deposit receipt",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Acceptance or renewal of a deposit",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "73",
+      "76"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have accepted or renewed deposits under the provisions of Section 73 or Section 76 of the Act. ENABLES: This register serves as a primary record for audits, inspections, and ensuring compliance with repayment obligations.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "(1) Every company accepting deposits shall maintain at its registered office one or more separate registers for deposits accepted or renewed, in which there shall be entered separately in the case of each depositor the following particulars, namely:— (a) name, address and PAN of the depositor/s; (b) particulars of guardian, in case of a minor; (c) particulars of the nominee; (d) deposit receipt number; (e) date and the amount of each deposit; (f) duration of the deposit and the date on which each deposit is repayable; (g) rate of interest or such deposits to be payable to the depositor; (h) due date for payment of interest; (i) mandate and instructions for payment of interest and for nondeduction of tax at source, if any; (j) date or dates on which the payment of interest shall be made; (l) particulars of security or charge created for repayment of deposits; (m) any other relevant particulars; (2) The entries specified in sub-rule (1) shall be made within seven days from the date of issuance of the receipt duly authenticated by a director or secretary of the company or by any other officer authorised by the Board for this purpose. (3) The register referred to in sub-rule (1) shall be preserved in good order for a period of not less than eight years from the financial year in which the latest entry is made in the register.",
+    "plain_language_summary": "Any company that accepts deposits must keep a detailed register of these deposits at its registered office. For each depositor, specific details must be recorded within seven days of issuing the deposit receipt. This register must be kept in good condition for at least eight years from the last entry.",
+    "specific_actions": [
+      "1. Establish one or more separate registers for deposits accepted or renewed at the company's registered office.",
+      "2. For each deposit, enter the required particulars (name, PAN, deposit amount, date, duration, interest rate, etc.) into the register.",
+      "3. Ensure these entries are made within seven days from the date of issuing the deposit receipt.",
+      "4. Have the entries authenticated by a director, company secretary, or another officer authorized by the Board.",
+      "5. Preserve the register in good order for a minimum of eight years from the financial year of the latest entry."
+    ],
+    "source": "rules",
+    "source_rule": "14",
+    "source_document": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_section": "73, 76",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

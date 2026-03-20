@@ -1,0 +1,62 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R4",
+  "rule_no": "4",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "381_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4 directly operationalises Section 381(1)(a) and (b). Section 381(1)(a) requires a foreign company to 'make out a balance sheet and profit and loss account in such form, containing such particulars and including or having annexed or attached thereto such documents as may be prescribed'. Rule 4(1) and 4(2) prescribe exactly these contents and attachments (Schedule III format, parent company financials, related party transactions, repatriation of profits). Section 381(1)(b) requires the company to 'deliver a copy of those documents to the Registrar'. Rule 4(3) provides the specific deadline for this delivery ('within a period of six months of the close of the financial year'). Therefore, Rule 4 provides the 'how', 'what', and 'when' for the activity described in 381_CA_1.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": "electronic",
+        "deadline_days": 180,
+        "deadline_text": "within a period of six months of the close of the financial year of the foreign company to which the documents",
+        "deadline_basis": "of the close of the financial year of the foreign company",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "documents required to be annexed thereto in accordance with the provisions of Chapter IX of the Act i.e. Accounts of Companies",
+          "copies of latest consolidated financial statements of the parent foreign company, as submitted by it to the prescribed authority in the country of its incorporation",
+          "certified translation thereof in the English language (if parent company documents are not in English)",
+          "Statement of related party transaction",
+          "Statement of repatriation of profits"
+        ],
+        "procedure_steps": [
+          "1. Prepare financial statement of Indian business operations in accordance with Schedule III for each financial year.",
+          "2. Annex documents required under Chapter IX of the Act (Accounts of Companies).",
+          "3. Annex copies of the latest consolidated financial statements of the parent foreign company.",
+          "4. If parent company documents are not in English, annex a certified English translation.",
+          "5. Attach a Statement of related party transactions with specified details.",
+          "6. Attach a Statement of repatriation of profits with specified details.",
+          "7. Deliver the financial statement and all attached documents to the Registrar within six months of the close of the financial year."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "where the Central Government has exempted or specified different documents for any foreign company or a class of foreign companies, then documents as specified shall be submitted",
+          "the Registrar may, for any special reason, and on application made in writing by the foreign company concerned, extend the said period by a period not exceeding three months"
+        ],
+        "dependencies_revealed": [
+          "section 2"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "380_CA_1",
+    "380_CA_2",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

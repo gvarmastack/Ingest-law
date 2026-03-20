@@ -1,0 +1,74 @@
+{
+  "batch_id": "the_companies_appointment_and_remunerati_R4",
+  "rule_no": "4",
+  "document": "supersession of the Companies (Central Government’s) General Rules",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "196_CA_1",
+    "196_CA_2",
+    "196_CA_3",
+    "196_CA_4",
+    "196_CA_5",
+    "196_CA_6",
+    "197_CA_1",
+    "197_CA_2",
+    "197_CA_3",
+    "197_CA_4",
+    "198_CA_1",
+    "200_CA_1",
+    "203_CA_1",
+    "203_CA_2",
+    "203_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_197_S(G_1",
+    "activity_title": "Board — Decide Sitting Fee for Directors — Before paying for meeting attendance",
+    "action_type": "may decide the sum of sitting fee to be paid to a director",
+    "compliance_type": "event_based",
+    "obligated_party": "board",
+    "applicable_to": "Board of Directors of a company paying sitting fees",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Decision to pay sitting fees for Board or Committee meetings",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Board or Committee meeting for which sitting fees are to be paid",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "197"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with overall managerial remuneration limits under Section 197. ENABLES: The payment of sitting fees to directors for attending meetings.",
+    "urgency_level": "medium",
+    "exceptions": [
+      "Provided that for Independent Directors and Women Directors, the sitting fee shall not be less than the sitting fee payable to other directors."
+    ],
+    "obligation_text": "A company may pay a sitting fee to a director for attending meetings of the Board or committees thereof, such sum as may be decided by the Board of directors thereof which shall not exceed one lakh rupees per meeting of the Board or committee thereof: Provided that for Independent Directors and Women Directors, the sitting fee shall not be less than the sitting fee payable to other directors.",
+    "plain_language_summary": "The Board of Directors must decide the amount of sitting fees for directors attending Board or Committee meetings. The fee cannot exceed one lakh rupees per meeting. For Independent and Women Directors, the fee must be equal to or greater than the fee paid to other directors.",
+    "specific_actions": [
+      "1. Determine the amount of sitting fee to be paid per director for attending a Board or Committee meeting.",
+      "2. Ensure the decided fee does not exceed one lakh rupees per meeting.",
+      "3. Ensure that the fee for Independent Directors and Women Directors is not less than the fee payable to other directors.",
+      "4. Pass a Board resolution to formalize the decision on the sitting fee amount."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014",
+    "authorising_section": "197",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Board of Directors must decide the amount of sitting fees for directors attending Board or Committee meetings. The fee cannot exceed one lakh rupees per meeting. For Independent and Women Directors, the fee must be equal to or greater than the fee paid to other directors."
+}

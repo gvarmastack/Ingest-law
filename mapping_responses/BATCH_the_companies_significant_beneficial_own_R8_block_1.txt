@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_companies_significant_beneficial_own_R8",
+  "rule_no": "8",
+  "document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided candidate activities (aligning financial year and laying rules before Parliament) are completely unrelated to the rule's obligation, which is for a significant beneficial owner to file a declaration (Form BEN-1) to the company. Therefore, this rule creates a new, distinct compliance activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — File Declaration of Significant Beneficial Ownership — Upon commencement of rules or change in ownership",
+    "action_type": "shall file a declaration in Form No. BEN-1 to the company",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Every significant beneficial owner",
+    "deadline_text": "within ninety days from such commencement and within thirty days in case of any change in his significant beneficial ownership",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of commencement of rules, or date of acquiring/changing significant beneficial ownership",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. BEN-1",
+      "filing_mode": "physical"
+    },
+    "events": "Commencement of The Companies (Significant Beneficial Owners) Rules, 2018; Acquiring significant beneficial ownership; Any change in significant beneficial ownership",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "90"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An individual must first be classified as a 'significant beneficial owner' under the criteria of Section 90. ENABLES: This declaration allows the company to fulfill its own obligation to maintain a register of significant beneficial owners and report this information to the Registrar.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "(1) Every significant beneficial owner shall file a declaration in Form No. BEN-1 to the company in which he holds the significant beneficial ownership on the date of commencement of these rules within ninety days from such commencement and within thirty days in case of any change in his significant beneficial ownership.\n(2) Every individual, who, after the commencement of these rules, acquires significant beneficial ownership in a company, shall file a declaration in Form No. BEN-1 to the company, within thirty days of acquiring such significant beneficial ownership or in case of any change in such ownership.",
+    "plain_language_summary": "An individual identified as a significant beneficial owner must declare their status to the company. This declaration must be made in Form BEN-1 within 90 days of the rules starting, or within 30 days of acquiring or changing their ownership.",
+    "specific_actions": [
+      "1. Determine if you are a significant beneficial owner as per the rules.",
+      "2. Obtain and complete the declaration in Form No. BEN-1.",
+      "3. If you are an existing SBO at the commencement of the rules, file Form BEN-1 with the company within 90 days of commencement.",
+      "4. If you acquire SBO status after commencement, file Form BEN-1 with the company within 30 days of acquisition.",
+      "5. If there is any change to your significant beneficial ownership, file a new Form BEN-1 with the company within 30 days of the change."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+    "authorising_section": "90",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

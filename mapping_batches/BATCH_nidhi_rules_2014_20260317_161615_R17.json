@@ -1,0 +1,120 @@
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R17",
+  "rule_no": "17",
+  "document": "New Delhi, the 31st March, 2014",
+  "sections_searched": [
+    "152",
+    "164",
+    "406"
+  ],
+  "total_candidates": 5,
+  "rule": {
+    "rule_no": "17",
+    "rule_title": "Rules relating to Directors",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "full_text": "(1) The Director shall be a member\n\nof Nidhi.\n(2) The Director of a Nidhi shall hold office for a term up to ten\nconsecutive years on the Board of Nidhi.\n(3) The Director shall be eligible for re-appointment only after the\nexpiration of two years of ceasing to be a Director.\n(4) Where the tenure of any Director in any case had already been\nextended by the Central Government, it shall terminate on expiry of\nsuch extended tenure.\n(5) The person to be appointed as a Director shall comply with the\nrequirements of sub-section (4) of Section 152 of the Act and shall not\nhave been disqualified from appointment as provided in section 164 of\nthe Act.\n[18. Dividend. A Nidhi shall not declare dividend exceeding twenty\nfive per cent in a financial year.]",
+    "compliance_signals": [
+      "(1) The Director shall be a member",
+      "(2) The Director of a Nidhi shall hold office for a term up to ten",
+      "(3) The Director shall be eligible for re-appointment only after the",
+      "extended by the Central Government, it shall terminate on expiry of",
+      "(5) The person to be appointed as a Director shall comply with the",
+      "requirements of sub-section (4) of Section 152 of the Act and shall not",
+      "[18. Dividend. A Nidhi shall not declare dividend exceeding twenty"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "152_CA_1",
+      "action_type": "shall furnish his Director Identification Number and a declaration that he is not disqualified to become a director under this Act.",
+      "obligated_party": "other",
+      "applicable_to": "Every person proposed to be appointed as a director by the company in general meeting or otherwise,",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every person proposed to be appointed as a director by the company in general meeting or otherwise, shall furnish his Director Identification Number and a declaration that he is not disqualified to become a director under this Act.",
+      "depends_on": [
+        "153_CA_1"
+      ],
+      "enables": [
+        "152_CA_2"
+      ]
+    },
+    {
+      "activity_id": "152_CA_2",
+      "action_type": "he gives his consent to hold the office as director and such consent has been filed with the Registrar within thirty days of his appointment in such manner as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A person appointed as a director",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of his appointment",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A person appointed as a director shall not act as a director unless he gives his consent to hold the office as director and such consent has been filed with the Registrar within thirty days of his appointment in such manner as may be prescribed:",
+      "depends_on": [
+        "152_CA_1"
+      ],
+      "enables": [
+        "170_CA_2"
+      ]
+    },
+    {
+      "activity_id": "152_CA_3",
+      "action_type": "one-third of such of the directors for the time being as are liable to retire by rotation, or if their number is neither three nor a multiple of three, then, the number nearest to one-third, shall ret",
+      "obligated_party": "company",
+      "applicable_to": "a public company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "At the first annual general meeting of a public company held next after the date of the general meeting at which the first directors are appointed in accordance with clauses (a) and (b) and at every subsequent annual general meeting, one-third of suc",
+      "depends_on": [
+        "96_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "164_CA_1",
+      "action_type": "shall not be eligible for appointment as a director of a company",
+      "obligated_party": "director",
+      "applicable_to": "A person",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "A person shall not be eligible for appointment as a director of a company, if —",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "164_CA_2",
+      "action_type": "shall be eligible to be re-appointed as a director of that company or appointed in other company for a period of five years from the date on which the said company fails to do so.",
+      "obligated_party": "director",
+      "applicable_to": "No person who is or has been a director of a company which—",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "No person who is or has been a director of a company which— (a) has not filed financial statements or annual returns for any continuous period of three financial years; or (b) has failed to repay the deposits accepted by it or pay interest thereon or",
+      "depends_on": [
+        "137_CA_1",
+        "92_CA_2"
+      ],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1306
+}

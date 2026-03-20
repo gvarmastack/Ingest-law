@@ -1,0 +1,73 @@
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R11",
+  "rule_no": "11",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_2",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": "The candidate activities under section 230 relate to the initial notice of the meeting (230_CA_2), its contents, and its dispatch to various parties. Rule 11 creates a distinct, subsequent obligation for the company to provide a copy of the scheme to a member or creditor *upon their specific request* (requisition). This is a separate, reactive obligation, not part of the proactive notice dissemination process covered by the candidates. Therefore, it constitutes a new activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_230_(_1",
+    "activity_title": "Company — Furnish Copy of Scheme of Compromise or Arrangement — Upon requisition by member or creditor",
+    "action_type": "shall be furnished by the company, free of charge, with a copy of the scheme of the proposed compromise or arrangement",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Every creditor or member entitled to attend the meeting",
+    "deadline_text": "within one day on a requisition being made for the same",
+    "deadline_days": 1,
+    "frequency": "event_based",
+    "schedule_anchor": "Requisition made by a creditor or member",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A member or creditor entitled to attend the meeting makes a requisition for a copy of the scheme.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "230"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A scheme of compromise or arrangement must have been proposed under section 230, and a meeting of creditors/members called. A member or creditor must make a specific request (requisition). ENABLES: This allows the member or creditor to review the detailed scheme before attending the meeting.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every creditor or member entitled to attend the meeting shall be furnished by the company, free of charge, within one day on a requisition being made for the same, with a copy of the scheme of the proposed compromise or arrangement together with a copy of the statement required to be furnished under section 230 of Act.",
+    "plain_language_summary": "If a member or creditor who is entitled to attend a meeting for a compromise or arrangement requests a copy of the scheme, the company must provide it to them, free of charge, within one day of the request. This copy must also include the explanatory statement required under section 230.",
+    "specific_actions": [
+      "1. Receive a requisition from a creditor or member for a copy of the scheme of compromise or arrangement.",
+      "2. Verify that the requesting person is a creditor or member entitled to attend the meeting.",
+      "3. Prepare a copy of the scheme of the proposed compromise or arrangement.",
+      "4. Prepare a copy of the statement required to be furnished under section 230.",
+      "5. Furnish both documents to the requesting member or creditor free of charge within one day of their requisition."
+    ],
+    "source": "rules",
+    "source_rule": "11",
+    "source_document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+    "authorising_section": "230",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a member or creditor who is entitled to attend a meeting for a compromise or arrangement requests a copy of the scheme, the company must provide it to them, free of charge, within one day of the request. This copy must also include the explanatory statement required under section 230."
+}

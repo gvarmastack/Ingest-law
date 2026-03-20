@@ -1,0 +1,52 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_registration_offices_and_f_R11",
+  "rule_no": "11",
+  "document": "The Companies (Registration Offices and Fees) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "11",
+    "rule_title": "Vacation or removal of directors",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration Offices and Fees) Rules, 2014",
+    "authorising_sections": [
+      "396",
+      "469"
+    ],
+    "rule_text_summary": "(1) In the event of vacation or removal of directors before approving\nor invalidating Form No DIR-12, the Registrar shall verify the\ndocuments as to correctness of contents and whether adequate\nsupporting documents namely, copy of board resolution, copy of\nnotices sent for calling board meeting or copy of minutes of board of\ndirectors reflecting voted for or against.\n(2) If the Registrar on verification of documents further finds that the\ncompany has violated any of the provisions of the Act or rules, he shall\nrefer the matter to the Regional Director concerned, who shall enquire\nthe matter by giving an opportunity to the person who has been\nremoved or vacated as director and convey the decision of the matter\nto the Registrar within ninety days from the date of reference to him\nby the Registrar.",
+    "compliance_signals": [
+      "or invalidating Form No DIR-12, the Registrar shall verify the",
+      "company has violated any of the provisions of the Act or rules, he shall",
+      "refer the matter to the Regional Director concerned, who shall enquire"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within ninety days",
+        "amount": "ninety",
+        "unit": "day",
+        "basis": "from the date of reference to him\nby the Registrar."
+      }
+    ],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

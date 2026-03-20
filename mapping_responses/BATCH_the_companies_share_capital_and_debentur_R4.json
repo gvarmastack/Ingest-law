@@ -1,0 +1,79 @@
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R4",
+  "rule_no": "4",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "Rule 4 imposes a series of conditions precedent that a company must comply with BEFORE it can issue equity shares with differential rights. The core obligation is a negative one: 'No company... shall issue... unless it complies with the following conditions'. None of the provided candidate activities from sections 3, 42, or 56 relate to the specific act of issuing shares with differential rights under section 43. The candidates cover OPC nomination, private placements, and share transfers, which are unrelated. Therefore, this rule creates a new, distinct compliance obligation not present in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_43_(CD_1",
+    "activity_title": "Company — Comply with Conditions for Issuing Equity Shares with Differential Rights — Before Issuance",
+    "action_type": "shall comply with conditions before issuing equity shares with differential rights",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company limited by shares seeking to issue equity shares with differential rights as to dividend, voting or otherwise.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Decision to issue equity shares with differential rights",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Issuance of equity shares with differential rights",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "43",
+      "88",
+      "110"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with Section 43 (authorising section), Section 110 (for postal ballot procedure for listed companies), and Section 88 (for updating the Register of Members). The company's Articles of Association must also authorize the issue. ENABLES: The legal issuance of equity shares with differential rights.",
+    "urgency_level": "high",
+    "exceptions": [
+      "a company may issue equity shares with differential rights upon expiry of five years from the end of the financial year in which a default was made good, regarding defaults in payment of dividend, repayment of term loans, or statutory dues."
+    ],
+    "obligation_text": "No company limited by shares shall issue equity shares with differential rights as to dividend, voting or otherwise, unless it complies with the following conditions, namely:- (a) the articles of association of the company authorizes the issue of shares with differential rights; (b) the issue of shares is authorized by an ordinary resolution passed at a general meeting of the shareholders: (c) the voting power in respect of shares with differential rights of the company shall not exceed seventy four per cent. of total voting power including voting power in respect of equity shares with differential rights issued at any point of time; (e) the company has not defaulted in filing financial statements and annual returns for three financial years immediately preceding the financial year in which it is decided to issue such shares; (f) the company has no subsisting default in the payment of a declared dividend to its shareholders or repayment of its matured deposits or redemption of its preference shares or debentures that have become due for redemption or payment of interest on such deposits or debentures or payment of dividend; (g) the company has not defaulted in payment of the dividend on preference shares or repayment of any term loan from a public financial institution or State level financial institution or scheduled Bank that has become repayable or interest payable thereon or dues with respect to statutory payments relating to its employees to any authority or default in crediting the amount in Investor Education and Protection Fund to the Central Government;",
+    "plain_language_summary": "Before a company can issue shares with different voting or dividend rights, it must meet several conditions. These include having authorization in its Articles of Association, getting shareholder approval via an ordinary resolution (or postal ballot for listed companies), ensuring the differential voting power does not exceed 74% of the total, and having a clean record for the last three years regarding filing annual returns and financial statements. The company must also not have any current defaults in paying dividends, repaying deposits/loans, or other statutory dues.",
+    "specific_actions": [
+      "1. Verify that the company's Articles of Association authorize the issue of shares with differential rights.",
+      "2. Convene a general meeting and pass an ordinary resolution to authorize the issue. If the company is listed, this must be done via postal ballot.",
+      "3. Ensure the proposed issue will not cause the total voting power of shares with differential rights to exceed 74% of the company's total voting power.",
+      "4. Confirm that the company has not defaulted in filing financial statements and annual returns for the three immediately preceding financial years.",
+      "5. Verify there are no subsisting defaults in payments of declared dividends, matured deposits, redemptions, term loans, or statutory employee dues.",
+      "6. Prepare the explanatory statement for the general meeting notice, including all particulars required by the rule.",
+      "7. After issuance, ensure the Register of Members maintained under section 88 contains all required particulars of the holders of these shares."
+    ],
+    "source": "rules",
+    "source_rule": "4",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "43",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before a company can issue shares with different voting or dividend rights, it must meet several conditions. These include having authorization in its Articles of Association, getting shareholder approval via an ordinary resolution (or postal ballot for listed companies), ensuring the differential voting power does not exceed 74% of the total, and having a clean record for the last three years regarding filing annual returns and financial statements. The company must also not have any current defaults in paying dividends, repaying deposits/loans, or other statutory dues."
+}

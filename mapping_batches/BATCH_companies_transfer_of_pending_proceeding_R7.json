@@ -1,0 +1,71 @@
+{
+  "batch_id": "companies_transfer_of_pending_proceeding_R7",
+  "rule_no": "7",
+  "document": "Companies (Transfer of Pending Proceedings) Rules, 2016",
+  "sections_searched": [
+    "239",
+    "434"
+  ],
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "7",
+    "rule_title": "Transfer of Records",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "Companies (Transfer of Pending Proceedings) Rules, 2016",
+    "authorising_sections": [
+      "434",
+      "239"
+    ],
+    "full_text": "(None) Pursuant to the transfer of cases as per these\nrules the relevant records shall also be transferred by the respective\nHigh Courts to the National Company Law Tribunal Benches having\njurisdiction forthwith over the cases so transferred.",
+    "compliance_signals": [
+      "rules the relevant records shall also be transferred by the respective"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "239_CA_1",
+      "action_type": "shall not be disposed of without the prior permission of the Central Government",
+      "obligated_party": "company",
+      "applicable_to": "The books and papers of a company which has been amalgamated with, or whose shares have been acquired by, another compan",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The books and papers of a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter shall not be disposed of without the prior permission of the Central Government and before granting such perm",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "434_CA_1",
+      "action_type": "may file an appeal to the High Court within sixty days from the date of communication of the decision or order of the Company Law Board to him on any question of law arising out of such order",
+      "obligated_party": "other",
+      "applicable_to": "any person aggrieved by any decision or order of the Company Law Board made before such date",
+      "compliance_type": "one_time",
+      "deadline_text": "within sixty days",
+      "deadline_days": 60,
+      "form_reference": null,
+      "obligation_text": "any person aggrieved by any decision or order of the Company Law Board made before such date may file an appeal to the High Court within sixty days from the date of communication of the decision or order of the Company Law Board to him on any questio",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "434_CA_2",
+      "action_type": "may make a reference to the Tribunal under this Act within one hundred and eighty days from the commencement of this Act in accordance with the provisions of this Act",
+      "obligated_party": "company",
+      "applicable_to": "a company in respect of which such appeal or reference or inquiry stands abated under this clause",
+      "compliance_type": "one_time",
+      "deadline_text": "within one hundred and eighty days",
+      "deadline_days": 180,
+      "form_reference": null,
+      "obligation_text": "Provided that a company in respect of which such appeal or reference or inquiry stands abated under this clause may make a reference to the Tribunal under this Act within one hundred and eighty days from the commencement of this Act in accordance wit",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 798
+}

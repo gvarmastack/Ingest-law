@@ -1,0 +1,60 @@
+```json
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R13",
+  "rule_no": "13",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "160_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 13 directly prescribes the manner in which a company must inform its members about a director's candidature, as required by Section 160(1). The candidate activity 160_CA_1 explicitly states that the company 'shall inform its members of the candidature of a person for the office of director under sub-section (1) in such manner as may be prescribed.' Rule 13 is that prescribed manner, detailing the methods of notice (electronic, written, website, newspaper advertisement). This is a direct and specific operationalization.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": 7,
+        "deadline_text": "at least seven days before the general meeting",
+        "deadline_basis": "before the general meeting",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Serve individual notices on members through electronic mode who have provided their email addresses.",
+          "2. Serve individual notices in writing to all other members.",
+          "3. Place the notice of such candidature or intention on the company's website, if any.",
+          "4. Alternatively, advertise the candidature or intention at least seven days before the meeting in one vernacular newspaper and one English newspaper circulating in the district of the registered office."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "it shall not be necessary for the company to save individual notices upon the members as aforesaid, if the company advertises such candidature or intention, not less than seven days before the meeting at least once in a vernacular newspaper in the principal vernacular language of the district in which the registered office of the company is situated, and circulating in that district, and at least once in English language in an English newspaper circulating in that district."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

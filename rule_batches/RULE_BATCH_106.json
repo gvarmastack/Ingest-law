@@ -1,0 +1,584 @@
+{
+  "BATCH_ID": "RULE_BATCH_106",
+  "BATCH_NO": 106,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Inspection, Investigation and Inquiry) Rules,",
+  "doc_stem": "the-companies-inspection-investigation-and-inquiry-rules-2014-20260317-161423",
+  "authorising_sections": [
+    "211",
+    "214",
+    "210",
+    "217",
+    "469"
+  ],
+  "rule_count": 6,
+  "rules": [
+    {
+      "rule_no": "1",
+      "rule_title": "Short title and commencement",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "These rules may be called the Companies (Inspection, Investigation\nand Inquiry) Rules, 2014."
+        },
+        {
+          "subsection_no": "2",
+          "text": "They shall come into force on the 1st day of April, 2014."
+        }
+      ],
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "skip"
+    },
+    {
+      "rule_no": "2",
+      "rule_title": "Definitions",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "In these rules, unless the context otherwise\nrequires,—",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "‘‘Act’’ means the Companies Act, 2013 (18 of 2013);"
+            },
+            {
+              "clause_no": "b",
+              "text": "‘‘Annexure’’ means the Annexure to these rules;"
+            },
+            {
+              "clause_no": "c",
+              "text": "‘‘Fees’’ means the fees as specified in the Companies\n(Registration offices and fees) Rules, 2014;"
+            },
+            {
+              "clause_no": "d",
+              "text": "“Form’’ or “e form” means a form set forth in Annexure to\n\nthese rules which shall be used for the matter to which it relates;"
+            },
+            {
+              "clause_no": "e",
+              "text": "‘‘Regional Director’’ means the person appointed by the\nCentral Government in the Ministry of Corporate Affairs as a\nRegional Director;"
+            },
+            {
+              "clause_no": "f",
+              "text": "‘‘Section’’ means the section of the Act;"
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "Words and expressions used in these rules but not defined and\ndefined in the Act or in Companies (Specification of definitions details)\nRules, 2014 shall have the meanings respectively assigned to them in\nthe Act and said rules."
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "SET"
+        ],
+        "compliance_signals": [
+          "these rules which shall be used for the matter to which it relates;",
+          "Rules, 2014 shall have the meanings respectively assigned to them in"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "skip"
+    },
+    {
+      "rule_no": "3",
+      "rule_title": "Appointment of persons having expertise in various fields",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The Central Government may appoint persons having expertise in the\nfields of investigations, cyber forensics, financial accounting,\nmanagement accounting, cost accounting and any other fields as may\nbe necessary for the efficient discharge of Serious Fraud Investigation\nOffice (SFIO) functions under the Act."
+        }
+      ],
+      "_candidates": [
+        {
+          "activity_id": "214_CA_1",
+          "activity_title": "Applicant — Provide security for investigation costs — Before inspector appointment",
+          "obligation_text": "Where an investigation is ordered by the Central Government in pursuance of clause (b) of sub-section (1) of section 210, or in pursuance of an order made by the Tribunal under section 213, the Centra",
+          "plain_language_summary": "When an investigation is ordered based on a special resolution or a Tribunal order, the Central Government can require the applicant (the company or o",
+          "specific_actions": [
+            "1. If applying for an investigation, be prepared for a request from the Central Government to provide a security deposit.",
+            "2. Provide the requested security, up to a maximum of ₹25,000, to the Central Government.",
+            "3. If the investigation results in a prosecution, apply for a refund of the security deposit."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "214",
+          "_broken": false
+        },
+        {
+          "activity_id": "210_CA_1",
+          "activity_title": "Central Government — Order investigation on court/tribunal order — On receipt of order",
+          "obligation_text": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated, the Central Government shall order an investigation into the af",
+          "plain_language_summary": "If a court or the National Company Law Tribunal (NCLT) passes an order stating that a company's affairs should be investigated, the Central Government",
+          "specific_actions": [
+            "1. Monitor all court and Tribunal proceedings for any orders directing an investigation into the company's affairs.",
+            "2. Upon receipt of such an order, anticipate the Central Government will appoint inspectors.",
+            "3. Prepare to cooperate fully with the government-ordered investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "210",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_1",
+          "activity_title": "Company Officers & Employees — Preserve and Produce Books and Papers to Inspector — During Investigation",
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions cont",
+          "plain_language_summary": "When a company is under investigation, it is the duty of all its current and former officers, employees, and agents to preserve and produce all compan",
+          "specific_actions": [
+            "1. Identify all books and papers related to the company under investigation that are in your custody or control.",
+            "2. Ensure all such documents are preserved and not destroyed or altered.",
+            "3. Produce the documents to the inspector or their authorized representative upon request."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_2",
+          "activity_title": "Company Officers & Employees — Provide Assistance to Inspector — During Investigation",
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions cont",
+          "plain_language_summary": "During a company investigation, all current and former officers, employees, and agents are legally bound to provide the inspector with all reasonable ",
+          "specific_actions": [
+            "1. Respond to the inspector's queries truthfully and completely.",
+            "2. Provide explanations for any documents or transactions as requested.",
+            "3. Cooperate with any examination or request made by the inspector as part of the investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_3",
+          "activity_title": "Director/Officer — Vacate Office on Conviction — Immediately",
+          "obligation_text": "If a director or an officer of the company has been convicted of an offence under this section, the director or the officer shall, on and from the date on which he is so convicted, be deemed to have v",
+          "plain_language_summary": "If a director or officer is convicted for disobeying an inspector's direction under this section, they must immediately vacate their office on the dat",
+          "specific_actions": [
+            "1. Upon conviction under this section, immediately cease to act as a director or officer.",
+            "2. Formally record the vacation of office in the company's records.",
+            "3. Acknowledge the resulting disqualification from holding any office in any other company."
+          ],
+          "obligated_party": "director",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "203_CA_1",
+        "203_CA_2",
+        "203_CA_3",
+        "203_CA_4",
+        "202_CA_1",
+        "202_CA_2",
+        "206_CA_1",
+        "206_CA_2",
+        "206_CA_3",
+        "206_CA_4",
+        "209_CA_1"
+      ],
+      "_sections_used": [
+        "211",
+        "214",
+        "210",
+        "217"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "4",
+      "rule_title": "Terms and Condition of service",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The terms and conditions of\nservice of Director, experts and other officers and employees of the\nSerious Fraud Investigation Office under sub-section (5) of Section 211\nshall be as unders—",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "the terms and conditions of appointment of Director shall be\ngoverned by the deputation rules under the Central Staffing\nScheme of Government of India;"
+            },
+            {
+              "clause_no": "b",
+              "text": "the terms and conditions of service of experts from the Central\nGovernment or the State Government or Union territory\nGovernment, Public Sector Undertaking, Autonomous Bodies and\nsuch other organizations shall be as per the recruitment rules\nwhich may be duly notified by the Central Government under\narticle 309 of the Constitution of India;"
+            },
+            {
+              "clause_no": "c",
+              "text": "the terms and conditions of service of other officers and\nemployees from the Central Government or the State Government\nor Union Territory Government, Public Sector Undertaking,\nAutonomous Bodies and such other organizations shall be as per\nthe recruitment rules which may be duly notified by the Central\nGovernment under article 309 of the Constitution of India;"
+            },
+            {
+              "clause_no": "d",
+              "text": "the Central Government may appoint experts or consultants or\nother professionals or professional firms on contractual basis as\nper the Scheme of engagement of experts or consultants which\nmay be duly approved by the Central Government."
+            }
+          ]
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "(a) the terms and conditions of appointment of Director shall be",
+          "such other organizations shall be as per the recruitment rules",
+          "Autonomous Bodies and such other organizations shall be as per"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "214_CA_1",
+          "activity_title": "Applicant — Provide security for investigation costs — Before inspector appointment",
+          "obligation_text": "Where an investigation is ordered by the Central Government in pursuance of clause (b) of sub-section (1) of section 210, or in pursuance of an order made by the Tribunal under section 213, the Centra",
+          "plain_language_summary": "When an investigation is ordered based on a special resolution or a Tribunal order, the Central Government can require the applicant (the company or o",
+          "specific_actions": [
+            "1. If applying for an investigation, be prepared for a request from the Central Government to provide a security deposit.",
+            "2. Provide the requested security, up to a maximum of ₹25,000, to the Central Government.",
+            "3. If the investigation results in a prosecution, apply for a refund of the security deposit."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "214",
+          "_broken": false
+        },
+        {
+          "activity_id": "210_CA_1",
+          "activity_title": "Central Government — Order investigation on court/tribunal order — On receipt of order",
+          "obligation_text": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated, the Central Government shall order an investigation into the af",
+          "plain_language_summary": "If a court or the National Company Law Tribunal (NCLT) passes an order stating that a company's affairs should be investigated, the Central Government",
+          "specific_actions": [
+            "1. Monitor all court and Tribunal proceedings for any orders directing an investigation into the company's affairs.",
+            "2. Upon receipt of such an order, anticipate the Central Government will appoint inspectors.",
+            "3. Prepare to cooperate fully with the government-ordered investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "210",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_1",
+          "activity_title": "Company Officers & Employees — Preserve and Produce Books and Papers to Inspector — During Investigation",
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions cont",
+          "plain_language_summary": "When a company is under investigation, it is the duty of all its current and former officers, employees, and agents to preserve and produce all compan",
+          "specific_actions": [
+            "1. Identify all books and papers related to the company under investigation that are in your custody or control.",
+            "2. Ensure all such documents are preserved and not destroyed or altered.",
+            "3. Produce the documents to the inspector or their authorized representative upon request."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_2",
+          "activity_title": "Company Officers & Employees — Provide Assistance to Inspector — During Investigation",
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions cont",
+          "plain_language_summary": "During a company investigation, all current and former officers, employees, and agents are legally bound to provide the inspector with all reasonable ",
+          "specific_actions": [
+            "1. Respond to the inspector's queries truthfully and completely.",
+            "2. Provide explanations for any documents or transactions as requested.",
+            "3. Cooperate with any examination or request made by the inspector as part of the investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_3",
+          "activity_title": "Director/Officer — Vacate Office on Conviction — Immediately",
+          "obligation_text": "If a director or an officer of the company has been convicted of an offence under this section, the director or the officer shall, on and from the date on which he is so convicted, be deemed to have v",
+          "plain_language_summary": "If a director or officer is convicted for disobeying an inspector's direction under this section, they must immediately vacate their office on the dat",
+          "specific_actions": [
+            "1. Upon conviction under this section, immediately cease to act as a director or officer.",
+            "2. Formally record the vacation of office in the company's records.",
+            "3. Acknowledge the resulting disqualification from holding any office in any other company."
+          ],
+          "obligated_party": "director",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "203_CA_1",
+        "203_CA_2",
+        "203_CA_3",
+        "203_CA_4",
+        "202_CA_1",
+        "202_CA_2",
+        "206_CA_1",
+        "206_CA_2",
+        "206_CA_3",
+        "206_CA_4",
+        "209_CA_1"
+      ],
+      "_sections_used": [
+        "211",
+        "214",
+        "210",
+        "217"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "5",
+      "rule_title": "Security",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The Central Government may before appointing an inspector under\nsub-section (3) of Section 210, require the applicant to give a security\nnot exceeding twenty-five thousand rupees for payment of the costs\nand expenses of investigation as per the criteria given below—\nS. No Turnover as per Amount\nprevious year of\nbalance sheet (Rs.) security\n(Rs.)\n1 Turnover up to Rs. 50 Rs. 10,000\ncrore\n2 Turnover more than Rs. 15,000\nRs. 50 crore and up to\n200 crore\n3 Turnover more than Rs. 25,000\nRs. 200 crore"
+        },
+        {
+          "subsection_no": "2",
+          "text": "The security shall be refunded to the applicant if the investigation\nresults in prosecution."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "210"
+        ],
+        "compliance_signals": [
+          "(2) The security shall be refunded to the applicant if the investigation"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "210_CA_1",
+          "activity_title": "Central Government — Order investigation on court/tribunal order — On receipt of order",
+          "obligation_text": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated, the Central Government shall order an investigation into the af",
+          "plain_language_summary": "If a court or the National Company Law Tribunal (NCLT) passes an order stating that a company's affairs should be investigated, the Central Government",
+          "specific_actions": [
+            "1. Monitor all court and Tribunal proceedings for any orders directing an investigation into the company's affairs.",
+            "2. Upon receipt of such an order, anticipate the Central Government will appoint inspectors.",
+            "3. Prepare to cooperate fully with the government-ordered investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "210",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "202_CA_1",
+        "202_CA_2",
+        "214_CA_1",
+        "203_CA_1",
+        "203_CA_2",
+        "203_CA_3",
+        "203_CA_4",
+        "209_CA_1"
+      ],
+      "_sections_used": [
+        "210"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "6",
+      "rule_title": "Letter of Request, as per Section 217",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The letter of request shall\nbe transmitted in such manner as specified by the Ministry of\nCorporate Affairs.\n\n[F. No. 01/12/2013 (Part-I) CL-V]\nRENUKA KUMAR, Jt. Secy.\nAccess complete Bare Act here. To research Section and sub-section\nwise judgments, visit here.\nJoin WhatsApp Channel\nSubscribe now\nJoin WhatsApp Channel\nSubscribe Now\nCorporate Plan\nDashboard/OnePage\nCase Laws Portal\nBare Acts/Legal Contents\nIBC Commentary\nArbitration Portal\nCase Citation\n\nWeekly Bulletins\nArticles\ne-Journals\nAnnual Case Digest\nTestimonials\nFollow for daily updates:\nFacebook\nLinkedIn\nTelegram\nX\nWhatsApp\nYouTube\nDownload Mobile App\nSubscribe Daily Email Newsletter\nReferences:\n1. No amendment[↩]"
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "The letter of request shall"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "214_CA_1",
+          "activity_title": "Applicant — Provide security for investigation costs — Before inspector appointment",
+          "obligation_text": "Where an investigation is ordered by the Central Government in pursuance of clause (b) of sub-section (1) of section 210, or in pursuance of an order made by the Tribunal under section 213, the Centra",
+          "plain_language_summary": "When an investigation is ordered based on a special resolution or a Tribunal order, the Central Government can require the applicant (the company or o",
+          "specific_actions": [
+            "1. If applying for an investigation, be prepared for a request from the Central Government to provide a security deposit.",
+            "2. Provide the requested security, up to a maximum of ₹25,000, to the Central Government.",
+            "3. If the investigation results in a prosecution, apply for a refund of the security deposit."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "214",
+          "_broken": false
+        },
+        {
+          "activity_id": "210_CA_1",
+          "activity_title": "Central Government — Order investigation on court/tribunal order — On receipt of order",
+          "obligation_text": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated, the Central Government shall order an investigation into the af",
+          "plain_language_summary": "If a court or the National Company Law Tribunal (NCLT) passes an order stating that a company's affairs should be investigated, the Central Government",
+          "specific_actions": [
+            "1. Monitor all court and Tribunal proceedings for any orders directing an investigation into the company's affairs.",
+            "2. Upon receipt of such an order, anticipate the Central Government will appoint inspectors.",
+            "3. Prepare to cooperate fully with the government-ordered investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "210",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_1",
+          "activity_title": "Company Officers & Employees — Preserve and Produce Books and Papers to Inspector — During Investigation",
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions cont",
+          "plain_language_summary": "When a company is under investigation, it is the duty of all its current and former officers, employees, and agents to preserve and produce all compan",
+          "specific_actions": [
+            "1. Identify all books and papers related to the company under investigation that are in your custody or control.",
+            "2. Ensure all such documents are preserved and not destroyed or altered.",
+            "3. Produce the documents to the inspector or their authorized representative upon request."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_2",
+          "activity_title": "Company Officers & Employees — Provide Assistance to Inspector — During Investigation",
+          "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions cont",
+          "plain_language_summary": "During a company investigation, all current and former officers, employees, and agents are legally bound to provide the inspector with all reasonable ",
+          "specific_actions": [
+            "1. Respond to the inspector's queries truthfully and completely.",
+            "2. Provide explanations for any documents or transactions as requested.",
+            "3. Cooperate with any examination or request made by the inspector as part of the investigation."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        },
+        {
+          "activity_id": "217_CA_3",
+          "activity_title": "Director/Officer — Vacate Office on Conviction — Immediately",
+          "obligation_text": "If a director or an officer of the company has been convicted of an offence under this section, the director or the officer shall, on and from the date on which he is so convicted, be deemed to have v",
+          "plain_language_summary": "If a director or officer is convicted for disobeying an inspector's direction under this section, they must immediately vacate their office on the dat",
+          "specific_actions": [
+            "1. Upon conviction under this section, immediately cease to act as a director or officer.",
+            "2. Formally record the vacation of office in the company's records.",
+            "3. Acknowledge the resulting disqualification from holding any office in any other company."
+          ],
+          "obligated_party": "director",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "217",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "203_CA_1",
+        "203_CA_2",
+        "203_CA_3",
+        "203_CA_4",
+        "202_CA_1",
+        "202_CA_2",
+        "206_CA_1",
+        "206_CA_2",
+        "206_CA_3",
+        "206_CA_4",
+        "209_CA_1"
+      ],
+      "_sections_used": [
+        "211",
+        "214",
+        "210",
+        "217"
+      ],
+      "_pool_source": "doc_refs"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "batch_id": "the_companies_accounts_rules_2014_202603_R9",
+  "rule_no": "9",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "128_CA_1",
+    "128_CA_2",
+    "128_CA_3",
+    "128_CA_4",
+    "128_CA_5",
+    "129_CA_1",
+    "129_CA_2",
+    "129_CA_3",
+    "129_CA_4",
+    "134_CA_1",
+    "134_CA_2",
+    "134_CA_3",
+    "134_CA_4",
+    "134_CA_5",
+    "134_CA_6"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_134_(R2_2",
+    "activity_title": "Company — Disclose CSR Policy contents in Board's Report and on website — As per CSR Rules annexure",
+    "action_type": "shall disclose contents of Corporate Social Responsibility Policy in the Board’s report and on the company’s website",
+    "compliance_type": "periodic",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to have a Corporate Social Responsibility Policy",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "periodic",
+    "schedule_anchor": "Along with Board's Report",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Preparation and finalisation of the annual Board's Report.",
+    "event_type": "scheduled",
+    "depends_on_rules": [
+      "companies_corporate_social_responsibility_policy_rules_2014"
+    ],
+    "depends_on_act_sections": [
+      "134",
+      "135"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A Corporate Social Responsibility Policy must be in place as per Section 135 and the CSR Rules. The Board's Report must be prepared under Section 134. ENABLES: Fulfills the disclosure requirement associated with the Board's Report.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The disclosure of contents of Corporate Social Responsibility Policy in the Board’s report and on the company’s website, if any, shall be as per annexure attached to the Companies (Corporate Social Responsibility Policy) Rules, 2014.",
+    "plain_language_summary": "The company must disclose the contents of its CSR Policy in its annual Board's Report and, if it has one, on its website. The format and content of this disclosure must follow the annexure provided in the separate CSR Policy Rules of 2014.",
+    "specific_actions": [
+      "1. Identify the required disclosure format from the annexure of the Companies (Corporate Social Responsibility Policy) Rules, 2014.",
+      "2. Incorporate the CSR Policy contents as per the prescribed annexure into the draft Board's Report.",
+      "3. Publish the same CSR Policy disclosure on the company's website, if a website is maintained.",
+      "4. Ensure the final Board's Report, including the CSR disclosure, is approved and circulated."
+    ],
+    "source": "rules",
+    "source_rule": "9",
+    "source_document": "The Companies (Accounts) Rules, 2014",
+    "authorising_section": "134",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The company must disclose the contents of its CSR Policy in its annual Board's Report and, if it has one, on its website. The format and content of this disclosure must follow the annexure provided in the separate CSR Policy Rules of 2014."
+}

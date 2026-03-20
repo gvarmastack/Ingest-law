@@ -1,0 +1,225 @@
+{
+  "batch_id": "BATCH_026_B",
+  "batch_no": "26.2",
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "136",
+      "compliance_activities": [
+        {
+          "activity_id": "136_CA_1",
+          "activity_title": "Company — Send Financial Statements to Members & Trustees — At least 21 days before General Meeting",
+          "action_type": "shall be sent to every member of the company, to every trustee for the debenture-holder of any debentures issued by the company, and to all persons other than such member or trustee, being the person so entitled, not less than twenty-one days before the date of the meeting",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": "not less than twenty-one days before the date of the meeting",
+          "deadline_days": 21,
+          "frequency": "yearly",
+          "schedule_anchor": "date of the general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "which are to be laid before a company in its general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1",
+            "143_CA_1"
+          ],
+          "enables": [
+            "96_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that in the case of a listed company, the provisions of this sub-section shall be deemed to be complied with, if the copies of the documents are made available for inspection at its registered office during working hours for a period of twenty-one days before the date of the meeting and a statement containing the salient features of such documents in the prescribed form or copies of the documents, as the company may deem fit, is sent to every member of the company and to every trustee for the holders of any debentures issued by the company not less than twenty-one days before the date of the meeting unless the shareholders ask for full financial statements:",
+            "Provided further that the Central Government may prescribe the manner of circulation of financial statements of companies having such net worth and turnover as may be prescribed:"
+          ],
+          "obligation_text": "a copy of the financial statements, including consolidated financial statements, if any, auditor‘s report and every other document required by law to be annexed or attached to the financial statements, which are to be laid before a company in its general meeting, shall be sent to every member of the company, to every trustee for the debenture-holder of any debentures issued by the company, and to all persons other than such member or trustee, being the person so entitled, not less than twenty-one days before the date of the meeting:",
+          "plain_language_summary": "A company must send a copy of its financial statements, auditor's report, and all related documents to every member, debenture trustee, and other entitled persons. This must be done at least 21 days before the general meeting where these documents will be presented. Failure to comply results in penalties for the company and its officers.",
+          "specific_actions": [
+            "1. Finalise the financial statements, consolidated financial statements (if any), and the auditor's report.",
+            "2. Identify all members, debenture trustees, and other persons entitled to receive the notice of the general meeting.",
+            "3. Dispatch the complete set of documents to all identified persons ensuring it is sent no later than 21 days before the scheduled meeting date.",
+            "4. Retain proof of dispatch for compliance records."
+          ],
+          "dependency_explanation": "REQUIRES: The financial statements must be approved by the Board (Sec 134) and the auditor's report must be ready (Sec 143). ENABLES: This action is a legal prerequisite for holding the Annual General Meeting (Sec 96), as it constitutes part of the meeting's notice."
+        },
+        {
+          "activity_id": "136_CA_2",
+          "activity_title": "Listed Company — Place Financial Statements on Website — Ongoing",
+          "action_type": "shall also place its financial statements including consolidated financial statements, if any, and all other documents required to be attached thereto, on its website, which is maintained by or on behalf of the company",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a listed company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided also that a listed company shall also place its financial statements including consolidated financial statements, if any, and all other documents required to be attached thereto, on its website, which is maintained by or on behalf of the company:",
+          "plain_language_summary": "A listed company is required to publish its financial statements, including any consolidated statements and all attachments, on its official website. This is an additional requirement for listed companies to ensure wider accessibility of financial information.",
+          "specific_actions": [
+            "1. After the Board approves the financial statements, prepare the documents for web publication.",
+            "2. Upload the financial statements and all annexures to the company's website.",
+            "3. Ensure the documents remain accessible on the website as per regulatory requirements."
+          ],
+          "dependency_explanation": "REQUIRES: The financial statements must be approved by the Board (Sec 134) before they can be published. ENABLES: This provides public access to the company's financial position."
+        },
+        {
+          "activity_id": "136_CA_3",
+          "activity_title": "Company with Subsidiaries — Place Subsidiary Accounts on Website — Ongoing",
+          "action_type": "place separate audited accounts in respect of each of its subsidiary on its website, if any;",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "every company having a subsidiary or subsidiaries",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "general meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "place separate audited accounts in respect of each of its subsidiary on its website, if any;",
+          "plain_language_summary": "Any company that has subsidiaries must post the separate audited financial statements for each of those subsidiaries on its own website, if it has one. This ensures transparency regarding the performance of each individual subsidiary.",
+          "specific_actions": [
+            "1. Obtain the final audited accounts for each subsidiary company.",
+            "2. Upload the separate accounts for each subsidiary to the parent company's website.",
+            "3. Ensure the documents are clearly labelled and accessible."
+          ],
+          "dependency_explanation": "REQUIRES: The audit of each subsidiary's accounts must be complete. ENABLES: Fulfills a transparency requirement for shareholders of the parent company."
+        },
+        {
+          "activity_id": "136_CA_4",
+          "activity_title": "Company with Subsidiaries — Provide Subsidiary Accounts on Request — Event-based",
+          "action_type": "provide a copy of separate audited financial statements in respect of each of its subsidiary, to any shareholder of the company who asks for it.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "every company having a subsidiary or subsidiaries",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "who asks for it",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "provide a copy of separate audited financial statements in respect of each of its subsidiary, to any shareholder of the company who asks for it.",
+          "plain_language_summary": "If a shareholder of a parent company requests a copy of the separate audited financial statements of any of its subsidiaries, the parent company must provide it. This obligation is triggered by a shareholder's request.",
+          "specific_actions": [
+            "1. Establish a process for receiving and verifying shareholder requests for subsidiary accounts.",
+            "2. Upon receiving a valid request, retrieve the requested subsidiary's audited financial statements.",
+            "3. Provide a copy of the statements to the shareholder in a timely manner."
+          ],
+          "dependency_explanation": "REQUIRES: A shareholder must make a specific request. ENABLES: Provides shareholders with detailed financial information about the company's subsidiaries."
+        },
+        {
+          "activity_id": "136_CA_5",
+          "activity_title": "Company — Allow Inspection of Financial Documents — During Business Hours",
+          "action_type": "shall allow every member or trustee of the holder of any debentures issued by the company to inspect the documents stated under sub-section (1) at its registered office during business hours.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "during business hours",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A company shall allow every member or trustee of the holder of any debentures issued by the company to inspect the documents stated under sub-section (1) at its registered office during business hours.",
+          "plain_language_summary": "A company must permit any member or debenture trustee to inspect the financial statements and related documents at its registered office during normal business hours. This provides a physical access right in addition to receiving copies.",
+          "specific_actions": [
+            "1. Ensure the complete set of financial documents is available at the registered office.",
+            "2. Accommodate requests from members or debenture trustees for inspection during business hours.",
+            "3. Maintain a log of such inspections if required by internal policy."
+          ],
+          "dependency_explanation": "REQUIRES: The financial documents must be finalized. ENABLES: Fulfills the statutory right of inspection for members and debenture trustees."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 5,
+          "activity_id": "136_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "136_SE_1",
+          "event_name": "Preparation for General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Date of the General Meeting",
+          "recurrence_rule": "Every financial year, at least 21 days before the meeting",
+          "trigger_phrase": "which are to be laid before a company in its general meeting",
+          "linked_activity_id": "136_CA_1"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "136_UE_1",
+          "trigger": "Shareholder requests copy of subsidiary accounts",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "who asks for it",
+          "linked_activity_id": "136_CA_4",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "136_PEN_1",
+          "related_activity_id": "136_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 25000,
+          "fine_max_inr": 25000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the provisions of this section, the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees.",
+          "penalty_summary": "The company is liable for a penalty of ₹25,000 for non-compliance with this section."
+        },
+        {
+          "penalty_id": "136_PEN_2",
+          "related_activity_id": "136_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 5000,
+          "fine_max_inr": 5000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the provisions of this section, the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees.",
+          "penalty_summary": "Every officer in default is liable for a penalty of ₹5,000 for non-compliance with this section."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

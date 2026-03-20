@@ -1,0 +1,56 @@
+{
+  "batch_id": "the_companies_corporate_social_responsib_R3",
+  "rule_no": "3",
+  "document": "The Companies (Corporate Social Responsibility Policy) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "135_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 3(1) directly references and expands upon the applicability criteria defined in Section 135(1) of the Act, which is the basis for candidate activity 135_CA_1 ('shall constitute a Corporate Social Responsibility Committee'). The rule clarifies that every company meeting the Section 135(1) criteria, including its holding, subsidiary, and specified foreign companies, must comply with Section 135 and its associated rules. This rule operationalises the very first step in CSR compliance: identifying which companies are obligated and confirming they must form a CSR committee.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Every company including its holding or subsidiary, and a foreign company defined under clause (42) of section 2 of the Act having its branch office or project office in India, which fulfills the criteria specified in sub-section (1) of section 135 of the Act.",
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 2",
+          "section 135",
+          "section 198",
+          "section 381"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "8_CA_1",
+    "8_CA_2",
+    "8_CA_3",
+    "10_CA_1",
+    "135_CA_2",
+    "135_CA_3",
+    "135_CA_4",
+    "135_CA_5",
+    "135_CA_6",
+    "135_CA_7",
+    "135_CA_8",
+    "198_CA_1",
+    "381_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

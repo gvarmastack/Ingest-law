@@ -1,0 +1,481 @@
+```json
+{
+  "batch_id": "BATCH_021",
+  "batch_no": 21,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "103",
+      "compliance_activities": [
+        {
+          "activity_id": "103_CA_1",
+          "activity_title": "Company — Ensure Quorum at General Meetings — At every meeting",
+          "action_type": "shall be the quorum for a meeting of the company",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a public company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "General Meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "meeting of the company",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Unless the articles of the company provide for a larger number,— (a) in case of a public company,— (i) five members personally present if the number of members as on the date of meeting is not more than one thousand; (ii) fifteen members personally present if the number of members as on the date of meeting is more than one thousand but up to five thousand; (iii) thirty members personally present if the number of members as on the date of the meeting exceeds five thousand; (b) in the case of a private company, two members personally present, shall be the quorum for a meeting of the company.",
+          "plain_language_summary": "A company must ensure a minimum number of members are present for a general meeting to be valid. For a public company, this quorum is 5, 15, or 30 members depending on the total number of members. For a private company, the quorum is two members personally present. The company's articles can specify a higher number, but not a lower one.",
+          "specific_actions": [
+            "1. Determine the total number of members as on the date of the meeting.",
+            "2. Based on the number of members, confirm the required quorum (5, 15, or 30 for public companies; 2 for private companies).",
+            "3. Verify the number of members personally present at the start of the meeting to ensure the quorum is met.",
+            "4. If quorum is not met within 30 minutes, adjourn the meeting as per the Act."
+          ],
+          "dependency_explanation": "REQUIRES: A general meeting must be called. ENABLES: The valid transaction of business at the general meeting."
+        },
+        {
+          "activity_id": "103_CA_2",
+          "activity_title": "Company — Give Notice of Adjourned Meeting — Within 3 days of adjournment",
+          "action_type": "shall give not less than three days notice to the members either individually or by publishing an advertisement in the newspapers (one in English and one in vernacular language) which is in circulation at the place where the registered office of the company is situated",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "not less than three days",
+          "deadline_days": 3,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "in case of an adjourned meeting or of a change of day, time or place of meeting",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that in case of an adjourned meeting or of a change of day, time or place of meeting under clause (a), the company shall give not less than three days notice to the members either individually or by publishing an advertisement in the newspapers (one in English and one in vernacular language) which is in circulation at the place where the registered office of the company is situated.",
+          "plain_language_summary": "If a company meeting is adjourned because of a lack of quorum, or if the Board changes the date, time, or place of the adjourned meeting, the company must provide at least three days' notice to its members. This notice can be given individually or through a newspaper advertisement.",
+          "specific_actions": [
+            "1. If a meeting is adjourned, determine the new date, time, and place.",
+            "2. Prepare a notice containing the details of the adjourned meeting.",
+            "3. Send the notice to all members individually at least three days before the new meeting date.",
+            "4. Alternatively, publish the notice in one English and one vernacular newspaper circulating where the registered office is located."
+          ],
+          "dependency_explanation": "REQUIRES: A general meeting must be adjourned due to lack of quorum. ENABLES: The valid convening of the adjourned meeting."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "103_SE_1",
+          "event_name": "General Meeting Held",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Date of General Meeting",
+          "recurrence_rule": "As per meeting schedule",
+          "trigger_phrase": "meeting of the company",
+          "linked_activity_id": "103_CA_1"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "103_UE_1",
+          "trigger": "Meeting adjourned for lack of quorum",
+          "category": "Board Meeting",
+          "urgency_level": "medium",
+          "trigger_phrase": "in case of an adjourned meeting or of a change of day, time or place of meeting",
+          "linked_activity_id": "103_CA_2",
+          "response_window": "not less than three days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "105",
+      "compliance_activities": [
+        {
+          "activity_id": "105_CA_1",
+          "activity_title": "Company — Include Statement on Proxy Rights in Meeting Notice — For every meeting",
+          "action_type": "shall appear with reasonable prominence a statement that a member entitled to attend and vote is entitled to appoint a proxy, or, where that is allowed, one or more proxies, to attend and vote instead of himself, and that a proxy need not be a member",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "every notice calling a meeting of a company which has a share capital, or the articles of which provide for voting by proxy at the meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "Notice of General Meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "calling a meeting of a company",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "In every notice calling a meeting of a company which has a share capital, or the articles of which provide for voting by proxy at the meeting, there shall appear with reasonable prominence a statement that a member entitled to attend and vote is entitled to appoint a proxy, or, where that is allowed, one or more proxies, to attend and vote instead of himself, and that a proxy need not be a member.",
+          "plain_language_summary": "For any company with share capital or whose articles allow proxy voting, the notice for every general meeting must prominently state that a member can appoint a proxy to attend and vote on their behalf. The notice must also clarify that the appointed proxy does not need to be a member of the company. Failure to do so can result in a fine for every officer in default.",
+          "specific_actions": [
+            "1. When drafting the notice for a general meeting, verify if the company has share capital or if its articles permit proxy voting.",
+            "2. Insert a clear and prominent statement outlining the member's right to appoint a proxy.",
+            "3. Ensure the statement specifies that the proxy can attend and vote, and that the proxy is not required to be a member.",
+            "4. Review the final meeting notice before dispatch to confirm the inclusion and prominence of this statement."
+          ],
+          "dependency_explanation": "REQUIRES: A general meeting must be called. ENABLES: Members to exercise their right to appoint a proxy."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "105_SE_1",
+          "event_name": "Notice for General Meeting Issued",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Date of notice issuance",
+          "recurrence_rule": "For every general meeting",
+          "trigger_phrase": "In every notice calling a meeting of a company",
+          "linked_activity_id": "105_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "105_PEN_1",
+          "related_activity_id": "105_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": 5000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If default is made in complying with sub-section (2), every officer of the company who is in default shall be punishable with fine which may extend to five thousand rupees.",
+          "penalty_summary": "Every officer in default is liable for a fine up to ₹5,000 for failing to include the proxy statement in the meeting notice."
+        },
+        {
+          "penalty_id": "105_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": true,
+          "penalty_text": "If for the purpose of any meeting of a company, invitations to appoint as proxy a person or one of a number of persons specified in the invitations are issued at the company‘s expense to any member entitled to have a notice of the meeting sent to him and to vote thereat by proxy, every officer of the company who knowingly issues the invitations as aforesaid or wilfully authorises or permits their issue shall be punishable with fine which may extend to one lakh rupees:",
+          "penalty_summary": "Any officer who knowingly issues invitations to appoint a specific proxy at the company's expense is liable for a fine up to ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "106",
+      "compliance_activities": [
+        {
+          "activity_id": "106_CA_1",
+          "activity_title": "Company — Prohibit members from voting only on specific grounds — Ongoing",
+          "action_type": "shall not, except on the grounds specified in sub-section (1), prohibit any member from exercising his voting right on any other ground",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A company shall not, except on the grounds specified in sub-section (1), prohibit any member from exercising his voting right on any other ground.",
+          "plain_language_summary": "A company is prohibited from restricting a member's voting rights for any reason other than those explicitly mentioned in sub-section (1). The only permitted grounds for restriction are non-payment of calls or other dues on shares, or if the company has exercised a lien on the shares.",
+          "specific_actions": [
+            "1. Ensure the company's articles of association do not contain any provisions that restrict voting rights on grounds other than unpaid calls or liens.",
+            "2. When conducting a general meeting, allow all members to vote unless their rights are validly restricted under sub-section (1).",
+            "3. Do not prevent a member from voting due to personal disputes or any other reason not specified in the Act."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "107",
+      "compliance_activities": [
+        {
+          "activity_id": "107_CA_1",
+          "activity_title": "Chairman — Decide resolutions by show of hands — At every general meeting",
+          "action_type": "shall, unless a poll is demanded under section 109 or the voting is carried out electronically, be decided on a show of hands",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "a resolution put to the vote of the meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "General Meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": "At any general meeting",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "At any general meeting, a resolution put to the vote of the meeting shall, unless a poll is demanded under section 109 or the voting is carried out electronically, be decided on a show of hands.",
+          "plain_language_summary": "At any general meeting, the default method for deciding on a resolution is by a show of hands. This method must be used unless a formal poll is demanded by members or if the voting is conducted electronically.",
+          "specific_actions": [
+            "1. The Chairman puts the resolution to a vote at the general meeting.",
+            "2. The Chairman first asks members in favor of the resolution to raise their hands, and then those against.",
+            "3. The Chairman declares the result based on the visual count of hands.",
+            "4. This process is followed unless a valid demand for a poll is made under Section 109 or e-voting is used."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution must be put to vote at a general meeting. ENABLES: A decision on the resolution. This can be superseded by a demand for a poll (109_CA_1) or e-voting."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "107_SE_1",
+          "event_name": "Resolution put to vote at General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Date of General Meeting",
+          "recurrence_rule": "At every general meeting",
+          "trigger_phrase": "At any general meeting, a resolution put to the vote of the meeting",
+          "linked_activity_id": "107_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "109",
+      "compliance_activities": [
+        {
+          "activity_id": "109_CA_1",
+          "activity_title": "Chairman — Order a poll on demand — At general meeting",
+          "action_type": "shall be ordered to be taken by him on a demand made in that behalf",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the Chairman of the meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "on a demand made in that behalf",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Before or on the declaration of the result of the voting on any resolution on show of hands, a poll may be ordered to be taken by the Chairman of the meeting on his own motion, and shall be ordered to be taken by him on a demand made in that behalf,—",
+          "plain_language_summary": "The Chairman of a meeting must order a poll if a demand is made by a specified number of members. This demand can be made before or at the time the result of a vote by show of hands is declared. The Chairman can also order a poll on his own initiative.",
+          "specific_actions": [
+            "1. Receive a demand for a poll from members meeting the required threshold (e.g., holding 1/10th of voting power or shares worth at least ₹5 lakh).",
+            "2. Verify that the demand is valid as per the criteria in Section 109(1).",
+            "3. Order the poll to be taken.",
+            "4. If the poll is for adjournment or appointing a Chairman, it must be taken immediately."
+          ],
+          "dependency_explanation": "REQUIRES: A resolution is voted upon by show of hands, and a valid demand for a poll is made. ENABLES: A more formal voting process where votes are counted based on shareholding."
+        },
+        {
+          "activity_id": "109_CA_2",
+          "activity_title": "Chairman — Take poll for adjournment or Chairman appointment — Forthwith",
+          "action_type": "shall be taken forthwith",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "A poll demanded for adjournment of the meeting or appointment of Chairman of the meeting",
+          "deadline_text": "forthwith",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "A poll demanded for adjournment of the meeting or appointment of Chairman of the meeting",
+          "event_type": "unscheduled",
+          "depends_on": ["109_CA_1"],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A poll demanded for adjournment of the meeting or appointment of Chairman of the meeting shall be taken forthwith.",
+          "plain_language_summary": "If a poll is demanded on the matter of adjourning the meeting or appointing a Chairman for the meeting, the poll must be conducted immediately without any delay.",
+          "specific_actions": [
+            "1. Upon a valid demand for a poll regarding adjournment or Chairman appointment, immediately stop other business.",
+            "2. Conduct the poll process without delay.",
+            "3. Announce the result of the poll and proceed accordingly."
+          ],
+          "dependency_explanation": "REQUIRES: A valid poll must be demanded for the specific purpose of adjournment or appointment of a Chairman (109_CA_1). ENABLES: An immediate decision on a procedural matter critical to the meeting's continuation."
+        },
+        {
+          "activity_id": "109_CA_3",
+          "activity_title": "Chairman — Appoint Scrutinizers for Poll — When a poll is to be taken",
+          "action_type": "shall appoint such number of persons, as he deems necessary, to scrutinise the poll process and votes given on the poll and to report thereon to him in the manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the Chairman of the meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where a poll is to be taken",
+          "event_type": "unscheduled",
+          "depends_on": ["109_CA_1"],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a poll is to be taken, the Chairman of the meeting shall appoint such number of persons, as he deems necessary, to scrutinise the poll process and votes given on the poll and to report thereon to him in the manner as may be prescribed.",
+          "plain_language_summary": "Whenever a poll is conducted, the Chairman of the meeting is required to appoint one or more persons as scrutinizers. The role of the scrutinizers is to oversee the polling process, count the votes, and report the results back to the Chairman in the prescribed manner.",
+          "specific_actions": [
+            "1. Identify and appoint a suitable number of individuals to act as scrutinizers for the poll.",
+            "2. Ensure the appointed scrutinizers are aware of their duties and the prescribed procedure for scrutinizing the poll.",
+            "3. Provide the scrutinizers with the necessary resources to conduct the poll and count the votes accurately.",
+            "4. Receive the scrutinizer's report to declare the final result of the poll."
+          ],
+          "dependency_explanation": "REQUIRES: A poll must be ordered to be taken (109_CA_1). ENABLES: The independent and fair conduct and verification of the poll process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "109_UE_1",
+          "trigger": "Demand for poll made by members",
+          "category": "Annual General Meeting",
+          "urgency_level": "high",
+          "trigger_phrase": "on a demand made in that behalf",
+          "linked_activity_id": "109_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "110",
+      "compliance_activities": [
+        {
+          "activity_id": "110_CA_1",
+          "activity_title": "Company — Transact specified business only by postal ballot — As notified by Central Govt.",
+          "action_type": "shall, in respect of such items of business as the Central Government may, by notification, declare to be transacted only by means of postal ballot",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "in respect of such items of business as the Central Government may, by notification, declare",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "shall, in respect of such items of business as the Central Government may, by notification, declare to be transacted only by means of postal ballot; and",
+          "plain_language_summary": "A company must use a postal ballot to transact any item of business that the Central Government has specifically notified must be handled this way. This is a mandatory requirement, and these items cannot be decided at a general meeting.",
+          "specific_actions": [
+            "1. Identify if any proposed business item is on the list of matters mandated for postal ballot by the Central Government.",
+            "2. If an item is on the list, initiate the postal ballot process as prescribed by the rules.",
+            "3. Do not include such items in the agenda for a general meeting.",
+            "4. Follow the prescribed procedure for sending notices, receiving votes, and declaring results for the postal ballot."
+          ],
+          "dependency_explanation": "REQUIRES: The Central Government must issue a notification specifying items of business. ENABLES: The company to transact mandatory business items without convening a physical general meeting."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "110_UE_1",
+          "trigger": "Business item notified for mandatory postal ballot",
+          "category": "Regulatory Filing",
+          "urgency_level": "critical",
+          "trigger_phrase": "in respect of such items of business as the Central Government may, by notification, declare to be transacted only by means of postal ballot",
+          "linked_activity_id": "110_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "154",
+      "compliance_activities": [
+        {
+          "activity_id": "154_CA_1",
+          "activity_title": "Central Government — Allot Director Identification Number (DIN) — Within one month of application",
+          "action_type": "shall, within one month from the receipt of the application under section 153, allot a Director Identification Number to an applicant in such manner as may be prescribed",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "The Central Government",
+          "deadline_text": "within one month",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "from the receipt of the application under section 153",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "153_CA_1"
+          ],
+          "enables": [
+            "156_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The Central Government shall, within one month from the receipt of the application under section 153, allot a Director Identification Number to an applicant in such manner as may be prescribed.",
+          "plain_language_summary": "The Central Government is obligated to allot a Director Identification Number (DIN) to an applicant within one month of receiving a complete application under Section 153. The allotment will be done in the manner prescribed by the rules.",
+          "specific_actions": [
+            "1. Receive and process the DIN application (Form DIR-3) submitted under Section 153.",
+            "2. Verify the details and documents provided in the application.",
+            "3. If the application is complete and correct, allot a unique Director Identification Number.",
+            "4. Communicate the allotted DIN to the applicant within one month from the application receipt date."
+          ],
+          "dependency_explanation": "REQUIRES: An individual must first apply for a DIN under Section 153 (activity 153_CA_1). ENABLES: The director to intimate their DIN to companies where they are a director (activity 156_CA_1)."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_6",
+          "chain_name": "Director Appointment",
+          "step_no": 2,
+          "activity_id": "154_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "154_UE_1",
+          "trigger": "Receipt of DIN application",
+          "category": "Application Received",
+          "urgency_level": "high",
+          "trigger_phrase": "from the receipt of the application under section 153",
+          "linked_activity_id": "154_CA_1",
+          "response_window": "within one month"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

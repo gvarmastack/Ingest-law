@@ -1,0 +1,79 @@
+{
+  "batch_id": "the_companies_creation_and_maintenance_o_R4",
+  "rule_no": "4",
+  "document": "The Companies (Creation and Maintenance of databank of",
+  "sections_searched": [
+    "150",
+    "469"
+  ],
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Duties of the institute",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Creation and Maintenance of databank of",
+    "authorising_sections": [
+      "150",
+      "469"
+    ],
+    "full_text": "(1) The institute shall comply with the\nfollowing, in respect of individuals referred to in sub-rule (1) of rule 6\nof the Companies (Appointment and Qualification of Directors) Rules,\n2014 , namely:—\n    (a) conduct an online proficiency self-assessment test covering\ncompanies law, securities law, basic accountancy, and such other\nareas relevant to the functioning of an individual acting as an\nindependent director;\n    (b) prepare a basic study material, online lessons, including\naudio-visuals for easy reference of individuals taking the online\nproficiency self-assessment test;\n    (c) provide an option for individuals to take advanced tests in the\nareas specified in clause (a) and prepare the necessary advanced\n\nstudy material in this respect:\nProvided that no separate fees shall be charged by the institute in\nrespect of clauses (a), (b) and (c).\n(2) The institute shall daily, share with the Central Government, a\ncumulative list of all individuals—\n    (a) whose names have been included in the data bank along with\nthe date of inclusion and their Income Tax PAN or Passport\nnumber in case of foreign director (not required to have IncomeTax PAN);\n    (b) whose applications for inclusion in the data bank have been\nrejected along with grounds and the dates of such rejection; and\n    (c) whose names have been removed from the data bank along\nwith grounds and the dates of such removal.\n    Proviso: Provided that no separate fees shall be charged by the institute in respect of clauses (a), (b) and (c). (2) The institute shall daily, share with the Central Government, a cumulative list of all individuals— (a) whose names have been included in the data bank along with the date of inclusion and their Income Tax PAN or Passport number in case of foreign director (not required to have IncomeTax PAN); (b) whose applications for inclusion in the data bank have been rejected along with grounds and the dates of such rejection; and (c) whose names have been removed from the data ban",
+    "compliance_signals": [
+      "(1) The institute shall comply with the",
+      "Provided that no separate fees shall be charged by the institute in",
+      "(2) The institute shall daily, share with the Central Government, a"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that no separate fees shall be charged by the institute in respect of clauses (a), (b) and (c). (2) The institute shall daily, share with the Central Government, a cumulative list of all individuals— (a) whose names have been included in the data bank along with the date of inclusion and their Income Tax PAN or Passport number in case of foreign director (not required to have IncomeTax PAN); (b) whose applications for inclusion in the data bank have been rejected along with grounds and the dates of such rejection; and (c) whose names have been removed from the data bank along with grounds and the dates of such removal."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "150_CA_1",
+      "action_type": "shall lie with the company making such appointment",
+      "obligated_party": "company",
+      "applicable_to": "responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an indepen",
+      "compliance_type": "one_time",
+      "deadline_text": "before selecting a person",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director shall lie with the company making such appointment.",
+      "depends_on": [],
+      "enables": [
+        "150_CA_2"
+      ]
+    },
+    {
+      "activity_id": "150_CA_2",
+      "action_type": "shall be approved by the company in general meeting as provided in sub-section (2) of section 152",
+      "obligated_party": "company",
+      "applicable_to": "The appointment of independent director",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The appointment of independent director shall be approved by the company in general meeting as provided in sub-section (2) of section 152 and the explanatory statement annexed to the notice of the general meeting called to consider the said appointme",
+      "depends_on": [
+        "150_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1379
+}

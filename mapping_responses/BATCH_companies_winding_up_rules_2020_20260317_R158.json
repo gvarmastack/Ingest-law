@@ -1,0 +1,55 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R158",
+  "rule_no": "158",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_31",
+    "activity_title": "Individual — Furnish Statement of Interest in Property — Upon request from Company Liquidator",
+    "action_type": "shall, if so required by the liquidator, furnish a statement of the interest claimed by him",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A person who claims to be interested in any part of the property of the company which the Company Liquidator wishes to disclaim",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company Liquidator requires a statement of interest before disclaiming property",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must wish to disclaim a property and must require the statement from the interested person. ENABLES: This allows the Company Liquidator to assess the claim before proceeding with the disclaimer of the property.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Where a person claims to be interested in any part of the property of the company which the Company Liquidator wishes to disclaim, such person shall, if so required by the liquidator, furnish a statement of the interest claimed by him.",
+    "plain_language_summary": "If a person has an interest in a company's property that the Company Liquidator intends to disclaim, that person must provide a written statement detailing their interest if the liquidator requests it.",
+    "specific_actions": [
+      "1. Receive a request from the Company Liquidator to furnish a statement of interest in a specific property.",
+      "2. Prepare a statement detailing the nature and extent of the interest claimed in that property.",
+      "3. Furnish the prepared statement to the Company Liquidator."
+    ],
+    "source": "rules",
+    "source_rule": "158",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If a person has an interest in a company's property that the Company Liquidator intends to disclaim, that person must provide a written statement detailing their interest if the liquidator requests it."
+}

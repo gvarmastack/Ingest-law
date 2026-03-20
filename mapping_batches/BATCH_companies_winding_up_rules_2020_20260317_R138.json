@@ -1,0 +1,86 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R138",
+  "rule_no": "138",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "299",
+    "300",
+    "469"
+  ],
+  "total_candidates": 4,
+  "rule": {
+    "rule_no": "138",
+    "rule_title": "Other moneys due by contributories",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(None) When any money is due\nto the company from a contributory or from the estate of the person\nwhom he represents, other than moneys due on calls made subsequent\nto the winding up but including moneys due on calls made prior to the\nwinding up the Company Liquidator may make an application to the\nTribunal supported by an affidavit for an order against such\ncontributory for the payment of such moneys and the notice of the\napplication shall be given to such contributory by registered post or\nspeed post not less than seven days prior to the date fixed for the\nhearing of the application.\nEXAMINATION UNDER SECTIONS 299 AND 300",
+    "compliance_signals": [
+      "application shall be given to such contributory by registered post or"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "300_CA_1",
+      "action_type": "shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him",
+      "obligated_party": "other",
+      "applicable_to": "The person",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The person shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "300_CA_2",
+      "action_type": "shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator",
+      "obligated_party": "other",
+      "applicable_to": "A person ordered to be examined under this section",
+      "compliance_type": "event_based",
+      "deadline_text": "before his examination",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "A person ordered to be examined under this section shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator; and",
+      "depends_on": [],
+      "enables": [
+        "300_CA_1"
+      ]
+    },
+    {
+      "activity_id": "300_CA_3",
+      "action_type": "it shall be the duty of the Company Liquidator to appear on the hearing of such application and call the attention of the Tribunal to any matters which appear to the Company Liquidator to be relevant",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "If any such person applies to the Tribunal to be exculpated from any charges made or suggested against him, it shall be the duty of the Company Liquidator to appear on the hearing of such application and call the attention of the Tribunal to any matt",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 977
+}

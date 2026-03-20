@@ -1,0 +1,535 @@
+{
+  "BATCH_ID": "RULE_BATCH_014",
+  "BATCH_NO": 14,
+  "TOTAL_BATCHES": 135,
+  "document_name": "The Companies (Winding Up) Rules, 2020",
+  "doc_stem": "companies-winding-up-rules-2020-20260317-161516",
+  "authorising_sections": [
+    "469"
+  ],
+  "rule_count": 10,
+  "rules": [
+    {
+      "rule_no": "75",
+      "rule_title": "Proxy of person not acquainted with English",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The proxy of a\ncreditor or contributory who does not know English may be accepted\nif it is executed in the manner provided in rule 74 and the witness\ncertifies that it was explained to the creditor or contributory in the\nlanguage known to him, and gives the creditor’s or contributory’s\nname in English below the signature."
+        }
+      ],
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "76",
+      "rule_title": "Submission of periodical reports to the tribunal",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The Company\nLiquidator shall make quarterly reports, referred to in sub-section (1)\n\nof section 288, to the Tribunal in Form WIN 37 with respect to the\nprogress of winding up of the company."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "288"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "Liquidator shall make quarterly reports, referred to in sub-section (1)"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "288_CA_1",
+          "activity_title": "Company Liquidator — Submit Quarterly Progress Report to Tribunal — Every quarter",
+          "obligation_text": "The Company Liquidator shall make periodical reports to the Tribunal and in any case make a report at the end of each quarter with respect to the progress of the winding up of the company in such form",
+          "plain_language_summary": "The Company Liquidator is required to submit periodic reports to the Tribunal on the progress of the company's winding up. A report must be submitted,",
+          "specific_actions": [
+            "1. Track all actions taken during the quarter related to the winding-up process.",
+            "2. At the end of each quarter, compile a progress report in the prescribed form.",
+            "3. Detail the current status of asset realization, creditor payments, and other winding-up activities."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "periodic",
+          "frequency": "quarterly",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "288",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "262_CA_1",
+        "262_CA_2",
+        "262_CA_3",
+        "262_CA_4",
+        "262_CA_5",
+        "261_CA_1",
+        "265_CA_1"
+      ],
+      "_sections_used": [
+        "288"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "77",
+      "rule_title": "Employment of additional or special staff by Official Liquidator",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Where the Official Liquidator is of the opinion that the\nemployment of any special or additional staff is necessary in any\nliquidation, he shall apply to the Tribunal for sanction, and the\nTribunal may sanction such staff as it thinks fit on such salaries and\nallowances as the Tribunal may deem appropriate."
+        }
+      ],
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "78",
+      "rule_title": "Declaration by professional",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The professional, referred to in\nsection 291, appointed by the Company Liquidator with the sanction of\nthe Tribunal shall file a declaration in Form WIN 38 disclosing any\nconflict of interest or lack of independence in respect of his\nappointment with the Tribunal forthwith.\nREGISTERS AND BOOKS OF ACCOUNT TO BE MAINTAINED BY\nCOMPANY LIQUIDATOR"
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "291"
+        ],
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "the Tribunal shall file a declaration in Form WIN 38 disclosing any"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "291_CA_1",
+          "activity_title": "Appointed Professional — Disclose Conflict of Interest to Tribunal — Forthwith upon appointment",
+          "obligation_text": "Any person appointed under this section shall disclose forthwith to the Tribunal in the prescribed form any conflict of interest or lack of independence in respect of his appointment.",
+          "plain_language_summary": "Any professional, such as a chartered accountant or lawyer, appointed to assist the Company Liquidator must immediately inform the Tribunal if they ha",
+          "specific_actions": [
+            "1. Upon appointment, immediately assess for any potential conflicts of interest or lack of independence.",
+            "2. If any conflict or lack of independence exists, prepare the disclosure in the prescribed form.",
+            "3. File the disclosure form with the Tribunal without any delay."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "291",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "281_CA_1",
+        "281_CA_2",
+        "281_CA_3",
+        "284_CA_1",
+        "283_CA_1",
+        "277_CA_1",
+        "277_CA_2",
+        "277_CA_3",
+        "277_CA_4",
+        "277_CA_5",
+        "279_CA_1"
+      ],
+      "_sections_used": [
+        "291"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "79",
+      "rule_title": "Record book to be maintained by Company Liquidator",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The\nCompany Liquidator shall maintain a record book for each company\nin which shall be entered minutes of all the proceedings and\nresolutions passed at any meeting of the creditors or contributories or\nof the advisory committee, the substance of all orders passed by the\nTribunal in the liquidation proceedings, and all such matters other\nthan matters of account as may be necessary, to furnish a correct view\nof the administration of the company’s affairs."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "Company Liquidator shall maintain a record book for each company",
+          "in which shall be entered minutes of all the proceedings and"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "80",
+      "rule_title": "Registers and books to be maintained by Company Liquidator",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The Company Liquidator shall maintain the following books of\naccounts, so far as may be applicable, in respect of the company under\nwinding up:",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": ". Register of Liquidations in Form WIN 38 A;"
+            },
+            {
+              "clause_no": "b",
+              "text": ". Central Cash Book in Form WIN 38 B;"
+            },
+            {
+              "clause_no": "c",
+              "text": ". Company‘s Cash Book in Form WIN 38 C;"
+            },
+            {
+              "clause_no": "d",
+              "text": ". General Ledger in Form WIN 38 D;"
+            },
+            {
+              "clause_no": "e",
+              "text": ". Cashier’s Cash Book in Form WIN 38 E;"
+            },
+            {
+              "clause_no": "f",
+              "text": ". Bank Ledger in Form WIN 38 F;"
+            },
+            {
+              "clause_no": "g",
+              "text": ". Register of Assets in Form WIN 38 G;"
+            },
+            {
+              "clause_no": "h",
+              "text": ". Securities and Investment Register in Form WIN 38 H;"
+            },
+            {
+              "clause_no": "i",
+              "text": ". Register of Book Debts and Outstanding‘s in Form WIN 38 -I;"
+            },
+            {
+              "clause_no": "j",
+              "text": ". Tenants Ledger in Form WIN 38 J;"
+            },
+            {
+              "clause_no": "k",
+              "text": ". Suits Register in Form WIN 38 K;"
+            },
+            {
+              "clause_no": "l",
+              "text": ". Decree Register in Form WIN 38 L;"
+            },
+            {
+              "clause_no": "m",
+              "text": ". Sales Register in Form WIN 38 M;"
+            },
+            {
+              "clause_no": "n",
+              "text": ". Register of Claims and Dividends in Form WIN 38 N;"
+            },
+            {
+              "clause_no": "o",
+              "text": ". Contributories Ledger in Form WIN 38-O;"
+            },
+            {
+              "clause_no": "p",
+              "text": ". Dividends Paid Register in Form WIN 38 P;"
+            },
+            {
+              "clause_no": "q",
+              "text": ". Suspense Register in Form WIN 38 Q;"
+            },
+            {
+              "clause_no": "r",
+              "text": ". Documents Register in Form WIN 38 R;"
+            },
+            {
+              "clause_no": "s",
+              "text": ". Books Register in Form WIN 38 S;"
+            },
+            {
+              "clause_no": "t",
+              "text": ". Register of unclaimed dividends and undistributed assets,\ndeposited into the companies liquidation account in the Bank, in\n\nForm WIN 38 T, and in maintaining the registers and books\nmentioned above, the Company Liquidator shall follow the\ninstructions contained in the respective forms provided for the\nsaid books and registers."
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "The Company Liquidator shall, in addition to the registers and\nbooks referred to in sub-rule (1), maintain such other books as may be\nnecessary for the proper and efficient working of his office such as\npetty cash register, correspondence register, despatch register, daily\nregister of money orders and cheques received for accounting of\ntransactions entered into by him in relation to the company."
+        },
+        {
+          "subsection_no": "3",
+          "text": "Where the accounts of the company are incomplete, the Company\nLiquidator shall, with all convenient speed, as soon as the order for\nwinding up is made, have them completed and brought up-to-date."
+        },
+        {
+          "subsection_no": "4",
+          "text": "",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "Where the Company Liquidator is authorised to carry on the\nbusiness of the company he shall keep separate books of account in\nrespect of such business and such books shall, as far as possible, be in\nconformity with the books already kept by the company in the course\nof its business, and the Company Liquidator shall incorporate in the\nwinding up cash book and in the company’s cash book, the total\nweekly amounts of the receipts and payments on such trading account."
+            },
+            {
+              "clause_no": "b",
+              "text": "The trading account shall, from time to time not less than once in\nevery month, be verified by affidavit, and the Company Liquidator\nshall thereupon submit such account to the advisory committee (if\nany) or such member thereof as may be appointed by the said\ncommittee for that purpose, who shall examine and certify the same."
+            }
+          ]
+        },
+        {
+          "subsection_no": "5",
+          "text": "The Company Liquidator shall keep proper vouchers for all\npayments made or expenses incurred by him, and the vouchers shall\nbe serially numbered.\nBANKING ACCOUNT OF COMPANY LIQUIDATOR"
+        }
+      ],
+      "compliance_data": {
+        "form_references": [
+          "WIN"
+        ],
+        "compliance_signals": [
+          "(1) The Company Liquidator shall maintain the following books of",
+          "mentioned above, the Company Liquidator shall follow the",
+          "(2) The Company Liquidator shall, in addition to the registers and",
+          "Liquidator shall, with all convenient speed, as soon as the order for",
+          "business of the company he shall keep separate books of account in",
+          "respect of such business and such books shall, as far as possible, be in",
+          "of its business, and the Company Liquidator shall incorporate in the",
+          "(b) The trading account shall, from time to time not less than once in",
+          "shall thereupon submit such account to the advisory committee (if",
+          "committee for that purpose, who shall examine and certify the same.",
+          "(5) The Company Liquidator shall keep proper vouchers for all",
+          "payments made or expenses incurred by him, and the vouchers shall"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "81",
+      "rule_title": "All money to be paid into special bank account in a scheduled bank",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "The Company Liquidator shall deposit into a special bank\naccount in his official name opened in any scheduled bank or any\nother bank as may be permitted by the Tribunal (hereinafter referred\nto as the bank), all moneys including cheques and demand drafts\nreceived by him as the Company Liquidator of the company, and the\nrealisations of each day shall be deposited in the bank without\ndeduction, not later than the next working day of the bank and the\nCompany Liquidator may maintain a petty cash of five thousand\nrupees or such higher amount as may be permitted by the Tribunal to\nmeet day to day expenses, and all payments out of the aforesaid\naccount by the Company Liquidator above two thousand rupees shall\nbe made by cheque drawn against the said account."
+        },
+        {
+          "subsection_no": "2",
+          "text": "The Company Liquidator shall make quarterly reports to the\nTribunal regarding the funds, including filing the bank statements of\nthe special bank account."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "(1) The Company Liquidator shall deposit into a special bank",
+          "realisations of each day shall be deposited in the bank without",
+          "account by the Company Liquidator above two thousand rupees shall",
+          "(2) The Company Liquidator shall make quarterly reports to the"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "82",
+      "rule_title": "Bills, cheques, etc",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "to be deposited with bank.– All bills, cheques,\nhundies, notes and other securities payable to the company or to the\nCompany Liquidator thereof shall, as soon as they come into the hands\nof the Company Liquidator, be deposited by him with the bank for the\npurpose of being presented for acceptance and payment or for\npayment only, as the case may be and the proceeds when realised\nshall be credited by the bank to the special bank account."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "Company Liquidator thereof shall, as soon as they come into the hands",
+          "shall be credited by the bank to the special bank account."
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "83",
+      "rule_title": "Payments into Bank",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Where the Tribunal makes an order\ndirecting any person to pay any money due to the company into the\nspecial bank account maintained by the Company Liquidator, the\nperson so directed shall, at the time of making the payment, produce\nto the bank a certified copy of the order or a payment in challan\nendorsed by the Company Liquidator under his signature and the\nperson making the payment shall give notice thereof to the Company\nLiquidator and produce before him the bank receipt relating thereto."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "person so directed shall, at the time of making the payment, produce",
+          "person making the payment shall give notice thereof to the Company"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "none"
+    },
+    {
+      "rule_no": "84",
+      "rule_title": "Company Liquidator’s Dividend Account",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "The Company\nLiquidator shall also open a separate dividend account for the\ncompany under liquidation with the sanction of the Tribunal, in any\nscheduled bank, under the name ‘the Dividend Account of…………..\n(name of the company) in liquidation‘ into which account he shall,\nupon a declaration of dividend being made in the winding up of the\ncompany, deposit by transfer from special bank account, the total\namount of the dividend payable upon such declaration and there shall\nbe a separate such account in respect of each declaration of dividend\nand all payments of dividend shall be made from the said Company\nLiquidator’s dividend account and any unpaid balance in the said\naccount shall be transferred to the Company Liquidation Dividend and\nUndistributed Assets Account referred to in sub-section (1) of section\n352, and all payments of dividends shall be made by cheques or\nthrough Electronic Clearing System drawn against the said account."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "352"
+        ],
+        "compliance_signals": [
+          "Liquidator shall also open a separate dividend account for the",
+          "(name of the company) in liquidation‘ into which account he shall,",
+          "amount of the dividend payable upon such declaration and there shall",
+          "and all payments of dividend shall be made from the said Company",
+          "account shall be transferred to the Company Liquidation Dividend and",
+          "352, and all payments of dividends shall be made by cheques or"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "352_CA_1",
+          "activity_title": "Liquidator — Deposit unpaid dividends and undistributed assets — Forthwith after 6 months",
+          "obligation_text": "the liquidator shall forthwith deposit the said money into a separate special account to be known as the\nCompany Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+          "plain_language_summary": "If any declared dividends or refundable assets remain unpaid or undistributed for six months, the liquidator must immediately deposit these funds into",
+          "specific_actions": [
+            "1. Track dividends declared and assets that have become refundable.",
+            "2. Identify any amounts that remain unpaid or undistributed for six months from their due date.",
+            "3. Immediately deposit these specific amounts into the 'Company Liquidation Dividend and Undistributed Assets Account'."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_2",
+          "activity_title": "Liquidator — Deposit final unpaid dividends/assets — On dissolution",
+          "obligation_text": "The liquidator shall, on the dissolution of the company, pay into the Company Liquidation\nDividend and Undistributed Assets Account any money representing unpaid dividends or undistributed\nassets in h",
+          "plain_language_summary": "At the time of the company's dissolution, the liquidator must pay any remaining money from unpaid dividends or undistributed assets into the 'Company ",
+          "specific_actions": [
+            "1. At the date of dissolution, identify any remaining funds representing unpaid dividends or undistributed assets.",
+            "2. Pay these funds into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+            "3. Obtain a receipt from the bank for this final payment."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_3",
+          "activity_title": "Liquidator — Furnish statement to Registrar — When making payment to special account",
+          "obligation_text": "The liquidator shall, when making any payment referred to in sub-sections (1) and (2), furnish to\nthe Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in s",
+          "plain_language_summary": "Whenever the liquidator deposits money into the 'Company Liquidation Dividend and Undistributed Assets Account', they must also provide the Registrar ",
+          "specific_actions": [
+            "1. Prepare a statement in the prescribed form.",
+            "2. For each sum being deposited, detail the nature of the sum, the name and address of the entitled person, the amount, and the claim details.",
+            "3. Furnish this statement to the Registrar at the same time the payment is made to the special account."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "352_CA_1",
+            "352_CA_2"
+          ],
+          "enables": [],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "352",
+          "_broken": false
+        },
+        {
+          "activity_id": "352_CA_4",
+          "activity_title": "Company Liquidator (Voluntary) — Indicate and pay sum into special account — Within 14 days of filing statement",
+          "obligation_text": "Where a company is being wound up voluntarily, the Company Liquidator shall, when filing a\nstatement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable\nunder su",
+          "plain_language_summary": "In a voluntary winding up, when the liquidator files the periodic statement under Section 348, they must specify the total amount of unpaid dividends ",
+          "specific_actions": [
+            "1. When preparing the statement under Section 348, calculate the total sum of money payable as unpaid dividends or undistributed assets from the previous six months.",
+            "2. Indicate this sum in the statement being filed.",
+            "3. After filing the statement, pay the calculated sum into the 'Company Liquidation Dividend and Undistributed Assets Account' within 14 days."
+          ],
+          "obligated_party": "liquidator",
+          "compliance_type": "event_based",
+          "frequency": "event_based",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "348_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "352",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "356_CA_1",
+        "350_CA_1"
+      ],
+      "_sections_used": [
+        "352"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

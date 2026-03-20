@@ -1,0 +1,445 @@
+{
+  "batch_id": "BATCH_029",
+  "batch_no": 29,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "134",
+      "compliance_activities": [
+        {
+          "activity_id": "134_CA_1",
+          "activity_title": "Board of Directors — Approve Financial Statements — Before signing and submission to auditor",
+          "action_type": "shall be approved by the Board of Directors before they are signed on behalf of the Board",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "the Board of Directors",
+          "deadline_text": "before they are signed on behalf of the Board",
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": "before submission to the auditor for his report thereon",
+          "event_type": "scheduled",
+          "depends_on": [
+            "128_CA_1"
+          ],
+          "enables": [
+            "134_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The financial statement, including consolidated financial statement, if any, shall be approved by the Board of Directors before they are signed on behalf of the Board at least by the chairperson of the company where he is authorised by the Board or by two directors out of which one shall be managing director and the Chief Executive Officer, if he is a director in the company, the Chief Financial Officer and the company secretary of the company, wherever they are appointed, or in the case of a One Person Company, only by one director, for submission to the auditor for his report thereon.",
+          "plain_language_summary": "The company's Board of Directors must formally approve the annual financial statements, including any consolidated statements, before they are signed. [1, 4, 6] This approval is a prerequisite for the statements to be signed and then submitted to the company's auditor for their audit report. [1, 4, 6]",
+          "specific_actions": [
+            "1. Convene a Board Meeting after the finalization of financial statements.",
+            "2. Present the financial statements to the Board for consideration and approval.",
+            "3. Pass a formal resolution approving the financial statements.",
+            "4. Ensure the approval is documented in the minutes of the Board meeting before proceeding to have them signed."
+          ],
+          "dependency_explanation": "REQUIRES: The maintenance of proper books of account (Section 128) must be complete to prepare the financial statements. ENABLES: This approval allows for the signing of the financial statements (134_CA_2) and their subsequent submission to the auditor."
+        },
+        {
+          "activity_id": "134_CA_2",
+          "activity_title": "Chairperson/Directors/KMP — Sign Financial Statements — After Board Approval",
+          "action_type": "shall be approved by the Board of Directors before they are signed on behalf of the Board at least by the chairperson of the company where he is authorised by the Board or by two directors out of which one shall be managing director and the Chief Executive Officer, if he is a director in the company, the Chief Financial Officer and the company secretary of the company, wherever they are appointed, or in the case of a One Person Company, only by one director",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "the chairperson of the company where he is authorised by the Board or by two directors out of which one shall be managing director and the Chief Executive Officer, if he is a director in the company, the Chief Financial Officer and the company secretary of the company, wherever they are appointed, or in the case of a One Person Company, only by one director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Financial Year Close",
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": "for submission to the auditor for his report thereon",
+          "event_type": "scheduled",
+          "depends_on": [
+            "134_CA_1"
+          ],
+          "enables": [
+            "143_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The financial statement, including consolidated financial statement, if any, shall be approved by the Board of Directors before they are signed on behalf of the Board at least by the chairperson of the company where he is authorised by the Board or by two directors out of which one shall be managing director and the Chief Executive Officer, if he is a director in the company, the Chief Financial Officer and the company secretary of the company, wherever they are appointed, or in the case of a One Person Company, only by one director, for submission to the auditor for his report thereon.",
+          "plain_language_summary": "After the Board approves the financial statements, they must be signed. [1, 4, 6] The signing is done by the Chairperson (if authorized), or by two directors (one being the MD), and also by the CEO, CFO, and Company Secretary if they are appointed. [1, 6] For a One Person Company, only one director needs to sign. [1, 6] This is the final step before submitting the statements to the auditor. [1, 4]",
+          "specific_actions": [
+            "1. Verify that the Board has approved the financial statements as per 134_CA_1.",
+            "2. Identify the correct signatories as per the company's structure (OPC, presence of MD, CEO, CFO, CS).",
+            "3. Obtain the signatures of the authorized persons on the approved financial statements.",
+            "4. Prepare the signed statements for submission to the statutory auditor."
+          ],
+          "dependency_explanation": "REQUIRES: The Board must have formally approved the financial statements (134_CA_1). ENABLES: The signed financial statements can be submitted to the auditor for their audit and report (Section 143)."
+        },
+        {
+          "activity_id": "134_CA_3",
+          "activity_title": "Company — Attach Auditor's Report to Financial Statements — For all circulation",
+          "action_type": "shall be attached to every financial statement",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Audit Completion",
+          "authority": null,
+          "form_reference": null,
+          "events": "circulation or publication of financial statements",
+          "event_type": "scheduled",
+          "depends_on": [
+            "143_CA_1"
+          ],
+          "enables": [
+            "136_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The auditors‘ report shall be attached to every financial statement.",
+          "plain_language_summary": "The company must attach the auditor's report to every copy of the financial statement that is issued, circulated, or published. [6, 14] This ensures that anyone receiving the financial statements also receives the auditor's independent opinion on them. [6]",
+          "specific_actions": [
+            "1. Receive the final, signed auditor's report from the statutory auditor.",
+            "2. Ensure that every physical and digital copy of the financial statements to be circulated has the complete auditor's report attached.",
+            "3. Verify attachment before sending statements to shareholders or filing with the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: The auditor must have completed the audit and issued their report (Section 143). ENABLES: This allows the company to circulate the complete set of financial documents to members (Section 136) and lay them at the AGM (Section 134)."
+        },
+        {
+          "activity_id": "134_CA_4",
+          "activity_title": "Board of Directors — Prepare and Attach Board's Report to Financial Statements — For AGM",
+          "action_type": "shall be attached to statements laid before a company in general meeting, a report by its Board of Directors",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "its Board of Directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Annual General Meeting",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "laid before a company in general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "92_CA_1",
+            "143_CA_1",
+            "149_CA_1",
+            "178_CA_1",
+            "186_CA_1",
+            "188_CA_1"
+          ],
+          "enables": [
+            "136_CA_1",
+            "137_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "There shall be attached to statements laid before a company in general meeting, a report by its Board of Directors, which shall include—",
+          "plain_language_summary": "The Board of Directors is required to prepare a detailed Board's Report and attach it to the financial statements that are presented to shareholders at the Annual General Meeting (AGM). [4, 6] This report must include a wide range of information, such as an extract of the annual return, number of board meetings, a Directors' Responsibility Statement, details on frauds reported by auditors, and particulars of loans, contracts, and company policies. [4, 24]",
+          "specific_actions": [
+            "1. Draft the Board's Report ensuring all mandatory contents specified in Section 134(3) are included.",
+            "2. Include explanations for any qualifications or adverse remarks from the auditor's report or secretarial audit report.",
+            "3. Get the Board's Report approved and signed by the Chairperson or authorized directors as per Section 134(6).",
+            "4. Attach the signed Board's Report to the financial statements before they are sent to members and laid at the AGM."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the Annual Return (92_CA_1), Auditor's Report (143_CA_1), and various other compliance activities related to directors and transactions (Sections 149, 178, 186, 188). ENABLES: Circulation of annual reports to members (136_CA_1) and filing with the Registrar of Companies (137_CA_1)."
+        },
+        {
+          "activity_id": "134_CA_5",
+          "activity_title": "Board of Directors — Prepare Directors' Responsibility Statement — For Board's Report",
+          "action_type": "shall state that—",
+          "compliance_type": "periodic",
+          "obligated_party": "board",
+          "applicable_to": "The Directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Annual General Meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "134_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Directors‘ Responsibility Statement referred to in clause (c) of sub-section (3) shall state that—",
+          "plain_language_summary": "As a key part of the Board's Report, the directors must provide a formal 'Directors' Responsibility Statement'. [4] This statement confirms that they have followed accounting standards, selected prudent accounting policies, taken sufficient care to maintain accounting records, prepared accounts on a going concern basis, and, for listed companies, established adequate internal financial controls. [4]",
+          "specific_actions": [
+            "1. Draft the Directors' Responsibility Statement covering all points from (a) to (f) of subsection (5).",
+            "2. Ensure the Board discusses and confirms the truthfulness of each declaration in the statement.",
+            "3. Include the final statement within the Board's Report under the designated heading.",
+            "4. For listed companies, specifically confirm the adequacy and effectiveness of internal financial controls."
+          ],
+          "dependency_explanation": "REQUIRES: This statement is a mandatory component of the Board's Report (134_CA_4). ENABLES: Fulfills a critical governance and accountability requirement of the annual compliance cycle."
+        },
+        {
+          "activity_id": "134_CA_6",
+          "activity_title": "Chairperson/Directors — Sign Board's Report — After preparation",
+          "action_type": "shall be signed by its chairperson of the company if he is authorised by the Board and where he is not so authorised, shall be signed by at least two directors, one of whom shall be a managing director, or by the director where there is one director.",
+          "compliance_type": "periodic",
+          "obligated_party": "other",
+          "applicable_to": "its chairperson of the company if he is authorised by the Board and where he is not so authorised, by at least two directors, one of whom shall be a managing director, or by the director where there is one director",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Annual General Meeting",
+          "authority": "Board of Directors",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "134_CA_4"
+          ],
+          "enables": [
+            "136_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board‘s report and any annexures thereto under sub-section (3) shall be signed by its chairperson of the company if he is authorised by the Board and where he is not so authorised, shall be signed by at least two directors, one of whom shall be a managing director, or by the director where there is one director.",
+          "plain_language_summary": "The Board's Report and its annexures must be signed. [1] The signing is to be done by the company's chairperson if the Board has authorized them, otherwise, it must be signed by at least two directors, one of whom must be the managing director (if one exists). [1] For a One Person Company, the single director signs the report. [1]",
+          "specific_actions": [
+            "1. Verify that the Board's Report has been finalized and approved by the Board.",
+            "2. Identify the correct signatories based on whether the chairperson is authorized or if an MD exists.",
+            "3. Obtain the required signatures on the final Board's Report and all its annexures.",
+            "4. Ensure the signed report is ready for circulation to members."
+          ],
+          "dependency_explanation": "REQUIRES: The Board's Report must be prepared (134_CA_4). ENABLES: The signed report can be circulated to members along with the financial statements (136_CA_1)."
+        },
+        {
+          "activity_id": "134_CA_7",
+          "activity_title": "Company — Circulate Signed Financials, Auditor's & Board's Reports — To Members",
+          "action_type": "shall be issued, circulated or published along with a copy each of— (a) any notes annexed to or forming part of such financial statement; (b) the auditor‘s report; and (c) the Board‘s report referred to in sub-section (3).",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Annual General Meeting",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "134_CA_2",
+            "134_CA_3",
+            "134_CA_6"
+          ],
+          "enables": [
+            "96_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A signed copy of every financial statement, including consolidated financial statement, if any, shall be issued, circulated or published along with a copy each of— (a) any notes annexed to or forming part of such financial statement; (b) the auditor‘s report; and (c) the Board‘s report referred to in sub-section (3).",
+          "plain_language_summary": "The company must issue, circulate, or publish a complete package of annual documents. This package must include a signed copy of the financial statements, any notes to the accounts, the auditor's report, and the Board's report. [1]",
+          "specific_actions": [
+            "1. Collate the complete set of documents: signed financial statements, notes, auditor's report, and signed Board's report.",
+            "2. Ensure all components are present before any distribution.",
+            "3. Circulate the full package to all members, debenture trustees, and other entitled persons as per Section 136."
+          ],
+          "dependency_explanation": "REQUIRES: The financial statements (134_CA_2), Board's Report (134_CA_6) must be signed, and the auditor's report (134_CA_3) must be attached. ENABLES: This action is a key part of the process leading up to the Annual General Meeting (96_CA_1)."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 3,
+          "activity_id": "134_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        },
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 4,
+          "activity_id": "134_CA_4",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        },
+        {
+          "chain_id": "CHAIN_6",
+          "chain_name": "Director Appointment",
+          "step_no": 5,
+          "activity_id": "134_CA_4",
+          "is_chain_start": false,
+          "is_chain_end": true,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "134_SE_1",
+          "event_name": "Preparation for Annual General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "Before laying statements before a company in general meeting",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "laid before a company in general meeting",
+          "linked_activity_id": "134_CA_4"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "134_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 2500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the company shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years or with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "If the company fails to comply with this section, it faces a fine between ₹50,000 and ₹25,00,000. [1] Every officer in default may be imprisoned for up to 3 years, or fined between ₹50,000 and ₹5,00,000, or both. [1]"
+        },
+        {
+          "penalty_id": "134_PEN_2",
+          "related_activity_id": null,
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": "or with both",
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the company shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to twenty-five lakh rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to three years or with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "Every officer of the company in default shall be punishable with imprisonment up to three years, or a fine from ₹50,000 to ₹5,00,000, or both. [1]"
+        }
+      ]
+    },
+    {
+      "section_no": "144",
+      "compliance_activities": [
+        {
+          "activity_id": "144_CA_1",
+          "activity_title": "Auditor — Refrain from providing prohibited services — Ongoing",
+          "action_type": "shall not include any of the following services (whether such services are rendered directly or indirectly to the company), or its holding company or subsidiary company, namely:— (a) accounting and book keeping services; (b) internal audit; (c) design and implementation of any financial information system; (d) actuarial services; (e) investment advisory services; (f) investment banking services; (g) rendering of outsourced financial services; (h) management services; and (i) any other kind of services as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "auditor",
+          "applicable_to": "An auditor appointed under this Act",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "139_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that an auditor or audit firm who or which has been performing any non-audit services on or before the commencement of this Act shall comply with the provisions of this section before the closure of the first financial year after the date of such commencement."
+          ],
+          "obligation_text": "An auditor appointed under this Act shall provide to the company only such other services as are approved by the Board of Directors or the audit committee, as the case may be, but which shall not include any of the following services (whether such services are rendered directly or indirectly to the company), or its holding company or subsidiary company, namely:—",
+          "plain_language_summary": "A company's statutory auditor is prohibited from providing a specific list of non-audit services to the company, its holding company, or its subsidiary. [3, 5, 7] These restricted services include accounting, internal audit, investment advisory, and management services, to ensure the auditor's independence is not compromised. [5, 8, 10] Any other services not on this prohibited list must be approved by the Board of Directors or the Audit Committee. [3, 5, 7]",
+          "specific_actions": [
+            "1. Review the list of prohibited services in Section 144 before accepting any non-audit engagement.",
+            "2. Decline to provide any services listed, including accounting, internal audit, or management services.",
+            "3. For any permissible non-audit service, seek and obtain prior approval from the company's Board of Directors or Audit Committee.",
+            "4. Ensure compliance for services rendered 'directly or indirectly' through associated entities or relatives."
+          ],
+          "dependency_explanation": "REQUIRES: The auditor must be appointed under the Act (Section 139). ENABLES: This restriction is a foundational rule for maintaining auditor independence throughout their term."
+        },
+        {
+          "activity_id": "144_CA_2",
+          "activity_title": "Auditor/Audit Firm — Comply with service restrictions post-Act commencement — Before first FY closure",
+          "action_type": "shall comply with the provisions of this section before the closure of the first financial year after the date of such commencement",
+          "compliance_type": "one_time",
+          "obligated_party": "auditor",
+          "applicable_to": "an auditor or audit firm who or which has been performing any non-audit services on or before the commencement of this Act",
+          "deadline_text": "before the closure of the first financial year after the date of such commencement",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": "commencement of this Act",
+          "authority": null,
+          "form_reference": null,
+          "events": "commencement of this Act",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that an auditor or audit firm who or which has been performing any non-audit services on or before the commencement of this Act shall comply with the provisions of this section before the closure of the first financial year after the date of such commencement.",
+          "plain_language_summary": "Auditors or audit firms that were providing prohibited non-audit services at the time the Companies Act, 2013 commenced were given a transition period. They were required to cease providing such services and comply with the restrictions of Section 144 by the end of the first financial year after the Act's commencement. [3]",
+          "specific_actions": [
+            "1. Identify any ongoing non-audit services that are prohibited under Section 144.",
+            "2. Terminate or transition these services to another provider.",
+            "3. Ensure full compliance with the restrictions before the end of the first financial year following the Act's start date."
+          ],
+          "dependency_explanation": "REQUIRES: This was a one-time transitional obligation for auditors providing previously-permitted services. ENABLES: Brought all existing audit relationships into compliance with the new independence requirements."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "156",
+      "compliance_activities": [
+        {
+          "activity_id": "156_CA_1",
+          "activity_title": "Director — Intimate DIN to all companies — Within one month of receipt",
+          "action_type": "shall, within one month of the receipt of Director Identification Number from the Central Government, intimate his Director Identification Number to the company or all companies wherein he is a director.",
+          "compliance_type": "one_time",
+          "obligated_party": "director",
+          "applicable_to": "Every existing director",
+          "deadline_text": "within one month of the receipt of Director Identification Number from the Central Government",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "receipt of Director Identification Number",
+          "authority": "Central Government",
+          "form_reference": {
+            "form_no": "DIR-3B",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of Director Identification Number from the Central Government",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "153_CA_1"
+          ],
+          "enables": [
+            "157_CA_1"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every existing director shall, within one month of the receipt of Director Identification Number from the Central Government, intimate his Director Identification Number to the company or all companies wherein he is a director.",
+          "plain_language_summary": "Every director must inform all companies where they serve as a director of their Director Identification Number (DIN). [2, 9, 12] This intimation must be done in writing within one month of receiving the DIN from the Central Government. [2, 9, 12, 13]",
+          "specific_actions": [
+            "1. Upon receiving the DIN allotment letter from the Central Government, note the date of receipt.",
+            "2. Prepare a written intimation (e.g., in Form DIR-3B) containing the DIN.",
+            "3. Send this intimation to the Board of every company in which you hold a directorship.",
+            "4. Ensure this is completed within the one-month deadline to avoid non-compliance."
+          ],
+          "dependency_explanation": "REQUIRES: The director must have first applied for and received a DIN from the Central Government (Section 153). ENABLES: This intimation enables the company to then inform the Registrar of Companies about the director's DIN (Section 157)."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "156_UE_1",
+          "trigger": "Director receives DIN from Central Government",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "receipt of Director Identification Number from the Central Government",
+          "linked_activity_id": "156_CA_1",
+          "response_window": "within one month"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R93",
+  "rule_no": "93",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — File Affidavit of No Receipts or Payments — When no transactions occur in an accounting period",
+    "action_type": "shall file an affidavit of no receipts or payments",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "on the date on which he shall have to file his accounts for the period",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Date on which accounts for the period are due to be filed",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A period of account passes during which the Company Liquidator has not received or paid any sum of money on account of the company's assets.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An accounting period must have concluded where the liquidator had zero transactions. The due date for filing accounts for that period must be established. ENABLES: Fulfills the accounting requirement for a period with no financial activity, allowing the liquidation process to proceed.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Where the Company Liquidator has not, during the period of account, received or paid any sum of money on account of the assets of the company, he shall file an affidavit of no receipts or payments on the date on which he shall have to file his accounts for the period.",
+    "plain_language_summary": "If a Company Liquidator handles no money (no receipts and no payments) for the company during an accounting period, they must file an affidavit stating this fact. This 'nil report' is due on the same day the regular accounts for that period would have been due.",
+    "specific_actions": [
+      "1. At the end of an accounting period, confirm that no money was received or paid on account of the company's assets.",
+      "2. Prepare an affidavit of no receipts or payments.",
+      "3. Identify the due date for filing the accounts for that specific period.",
+      "4. File the affidavit on or before that due date."
+    ],
+    "source": "rules",
+    "source_rule": "93",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

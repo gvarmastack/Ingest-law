@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "the_companies_significant_beneficial_own_R5",
+  "rule_no": "5",
+  "document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Register of Significant Beneficial Owners — Ongoing",
+    "action_type": "shall maintain a register of significant beneficial owners in Form No. BEN-3",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "All companies",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. BEN-3",
+      "filing_mode": null
+    },
+    "events": "Ongoing maintenance of the register of significant beneficial owners.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "90"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have identified its significant beneficial owners as per Section 90. ENABLES: This register allows members to inspect the ownership structure.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The company shall maintain a register of significant beneficial owners in Form No. BEN-3.",
+    "plain_language_summary": "A company must create and keep an up-to-date register of its significant beneficial owners using Form BEN-3. This register must be available for inspection by any company member during business hours.",
+    "specific_actions": [
+      "1. Procure or create a register in the format of Form No. BEN-3.",
+      "2. Populate the register with the details of all identified significant beneficial owners.",
+      "3. Keep the register at the company's registered office or other designated place.",
+      "4. Make the register available for inspection by members on every working day for at least two hours.",
+      "5. Update the register whenever there is a change in significant beneficial ownership."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+    "authorising_section": "90",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

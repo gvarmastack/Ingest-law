@@ -1,0 +1,55 @@
+{
+  "batch_id": "the_companies_appointment_and_remunerati_R3",
+  "rule_no": "3",
+  "document": "supersession of the Companies (Central Government’s) General Rules",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "196_CA_6",
+      "confidence": "high",
+      "match_reason": "Rule 3 specifies the exact form (Form No. MR.1) and deadline (sixty days of the appointment) for filing the return of appointment of a Managing Director, Whole Time Director or Manager. This directly operationalises candidate activity 196_CA_6, which requires a return in the prescribed form to be filed within sixty days of such appointment. The rule provides the 'how' (Form MR.1) for the 'what' (filing a return) described in the Act.",
+      "enrichment": {
+        "form_no": "Form No. MR.1",
+        "filing_mode": "electronic",
+        "deadline_days": 60,
+        "deadline_text": "within sixty days of the appointment",
+        "deadline_basis": "of the appointment",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare the return of appointment in Form No. MR.1.",
+          "2. Pay the fee as may be specified for this purpose.",
+          "3. File the form with the Registrar within sixty days of the appointment."
+        ],
+        "fee_amount": null,
+        "fee_payer": "company",
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "196_CA_1",
+    "196_CA_2",
+    "196_CA_3",
+    "196_CA_4",
+    "196_CA_5",
+    "197_CA_1",
+    "197_CA_2",
+    "197_CA_3",
+    "197_CA_4",
+    "198_CA_1",
+    "200_CA_1",
+    "203_CA_1",
+    "203_CA_2",
+    "203_CA_3"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

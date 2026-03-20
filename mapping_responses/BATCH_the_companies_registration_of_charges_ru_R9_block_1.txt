@@ -1,0 +1,56 @@
+```json
+{
+  "batch_id": "the_companies_registration_of_charges_ru_R9",
+  "rule_no": "9",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "77_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Notice of Appointment or Cessation of Receiver/Manager — Upon appointment or cessation",
+    "action_type": "shall be filed with the Registrar in Form No. CHG.6 along with fee",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company whose property is subject to a charge for which a receiver or manager is appointed or ceases to hold office.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Appointment or cessation of a receiver or manager",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. CHG.6",
+      "filing_mode": "electronic"
+    },
+    "events": "Appointment of a receiver or manager for a property subject to a charge, or the cessation of such appointment.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A charge must have been created and registered, and an order appointing a receiver/manager must have been made. ENABLES: This filing officially records the change in control over the charged property with the Registrar.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The notice of appointment or cessation of a receiver of, or of a person to manage, the property, subject to charge, of a company shall be filed with the Registrar in Form No. CHG.6 along with fee.",
+    "plain_language_summary": "When a receiver or manager is appointed for a company's property that is under a charge, or when they cease to hold that position, the company must file a notice with the Registrar using Form CHG.6 and pay the required fee.",
+    "specific_actions": [
+      "1. Obtain the order or instrument confirming the appointment or cessation of the receiver or manager.",
+      "2. Prepare the notice in Form No. CHG.6.",
+      "3. File the completed Form No. CHG.6 with the Registrar.",
+      "4. Pay the prescribed filing fee."
+    ],
+    "source": "rules",
+    "source_rule": "9",
+    "source_document": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_section": "77",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

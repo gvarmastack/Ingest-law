@@ -1,0 +1,518 @@
+```json
+{
+  "batch_id": "BATCH_065",
+  "batch_no": 65,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "299",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "300",
+      "compliance_activities": [
+        {
+          "activity_id": "300_CA_1",
+          "activity_title": "Person Examined — Answer Questions under Oath — During Tribunal Examination",
+          "action_type": "shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The person",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "ordered to be examined under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The person shall be examined on oath and shall answer all such questions as the Tribunal may put, or allow to be put, to him.",
+          "plain_language_summary": "A person summoned for examination by the Tribunal regarding company fraud must answer all questions put to them under oath. This is a mandatory part of the examination process initiated after the Company Liquidator files a report alleging fraud.",
+          "specific_actions": [
+            "1. Attend the examination before the Tribunal on the appointed day.",
+            "2. Take an oath as required by the Tribunal.",
+            "3. Answer all questions asked by the Tribunal or those allowed by the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have ordered the examination based on a liquidator's fraud report. ENABLES: The examination to proceed and evidence to be gathered."
+        },
+        {
+          "activity_id": "300_CA_2",
+          "activity_title": "Person Examined — Receive Copy of Liquidator's Report — Before Examination",
+          "action_type": "shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "A person ordered to be examined under this section",
+          "deadline_text": "before his examination",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Company Liquidator",
+          "form_reference": null,
+          "events": "A person ordered to be examined under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "300_CA_1"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A person ordered to be examined under this section shall, before his examination, be furnished at his own cost with a copy of the report of the Company Liquidator; and",
+          "plain_language_summary": "Before being examined by the Tribunal, the person under examination must be provided with a copy of the Company Liquidator's report. The cost of obtaining this copy is borne by the person being examined.",
+          "specific_actions": [
+            "1. Request a copy of the Company Liquidator's report.",
+            "2. Pay the required cost for the copy.",
+            "3. Ensure the report is received before the scheduled examination date."
+          ],
+          "dependency_explanation": "REQUIRES: An order for examination must have been issued by the Tribunal. ENABLES: The person to prepare for the examination by understanding the liquidator's findings (300_CA_1)."
+        },
+        {
+          "activity_id": "300_CA_3",
+          "activity_title": "Company Liquidator — Appear at Hearing for Exculpation — When person applies to Tribunal",
+          "action_type": "it shall be the duty of the Company Liquidator to appear on the hearing of such application and call the attention of the Tribunal to any matters which appear to the Company Liquidator to be relevant",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "If any such person applies to the Tribunal to be exculpated from any charges made or suggested against him",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "If any such person applies to the Tribunal to be exculpated from any charges made or suggested against him, it shall be the duty of the Company Liquidator to appear on the hearing of such application and call the attention of the Tribunal to any matters which appear to the Company Liquidator to be relevant.",
+          "plain_language_summary": "If a person examined for fraud applies to the Tribunal to be cleared of charges, the Company Liquidator has a duty to attend the hearing. At the hearing, the liquidator must present any information they believe is relevant to the Tribunal's decision.",
+          "specific_actions": [
+            "1. Monitor for any application for exculpation filed by the person examined.",
+            "2. Prepare all relevant materials and findings.",
+            "3. Appear before the Tribunal at the scheduled hearing of the application.",
+            "4. Present relevant matters to the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: The person who was examined must file an application with the Tribunal to be exculpated. ENABLES: The Tribunal to have all relevant information from the liquidator before deciding on the application."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "300_UE_1",
+          "trigger": "Tribunal orders examination for fraud",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "direct that such person or officer shall attend before the Tribunal on a day appointed by it for that purpose, and be examined",
+          "linked_activity_id": "300_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "300_UE_2",
+          "trigger": "Person examined applies for exculpation",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "If any such person applies to the Tribunal to be exculpated from any charges made or suggested against him",
+          "linked_activity_id": "300_CA_3",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "301",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "302",
+      "compliance_activities": [
+        {
+          "activity_id": "302_CA_1",
+          "activity_title": "Company Liquidator — Apply to Tribunal for Dissolution — After complete winding up",
+          "action_type": "shall make an application to the Tribunal for dissolution of such company",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "When the affairs of a company have been completely wound up",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "302_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "When the affairs of a company have been completely wound up, the Company Liquidator shall make an application to the Tribunal for dissolution of such company.",
+          "plain_language_summary": "Once the winding-up process of a company is fully complete, the Company Liquidator must file an application with the Tribunal to formally dissolve the company. This is the final step in the winding-up process initiated by the Tribunal.",
+          "specific_actions": [
+            "1. Ensure all affairs of the company are completely wound up.",
+            "2. Prepare an application for dissolution.",
+            "3. File the application with the National Company Law Tribunal (NCLT)."
+          ],
+          "dependency_explanation": "REQUIRES: The entire winding-up process must be finished. ENABLES: The Tribunal to issue a dissolution order (302_CA_2)."
+        },
+        {
+          "activity_id": "302_CA_2",
+          "activity_title": "Company Liquidator — Forward Dissolution Order to Registrar — Within 30 days of order",
+          "action_type": "shall, within thirty days from the date thereof, be forwarded by the Company Liquidator to the Registrar",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": "within thirty days from the date thereof",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "The Tribunal shall...make an order that the company be dissolved",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "302_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A copy of the order shall, within thirty days from the date thereof, be forwarded by the Company Liquidator to the Registrar who shall record in the register relating to the company a minute of the dissolution of the company.",
+          "plain_language_summary": "After the Tribunal issues an order for the company's dissolution, the Company Liquidator must send a copy of this order to the Registrar of Companies (RoC) within 30 days. Failure to do so results in a daily fine until the default is corrected.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the dissolution order from the Tribunal.",
+            "2. Forward the copy to the relevant Registrar of Companies within the 30-day deadline.",
+            "3. Ensure the Registrar records the dissolution of the company."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have issued a dissolution order, which is triggered by the liquidator's application (302_CA_1). ENABLES: The Registrar to update the company's status to 'dissolved' in the official register."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "302_UE_1",
+          "trigger": "Company affairs completely wound up",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "When the affairs of a company have been completely wound up",
+          "linked_activity_id": "302_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "302_UE_2",
+          "trigger": "Tribunal issues dissolution order",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "The Tribunal shall...make an order that the company be dissolved from the date of the order",
+          "linked_activity_id": "302_CA_2",
+          "response_window": "within thirty days from the date thereof"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "302_PEN_1",
+          "related_activity_id": "302_CA_2",
+          "defaulting_party": "liquidator",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": 5000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If the Company Liquidator makes a default in forwarding a copy of the order within the period specified in sub-section (3), the Company Liquidator shall be punishable with fine which may extend to five thousand rupees for every day during which the default continues.",
+          "penalty_summary": "The Company Liquidator is liable for a fine of up to ₹5,000 for each day of delay in forwarding the dissolution order to the Registrar."
+        }
+      ]
+    },
+    {
+      "section_no": "303",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "304",
+      "compliance_activities": [
+        {
+          "activity_id": "304_CA_1",
+          "activity_title": "Company — Pass Resolution for Voluntary Winding Up — At General Meeting",
+          "action_type": "passes a resolution requiring the company to be wound up voluntarily",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company in general meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "expiry of the period for its duration, if any, fixed by its articles or on the occurrence of any event in respect of which the articles provide that the company should be dissolved",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "305_CA_1"
+          ],
+          "enables": [
+            "309_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "if the company in general meeting passes a resolution requiring the company to be wound up voluntarily as a result of the expiry of the period for its duration, if any, fixed by its articles or on the occurrence of any event in respect of which the articles provide that the company should be dissolved; or",
+          "plain_language_summary": "A company can initiate voluntary winding up by passing an ordinary resolution in a general meeting. This is applicable if the company's articles specify a fixed duration that has expired, or if an event occurs which the articles state should trigger dissolution.",
+          "specific_actions": [
+            "1. Verify the articles of association for any duration clause or dissolution event.",
+            "2. Convene a general meeting of members.",
+            "3. Pass an ordinary resolution to voluntarily wind up the company."
+          ],
+          "dependency_explanation": "REQUIRES: A declaration of solvency must be made by the directors (305_CA_1) within 5 weeks before passing this resolution. ENABLES: The commencement of voluntary winding up, leading to the cessation of business operations (309_CA_1)."
+        },
+        {
+          "activity_id": "304_CA_2",
+          "activity_title": "Company — Pass Special Resolution for Voluntary Winding Up — At General Meeting",
+          "action_type": "passes a special resolution that the company be wound up voluntarily",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "305_CA_1"
+          ],
+          "enables": [
+            "309_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "if the company passes a special resolution that the company be wound up voluntarily.",
+          "plain_language_summary": "A company can decide to wind up voluntarily at any time by passing a special resolution in a general meeting. This is the standard method for initiating a voluntary winding up when not triggered by a specific event in the articles.",
+          "specific_actions": [
+            "1. Convene a general meeting of members.",
+            "2. Propose and pass a special resolution to voluntarily wind up the company.",
+            "3. Ensure the declaration of solvency under Sec 305 is made prior to the resolution."
+          ],
+          "dependency_explanation": "REQUIRES: A declaration of solvency must be made by the directors (305_CA_1) within 5 weeks before passing this resolution. ENABLES: The commencement of voluntary winding up, leading to the cessation of business operations (309_CA_1)."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_7",
+          "chain_name": "Voluntary Winding Up",
+          "step_no": 1,
+          "activity_id": "304_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": false
+        },
+        {
+          "chain_id": "CHAIN_7",
+          "chain_name": "Voluntary Winding Up",
+          "step_no": 1,
+          "activity_id": "304_CA_2",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": false
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "304_UE_1",
+          "trigger": "Expiry of company's duration or trigger event in articles",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "expiry of the period for its duration, if any, fixed by its articles or on the occurrence of any event in respect of which the articles provide that the company should be dissolved",
+          "linked_activity_id": "304_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "305",
+      "compliance_activities": [
+        {
+          "activity_id": "305_CA_1",
+          "activity_title": "Board of Directors — Make Declaration of Solvency — At Board Meeting",
+          "action_type": "shall, at a meeting of the Board, make a declaration verified by an affidavit to the effect that they have made a full inquiry into the affairs of the company and they have formed an opinion that the company has no debt or whether it will be able to pay its debts in full from the proceeds of assets sold in voluntary winding up",
+          "compliance_type": "one_time",
+          "obligated_party": "board",
+          "applicable_to": "its director or directors, or in case the company has more than two directors, the majority of its directors",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Where it is proposed to wind up a company voluntarily",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "304_CA_1",
+            "304_CA_2",
+            "305_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where it is proposed to wind up a company voluntarily, its director or directors, or in case the company has more than two directors, the majority of its directors, shall, at a meeting of the Board, make a declaration verified by an affidavit to the effect that they have made a full inquiry into the affairs of the company and they have formed an opinion that the company has no debt or whether it will be able to pay its debts in full from the proceeds of assets sold in voluntary winding up.",
+          "plain_language_summary": "When proposing a voluntary winding up, a majority of the company's directors must hold a board meeting and make a formal declaration, supported by an affidavit. This declaration must state that they have fully investigated the company's affairs and believe it can pay all its debts from the sale of its assets. Making this declaration without reasonable grounds is a serious offense with imprisonment and fines.",
+          "specific_actions": [
+            "1. Conduct a full inquiry into the company's financial affairs, assets, and liabilities.",
+            "2. Form a reasoned opinion on the company's ability to pay its debts in full.",
+            "3. Convene a Board meeting.",
+            "4. Pass a resolution to make the Declaration of Solvency.",
+            "5. Prepare and sign the declaration and supporting affidavit."
+          ],
+          "dependency_explanation": "REQUIRES: A proposal to voluntarily wind up the company. ENABLES: This declaration is a mandatory prerequisite for passing the winding-up resolution (304_CA_1, 304_CA_2) and must be filed with the Registrar (305_CA_2)."
+        },
+        {
+          "activity_id": "305_CA_2",
+          "activity_title": "Board of Directors — Deliver Declaration of Solvency to Registrar — Before Winding Up Resolution",
+          "action_type": "it is delivered to the Registrar for registration before that date",
+          "compliance_type": "one_time",
+          "obligated_party": "board",
+          "applicable_to": "its director or directors, or in case the company has more than two directors, the majority of its directors",
+          "deadline_text": "within five weeks immediately preceding the date of the passing of the resolution for winding up the company and it is delivered to the Registrar for registration before that date",
+          "deadline_days": 35,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "A declaration made under sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "305_CA_1"
+          ],
+          "enables": [
+            "304_CA_1",
+            "304_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "it is made within five weeks immediately preceding the date of the passing of the resolution for winding up the company and it is delivered to the Registrar for registration before that date;",
+          "plain_language_summary": "For a Declaration of Solvency to be valid, it must be made within the 5 weeks just before the members pass the winding-up resolution. Crucially, this declaration must also be filed with the Registrar of Companies *before* the date of that resolution.",
+          "specific_actions": [
+            "1. Ensure the Declaration of Solvency is made at a Board Meeting (305_CA_1).",
+            "2. File the declaration, along with the auditor's report and valuation report, with the Registrar.",
+            "3. Confirm the filing is completed before the date of the general meeting where the winding-up resolution will be passed."
+          ],
+          "dependency_explanation": "REQUIRES: The Declaration of Solvency must have been made by the Board (305_CA_1). ENABLES: The validity of the subsequent winding-up resolution passed by the members (304_CA_1, 304_CA_2)."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_7",
+          "chain_name": "Voluntary Winding Up",
+          "step_no": 2,
+          "activity_id": "305_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": false
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "305_UE_1",
+          "trigger": "Proposal to voluntarily wind up company",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where it is proposed to wind up a company voluntarily",
+          "linked_activity_id": "305_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "305_PEN_1",
+          "related_activity_id": "305_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 300000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 36,
+          "other_consequence": "imprisonment for a term which shall not be less than three years but which may extend to five years",
+          "cross_batch": false,
+          "penalty_text": "Any director of a company making a declaration under this section without having reasonable grounds for the opinion that the company will be able to pay its debts in full from the proceeds of assets sold in voluntary winding up shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to five years or with fine which shall not be less than fifty thousand rupees but which may extend to three lakh rupees, or with both.",
+          "penalty_summary": "A director making a false declaration of solvency faces imprisonment from 3 to 5 years, or a fine between ₹50,000 and ₹3,00,000, or both."
+        }
+      ]
+    },
+    {
+      "section_no": "309",
+      "compliance_activities": [
+        {
+          "activity_id": "309_CA_1",
+          "activity_title": "Company — Cease Business Operations — From Commencement of Winding Up",
+          "action_type": "shall from the commencement of the winding up cease to carry on its business except as far as required for the beneficial winding up of its business",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "from the commencement of the winding up",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "commencement of the winding up",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "304_CA_1",
+            "304_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the corporate state and corporate powers of the company shall continue until it is dissolved."
+          ],
+          "obligation_text": "In the case of a voluntary winding up, the company shall from the commencement of the winding up cease to carry on its business except as far as required for the beneficial winding up of its business:",
+          "plain_language_summary": "Once a voluntary winding up begins, the company must stop all its normal business activities. The only activities permitted are those necessary for the orderly winding up of its affairs, such as selling assets and paying debts. The company continues to legally exist until it is formally dissolved.",
+          "specific_actions": [
+            "1. Stop all regular business operations and transactions.",
+            "2. Limit activities to those strictly necessary for the winding-up process.",
+            "3. Continue to maintain the company's legal status and corporate powers until final dissolution."
+          ],
+          "dependency_explanation": "REQUIRES: The commencement of winding up, which is triggered by the members passing a resolution under Section 304 (304_CA_1 or 304_CA_2). ENABLES: The liquidator to proceed with the winding-up tasks without new business being generated."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "309_UE_1",
+          "trigger": "Commencement of voluntary winding up",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "from the commencement of the winding up",
+          "linked_activity_id": "309_CA_1",
+          "response_window": "from the commencement of the winding up"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

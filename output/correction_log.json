@@ -1,0 +1,172 @@
+{
+  "form_fixes": [
+    {
+      "batch": "BATCH_the_companies_appointment_and_qualificat_R10",
+      "rule": "10",
+      "form": "DIR-3",
+      "target_activity": "153_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_appointment_and_qualificat_R10",
+      "rule": "10",
+      "form": "DIR-3B",
+      "target_activity": "153_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_appointment_and_qualificat_R10",
+      "rule": "10",
+      "form": "DIR-3C",
+      "target_activity": "153_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_appointment_and_qualificat_R8",
+      "rule": "8",
+      "form": "DIR-12",
+      "target_activity": "170_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_appointment_and_remunerati_R3",
+      "rule": "3",
+      "form": "MR-1",
+      "target_activity": "196_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_audit_and_auditors_rules_2_R8",
+      "rule": "8",
+      "form": "ADT-3",
+      "target_activity": "140_CA_2",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_cost_records_and_audit_rul_R2",
+      "rule": "2",
+      "form": "CRA-4",
+      "target_activity": "148_CA_4",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_management_and_administrat_R11",
+      "rule": "11",
+      "form": "MGT-8",
+      "target_activity": "92_CA_2",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_management_and_administrat_R9",
+      "rule": "9",
+      "form": "GNL-2",
+      "target_activity": "92_CA_4",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_prospectus_and_allotment_o_R9",
+      "rule": "9",
+      "form": "PAS-6",
+      "target_activity": "29_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_registration_of_charges_ru_R3",
+      "rule": "3",
+      "form": "CHG-1",
+      "target_activity": "77_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_registration_of_foreign_co_R3",
+      "rule": "3",
+      "form": "FC-1",
+      "target_activity": "380_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_registration_of_foreign_co_R6",
+      "rule": "6",
+      "form": "FC-3",
+      "target_activity": "381_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_registration_of_foreign_co_R7",
+      "rule": "7",
+      "form": "FC-4",
+      "target_activity": "384_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_removal_of_names_of_compan_R10",
+      "rule": "10",
+      "form": "AOC-4",
+      "target_activity": "137_CA_1",
+      "action": "enrichment_applied"
+    },
+    {
+      "batch": "BATCH_the_companies_removal_of_names_of_compan_R10",
+      "rule": "10",
+      "form": "MGT-7",
+      "target_activity": "92_CA_4",
+      "action": "enrichment_applied"
+    }
+  ],
+  "form_resolved": [
+    {
+      "activity_id": "12_CA_2",
+      "form_no": "INC-22A",
+      "action": "as_prescribed_resolved"
+    },
+    {
+      "activity_id": "64_CA_1",
+      "form_no": "SH-7",
+      "action": "as_prescribed_resolved"
+    },
+    {
+      "activity_id": "82_CA_1",
+      "form_no": "CHG-4",
+      "action": "as_prescribed_resolved"
+    },
+    {
+      "activity_id": "92_CA_1",
+      "form_no": "MGT-7A",
+      "action": "as_prescribed_resolved"
+    },
+    {
+      "activity_id": "121_CA_1",
+      "form_no": "MGT-15",
+      "action": "as_prescribed_resolved"
+    }
+  ],
+  "suspicious": [
+    {
+      "batch": "BATCH_the_companies_acceptance_of_deposits_rul_R3",
+      "rule_no": "3",
+      "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+      "mapped_to": "76_CA_1",
+      "form_no": "DPT-3",
+      "correct_target": "73_CA_2",
+      "issue": "Form DPT-3 belongs to 73_CA_2 not 76_CA_1"
+    },
+    {
+      "batch": "BATCH_the_companies_appointment_and_qualificat_R10",
+      "rule_no": "10",
+      "document": "Companies (Appointment and Qualification of Direct",
+      "mapped_to": "154_CA_1",
+      "form_no": "DIR-3",
+      "correct_target": "153_CA_1",
+      "issue": "Form DIR-3 belongs to 153_CA_1 not 154_CA_1"
+    },
+    {
+      "batch": "BATCH_the_companies_appointment_and_qualificat_R8",
+      "rule_no": "8",
+      "document": "Companies (Appointment and Qualification of Direct",
+      "mapped_to": "152_CA_2",
+      "form_no": "DIR-12",
+      "correct_target": "170_CA_1",
+      "issue": "Form DIR-12 belongs to 170_CA_1 not 152_CA_2"
+    }
+  ]
+}

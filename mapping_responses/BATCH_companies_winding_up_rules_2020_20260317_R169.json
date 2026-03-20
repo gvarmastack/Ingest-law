@@ -1,0 +1,57 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R169",
+  "rule_no": "169",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_38",
+    "activity_title": "Company Liquidator — Give Notice of Declaration of Dividend — At least 15 days before payment",
+    "action_type": "shall give notice of the declaration of dividend not less than fifteen days prior to the date fixed for the payment thereof",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "The Company Liquidator",
+    "deadline_text": "not less than fifteen days prior to the date fixed for the payment thereof",
+    "deadline_days": 15,
+    "frequency": "event_based",
+    "schedule_anchor": "date fixed for payment of dividend",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 89, Form WIN 90",
+      "filing_mode": "physical"
+    },
+    "events": "Declaration of a dividend during winding up proceedings",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision to declare a dividend and a date fixed for its payment. ENABLES: The actual payment of the dividend to creditors.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall give notice of the declaration of dividend not less than fifteen days prior to the date fixed for the payment thereof and unless otherwise directed by the Tribunal, such notice shall be given by advertisement in such newspapers as the Tribunalshall direct and by sending by registered or speed post and electronic mode if any, a notice to every person whose name appears in the list of creditors as on such date and the advertisement shall be in Form WIN 89 and the notice to creditor in Form WIN 90.",
+    "plain_language_summary": "The Company Liquidator must notify creditors about a declared dividend at least 15 days before payment. This involves advertising in a newspaper (Form WIN 89) as directed by the Tribunal and sending a notice (Form WIN 90) via post/email to every listed creditor.",
+    "specific_actions": [
+      "1. Obtain direction from the Tribunal regarding the newspapers for advertisement.",
+      "2. Prepare the advertisement notice in Form WIN 89.",
+      "3. Prepare the individual creditor notice in Form WIN 90.",
+      "4. Publish the advertisement in the directed newspapers at least 15 days before the dividend payment date.",
+      "5. Send the notice in Form WIN 90 to every person on the list of creditors via registered post, speed post, and/or electronic mode at least 15 days before the dividend payment date."
+    ],
+    "source": "rules",
+    "source_rule": "169",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The Company Liquidator must notify creditors about a declared dividend at least 15 days before payment. This involves advertising in a newspaper (Form WIN 89) as directed by the Tribunal and sending a notice (Form WIN 90) via post/email to every listed creditor."
+}

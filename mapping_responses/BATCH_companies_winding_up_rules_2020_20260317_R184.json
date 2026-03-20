@@ -1,0 +1,58 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R184",
+  "rule_no": "184",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_45",
+    "activity_title": "Authorised Representative — Deliver Bill of Costs or Charges to Company Liquidator — Upon request",
+    "action_type": "shall, on request by the Company Liquidator (to be made in sufficient time before the declaration of a dividend) deliver his bill of costs or charges to the Company Liquidator",
+    "compliance_type": "event_based",
+    "obligated_party": "other",
+    "applicable_to": "Every authorised representative, accountant, auctioneer or other person employed by the Company Liquidator in a winding up by the Tribunal",
+    "deadline_text": "within four weeks of the receipt of the request or such extended time as the Tribunal may allow",
+    "deadline_days": 28,
+    "frequency": "event_based",
+    "schedule_anchor": "receipt of request from Company Liquidator",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 95",
+      "filing_mode": "physical"
+    },
+    "events": "Request for bill of costs is made by the Company Liquidator before declaring a dividend.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A request must be made by the Company Liquidator using Form WIN 95. The person must have been employed by the Company Liquidator in a winding up by the Tribunal. ENABLES: Timely delivery of the bill of costs allows the claim to be included in the dividend distribution by the Company Liquidator.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that the Tribunal may, at any time before the declaration of the final dividend, for good cause shown, restore the claim and order the bill to be received without prejudice to the distribution of dividends declared prior to the making of the order"
+    ],
+    "obligation_text": "Every authorised representative, accountant, auctioneer or other person employed by the Company Liquidator in a winding up by the Tribunal, shall, on request by the Company Liquidator (to be made in sufficient time before the declaration of a dividend) deliver his bill of costs or charges to the Company Liquidator, and if he fails to do so within four weeks of the receipt of the request or such extended time as the Tribunal may allow, the Company Liquidator shall declare and distribute the dividend without regard to such person’s claim and the claim shall be forfeited.",
+    "plain_language_summary": "Any professional (like an accountant or auctioneer) hired by the Company Liquidator during a tribunal-led winding up must submit their bill for payment when requested by the liquidator. This request will be in Form WIN 95. The bill must be delivered within four weeks of the request, otherwise the claim is forfeited and the liquidator will distribute dividends without considering it.",
+    "specific_actions": [
+      "1. Receive a request in Form WIN 95 from the Company Liquidator for the bill of costs or charges.",
+      "2. Prepare the detailed bill of costs or charges for services rendered.",
+      "3. Deliver the bill to the Company Liquidator within four weeks of receiving the request.",
+      "4. If the deadline is missed, note that the claim is forfeited unless the Tribunal restores it."
+    ],
+    "source": "rules",
+    "source_rule": "184",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Any professional (like an accountant or auctioneer) hired by the Company Liquidator during a tribunal-led winding up must submit their bill for payment when requested by the liquidator. This request will be in Form WIN 95. The bill must be delivered within four weeks of the request, otherwise the claim is forfeited and the liquidator will distribute dividends without considering it."
+}

@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R148",
+  "rule_no": "148",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "300_CA_1",
+    "300_CA_2",
+    "300_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the examination process itself (300_CA_1, 300_CA_2, 300_CA_3) or laying rules before Parliament (469_CA_1). This rule creates a new, distinct obligation for the Company Liquidator, the person examined, or a contributory to obtain a copy of the examination notes, which is not covered by any existing candidate.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_28",
+    "activity_title": "Company Liquidator — Obtain Copy of Examination Notes — After examination notes are signed",
+    "action_type": "shall be entitled to obtain a copy thereof from the Tribunal on payment of five rupees per page",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "the Company Liquidator, the person examined or contributory of the company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "after notes of examination are signed",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Completion and signing of notes from an examination under section 300.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "300"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The notes of an examination conducted under section 300 must be completed and signed as required by sub-section (7) of section 300. ENABLES: Obtaining a copy of the examination notes for the records of the winding up.",
+    "urgency_level": "low",
+    "exceptions": [],
+    "obligation_text": "the Company Liquidator, the person examined or contributory of the company, shall be entitled to obtain a copy thereof from the Tribunal on payment of five rupees per page.",
+    "plain_language_summary": "After the notes of a private examination are signed, the Company Liquidator, the person who was examined, or any contributory of the company has the right to get a copy of those notes from the Tribunal by paying a fee of five rupees per page.",
+    "specific_actions": [
+      "1. Confirm that the notes of the examination under section 300 have been signed.",
+      "2. Apply to the Tribunal to obtain a copy of the signed notes.",
+      "3. Pay the required fee of five rupees per page to the Tribunal.",
+      "4. Receive the copy of the examination notes.",
+      "5. Ensure the obtained copy forms part of the records of the winding up."
+    ],
+    "source": "rules",
+    "source_rule": "148",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "After the notes of a private examination are signed, the Company Liquidator, the person who was examined, or any contributory of the company has the right to get a copy of those notes from the Tribunal by paying a fee of five rupees per page."
+}

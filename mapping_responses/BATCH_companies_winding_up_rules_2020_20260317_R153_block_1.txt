@@ -1,0 +1,59 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R153",
+  "rule_no": "153",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Individual — Make an Application for Declaration of Fraudulent Conduct — Before seeking an order under section 339 or 340",
+    "action_type": "shall make an application by a summons returnable in the first instance in chambers",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Any person seeking a declaration or order under section 339 or 340",
+    "deadline_text": "not less than seven days before the day named in the summons for the hearing of the application",
+    "deadline_days": 7,
+    "frequency": "one_time",
+    "schedule_anchor": "before the hearing date",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 72 or Form WIN 73",
+      "filing_mode": "physical"
+    },
+    "events": "Seeking a declaration of fraudulent conduct or an order for damages against delinquent directors during winding up proceedings.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "339",
+      "340"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up proceeding must be in progress where fraudulent conduct (s. 339) or misfeasance (s. 340) is suspected. ENABLES: This application initiates the process for the Tribunal to examine the conduct and potentially issue a declaration or order for damages.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An application under sub-section (1) of section 339 or under sub-section (1) of section 340, shall be made by a summons returnable in the first instance in chambers and the summons shall state the nature of the declaration or order for which the application is made, and the grounds of the application, and shall be served on every person against whom an order is sought not less than seven days before the day named in the summons for the hearing of the application, and it shall not be necessary to file any affidavit or report before the return of the summons and the summons shall be in Form WIN 72 or Form WIN 73 with such variations as may be necessary.",
+    "plain_language_summary": "To seek a court order against individuals for fraudulent conduct during a company's winding up, an applicant must file a summons using Form WIN 72 or WIN 73. This summons must detail the order requested and the reasons for it, and be served to the accused parties at least seven days before the court hearing.",
+    "specific_actions": [
+      "1. Prepare a summons in Form WIN 72 or Form WIN 73.",
+      "2. State the nature of the declaration or order being sought under section 339 or 340.",
+      "3. Clearly state the grounds for the application in the summons.",
+      "4. Serve the summons on every person against whom an order is sought.",
+      "5. Ensure service is completed not less than seven days before the scheduled hearing date."
+    ],
+    "source": "rules",
+    "source_rule": "153",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

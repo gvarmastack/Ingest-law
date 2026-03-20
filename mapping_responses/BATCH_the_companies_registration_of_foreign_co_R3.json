@@ -1,0 +1,55 @@
+{
+  "batch_id": "the_companies_registration_of_foreign_co_R3",
+  "rule_no": "3",
+  "document": "The Companies (Registration of Foreign Companies) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "380_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 3(3) explicitly states that a foreign company shall file Form FC-1 with documents required under sub-section (1) of section 380 within 30 days of establishing a place of business. This directly operationalises the primary registration activity in 380_CA_1, which mandates delivering documents to the Registrar within the same 30-day timeframe. The rule provides the specific form (FC-1) and additional procedural details for the action described in the candidate activity.",
+      "enrichment": {
+        "form_no": "Form FC-1",
+        "filing_mode": "electronic",
+        "deadline_days": 30,
+        "deadline_text": "within a period of thirty days of the establishment of its place of business in India",
+        "deadline_basis": "establishment of its place of business in India",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "documents required to be delivered for registration by a foreign company in accordance with the provisions of sub-section (1) of section 380",
+          "attested copy of approval from the Reserve Bank of India under Foreign Exchange Management Act or Regulations",
+          "approval from other regulators, if any"
+        ],
+        "procedure_steps": [
+          "1. Deliver to the Registrar for registration, a list of directors and Secretary of the company containing the particulars specified in sub-rule (2).",
+          "2. File Form FC-1 with the Registrar, Central Registration Centre.",
+          "3. Pay the fee as provided in Companies (Registration Offices and Fees) Rules, 2014.",
+          "4. Attach the documents required under sub-section (1) of section 380.",
+          "5. Attach an attested copy of approval from the Reserve Bank of India under Foreign Exchange Management Act or Regulations.",
+          "6. Attach approval from other regulators, if any."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 380"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "380_CA_2",
+    "381_CA_1",
+    "381_CA_2",
+    "385_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

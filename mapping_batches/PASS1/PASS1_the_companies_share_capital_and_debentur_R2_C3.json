@@ -1,0 +1,90 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_share_capital_and_debentur_R2_chunk3of3",
+  "rule_no": "2",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "chunk_no": 3,
+  "total_chunks": 3,
+  "total_candidates": 32,
+  "rule": {
+    "rule_no": "2",
+    "rule_title": "Definitions",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_sections": [
+      "43",
+      "54",
+      "56",
+      "62",
+      "42",
+      "63",
+      "64",
+      "3",
+      "67",
+      "68",
+      "71"
+    ],
+    "rule_text_summary": "(1) In these rules, unless the context otherwise\nrequires,-\n  (a) ‘‘Act’’ means the Companies Act, 2013 (18 of 2013);\n  (b) ‘‘Annexure’’ means the Annexure to these rules;\n  (c) ‘‘Fees’’ means the fees as specified in the Companies\n(Registration offices and fees) Rules, 2014;\n  (d) ‘‘Form’’ or “e-form” means a form set forth in Annexure to\nthese rules which shall be used for the matter to which it relates;\n  (e) ‘‘Regional Director’’ means the person appointed by the\nCentral Government in the Ministry of Corporate Affairs as a\nRegional Director;\n  (f) ‘‘section’’ means the section of the Act.\n(2) Words and expressions used in these rules but not defined and\ndefined in the Act or in Companies (Specification of definitions details)\nRules, 2014 shall have the meanings respectively assigned to them in\nthe Act and said rules.\n[3. Application.– The provisions of these rules shall apply to –\n  (a) all unlisted public companies;\n  (b) all private companies; and\n  (c) listed companies so far as they do not contradict or conflict\nwith any other regulation framed in this regard by the Securities\nand Exchange Board of India.]",
+    "compliance_signals": [
+      "these rules which shall be used for the matter to which it relates;",
+      "Rules, 2014 shall have the meanings respectively assigned to them in"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "SET"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "71_CA_3",
+      "action_type": "shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where debentures are issued by a company under this section, the company shall create a debenture redemption reserve account out of the profits of the company available for payment of dividend and the"
+    },
+    {
+      "activity_id": "71_CA_4",
+      "action_type": "shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such issue or offer, appointed one or more debenture trustees",
+      "obligated_party": "company",
+      "applicable_to": "No company",
+      "compliance_type": "one_time",
+      "deadline_text": "before such issue or offer",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No company shall issue a prospectus or make an offer or invitation to the public or to its members exceeding five hundred for the subscription of its debentures, unless the company has, before such is"
+    },
+    {
+      "activity_id": "71_CA_5",
+      "action_type": "shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "A debenture trustee",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A debenture trustee shall take steps to protect the interests of the debenture-holders and redress their grievances in accordance with such rules as may be prescribed."
+    },
+    {
+      "activity_id": "71_CA_6",
+      "action_type": "shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "periodic",
+      "deadline_text": "in accordance with the terms and conditions of their issue",
+      "form_reference": null,
+      "obligation_text": "A company shall pay interest and redeem the debentures in accordance with the terms and conditions of their issue."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R10",
+  "rule_no": "10",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_5",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_73_(DR_1",
+    "activity_title": "Company — Ensure Application Form is Submitted by Depositor — Before accepting or renewing any deposit",
+    "action_type": "shall accept, or renew any deposit, whether secured or unsecured, unless an application, in such form as specified by the company, is submitted by the intending depositor for the acceptance of such deposit",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any company accepting or renewing deposits",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Acceptance or renewal of a deposit",
+    "authority": null,
+    "form_reference": {
+      "form_no": "as_prescribed",
+      "filing_mode": null
+    },
+    "events": "Company intends to accept a new deposit or renew an existing deposit.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "73",
+      "76"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must specify the form of application for depositors. The depositor must submit this application. ENABLES: The company can legally accept or renew the deposit.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "(1) On and from the commencement of these rules, no company shall accept, or renew any deposit, whether secured or unsecured, unless an application, in such form as specified by the company, is submitted by the intending depositor for the acceptance of such deposit.\n(2) The form of application referred to in sub-rule (1) shall contain a declaration by the intending depositor to the effect that the deposit is not being made out of any money borrowed by him from any other person.",
+    "plain_language_summary": "Before a company can accept or renew any deposit, it must ensure it receives an application from the potential depositor. The company is responsible for specifying what this application form looks like. This form must include a declaration from the depositor stating that the funds are not from a loan.",
+    "specific_actions": [
+      "1. Specify the form of application for intending depositors.",
+      "2. Ensure the application form includes a declaration that the deposit is not being made out of borrowed money.",
+      "3. Do not accept or renew any deposit until the intending depositor submits the completed application form."
+    ],
+    "source": "rules",
+    "source_rule": "10",
+    "source_document": "The Companies (Acceptance of Deposits) Rules, 2014",
+    "authorising_section": "73",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Before a company can accept or renew any deposit, it must ensure it receives an application from the potential depositor. The company is responsible for specifying what this application form looks like. This form must include a declaration from the depositor stating that the funds are not from a loan."
+}

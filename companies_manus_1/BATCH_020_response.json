@@ -1,0 +1,388 @@
+{
+  "batch_id": "BATCH_020",
+  "batch_no": 20,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "97",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "98",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "100",
+      "compliance_activities": [
+        {
+          "activity_id": "100_CA_1",
+          "activity_title": "Board — Call Extraordinary General Meeting on Requisition — Within 21 days of receipt",
+          "action_type": "shall, at the requisition made by,... call an extraordinary general meeting of the company within the period specified in sub-section (4).",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "The Board",
+          "deadline_text": "within twenty-one days from the date of receipt of a valid requisition",
+          "deadline_days": 21,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "receipt of a valid requisition",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Board shall, at the requisition made by,— (a) in the case of a company having a share capital, such number of members who hold, on the date of the receipt of the requisition, not less than one-tenth of such of the paid-up share capital of the company as on that date carries the right of voting; (b) in the case of a company not having a share capital, such number of members who have, on the date of receipt of the requisition, not less than one-tenth of the total voting power of all the members having on the said date a right to vote, call an extraordinary general meeting of the company within the period specified in sub-section (4).",
+          "plain_language_summary": "The Board of Directors must call an Extraordinary General Meeting (EGM) if requested by members holding at least 10% of the voting power. The Board must initiate the process to call the meeting within 21 days of receiving a valid requisition from the members. The meeting itself must be scheduled for a date not later than 45 days from the receipt of the requisition.",
+          "specific_actions": [
+            "1. Receive and verify the validity of the requisition from members, ensuring it meets the 10% voting power threshold.",
+            "2. Within 21 days of receiving the valid requisition, the Board must proceed to call an EGM.",
+            "3. Set the date for the EGM to be no later than 45 days from the date the requisition was received.",
+            "4. Issue a notice for the EGM to all entitled persons as per Section 101."
+          ],
+          "dependency_explanation": "REQUIRES: A valid requisition must be received from members holding at least 10% of the voting power. ENABLES: Triggers the formal process for convening an EGM to discuss the matters raised by the requisitionists."
+        },
+        {
+          "activity_id": "100_CA_2",
+          "activity_title": "Company — Reimburse Requisitionists' Expenses for Calling EGM — On demand",
+          "action_type": "shall be reimbursed to the requisitionists by the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "requisitionists in calling a meeting under sub-section (4)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "100_CA_3"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Any reasonable expenses incurred by the requisitionists in calling a meeting under sub-section (4) shall be reimbursed to the requisitionists by the company and the sums so paid shall be deducted from any fee or other remuneration under section 197 payable to such of the directors who were in default in calling the meeting.",
+          "plain_language_summary": "If the Board fails to call an EGM and the requisitioning members call it themselves, the company must reimburse the reasonable expenses incurred by those members. The company is then required to recover this amount from the fees or remuneration payable to the directors who were at fault.",
+          "specific_actions": [
+            "1. Receive a claim for reimbursement of reasonable expenses from the requisitionists who called the EGM.",
+            "2. Verify the reasonableness of the expenses claimed.",
+            "3. Pay the reimbursed amount to the requisitionists.",
+            "4. Identify the directors who defaulted in calling the meeting.",
+            "5. Deduct the reimbursed amount from the fees or other remuneration payable to the defaulting directors."
+          ],
+          "dependency_explanation": "REQUIRES: Requisitionists must have incurred reasonable expenses in calling an EGM after the Board's failure to do so. ENABLES: Triggers the company's right to recover the reimbursed amount from the defaulting directors (100_CA_3)."
+        },
+        {
+          "activity_id": "100_CA_3",
+          "activity_title": "Company — Deduct Reimbursed Expenses from Defaulting Directors' Pay — After reimbursement",
+          "action_type": "shall be deducted from any fee or other remuneration under section 197 payable to such of the directors who were in default in calling the meeting.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "the sums so paid",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "100_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Any reasonable expenses incurred by the requisitionists in calling a meeting under sub-section (4) shall be reimbursed to the requisitionists by the company and the sums so paid shall be deducted from any fee or other remuneration under section 197 payable to such of the directors who were in default in calling the meeting.",
+          "plain_language_summary": "After the company reimburses the requisitionists for the costs of calling an EGM, it must deduct that same amount from the fees or other remuneration owed to the directors who failed in their duty to call the meeting. This action serves as a recovery mechanism for the company.",
+          "specific_actions": [
+            "1. Identify the specific directors who were in default for not calling the EGM.",
+            "2. Quantify the amount reimbursed to the requisitionists.",
+            "3. Adjust the company's payroll or director fee payment process to deduct this amount from the next payment due to the defaulting directors."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have first reimbursed the requisitionists for their expenses (100_CA_2). ENABLES: Recovers the cost for the company from the directors who were at fault."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "100_UE_1",
+          "trigger": "Receipt of valid EGM requisition from members",
+          "category": "Application Received",
+          "urgency_level": "high",
+          "trigger_phrase": "at the requisition made by",
+          "linked_activity_id": "100_CA_1",
+          "response_window": "within twenty-one days from the date of receipt of a valid requisition"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "101",
+      "compliance_activities": [
+        {
+          "activity_id": "101_CA_1",
+          "activity_title": "Company — Give Notice for General Meeting — At least 21 clear days before meeting",
+          "action_type": "A general meeting of a company may be called by giving not less than clear twenty-one days‘ notice either in writing or through electronic mode in such manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "not less than clear twenty-one days",
+          "deadline_days": 21,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "calling a general meeting",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that a general meeting may be called after giving a shorter notice if consent is given in writing or by electronic mode by not less than ninety-five per cent. of the members entitled to vote at such meeting."
+          ],
+          "obligation_text": "A general meeting of a company may be called by giving not less than clear twenty-one days‘ notice either in writing or through electronic mode in such manner as may be prescribed:",
+          "plain_language_summary": "A company must provide at least 21 clear days' notice before holding a general meeting. This notice can be sent in writing or electronically. A shorter notice period is allowed only if 95% of the members entitled to vote give their consent.",
+          "specific_actions": [
+            "1. Determine the date of the general meeting.",
+            "2. Ensure the notice is prepared and dispatched at least 21 clear days before the meeting date.",
+            "3. If a shorter notice is required, obtain consent from at least 95% of voting members before calling the meeting.",
+            "4. Send the notice in writing or via electronic mode as prescribed."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the Board or requisitionists to call a general meeting. ENABLES: Legally convenes a general meeting where members can transact business."
+        },
+        {
+          "activity_id": "101_CA_2",
+          "activity_title": "Company — Specify Meeting Details and Business in Notice — For every meeting",
+          "action_type": "shall specify the place, date, day and the hour of the meeting and shall contain a statement of the business to be transacted at such meeting.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every notice of a meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "notice of a meeting",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "101_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every notice of a meeting shall specify the place, date, day and the hour of the meeting and shall contain a statement of the business to be transacted at such meeting.",
+          "plain_language_summary": "Every notice for a company meeting must clearly state the location, date, day, and time of the meeting. It must also include a statement detailing the business that will be conducted during the meeting, so members are fully informed.",
+          "specific_actions": [
+            "1. Finalize the venue, date, and time for the meeting.",
+            "2. Prepare a clear agenda or 'statement of business' to be transacted.",
+            "3. Ensure all these details are explicitly included in the meeting notice before it is sent."
+          ],
+          "dependency_explanation": "REQUIRES: A notice for a general meeting is being prepared (101_CA_1). ENABLES: Provides members with the necessary information to attend and participate in the meeting meaningfully."
+        },
+        {
+          "activity_id": "101_CA_3",
+          "activity_title": "Company — Send Meeting Notice to All Entitled Persons — For every meeting",
+          "action_type": "shall be given to— (a) every member of the company, legal representative of any deceased member or the assignee of an insolvent member; (b) the auditor or auditors of the company; and (c) every director of the company.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The notice of every meeting of the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "notice of every meeting",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "101_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The notice of every meeting of the company shall be given to— (a) every member of the company, legal representative of any deceased member or the assignee of an insolvent member; (b) the auditor or auditors of the company; and (c) every director of the company.",
+          "plain_language_summary": "The company is required to send the notice for every meeting to a specific list of recipients. This includes all members (or their legal representatives), the company's auditor(s), and every director of the company, ensuring all key stakeholders are informed.",
+          "specific_actions": [
+            "1. Compile an up-to-date list of all current members, directors, and the statutory auditor(s).",
+            "2. Include legal representatives of any deceased members or assignees of insolvent members in the distribution list.",
+            "3. Dispatch the meeting notice to every person on this compiled list."
+          ],
+          "dependency_explanation": "REQUIRES: A notice for a general meeting has been prepared (101_CA_1). ENABLES: Fulfills the statutory requirement of informing all entitled parties about an upcoming meeting."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "102",
+      "compliance_activities": [
+        {
+          "activity_id": "102_CA_1",
+          "activity_title": "Company — Annex Explanatory Statement for Special Business — With meeting notice",
+          "action_type": "shall be annexed to the notice calling such meeting",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A statement setting out the following material facts concerning each item of special business to be transacted at a general meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "notice calling such meeting",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "101_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that where any item of special business to be transacted at a meeting of the company relates to or affects any other company, the extent of shareholding interest in that other company of every promoter, director, manager, if any, and of every other key managerial personnel of the first mentioned company shall, if the extent of such shareholding is not less than two per cent. of the paid-up share capital of that company, also be set out in the statement."
+          ],
+          "obligation_text": "A statement setting out the following material facts concerning each item of special business to be transacted at a general meeting, shall be annexed to the notice calling such meeting, namely:— (a) the nature of concern or interest, financial or otherwise, if any, in respect of each items of— (i) every director and the manager, if any; (ii) every other key managerial personnel; and (iii) relatives of the persons mentioned in sub-clauses (i) and (ii); (b) any other information and facts that may enable members to understand the meaning, scope and implications of the items of business and to take decision thereon.",
+          "plain_language_summary": "For any 'special business' to be discussed at a general meeting, the company must attach an explanatory statement to the meeting notice. This statement must disclose the nature of any interest (financial or otherwise) of directors, KMPs, and their relatives in the business item, and provide any other information needed for members to make an informed decision.",
+          "specific_actions": [
+            "1. Identify all items of business to be transacted at the meeting that are classified as 'special business'.",
+            "2. For each item of special business, gather details on the interests of directors, KMPs, and their relatives.",
+            "3. Draft a clear statement explaining the business, its implications, and the disclosed interests.",
+            "4. Attach this explanatory statement to the notice of the general meeting before it is sent to members."
+          ],
+          "dependency_explanation": "REQUIRES: A notice for a general meeting is being prepared (101_CA_1) and it contains items of special business. ENABLES: Provides members with the necessary context to vote on special resolutions."
+        },
+        {
+          "activity_id": "102_CA_2",
+          "activity_title": "Company — Specify Document Inspection Details in Explanatory Statement — When applicable",
+          "action_type": "the time and place where such document can be inspected shall be specified in the statement under subsection (1).",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Where any item of business refers to any document, which is to be considered at the meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "any item of business refers to any document",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "102_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where any item of business refers to any document, which is to be considered at the meeting, the time and place where such document can be inspected shall be specified in the statement under subsection (1).",
+          "plain_language_summary": "If an item of business to be discussed at a meeting refers to a specific document, the explanatory statement sent with the notice must specify the time and place where members can inspect that document before the meeting.",
+          "specific_actions": [
+            "1. Identify any business item on the agenda that relies on or refers to a separate document.",
+            "2. Designate a physical or electronic location for the inspection of this document.",
+            "3. Specify the exact time and location details for inspection within the explanatory statement annexed to the meeting notice."
+          ],
+          "dependency_explanation": "REQUIRES: An explanatory statement for special business is being prepared (102_CA_1) and one of the items refers to a document. ENABLES: Upholds members' rights to access key information related to agenda items."
+        },
+        {
+          "activity_id": "102_CA_3",
+          "activity_title": "KMP/Director/Promoter — Hold Undisclosed Benefit in Trust for Company — Upon accrual",
+          "action_type": "shall hold such benefit in trust for the company, and shall, without prejudice to any other action being taken against him under this Act or under any other law for the time being in force, be liable to compensate the company to the extent of the benefit received by him.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the promoter, director, manager or other key managerial personnel, as the case may be,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "as a result of the non-disclosure or insufficient disclosure in any statement referred to in sub-section (1)",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where as a result of the non-disclosure or insufficient disclosure in any statement referred to in sub-section (1), being made by a promoter, director, manager, if any, or other key managerial personnel, any benefit which accrues to such promoter, director, manager or other key managerial personnel or their relatives, either directly or indirectly, the promoter, director, manager or other key managerial personnel, as the case may be, shall hold such benefit in trust for the company, and shall, without prejudice to any other action being taken against him under this Act or under any other law for the time being in force, be liable to compensate the company to the extent of the benefit received by him.",
+          "plain_language_summary": "If a promoter, director, manager, or KMP gains any benefit due to their failure to disclose (or insufficiently disclose) their interest in an item of special business, they must hold that benefit for the company. They are also liable to compensate the company for the full value of the benefit they or their relatives received.",
+          "specific_actions": [
+            "1. Identify any benefit received by the KMP, director, promoter, or their relatives due to non-disclosure.",
+            "2. The individual must legally hold this benefit in trust on behalf of the company.",
+            "3. The individual must compensate the company for the full amount of the benefit gained."
+          ],
+          "dependency_explanation": "REQUIRES: A benefit must have been gained by a promoter, director, KMP, or their relative as a direct result of non-disclosure or insufficient disclosure in an explanatory statement. ENABLES: The company can legally claim the benefit and compensation from the defaulting individual."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "102_PEN_1",
+          "related_activity_id": "102_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": 50000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "five times the amount of benefit accruing to the promoter, director, manager or other key managerial personnel or any of his relatives, whichever is more",
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the provisions of this section, every promoter, director, manager or other key managerial personnel who is in default shall be punishable with fine which may extend to fifty thousand rupees or five times the amount of benefit accruing to the promoter, director, manager or other key managerial personnel or any of his relatives, whichever is more.",
+          "penalty_summary": "Any promoter, director, manager, or KMP in default is liable for a fine up to ₹50,000 or five times the benefit they or their relatives gained from the non-disclosure, whichever amount is higher."
+        }
+      ]
+    },
+    {
+      "section_no": "104",
+      "compliance_activities": [
+        {
+          "activity_id": "104_CA_1",
+          "activity_title": "Members — Elect a Chairman for the Meeting — At the start of the meeting",
+          "action_type": "shall elect one of themselves to be the Chairman thereof on a show of hands.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the members personally present at the meeting",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "at the meeting",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Unless the articles of the company otherwise provide, the members personally present at the meeting shall elect one of themselves to be the Chairman thereof on a show of hands.",
+          "plain_language_summary": "At the beginning of a general meeting, the members who are personally present must elect one of themselves to act as the Chairman for the meeting. This election is conducted by a show of hands, unless the company's articles specify a different procedure.",
+          "specific_actions": [
+            "1. At the commencement of the meeting, call for nominations for the position of Chairman.",
+            "2. Conduct a vote by a show of hands among the members present.",
+            "3. Declare the member with the most votes as the elected Chairman of the meeting."
+          ],
+          "dependency_explanation": "REQUIRES: A general meeting must be in session with members personally present. ENABLES: Appoints a Chairman to conduct the proceedings of the meeting in an orderly manner."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

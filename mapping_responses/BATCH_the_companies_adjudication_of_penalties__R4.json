@@ -1,0 +1,51 @@
+{
+  "batch_id": "the_companies_adjudication_of_penalties__R4",
+  "rule_no": "4",
+  "document": "The Companies (Adjudication of Penalties) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "454_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 4 specifies the exact form (Form ADJ), deadline (60 days), and procedure for filing an appeal against an adjudicating officer's order. This directly operationalises the candidate activity 454_CA_1, which describes the same appeal process but leaves the form, manner, and fees 'as prescribed'. The rule provides the prescribed details.",
+      "enrichment": {
+        "form_no": "Form ADJ",
+        "filing_mode": "electronic",
+        "deadline_days": 60,
+        "deadline_text": "within a period of sixty days from the date of receipt of the order of adjudicating officer by the aggrieved party",
+        "deadline_basis": "from the date of receipt of the order of adjudicating officer by the aggrieved party",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [
+          "certified copy of the order against which the appeal is sought",
+          "copy of authorisation in favour of the representative and the written consent thereto by such authorised representative (if applicable)"
+        ],
+        "procedure_steps": [
+          "1. File the appeal in writing with the Regional Director having jurisdiction in the matter.",
+          "2. The appeal must be in Form ADJ.",
+          "3. The appeal must be filed within sixty days from the date of receipt of the order of the adjudicating officer.",
+          "4. Set forth the grounds of appeal in the form.",
+          "5. Accompany the appeal with a certified copy of the order against which the appeal is sought.",
+          "6. If represented by an authorised representative, append a copy of such authorisation and the written consent of the representative.",
+          "7. Accompany the appeal with the fee as provided in the Companies (Registration Offices and Fees) Rules, 2014."
+        ],
+        "fee_amount": null,
+        "fee_payer": "aggrieved party",
+        "applicable_to_override": null,
+        "exemptions": [
+          "An appeal in Form ADJ shall not seek relief(s) therein against more than one order unless the reliefs prayed for are consequential."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

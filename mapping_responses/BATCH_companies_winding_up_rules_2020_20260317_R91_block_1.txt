@@ -1,0 +1,54 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R91",
+  "rule_no": "91",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "294_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 91 specifies the exact deadlines (30th June and 31st December) and periodicity (twice a year) for the Company Liquidator to file accounts with the Tribunal. This directly operationalises the obligation in 294_CA_2, which requires the liquidator to present accounts to the Tribunal 'at such times as may be prescribed but not less than twice in each year'. Rule 91 provides the prescribed times.",
+      "enrichment": {
+        "form_no": "Form WIN 42",
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": "the account for the period ending 31st March being filed not later than the 30th of June following, and account for the period ending 30th September, not later than the 31st of December following",
+        "deadline_basis": "Period end (31st March and 30th September)",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Prepare accounts for the period up to the 31st of March and 30th of September every year.",
+          "2. File the accounts for the period ending 31st March with the Tribunal not later than the 30th of June.",
+          "3. File the accounts for the period ending 30th September with the Tribunal not later than the 31st of December."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that the final accounts of the Company Liquidator shall be filed as soon as the affairs of the company have been fully wound up, irrespective of the period specified above:",
+          "Provided further that the Tribunal may permit the Company Liquidator to straight away forward completed accounts of the company in liquidation in respect of relevant period to the auditor for the purpose of audit in Form WIN 42 requesting that the accounts may be audited, and the certificate of audit shall be submitted to the Tribunal not later than one month from the date of receipt of the copy of the accounts as required under subsection (3) of section 294:",
+          "Provided also that the accounts need not be got audited where the transaction during the period is for ten thousand rupees or less."
+        ],
+        "dependencies_revealed": [
+          "section 294"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "294_CA_1",
+    "294_CA_3",
+    "294_CA_4",
+    "294_CA_5",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

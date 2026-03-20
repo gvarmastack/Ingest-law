@@ -1,0 +1,149 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R18",
+  "rule_no": "18",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "sections_searched": [
+    "148",
+    "469"
+  ],
+  "total_candidates": 7,
+  "rule": {
+    "rule_no": "18",
+    "rule_title": "Capacity Determination",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_sections": [
+      "469",
+      "148"
+    ],
+    "full_text": "    (a) Capacity shall be determined in terms of units of production or\nservices or equivalent machine or man hours.\n    (b) Installed capacity is determined based on\ni) Manufacturers’ technical specifications;\nii) Capacities of individual or interrelated production centres;\niii) Operational constraints or capacity of critical machines; or\n\niv) Number of shifts\n    (c) In case manufacturers’ technical specifications are not available,\nthe estimates by technical experts on capacity under ideal conditions\nshall be considered for determination of installed capacity. In case any\nproduction facility is added or discarded the installed capacity shall be\nreassessed from the date of such addition or discard. In case the same\nis reassessed as per direction of the Government, it shall be in\naccordance with the principles laid down in the said directives. In case\nof improvement in the\nproduction process, the installed capacity shall be reassessed from the\ndate of such improvement.\n    (d) Normal capacity shall be determined vis-a-vis installed capacity\nafter carrying out adjustments for:\ni) Holidays, normal shut down days and normal idle time;\nii) Normal time lost in batch change over;\niii) Time lost due to preventive maintenance and normal break\ndowns of equipments;\niv) Loss in efficiency due to ageing of the equipment; or\nv) Number of shifts\n    (e) Capacity utilisation is the actual production measured as a per cent.\nof installed capacity.",
+    "compliance_signals": [
+      "(a) Capacity shall be determined in terms of units of production or",
+      "shall be considered for determination of installed capacity. In case any",
+      "production facility is added or discarded the installed capacity shall be",
+      "is reassessed as per direction of the Government, it shall be in",
+      "production process, the installed capacity shall be reassessed from the",
+      "(d) Normal capacity shall be determined vis-a-vis installed capacity"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "148_CA_1",
+      "action_type": "shall be conducted by a Cost Accountant in practice who shall be appointed by the Board",
+      "obligated_party": "board",
+      "applicable_to": "the Board",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may be prescribed:",
+      "depends_on": [],
+      "enables": [
+        "148_CA_2"
+      ]
+    },
+    {
+      "activity_id": "148_CA_2",
+      "action_type": "shall comply with the cost auditing standards",
+      "obligated_party": "auditor",
+      "applicable_to": "the auditor conducting the cost audit",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+      "depends_on": [
+        "148_CA_1"
+      ],
+      "enables": [
+        "148_CA_3"
+      ]
+    },
+    {
+      "activity_id": "148_CA_3",
+      "action_type": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+      "depends_on": [
+        "148_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "148_CA_4",
+      "action_type": "shall be submitted by the cost accountant in practice to the Board of Directors of the company",
+      "obligated_party": "auditor",
+      "applicable_to": "the cost accountant in practice",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+      "depends_on": [
+        "148_CA_2"
+      ],
+      "enables": [
+        "148_CA_5"
+      ]
+    },
+    {
+      "activity_id": "148_CA_5",
+      "action_type": "shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along wi",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along with full information and explanation on e",
+      "depends_on": [
+        "148_CA_4"
+      ],
+      "enables": [
+        "148_CA_6"
+      ]
+    },
+    {
+      "activity_id": "148_CA_6",
+      "action_type": "shall furnish the same within such time as may be specified by that Government",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time as may be specified by that Government",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion that any further information or explanation is nec",
+      "depends_on": [
+        "148_CA_5"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1738
+}

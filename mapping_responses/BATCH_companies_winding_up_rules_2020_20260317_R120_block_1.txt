@@ -1,0 +1,54 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R120",
+  "rule_no": "120",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Amend List of Creditors — Upon order of the Tribunal",
+    "action_type": "shall amend the list in accordance with such order",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Tribunal issues an order to add to or vary the list of creditors.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order from the Tribunal to add to or vary the list of creditors. ENABLES: Ensures the list of creditors used in the winding-up process is accurate and officially sanctioned.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "where an order is made adding to or varying the list of creditors, the Company Liquidator shall amend the list in accordance with such order.",
+    "plain_language_summary": "If the Tribunal orders a change to the company's list of creditors during winding up, the Company Liquidator must amend the official list to reflect that order exactly.",
+    "specific_actions": [
+      "1. Receive an order from the Tribunal to add to or vary the list of creditors.",
+      "2. Identify the specific changes required by the Tribunal's order.",
+      "3. Amend the list of creditors filed with the Tribunal to incorporate the ordered changes."
+    ],
+    "source": "rules",
+    "source_rule": "120",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

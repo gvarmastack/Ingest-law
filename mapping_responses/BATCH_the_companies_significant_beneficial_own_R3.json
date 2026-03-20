@@ -1,0 +1,62 @@
+{
+  "batch_id": "the_companies_significant_beneficial_own_R3",
+  "rule_no": "3",
+  "document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The provided candidate activities (2_CA_1 about aligning financial years and 469_CA_1 about laying rules before Parliament) are completely unrelated to the obligation in Rule 3, which requires an individual who is a significant beneficial owner to file a declaration with the company. Therefore, this rule creates a new compliance activity not present in the candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_90_(BO_1",
+    "activity_title": "Individual — File Declaration of Significant Beneficial Ownership — Upon becoming a significant beneficial owner or any change",
+    "action_type": "shall file a declaration in Form No. BEN-1 to the reporting company",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Every individual who is a significant beneficial owner in a reporting company",
+    "deadline_text": "within thirty days of acquiring such significant beneficial ownership or any change therein",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "Acquiring significant beneficial ownership or any change therein",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. BEN-1",
+      "filing_mode": null
+    },
+    "events": "An individual becomes a significant beneficial owner, or their significant beneficial ownership undergoes any change.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "90"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The status of being a 'significant beneficial owner' as defined under Section 90 of the Act must be established. ENABLES: This declaration provides the company with the necessary information to maintain its register of significant beneficial owners and file returns with the Registrar.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Where an individual becomes a significant beneficial owner, or where his significant beneficial ownership undergoes any change, within ninety days of the commencement of the Companies (Significant Beneficial Owners) Amendment Rules, 2019, it shall be deemed that such individual became the significant beneficial owner or any change therein happened on the date of expiry of ninety days from the date of commencement of said rules, and the period of thirty days for filing will be reckoned accordingly."
+    ],
+    "obligation_text": "Every individual, who subsequently becomes a significant beneficial owner, or where his significant beneficial ownership undergoes any change shall file a declaration in Form No. BEN-1 to the reporting company, within thirty days of acquiring such significant beneficial ownership or any change therein.",
+    "plain_language_summary": "Any individual who becomes a significant beneficial owner in a company, or whose ownership details change, must declare this to the company by filing Form BEN-1 within 30 days of the event.",
+    "specific_actions": [
+      "1. Determine if you have become a significant beneficial owner or if your existing ownership has changed.",
+      "2. Obtain Form No. BEN-1.",
+      "3. Complete the declaration in Form No. BEN-1 with all required details.",
+      "4. File the completed Form No. BEN-1 with the reporting company.",
+      "5. Ensure the filing is completed within 30 days of acquiring the ownership or the change occurring."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+    "authorising_section": "90",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Any individual who becomes a significant beneficial owner in a company, or whose ownership details change, must declare this to the company by filing Form BEN-1 within 30 days of the event."
+}

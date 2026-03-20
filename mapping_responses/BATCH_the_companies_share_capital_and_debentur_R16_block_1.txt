@@ -1,0 +1,75 @@
+```json
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R16",
+  "rule_no": "16",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "Rule 16 sets conditions for a company providing money for the purchase of its own shares by employees or trustees (an employee benefit scheme). This is governed by Section 67 of the Act. None of the provided candidate activities from Sections 3, 42, and 56 relate to this specific action of financing employee share purchases. Therefore, this rule creates a new compliance obligation not present in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Obtain Member Approval for Employee Share Purchase Scheme — Before providing money for the scheme",
+    "action_type": "shall not make a provision of money for the purchase of, or subscription for, shares in the company or its holding company... unless it complies with the following conditions",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company providing money for the purchase of its own shares by employees or by trustees for the benefit of employees.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company intends to provide money for the purchase of its own shares by employees or trustees.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "67",
+      "102"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Compliance with Section 67 (restrictions on purchase by company of its own shares) and Section 102 (explanatory statement for special business). ENABLES: The company to legally provide money for employees or trustees to purchase its shares.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The company shall not make a provision of money for the purchase of, or subscription for, shares in the company or its holding company, if the purchase of, or the subscription for, the shares by trustees is for the shares to be held by or for the benefit of the employees of the company, unless it complies with the following conditions, namely:-\n    (a) the scheme of provision of money for purchase of or subscription for the shares as aforesaid is approved by the members by passing special resolution in a general meeting;",
+    "plain_language_summary": "Before a company can provide money for its employees or a trust to buy its shares, it must first get approval from its members through a special resolution passed at a general meeting. If the company's shares are listed, the purchase must happen on a recognized stock exchange.",
+    "specific_actions": [
+      "1. Draft the scheme for providing money for the purchase or subscription of shares by employees or trustees.",
+      "2. Convene a general meeting of members, including an explanatory statement pursuant to Section 102.",
+      "3. Propose and pass a special resolution to approve the scheme.",
+      "4. If the company's shares are listed, ensure the purchase is made only through a recognized stock exchange.",
+      "5. If the company's shares are not listed, ensure the valuation at which shares are purchased is done by a registered valuer.",
+      "6. Ensure the total amount of money provided for the scheme does not exceed five per cent of the aggregate of the company's paid-up capital and free reserves.",
+      "7. Ensure that any person appointed as a trustee is not a director, key managerial personnel, or their relative, or a promoter or person belonging to the promoter group."
+    ],
+    "source": "rules",
+    "source_rule": "16",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "67",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

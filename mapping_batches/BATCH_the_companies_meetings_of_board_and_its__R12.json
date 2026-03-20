@@ -1,0 +1,241 @@
+{
+  "batch_id": "the_companies_meetings_of_board_and_its__R12",
+  "rule_no": "12",
+  "document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+  "sections_searched": [
+    "173",
+    "186",
+    "191",
+    "469"
+  ],
+  "total_candidates": 13,
+  "rule": {
+    "rule_no": "12",
+    "rule_title": "Register",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+    "authorising_sections": [
+      "173",
+      "191",
+      "469"
+    ],
+    "full_text": "(1) Every company giving loan or giving guarantee or\nproviding security or making an acquisition of securities shall, from\nthe date of its incorporation, maintain a register in Form MBP 2 and\nenter therein separately, the particulars of loans and guarantees\ngiven, securities provided and acquisitions made as aforesaid.\n(2) The entries in the register shall be made chronologically in respect\nof each such transaction within seven days of making such loan or\ngiving guarantee or providing security or making acquisition.\n(3) The register shall be kept at the registered office of the company\nand the register shall be preserved permanently and shall be kept in\nthe custody of the company secretary of the company or any other\nperson authorised by the Board for the purpose.\n(4) The entries in the re",
+    "compliance_signals": [
+      "providing security or making an acquisition of securities shall, from",
+      "(2) The entries in the register shall be made chronologically in respect",
+      "(3) The register shall be kept at the registered office of the company",
+      "and the register shall be preserved permanently and shall be kept in",
+      "(4) The entries in the register (either manual or electronic) shall be",
+      "company which shall not exceed ten rupees for each page.",
+      "investment or providing any security or the acquisition under subsection (2) of section 186 shall specify the total amount up to which the",
+      "Provided that the company shall disclose to the members in the"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within seven days",
+        "amount": "seven",
+        "unit": "day",
+        "basis": "of making such loan or\ngiving guarantee or providing security or making acquisit"
+      }
+    ],
+    "form_references": [
+      "MBP"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the company shall disclose to the members in the financial statement the full particulars in accordance with the provisions of sub-section (4) of section 186.]"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "173_CA_1",
+      "action_type": "shall hold the first meeting of the Board of Directors within thirty days of the date of its incorporation",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of the date of its incorporation",
+      "deadline_days": 30,
+      "form_reference": null,
+      "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors every year in such a manner that not more than on",
+      "depends_on": [
+        "7_CA_1"
+      ],
+      "enables": [
+        "139_CA_1",
+        "10A_CA_1"
+      ]
+    },
+    {
+      "activity_id": "173_CA_2",
+      "action_type": "hold a minimum number of four meetings of its Board of Directors every year in such a manner that not more than one hundred and twenty days shall intervene between two consecutive meetings of the Boar",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "periodic",
+      "deadline_text": "not more than one hundred and twenty days shall intervene between two consecutive meetings",
+      "deadline_days": 120,
+      "form_reference": null,
+      "obligation_text": "Every company shall hold the first meeting of the Board of Directors\nwithin thirty days of the date of its incorporation and thereafter hold a minimum number of four meetings\nof its Board of Directors every year in such a manner that not more than on",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "173_CA_3",
+      "action_type": "shall be called by giving not less than seven days‘ notice in writing to every director at his address registered with the company and such notice shall be sent by hand delivery or by post or by elect",
+      "obligated_party": "company",
+      "applicable_to": "A meeting of the Board",
+      "compliance_type": "event_based",
+      "deadline_text": "not less than seven days‘ notice",
+      "deadline_days": 7,
+      "form_reference": null,
+      "obligation_text": "A meeting of the Board shall be called by giving not less than seven days‘ notice in writing to\nevery director at his address registered with the company and such notice shall be sent by hand delivery or\nby post or by electronic means:",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "173_CA_4",
+      "action_type": "shall be deemed to have complied with the provisions of this section if at least one meeting of the Board of Directors has been conducted in each half of a calendar year and the gap between the two me",
+      "obligated_party": "company",
+      "applicable_to": "A One Person Company, small company and dormant company",
+      "compliance_type": "periodic",
+      "deadline_text": "the gap between the two meetings is not less than ninety days",
+      "deadline_days": 90,
+      "form_reference": null,
+      "obligation_text": "A One Person Company, small company and dormant company shall be deemed to have complied\nwith the provisions of this section if at least one meeting of the Board of Directors has been conducted in\neach half of a calendar year and the gap between the ",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "186_CA_1",
+      "action_type": "shall unless otherwise prescribed, make investment through not more than two layers of investment companies",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Without prejudice to the provisions contained in this Act, a company shall unless otherwise prescribed, make investment through not more than two layers of investment companies:",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "186_CA_2",
+      "action_type": "prior approval by means of a special resolution passed at a general meeting shall be necessary.",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "prior approval",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Where the giving of any loan or guarantee or providing any security or the acquisition under subsection (2) exceeds the limits specified in that sub-section, prior approval by means of a special resolution passed at a general meeting shall be necessa",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "186_CA_3",
+      "action_type": "shall disclose to the members in the financial statement the full particulars of the loans given, investment made or guarantee given or security provided and the purpose for which the loan or guarante",
+      "obligated_party": "company",
+      "applicable_to": "The company",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The company shall disclose to the members in the financial statement the full particulars of the loans given, investment made or guarantee given or security provided and the purpose for which the loan or guarantee or security is proposed to be utilis",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "186_CA_4",
+      "action_type": "No investment shall be made or loan or guarantee or security given by the company unless the resolution sanctioning it is passed at a meeting of the Board with the consent of all the directors present",
+      "obligated_party": "board",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "No investment shall be made or loan or guarantee or security given by the company unless the resolution sanctioning it is passed at a meeting of the Board with the consent of all the directors present at the meeting and the prior approval of the publ",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "186_CA_5",
+      "action_type": "shall furnish in its financial statement the details of the loan or deposits.",
+      "obligated_party": "company",
+      "applicable_to": "No company, which is registered under section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) an",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "No company, which is registered under section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) and covered under such class or classes of companies as may be prescribed, shall take inter-corporate loan or deposits exceeding the",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "186_CA_6",
+      "action_type": "shall keep a register which shall contain such particulars and shall be maintained in such manner as may be prescribed.",
+      "obligated_party": "company",
+      "applicable_to": "Every company giving loan or giving a guarantee or providing security or making an acquisition under this section",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every company giving loan or giving a guarantee or providing security or making an acquisition under this section shall keep a register which shall contain such particulars and shall be maintained in such manner as may be prescribed.",
+      "depends_on": [],
+      "enables": [
+        "186_CA_7"
+      ]
+    },
+    {
+      "activity_id": "186_CA_7",
+      "action_type": "shall be kept at the registered office of the company and — (a) shall be open to inspection at such office;",
+      "obligated_party": "company",
+      "applicable_to": "The register referred to in sub-section (9)",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The register referred to in sub-section (9) shall be kept at the registered office of the company and — (a) shall be open to inspection at such office; and",
+      "depends_on": [
+        "186_CA_6"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "191_CA_1",
+      "action_type": "unless particulars as may be prescribed with respect to the payment proposed to be made by such transferee or person, including the amount thereof, have been disclosed to the members of the company an",
+      "obligated_party": "company",
+      "applicable_to": "No director of a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "No director of a company shall, in connection with— (a) the transfer of the whole or any part of any undertaking or property of the company; or (b) the transfer to any person of all or any of the shares in a company being a transfer resulting from— (",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 2949
+}

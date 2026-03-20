@@ -1,0 +1,60 @@
+{
+  "batch_id": "the_companies_declaration_and_payment_of_R3",
+  "rule_no": "3",
+  "document": "The Companies (Declaration and Payment of Dividend) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_123_(PD_1",
+    "activity_title": "Company — Adhere to Conditions for Declaring Dividend from Reserves — When declaring dividend out of reserves",
+    "action_type": "shall not exceed the average of the rates at which dividend was declared by it in the three years immediately preceding that year",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company declaring dividend out of reserves",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Declaration of dividend out of reserves",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Declaration of dividend out of accumulated profits (reserves)",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "123"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision by the company to declare a dividend out of accumulated profits under Section 123. The company must have an audited financial statement. ENABLES: The lawful declaration and payment of dividends when current year profits are inadequate.",
+    "urgency_level": "high",
+    "exceptions": [
+      "This sub-rule shall not apply to a company, which has not declared any dividend in each of the three preceding financial year."
+    ],
+    "obligation_text": "The rate of dividend declared shall not exceed the average of the rates at which dividend was declared by it in the three years immediately preceding that year:",
+    "plain_language_summary": "When a company declares a dividend from its past accumulated profits (reserves), it must follow specific financial conditions. The dividend rate cannot be higher than the average of the last three years' rates. The amount withdrawn from reserves is capped, must first cover current year losses, and the remaining reserve balance must not fall below a set threshold.",
+    "specific_actions": [
+      "1. Ensure the rate of dividend declared does not exceed the average rate of the preceding three years.",
+      "2. Ensure the total amount drawn from accumulated profits does not exceed one-tenth of the paid-up share capital and free reserves from the latest audited financial statement.",
+      "3. Utilise the amount drawn from reserves to first set off any losses incurred in the current financial year before declaring any dividend.",
+      "4. Verify that the balance of reserves after the withdrawal does not fall below fifteen per cent of the paid-up share capital as per the latest audited financial statement."
+    ],
+    "source": "rules",
+    "source_rule": "3",
+    "source_document": "The Companies (Declaration and Payment of Dividend) Rules,",
+    "authorising_section": "123",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When a company declares a dividend from its past accumulated profits (reserves), it must follow specific financial conditions. The dividend rate cannot be higher than the average of the last three years' rates. The amount withdrawn from reserves is capped, must first cover current year losses, and the remaining reserve balance must not fall below a set threshold."
+}

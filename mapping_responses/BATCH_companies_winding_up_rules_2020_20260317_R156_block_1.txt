@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R156",
+  "rule_no": "156",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "333_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 156 creates a new obligation for the liquidator to apply for leave to disclaim property, which is not covered by the candidate activities. 333_CA_1 is about the liquidator's response to a notice from an interested party, not the initial application to the Tribunal. 469_CA_1 is about laying rules before Parliament and is not a private party obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Liquidator — Apply for Leave to Disclaim Property — Before disclaiming company property",
+    "action_type": "shall be made by an application supported by an affidavit",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator seeking to disclaim property of a company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Forms WIN 76 to 82",
+      "filing_mode": null
+    },
+    "events": "Decision by the liquidator to disclaim any part of the property of a company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "333"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A decision by the liquidator to disclaim property under section 333. ENABLES: Obtaining leave from the Tribunal to proceed with the disclaimer of the specified property.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "An application for leave to disclaim any part of the property of a company pursuant to subsection (1) of section 333 shall be made by an application supported by an affidavit setting out the full facts relating to the property, the parties interested, the nature of their interests, and stating whether the company is solvent and whether any notice has been served on the liquidator by any person referred to in sub-section (4) of the said section requiring him to elect whether or not he will disclaim.",
+    "plain_language_summary": "The Company Liquidator must apply to the Tribunal for permission before disclaiming any company property. This application must be supported by an affidavit detailing the property, interested parties, and the company's solvency. The application and notice should use Forms WIN 76 to 82.",
+    "specific_actions": [
+      "1. Prepare an application for leave to disclaim property.",
+      "2. Prepare a supporting affidavit containing full facts about the property, interested parties and their interests, company's solvency status, and details of any notice served on the liquidator under section 333(4).",
+      "3. Ensure the application and any related notices are in the format of Forms WIN 76 to 82, with necessary variations.",
+      "4. Submit the application and affidavit to the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "156",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

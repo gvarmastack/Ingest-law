@@ -1,0 +1,67 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R8",
+  "rule_no": "8",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 8, however, does not deal with the audit process itself but prescribes the detailed method for maintaining underlying cost records for transportation. This is a separate, preceding obligation not covered by the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_23",
+    "activity_title": "Company - Maintain Records of Transportation Cost - Ongoing",
+    "action_type": "shall maintain proper records for recording the actual cost of transportation",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under Section 148.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Incurring of any transportation costs, whether for procurement of materials or despatch of goods.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A company must be subject to the requirement to maintain cost records under Section 148 of the Companies Act, 2013. ENABLES: Proper maintenance of these records is a prerequisite for the cost auditor to conduct a cost audit as per the Act and Rules.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records shall be maintained for recording the actual cost of transportation showing each element of cost such as freight, cartage, transit insurance and others after adjustment for recovery of transportation cost.",
+    "plain_language_summary": "A company must keep detailed records of all transportation costs. This includes separating costs for incoming materials versus outgoing goods, owned transport fleets versus hired transport, and costs to and from depots or job workers. The basis for allocating these costs must be consistent.",
+    "specific_actions": [
+      "1. Maintain records for the actual cost of transportation, detailing elements like freight, cartage, and transit insurance.",
+      "2. Identify and record any abnormal transportation costs separately.",
+      "3. If using an own transport fleet, maintain records of the actual operating cost of vehicles.",
+      "4. If using hired transport, record complete details including date, transport type, goods description, destination, consignee, challan number, quantity, distance, and amount paid.",
+      "5. Maintain separate records for inward (procurement) and outward (sales/removal) transportation costs.",
+      "6. Maintain separate records for transportation costs from the factory to a depot and from the depot onwards.",
+      "7. Maintain separate records for transportation costs for moving materials or products to a job-worker's location and back."
+    ],
+    "source": "rules",
+    "source_rule": "8",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company must keep detailed records of all transportation costs. This includes separating costs for incoming materials versus outgoing goods, owned transport fleets versus hired transport, and costs to and from depots or job workers. The basis for allocating these costs must be consistent."
+}

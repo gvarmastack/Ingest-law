@@ -1,0 +1,152 @@
+{
+  "batch_id": "BATCH_094_A",
+  "batch_no": 94,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "II",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_II_CA_1",
+          "activity_title": "Company (Prescribed Class) - Disclose Justification for Different Useful Life/Residual Value - In Financial Statements",
+          "action_type": "shall disclose the justification for the same",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "such a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "if such a company uses a useful life or residual value which is different from the useful life or residual value indicated therein",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "provided that if such a company uses a useful life or residual value which is different from the useful life or residual value indicated therein, it shall disclose the justification for the same.",
+          "plain_language_summary": "If a prescribed class of company, whose financial statements comply with specified accounting standards, chooses to use a useful life or residual value for an asset that is different from what is indicated in Part C of this Schedule, it must disclose the justification for this deviation in its financial statements.",
+          "specific_actions": [
+            "1. Identify if the company is a 'prescribed class' for this rule.",
+            "2. Determine if the useful life or residual value adopted for any asset differs from Part C of Schedule II.",
+            "3. If there is a difference, prepare a clear written justification for the deviation.",
+            "4. Ensure this justification is included as a disclosure in the company's financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have adopted a useful life or residual value for an asset that deviates from the standard specified in Part C of this schedule. ENABLES: Provides transparency to stakeholders regarding the company's depreciation accounting policies."
+        },
+        {
+          "activity_id": "SCH_II_CA_2",
+          "activity_title": "Company (Other) - Adhere to Prescribed Useful Life and Residual Value - For all assets",
+          "action_type": "shall not be longer than the useful life and the residual value shall not be higher than that prescribed in Part C",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "other companies",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "In respect of other companies the useful life of an asset shall not be longer than the useful life and the residual value shall not be higher than that prescribed in Part C.",
+          "plain_language_summary": "For companies not covered by the specific rule for prescribed classes, the useful life of an asset cannot be longer than the life specified in Part C of this Schedule. Similarly, the residual value cannot be higher than what is prescribed in Part C. This is a standing rule for calculating depreciation.",
+          "specific_actions": [
+            "1. For each asset, identify the useful life prescribed in Part C of Schedule II.",
+            "2. When calculating depreciation, ensure the useful life adopted for the asset does not exceed this prescribed period.",
+            "3. Ensure the residual value used in the calculation is not higher than the value prescribed in Part C.",
+            "4. Apply this rule consistently for all assets across all financial years."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "SCH_II_CA_3",
+          "activity_title": "Company - Apply Accounting Standards for Intangible Assets - For depreciation/amortisation",
+          "action_type": "shall apply",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "companies",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": "Financial Year Close",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "For intangible assets, the provisions of the Accounting Standards mentioned under sub-para (i) or (ii), as applicable, shall apply.",
+          "plain_language_summary": "When determining the depreciation or amortisation for intangible assets, companies must follow the provisions of the applicable Accounting Standards. This schedule's specific useful lives apply to tangible assets, while intangible assets are governed by their own specific standards.",
+          "specific_actions": [
+            "1. Identify all intangible assets on the company's books.",
+            "2. Refer to the relevant Accounting Standards (e.g., Ind AS 38) for rules on amortisation of intangible assets.",
+            "3. Calculate the amortisation charge for these assets strictly in accordance with the provisions of those standards.",
+            "4. Ensure financial statements reflect this accounting treatment correctly."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "SCH_II_CA_4",
+          "activity_title": "Company - Apply Regulator-Notified Useful Life/Residual Value - For specific assets",
+          "action_type": "shall be applied in calculating the depreciation to be provided for such asset irrespective of the requirements of this Schedule",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "companies with specific assets notified by a Regulator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": "Financial Year Close",
+          "authority": "Regulatory Authority or Central Government",
+          "form_reference": null,
+          "events": "as notified for accounting purposes by a Regulatory Authority constituted under an Act of Parliament or by the Central Government",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The useful life or residual value of any specific asset, as notified for accounting purposes by a Regulatory Authority constituted under an Act of Parliament or by the Central Government shall be applied in calculating the depreciation to be provided for such asset irrespective of the requirements of this Schedule.",
+          "plain_language_summary": "If a specific regulator (like IRDAI, TRAI, CERC) or the Central Government has notified a specific useful life or residual value for a particular asset, the company must use that notified value for calculating depreciation. This regulatory notification overrides any useful life mentioned elsewhere in Schedule II.",
+          "specific_actions": [
+            "1. Identify if the company operates in a regulated sector (e.g., Telecom, Power, Insurance).",
+            "2. Check for any notifications from the relevant regulator or Central Government specifying useful lives for assets.",
+            "3. If such a notification exists for an asset the company owns, use the notified useful life and residual value for depreciation calculation.",
+            "4. Disregard the useful life mentioned in Part C of Schedule II for that specific asset."
+          ],
+          "dependency_explanation": "REQUIRES: A notification must have been issued by a competent Regulatory Authority or the Central Government for a specific asset. ENABLES: Ensures compliance with sector-specific regulations which take precedence over the general provisions of the Companies Act."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "SCH_II_UE_1",
+          "trigger": "Company uses a different useful life or residual value",
+          "category": "Regulatory Filing",
+          "urgency_level": "low",
+          "trigger_phrase": "if such a company uses a useful life or residual value which is different from the useful life or residual value indicated therein",
+          "linked_activity_id": "SCH_II_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "SCH_II_UE_2",
+          "trigger": "Regulator notifies useful life for a specific asset",
+          "category": "Regulatory Filing",
+          "urgency_level": "high",
+          "trigger_phrase": "as notified for accounting purposes by a Regulatory Authority constituted under an Act of Parliament or by the Central Government",
+          "linked_activity_id": "SCH_II_CA_4",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    }
+  ]
+}

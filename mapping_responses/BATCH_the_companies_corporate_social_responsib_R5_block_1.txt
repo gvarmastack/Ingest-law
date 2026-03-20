@@ -1,0 +1,86 @@
+```json
+{
+  "batch_id": "the_companies_corporate_social_responsib_R5",
+  "rule_no": "5",
+  "document": "The Companies (Corporate Social Responsibility Policy) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "135_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 5(1) directly operationalises the obligation to constitute a CSR Committee from Section 135(1). It provides specific instructions on the committee's composition for different company types (e.g., those without an independent director, private companies with only two directors), which are procedural details for the core obligation in 135_CA_1.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. For a company not required to appoint an independent director, constitute the CSR Committee without such director.",
+          "2. For a private company with only two directors on its Board, constitute the CSR Committee with those two directors."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 149",
+          "section 380"
+        ],
+        "creates_variant": true
+      }
+    },
+    {
+      "activity_id": "135_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 5(2) specifies the contents of the annual action plan that the CSR Committee must formulate and recommend to the Board. This directly operationalises the activity 135_CA_3, which is the committee's duty to formulate and recommend a CSR policy and its related activities.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Formulate an annual action plan in pursuance of the CSR policy.",
+          "2. Recommend the annual action plan to the Board.",
+          "3. The plan must include: the list of approved CSR projects/programmes, the manner of their execution, modalities of fund utilisation, and implementation schedules."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that Board may alter such plan at any time during the financial year, as per the recommendation of its CSR Committee, based on the reasonable justification to that effect."
+        ],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "8_CA_1",
+    "8_CA_2",
+    "8_CA_3",
+    "135_CA_2",
+    "135_CA_4",
+    "135_CA_5",
+    "135_CA_6",
+    "135_CA_7",
+    "135_CA_8",
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

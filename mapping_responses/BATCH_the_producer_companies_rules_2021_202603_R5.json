@@ -1,0 +1,62 @@
+{
+  "batch_id": "the_producer_companies_rules_2021_202603_R5",
+  "rule_no": "5",
+  "document": "The Producer Companies Rules, 2021",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "20_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_378Z_PR2_1",
+    "activity_title": "Company — Make Investments from General Reserves — Ongoing",
+    "action_type": "shall make investments from and out of its general reserves in any one or in combination of the specified securities",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "A Producer Company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": null,
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company decides to invest its general reserves.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "2",
+      "378Z"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A Producer Company must have general reserves available for investment. The investment must be made into securities specified under section 20 of the Indian Trusts Act, 1882, or shares/securities of public financial institutions as defined in section 2(72) of the Companies Act. ENABLES: This rule enables the Producer Company to compliantly deploy its general reserves for potential returns.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "A Producer Company shall make investments from and out of its general reserves in any one or in combination of the following, namely:–\n    (a) in approved securities, fixed deposits, units and bonds issued by the Central Government or State Governments or co-operative societies or scheduled bank; or\n    (b) in a co-operative bank, State co-operative bank, co-operative land development bank or Central co-operative bank; or\n    (c) with any other scheduled bank; or\n    (d) in any of the securities specified in section 20 of the Indian Trusts Act, 1882 (02 of 1882); or\n    (e) in the shares or securities of any other inter-State co-operative society or any co-operative society; or\n    (f) in the shares, securities or assets of public financial institutions specified under clause (72) of section 2 of the Act.",
+    "plain_language_summary": "A Producer Company must invest its general reserves only in a specific list of approved securities and instruments. This includes government securities, bank deposits, certain co-operative society shares, securities under the Indian Trusts Act, and shares of public financial institutions.",
+    "specific_actions": [
+      "1. Identify the amount of general reserves available for investment.",
+      "2. Select one or more approved investment options as listed in Rule 5(a) through 5(f).",
+      "3. Ensure the chosen investment (e.g., securities, deposits) falls within the categories specified, such as government bonds, scheduled bank FDs, or securities mentioned in the Indian Trusts Act, 1882.",
+      "4. Execute the investment in the chosen instrument(s).",
+      "5. Maintain records of all such investments made from the general reserves."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Producer Companies Rules, 2021",
+    "authorising_section": "378Z",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A Producer Company must invest its general reserves only in a specific list of approved securities and instruments. This includes government securities, bank deposits, certain co-operative society shares, securities under the Indian Trusts Act, and shares of public financial institutions."
+}

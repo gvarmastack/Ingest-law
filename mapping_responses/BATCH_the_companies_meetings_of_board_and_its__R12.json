@@ -1,0 +1,60 @@
+{
+  "batch_id": "the_companies_meetings_of_board_and_its__R12",
+  "rule_no": "12",
+  "document": "The Companies (Meetings of Board and its Powers) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "186_CA_6",
+      "confidence": "high",
+      "match_reason": "Rule 12 explicitly operationalises the requirement in Section 186(9) to maintain a register. Candidate activity 186_CA_6 directly reflects this obligation by stating the company 'shall keep a register which shall contain such particulars and shall be maintained in such manner as may be prescribed'. Rule 12 IS the prescription, specifying Form MBP 2, the 7-day timeline for entries, and where the register must be kept. This is the most specific and direct match.",
+      "enrichment": {
+        "form_no": "Form MBP 2",
+        "filing_mode": null,
+        "deadline_days": 7,
+        "deadline_text": "within seven days of making such loan or giving guarantee or providing security or making acquisition",
+        "deadline_basis": "of making such loan or giving guarantee or providing security or making acquisition",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Maintain a register in Form MBP 2 from the date of incorporation.",
+          "2. Enter the particulars of loans given, guarantees given, securities provided, and acquisitions made.",
+          "3. Make entries in the register chronologically in respect of each transaction within seven days of the transaction.",
+          "4. Keep the register at the registered office of the company.",
+          "5. Preserve the register permanently.",
+          "6. Keep the register in the custody of the company secretary or any other person authorised by the Board."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that the company shall disclose to the members in the financial statement the full particulars in accordance with the provisions of sub-section (4) of section 186."
+        ],
+        "dependencies_revealed": [
+          "section 186"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "173_CA_1",
+    "173_CA_2",
+    "173_CA_3",
+    "173_CA_4",
+    "186_CA_1",
+    "186_CA_2",
+    "186_CA_3",
+    "186_CA_4",
+    "186_CA_5",
+    "186_CA_7",
+    "191_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

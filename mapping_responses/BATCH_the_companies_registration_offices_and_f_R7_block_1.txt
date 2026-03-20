@@ -1,0 +1,60 @@
+```json
+{
+  "batch_id": "the_companies_registration_offices_and_f_R7",
+  "rule_no": "7",
+  "document": "The Companies (Registration Offices and Fees) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — File Documents with Registrar — As required by Act or Rules",
+    "action_type": "shall be filed or delivered or served in computer readable electronic form",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any party required to file or deliver documents under the Act and rules.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "electronic"
+    },
+    "events": "Any event under the Companies Act or its Rules that requires a document to be filed, delivered, or served.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An underlying obligation from the Act or other Rules to file a specific document. ENABLES: This rule operationalizes the electronic filing of virtually all documents required under company law, making compliance with other sections/rules possible.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that where the documents are required to be filed on NonJudicial Stamp Paper, the company shall submit such documents in the physical form, in addition to their submission in electronic form, unless the Central Government, by an order, does not require submission in physical form and proof of delivery of documents submitted in physical form shall be scanned and form part of attachment to the e-form.",
+      "Provided further that if stamp duty on such documents is paid electronically through the portal maintained by the Central Government or through any other website notified by the Central Government, then, the company shall not be required to make physical submission of such documents, in addition to their submission in the electronic form:",
+      "Provided also that in respect of certain documents filed under the Act which are not covered for payment of stamp duty through the portal of the Central Government, and stamp duty payable on such documents in the respective State is equal to or less than one hundred rupees, the company shall scan such stamped documents complete in all respects and shall file electronically for evidencing by the Registrar and shall not be required to submit such documents, except those which are required to be filed for compounding of offences or adjudication of penalties or applications to Central Government or Regional Director in the physical form separately:",
+      "Provided also that no request for recording any event based information or changes shall be accepted by the Registrar from such defaulting companies, unless they file their updated Balance Sheet and Profit and Loss Account and Annual Return with the Registrar of Companies except,- (i) filing of order of Court or other authorities, (ii) Balance Sheet and Profit and Loss Account, (iii) Compounding application, (iv) Form for transfer of money to Investor Education and Protection Fund, (v) Application for removal of the Auditor and (vi) GNL-1 for making company active."
+    ],
+    "obligation_text": "Every application, financial statement, prospectus, return, declaration, memorandum, articles, particulars of charges, or any other particulars or document or any notice, or any communication or intimation required to be filed or delivered or served under the Act and rules made there under, shall be filed or delivered or served in computer readable electronic form, in portable document format (pdf) or in such other format as has been specified in any rule or form in respect of such application or form or document or declaration to the Registrar through the portal maintained by the Central Government on its web-site or through any other website notified by the Central Government.",
+    "plain_language_summary": "This rule mandates that all documents required to be filed with the Registrar under the Companies Act must be submitted electronically in PDF format through the MCA portal. It provides specific exceptions and procedures for documents that require stamp duty, allowing for physical submission in some cases and purely electronic submission if stamp duty is paid online.",
+    "specific_actions": [
+      "1. Identify the document required to be filed under the Companies Act or its rules.",
+      "2. Prepare the document in a computer-readable electronic format, specifically PDF unless another format is specified.",
+      "3. File the document electronically through the portal maintained by the Central Government (MCA website).",
+      "4. If the document requires stamp duty, follow the specific procedures outlined in the provisos regarding physical vs. electronic submission based on how the stamp duty is paid."
+    ],
+    "source": "rules",
+    "source_rule": "7",
+    "source_document": "The Companies (Registration Offices and Fees) Rules, 2014",
+    "authorising_section": "396, 469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

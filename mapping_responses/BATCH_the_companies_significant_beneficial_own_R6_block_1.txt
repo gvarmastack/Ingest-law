@@ -1,0 +1,60 @@
+```json
+{
+  "batch_id": "the_companies_significant_beneficial_own_R6",
+  "rule_no": "6",
+  "document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 6 creates a new obligation for a company to issue a notice (Form BEN-4) to seek information about significant beneficial owners. The provided candidate activities (2_CA_1 about aligning financial years and 469_CA_1 about laying rules before Parliament) are completely unrelated to this specific action and obligated party. Therefore, this rule creates a new, distinct compliance activity not present in the candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Give Notice Seeking Information on Significant Beneficial Owners — When required",
+    "action_type": "shall give notice seeking information in accordance with under sub-section (5) of section 90, in Form No. BEN-4",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "When the company needs to identify its significant beneficial owners as per Section 90(5).",
+    "authority": null,
+    "form_reference": {
+      "form_no": "Form No. BEN-4",
+      "filing_mode": null
+    },
+    "events": "Company needs to identify significant beneficial owners under Section 90(5).",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "90"
+    ],
+    "enables_rules": [
+      "rule_7"
+    ],
+    "dependency_explanation": "REQUIRES: The obligation arises from the company's duty under Section 90(5) of the Act. ENABLES: If the person fails to provide the information requested in this notice, it enables the company to apply to the Tribunal for restrictions on the shares under Rule 7.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "A company shall give notice seeking information in accordance with under sub-section (5) of section 90, in Form No. BEN-4.",
+    "plain_language_summary": "A company must issue a notice in Form BEN-4 to any person it believes might be a significant beneficial owner, or who might have knowledge of one, to gather required information as per Section 90(5) of the Companies Act.",
+    "specific_actions": [
+      "1. Identify the person from whom information about significant beneficial ownership is required under Section 90(5).",
+      "2. Prepare the notice in the prescribed Form No. BEN-4.",
+      "3. Issue the notice to the identified person.",
+      "4. Monitor for a response within the time specified in the notice."
+    ],
+    "source": "rules",
+    "source_rule": "6",
+    "source_document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+    "authorising_section": "90",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

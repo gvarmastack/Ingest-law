@@ -1,0 +1,397 @@
+```json
+{
+  "batch_id": "BATCH_046",
+  "batch_no": 46,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "202",
+      "compliance_activities": [
+        {
+          "activity_id": "202_CA_1",
+          "activity_title": "Company — Prohibit compensation for loss of office in certain cases — Ongoing",
+          "action_type": "shall be made under sub-section (1) in the following cases, namely:— (a) where the director resigns from his office as a result of the reconstruction of the company, or of its amalgamation with any other body corporate or bodies corporate, and is appointed as the managing or whole-time director, manager or other officer of the reconstructed company or of the body corporate resulting from the amalgamation; (b) where the director resigns from his office otherwise than on the reconstruction of the company or its amalgamation as aforesaid; (c) where the office of the director is vacated under sub-section (1) of section 167; (d) where the company is being wound up, whether by an order of the Tribunal or voluntarily, provided the winding up was due to the negligence or default of the director; (e) where the director has been guilty of fraud or breach of trust in relation to, or of gross negligence in or gross mismanagement of, the conduct of the affairs of the company or any subsidiary company or holding company thereof; and (f) where the director has instigated, or has taken part directly or indirectly in bringing about, the termination of his office.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "resignation, vacation of office, winding up, fraud, or termination of office",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "No payment shall be made under sub-section (1) in the following cases, namely:—",
+          "plain_language_summary": "A company is prohibited from paying compensation for loss of office to a director under specific circumstances. These include resignation (with or without reconstruction/amalgamation), vacation of office, winding up due to the director's fault, or if the director was involved in fraud, mismanagement, or instigated their own termination.",
+          "specific_actions": [
+            "1. Before making any payment for loss of office, verify that none of the prohibitory conditions listed in subsection (2) apply.",
+            "2. Document the reason for the director's cessation of office to confirm eligibility for compensation.",
+            "3. Withhold payment if the director's departure falls under any of the specified disqualifying events."
+          ],
+          "dependency_explanation": "REQUIRES: This is a standing prohibition triggered by specific events like director resignation or winding up. ENABLES: Ensures that compensation payments are made only in legally permitted situations."
+        },
+        {
+          "activity_id": "202_CA_2",
+          "activity_title": "Company — Prohibit compensation payment during winding up if assets are insufficient — Ongoing",
+          "action_type": "shall be made to the director in the event of the commencement of the winding up of the company, whether before or at any time within twelve months after, the date on which he ceased to hold office, if the assets of the company on the winding up, after deducting the expenses thereof, are not sufficient to repay to the shareholders the share capital, including the premiums, if any, contributed by them.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "commencement of the winding up of the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Provided that no such payment shall be made to the director in the event of the commencement of the winding up of the company, whether before or at any time within twelve months after, the date on which he ceased to hold office, if the assets of the company on the winding up, after deducting the expenses thereof, are not sufficient to repay to the shareholders the share capital, including the premiums, if any, contributed by them.",
+          "plain_language_summary": "A company must not pay compensation for loss of office to a director if the company's winding up commences within twelve months of the director leaving office, and the company's assets are insufficient to repay shareholder capital after covering winding-up expenses.",
+          "specific_actions": [
+            "1. If a director ceases to hold office, monitor for any commencement of winding up proceedings within the next 12 months.",
+            "2. In the event of winding up, assess the company's assets against its liabilities and shareholder capital.",
+            "3. Withhold any compensation payment if the assets are found to be insufficient to repay shareholders."
+          ],
+          "dependency_explanation": "REQUIRES: Triggered by the commencement of winding up proceedings. ENABLES: Protects shareholder capital during insolvency."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "202_UE_1",
+          "trigger": "Director's loss of office",
+          "category": "Director Change",
+          "urgency_level": "medium",
+          "trigger_phrase": "resigns from his office",
+          "linked_activity_id": "202_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "202_UE_2",
+          "trigger": "Commencement of company winding up",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "commencement of the winding up of the company",
+          "linked_activity_id": "202_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "203",
+      "compliance_activities": [
+        {
+          "activity_id": "203_CA_1",
+          "activity_title": "Prescribed Companies — Appoint Whole-Time Key Managerial Personnel — Ongoing",
+          "action_type": "shall have the following whole-time key managerial personnel,— (i) managing director, or Chief Executive Officer or manager and in their absence, a whole-time director; (ii) company secretary; and (iii) Chief Financial Officer",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company belonging to such class or classes of companies as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "203_CA_2"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company belonging to such class or classes of companies as may be prescribed shall have the following whole-time key managerial personnel,—",
+          "plain_language_summary": "Certain prescribed classes of companies are required to have specific full-time Key Managerial Personnel (KMP). This includes a Managing Director (or CEO/Manager), a Company Secretary, and a Chief Financial Officer. This is a continuous requirement for applicable companies.",
+          "specific_actions": [
+            "1. Determine if the company falls under the prescribed class requiring mandatory whole-time KMP.",
+            "2. Ensure the three key positions (MD/CEO, CS, CFO) are filled by whole-time personnel.",
+            "3. Maintain these appointments as a continuous compliance measure."
+          ],
+          "dependency_explanation": "REQUIRES: This is a foundational requirement for prescribed companies. ENABLES: The appointment of these KMPs, which is then formalized by a Board resolution (203_CA_2)."
+        },
+        {
+          "activity_id": "203_CA_2",
+          "activity_title": "Board — Appoint KMP via Board Resolution — Per Appointment",
+          "action_type": "shall be appointed by means of a resolution of the Board containing the terms and conditions of the appointment including the remuneration.",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "Every whole-time key managerial personnel of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "appointment of whole-time key managerial personnel",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "203_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every whole-time key managerial personnel of a company shall be appointed by means of a resolution of the Board containing the terms and conditions of the appointment including the remuneration.",
+          "plain_language_summary": "The Board of Directors must appoint every whole-time Key Managerial Personnel (KMP) by passing a formal resolution. This resolution must explicitly state the terms and conditions of the appointment, including the remuneration package.",
+          "specific_actions": [
+            "1. Convene a Board meeting to consider the appointment of a KMP.",
+            "2. Draft a resolution that includes all terms, conditions, and remuneration details.",
+            "3. Pass the resolution at the Board meeting and record it in the minutes."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have the obligation to appoint a KMP (203_CA_1). ENABLES: Formalizes the legal appointment of the KMP."
+        },
+        {
+          "activity_id": "203_CA_3",
+          "activity_title": "KMP — Hold office in only one company (except subsidiary) — Ongoing",
+          "action_type": "shall not hold office in more than one company except in its subsidiary company at the same time:",
+          "compliance_type": "event_based",
+          "obligated_party": "key_managerial_personnel",
+          "applicable_to": "A whole-time key managerial personnel",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that nothing contained in this sub-section shall disentitle a key managerial personnel from being a director of any company with the permission of the Board:",
+            "Provided further that whole-time key managerial personnel holding office in more than one company at the same time on the date of commencement of this Act, shall, within a period of six months from such commencement, choose one company, in which he wishes to continue to hold the office of key managerial personnel:"
+          ],
+          "obligation_text": "A whole-time key managerial personnel shall not hold office in more than one company except in its subsidiary company at the same time:",
+          "plain_language_summary": "A full-time Key Managerial Personnel (KMP) is prohibited from holding a KMP position in more than one company simultaneously. An exception is made for holding a KMP role in a subsidiary of their primary company. They may, however, be a director in another company with Board permission.",
+          "specific_actions": [
+            "1. Before appointing a KMP, obtain a declaration confirming they do not hold a whole-time KMP position elsewhere.",
+            "2. Ensure any KMP role in another company is only within a subsidiary.",
+            "3. If a KMP wishes to become a director in another company, ensure Board approval is obtained and documented."
+          ],
+          "dependency_explanation": "REQUIRES: This is a standing obligation for any individual appointed as a whole-time KMP. ENABLES: Ensures the KMP's full-time focus on a single company group."
+        },
+        {
+          "activity_id": "203_CA_4",
+          "activity_title": "Board — Fill KMP vacancy — Within 6 months of vacancy",
+          "action_type": "shall be filled-up by the Board at a meeting of the Board within a period of six months from the date of such vacancy.",
+          "compliance_type": "event_based",
+          "obligated_party": "board",
+          "applicable_to": "the resulting vacancy",
+          "deadline_text": "within a period of six months",
+          "deadline_days": 180,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "the office of any whole-time key managerial personnel is vacated",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "If the office of any whole-time key managerial personnel is vacated, the resulting vacancy shall be filled-up by the Board at a meeting of the Board within a period of six months from the date of such vacancy.",
+          "plain_language_summary": "If a whole-time Key Managerial Personnel (KMP) position becomes vacant, the Board of Directors must fill that vacancy within six months. The appointment must be made at a Board meeting.",
+          "specific_actions": [
+            "1. Note the date the KMP vacancy arises.",
+            "2. Calendar the six-month deadline for filling the vacancy.",
+            "3. The Board must identify a suitable candidate and pass a resolution to appoint them within the six-month timeframe."
+          ],
+          "dependency_explanation": "REQUIRES: A vacancy in a whole-time KMP position must occur. ENABLES: Restores the company's mandatory management structure."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "203_UE_1",
+          "trigger": "Vacancy in the office of a whole-time KMP",
+          "category": "Director Change",
+          "urgency_level": "high",
+          "trigger_phrase": "If the office of any whole-time key managerial personnel is vacated",
+          "linked_activity_id": "203_CA_4",
+          "response_window": "within a period of six months"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "203_PEN_1",
+          "related_activity_id": "203_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": 100000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees and every director and key managerial personnel of the company who is in default shall be punishable with fine which may extend to fifty thousand rupees and where the contravention is a continuing one, with a further fine which may extend to one thousand rupees for every day after the first during which the contravention continues.",
+          "penalty_summary": "The company faces a fine from ₹1,00,000 to ₹5,00,000. For continuing contravention, a further fine up to ₹1,000 per day applies."
+        },
+        {
+          "penalty_id": "203_PEN_2",
+          "related_activity_id": "203_CA_1",
+          "defaulting_party": "director",
+          "fine_min_inr": null,
+          "fine_max_inr": 50000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company contravenes the provisions of this section, the company shall be punishable with fine which shall not be less than one lakh rupees but which may extend to five lakh rupees and every director and key managerial personnel of the company who is in default shall be punishable with fine which may extend to fifty thousand rupees and where the contravention is a continuing one, with a further fine which may extend to one thousand rupees for every day after the first during which the contravention continues.",
+          "penalty_summary": "Every director and KMP in default faces a fine up to ₹50,000, plus a further fine up to ₹1,000 per day for continuing contravention."
+        }
+      ]
+    },
+    {
+      "section_no": "209",
+      "compliance_activities": [
+        {
+          "activity_id": "209_CA_1",
+          "activity_title": "Registrar/Inspector — Return seized books and papers — Within 180 days of seizure",
+          "action_type": "shall return the books and papers seized under subsection (1), as soon as may be, and in any case not later than one hundred and eightieth day after such seizure, to the company from whose custody or power such books or papers were seized",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The Registrar or inspector",
+          "deadline_text": "not later than one hundred and eightieth day after such seizure",
+          "deadline_days": 180,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "seizure of books and papers",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that the books and papers may be called for by the Registrar or inspector for a further period of one hundred and eighty days by an order in writing if they are needed again:",
+            "Provided further that the Registrar or inspector may, before returning such books and papers as aforesaid, take copies of, or extracts from them or place identification marks on them or any part thereof or deal with the same in such other manner as he considers necessary."
+          ],
+          "obligation_text": "The Registrar or inspector shall return the books and papers seized under subsection (1), as soon as may be, and in any case not later than one hundred and eightieth day after such seizure, to the company from whose custody or power such books or papers were seized:",
+          "plain_language_summary": "When a Registrar or inspector seizes a company's books and papers, they must return them to the company within 180 days of the seizure. They can, however, retain them for another 180 days if needed by issuing a written order, and they are permitted to take copies or make marks on the documents before returning them.",
+          "specific_actions": [
+            "1. Note the date of seizure of any books or papers by the Registrar or inspector.",
+            "2. Calendar the 180-day deadline for the return of the documents.",
+            "3. Follow up with the authority for the return of the documents if the deadline is approaching.",
+            "4. If a written order is received to extend the period, calendar the new 180-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: Seizure of books and papers by the Registrar or inspector must have occurred. ENABLES: The company's repossession of its documents."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "209_UE_1",
+          "trigger": "Seizure of books and papers by Registrar/Inspector",
+          "category": "SFIO Investigation",
+          "urgency_level": "high",
+          "trigger_phrase": "seizure of such books and papers",
+          "linked_activity_id": "209_CA_1",
+          "response_window": "not later than one hundred and eightieth day after such seizure"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "210",
+      "compliance_activities": [
+        {
+          "activity_id": "210_CA_1",
+          "activity_title": "Central Government — Order investigation on court/tribunal order — On receipt of order",
+          "action_type": "shall order an investigation into the affairs of that company.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the Central Government",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated, the Central Government shall order an investigation into the affairs of that company.",
+          "plain_language_summary": "If a court or the National Company Law Tribunal (NCLT) passes an order stating that a company's affairs should be investigated, the Central Government is mandated to order such an investigation. This is a non-discretionary duty of the Government upon receiving a judicial or tribunal order.",
+          "specific_actions": [
+            "1. Monitor all court and Tribunal proceedings for any orders directing an investigation into the company's affairs.",
+            "2. Upon receipt of such an order, anticipate the Central Government will appoint inspectors.",
+            "3. Prepare to cooperate fully with the government-ordered investigation."
+          ],
+          "dependency_explanation": "REQUIRES: A court or Tribunal must issue an order for investigation. ENABLES: The formal commencement of a Central Government investigation into the company."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "210_UE_1",
+          "trigger": "Court or Tribunal orders an investigation",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated",
+          "linked_activity_id": "210_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "214",
+      "compliance_activities": [
+        {
+          "activity_id": "214_CA_1",
+          "activity_title": "Applicant — Provide security for investigation costs — Before inspector appointment",
+          "action_type": "shall be refunded to the applicant if the investigation results in prosecution.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "the applicant",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "investigation results in prosecution",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where an investigation is ordered by the Central Government in pursuance of clause (b) of sub-section (1) of section 210, or in pursuance of an order made by the Tribunal under section 213, the Central Government may before appointing an inspector under subsection (3) of section 210 or clause (b) of section 213, require the applicant to give such security not exceeding twenty-five thousand rupees as may be prescribed, as it may think fit, for payment of the costs and expenses of the investigation and such security shall be refunded to the applicant if the investigation results in prosecution.",
+          "plain_language_summary": "When an investigation is ordered based on a special resolution or a Tribunal order, the Central Government can require the applicant (the company or other persons) to provide a security deposit of up to ₹25,000. This security is for covering the costs of the investigation and must be refunded to the applicant if the investigation leads to a prosecution.",
+          "specific_actions": [
+            "1. If applying for an investigation, be prepared for a request from the Central Government to provide a security deposit.",
+            "2. Provide the requested security, up to a maximum of ₹25,000, to the Central Government.",
+            "3. If the investigation results in a prosecution, apply for a refund of the security deposit."
+          ],
+          "dependency_explanation": "REQUIRES: An investigation must be ordered under Sec 210(1)(b) or Sec 213. ENABLES: The appointment of an inspector by the Central Government to begin the investigation."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

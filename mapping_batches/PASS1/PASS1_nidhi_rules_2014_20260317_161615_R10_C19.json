@@ -1,0 +1,205 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R10_chunk19of45",
+  "rule_no": "10",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "board",
+  "chunk_no": 19,
+  "total_chunks": 45,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "10",
+    "rule_title": "Branches",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) A Nidhi may open branches, only if it has earned\n\nnet profits after tax continuously during the preceding three financial\nyears.\n(2) Subject to the provisions contained in sub-rule (1), a Nidhi may\nopen up to three branches within the district.\n(3) If a Nidhi proposes to open more than three branches within the\ndistrict or any branch outside the district, it shall obtain the prior\npermission of the Regional Director [by applying in Form NDH-2\nalong with fee specified in the Companies (the Registration Offices and\nFees) Rules, 2014] and an intimation is to be given to the Registrar\nabout opening of every branch within thirty days of such opening.\n(4) No Nidhi shall open branches [**] outside the State where its\nregistered office is situated.\n(5) No Nidhi shall open branches [**] unless financial statement and\nannual return (up to date) are filed with the Registrar.\n[(6) (a) A Nidhi shall not close any branch, unless, –\n  (i) the proposal to close the branch along with the plan as to how\nthe existing deposits have been or shall be paid off and how the\nexisting loan shall be recovered is duly approved by the Board at\nits meeting; and\n  (ii) it has obtained the prior approval of the Regional Director by\napplying in Form NDH-2 along with fee as specified in the\nCompanies (the Registration Offices and Fees) Rules, 2014 at least\nsixty days prior to such closure.\nProvided that the Regional director shall consider such\napplication and pass orders within a period of thirty days of\n",
+    "compliance_signals": [
+      "district or any branch outside the district, it shall obtain the prior",
+      "(4) No Nidhi shall open branches [**] outside the State where its",
+      "(5) No Nidhi shall open branches [**] unless financial statement and",
+      "[(6) (a) A Nidhi shall not close any branch, unless, –",
+      "the existing deposits have been or shall be paid off and how the",
+      "existing loan shall be recovered is duly approved by the Board at",
+      "Provided that the Regional director shall consider such",
+      "Nidhi carries on its operation shall be closed within a period of six",
+      "Rules, 2022 and intimation shall be sent to the Registrar in this regard"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of such opening."
+      },
+      {
+        "sub_rule_no": "5",
+        "deadline_text": "within a period of thirty days",
+        "amount": "a period of thirty",
+        "unit": "day",
+        "basis": "of\nreceipt of such application."
+      }
+    ],
+    "form_references": [
+      "NDH-2"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the Regional director shall consider such application and pass orders within a period of thirty days of receipt of such application. (b) After obtaining approval from the Regional Director, the Nidhi"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "148_CA_2",
+      "action_type": "shall comply with the cost auditing standards",
+      "obligated_party": "auditor",
+      "applicable_to": "the auditor conducting the cost audit",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards."
+    },
+    {
+      "activity_id": "148_CA_3",
+      "action_type": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:"
+    },
+    {
+      "activity_id": "148_CA_4",
+      "action_type": "shall be submitted by the cost accountant in practice to the Board of Directors of the company",
+      "obligated_party": "auditor",
+      "applicable_to": "the cost accountant in practice",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company."
+    },
+    {
+      "activity_id": "148_CA_5",
+      "action_type": "shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along with full information and explanation on every reservation or qualification contained therein",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such repor"
+    },
+    {
+      "activity_id": "148_CA_6",
+      "action_type": "shall furnish the same within such time as may be specified by that Government",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time as may be specified by that Government",
+      "form_reference": null,
+      "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion "
+    },
+    {
+      "activity_id": "149_CA_1",
+      "action_type": "shall have a Board of Directors consisting of individuals as directors and shall have— (a) a minimum number of three directors in the case of a public company, two directors in the case of a private company, and one director in the case of a One Person Company; and (b) a maximum of fifteen directors:",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every company shall have a Board of Directors\nconsisting of individuals as directors and shall have—\n(a) a minimum number of three directors in the case of a public company, two directors in the\ncase "
+    },
+    {
+      "activity_id": "149_CA_2",
+      "action_type": "may appoint more than fifteen directors after passing a special resolution",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that a company may appoint more than fifteen directors after passing a special resolution:"
+    },
+    {
+      "activity_id": "149_CA_3",
+      "action_type": "shall have at least one\nwoman director.",
+      "obligated_party": "company",
+      "applicable_to": "such class or classes of companies as may be prescribed",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Provided further that such class or classes of companies as may be prescribed, shall have at least one\nwoman director."
+    },
+    {
+      "activity_id": "149_CA_4",
+      "action_type": "shall have at least one director who has stayed in India for a total period of not\nless than one hundred and eighty-two days in the previous calendar year.",
+      "obligated_party": "company",
+      "applicable_to": "Every company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every company shall have at least one director who has stayed in India for a total period of not\nless than one hundred and eighty-two days in the previous calendar year."
+    },
+    {
+      "activity_id": "149_CA_5",
+      "action_type": "shall have at least one-third of the total number of directors as\nindependent directors",
+      "obligated_party": "company",
+      "applicable_to": "Every listed public company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Every listed public company shall have at least one-third of the total number of directors as\nindependent directors and the Central Government may prescribe the minimum number of independent\ndirectors"
+    },
+    {
+      "activity_id": "149_CA_6",
+      "action_type": "shall at the first meeting of the Board in which he participates as a\ndirector and thereafter at the first meeting of the Board in every financial year or whenever there is any\nchange in the circumstances which may affect his status as an independent director, give a declaration that\nhe meets the criteria of independence as provided in sub-section (6).",
+      "obligated_party": "director",
+      "applicable_to": "Every independent director",
+      "compliance_type": "periodic",
+      "deadline_text": "at the first meeting of the Board in which he participates as a director and thereafter at the first meeting of the Board in every financial year or whenever there is any change",
+      "form_reference": null,
+      "obligation_text": "Every independent director shall at the first meeting of the Board in which he participates as a\ndirector and thereafter at the first meeting of the Board in every financial year or whenever there is "
+    },
+    {
+      "activity_id": "149_CA_7",
+      "action_type": "shall abide by the provisions specified in Schedule IV.",
+      "obligated_party": "other",
+      "applicable_to": "The company and independent directors",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The company and independent directors shall abide by the provisions specified in Schedule IV."
+    },
+    {
+      "activity_id": "150_CA_1",
+      "action_type": "shall lie with the company making such appointment",
+      "obligated_party": "company",
+      "applicable_to": "responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director",
+      "compliance_type": "one_time",
+      "deadline_text": "before selecting a person",
+      "form_reference": null,
+      "obligation_text": "Provided that responsibility of exercising due diligence before selecting a person from the data bank referred to above, as an independent director shall lie with the company making such appointment."
+    },
+    {
+      "activity_id": "150_CA_2",
+      "action_type": "shall be approved by the company in general meeting as provided in sub-section (2) of section 152",
+      "obligated_party": "company",
+      "applicable_to": "The appointment of independent director",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The appointment of independent director shall be approved by the company in general meeting as provided in sub-section (2) of section 152 and the explanatory statement annexed to the notice of the gen"
+    }
+  ]
+}

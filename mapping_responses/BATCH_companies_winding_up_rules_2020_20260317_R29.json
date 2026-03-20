@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R29",
+  "rule_no": "29",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "20_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_50",
+    "activity_title": "Company Liquidator — Notify Contributories of Date for Settlement of List — At least 14 days before settlement date",
+    "action_type": "shall give notice of the date appointed to every person included in such list",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "not less than fourteen days before the date fixed for the settlement",
+    "deadline_days": 14,
+    "frequency": "one_time",
+    "schedule_anchor": "date fixed for settlement",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 18",
+      "filing_mode": null
+    },
+    "events": "Upon filing the provisional list of contributories and obtaining a settlement date from the Tribunal.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_28"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The provisional list of contributories must be filed under Rule 28 and a date for settlement obtained from the Tribunal. ENABLES: This notice allows contributories to object to their inclusion in the list before the settlement date.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Upon the filing of the provisional list of contributories mentioned in rule 28, the Company Liquidator shall obtain a date from the Tribunal for settlement of the list of contributories and shall give notice of the date appointed to every person included in such list, stating in such notice in what character and for what number of shares or extent of interest such person is included in the list, the amount called up and the amount paid up in respect of such shares or interest, and informing such person by such notice that if he intends to object to his being settled as a contributory in such character and for such number of shares or interest as mentioned in the list, he should file in Tribunal his affidavit in support of his contention and serve a copy of the same on the Company Liquidator not less than two days before the date fixed for the settlement, and appear before Tribunal on the date appointed for the settlement in person or by authorised representative and such notice shall be in Form WIN 18 , and shall be sent in the mode set out in section 20 so that it reaches the contributories not less than fourteen days before the date fixed for the settlement.",
+    "plain_language_summary": "After filing the provisional list of contributories (Rule 28), the Company Liquidator must get a settlement date from the Tribunal and notify every person on the list. The notice, in Form WIN 18, must be sent via a method specified in Section 20 to arrive at least 14 days before the settlement date. It must inform them of their potential liability and the process to object.",
+    "specific_actions": [
+      "1. File the provisional list of contributories as per Rule 28.",
+      "2. Obtain a date for the settlement of the list from the Tribunal.",
+      "3. Prepare a notice in Form WIN 18 for each person on the list.",
+      "4. Ensure the notice includes the character, number of shares/interest, amount called up, and amount paid up for the person.",
+      "5. Ensure the notice informs the person of the procedure to object (file an affidavit and serve it on the liquidator at least 2 days before the settlement date).",
+      "6. Send the notice using a mode specified in Section 20 to ensure it reaches the contributory at least 14 days before the settlement date.",
+      "7. The person who posted the notice must swear an affidavit in Form WIN 19 regarding the dispatch and file it with the Tribunal no later than two days before the settlement date."
+    ],
+    "source": "rules",
+    "source_rule": "29",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "After filing the provisional list of contributories (Rule 28), the Company Liquidator must get a settlement date from the Tribunal and notify every person on the list. The notice, in Form WIN 18, must be sent via a method specified in Section 20 to arrive at least 14 days before the settlement date. It must inform them of their potential liability and the process to object."
+}

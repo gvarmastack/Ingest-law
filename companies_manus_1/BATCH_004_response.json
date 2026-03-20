@@ -1,0 +1,463 @@
+{
+  "batch_id": "BATCH_004",
+  "batch_no": 4,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "12",
+      "compliance_activities": [
+        {
+          "activity_id": "12_CA_1",
+          "activity_title": "Company — Have a Registered Office — From 15th day of incorporation",
+          "action_type": "shall, on and from the fifteenth day of its\nincorporation and at all times thereafter, have a registered office capable of receiving and acknowledging\nall communications and notices as may be addressed to it.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "on and from the fifteenth day of its\nincorporation",
+          "deadline_days": 15,
+          "frequency": "ongoing",
+          "schedule_anchor": "incorporation date",
+          "authority": null,
+          "form_reference": null,
+          "events": "incorporation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1"
+          ],
+          "enables": [
+            "12_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company shall, on and from the fifteenth day of its\nincorporation and at all times thereafter, have a registered office capable of receiving and acknowledging\nall communications and notices as may be addressed to it.",
+          "plain_language_summary": "A company must establish a registered office capable of receiving all official communications within 15 days of its incorporation and maintain it at all times. This is a fundamental requirement for a company to have a legal address.",
+          "specific_actions": [
+            "1. Finalize a physical address for the company's registered office before incorporation.",
+            "2. Ensure the office is operational and capable of receiving mail and notices from the 15th day after the company is incorporated.",
+            "3. Maintain this registered office continuously throughout the company's existence."
+          ],
+          "dependency_explanation": "REQUIRES: The company must first be incorporated (related to Section 7). ENABLES: This is a prerequisite for verifying the registered office with the Registrar (12_CA_2)."
+        },
+        {
+          "activity_id": "12_CA_2",
+          "activity_title": "Company — Furnish Verification of Registered Office to Registrar — Within 30 days of incorporation",
+          "action_type": "shall furnish to the Registrar verification of its registered office within a period of\nthirty days of its incorporation in such manner as may be prescribed.",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "within a period of\nthirty days of its incorporation",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": "incorporation date",
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "incorporation",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1",
+            "12_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The company shall furnish to the Registrar verification of its registered office within a period of\nthirty days of its incorporation in such manner as may be prescribed.",
+          "plain_language_summary": "Within 30 days of its incorporation, the company must submit proof of its registered office to the Registrar of Companies. This is typically done by filing a specific form (INC-22) to formally record the company's address.",
+          "specific_actions": [
+            "1. Gather documents verifying the registered office address (e.g., utility bill, lease agreement).",
+            "2. Prepare and file the prescribed form with the Registrar for verification.",
+            "3. Ensure the filing is completed within the 30-day deadline from the date of incorporation."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be incorporated (related to Section 7) and have a registered office (12_CA_1). ENABLES: This completes the initial registration of the company's office."
+        },
+        {
+          "activity_id": "12_CA_3",
+          "activity_title": "Company — Display Name and Registered Office Address — Ongoing",
+          "action_type": "shall— paint or affix its name, and the address of its registered office, and keep the same painted or\naffixed, on the outside of every office or place in which its business is carried on, in a conspicuous\nposition, in legible letters...",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that where a company has changed its name or names during the last two years, it shall paint or affix or print, as the case may be, along with its name, the former name or names so changed during the last two years as required under clauses (a) and (c):",
+            "Provided further that the words ‗‗One Person Company‘‘ shall be mentioned in brackets below the\nname of such company, wherever its name is printed, affixed or engraved."
+          ],
+          "obligation_text": "Every company shall— paint or affix its name, and the address of its registered office, and keep the same painted or\naffixed, on the outside of every office or place in which its business is carried on, in a conspicuous\nposition, in legible letters, and if the characters employed therefor are not those of the language or of\none of the languages in general use in that locality, also in the characters of that language or of one of\nthose languages;",
+          "plain_language_summary": "Every company must display its name and registered office address in a visible and readable manner outside all its business locations. If the company has changed its name in the last two years, the former name(s) must also be displayed.",
+          "specific_actions": [
+            "1. Install a board or sign outside every office and place of business.",
+            "2. Ensure the sign clearly shows the company's full name and registered office address.",
+            "3. If the company name was changed in the last two years, include the old name on the sign.",
+            "4. For One Person Companies, add '(One Person Company)' below the company name."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "12_CA_4",
+          "activity_title": "Company — Print Details on Business Letters and Publications — Ongoing",
+          "action_type": "shall— get its name, address of its registered office and the Corporate Identity Number along with\ntelephone number, fax number, if any, e-mail and website addresses, if any, printed in all its business\nletters, billheads, letter papers and in all its notices and other official publications; and",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that where a company has changed its name or names during the last two years, it shall paint or affix or print, as the case may be, along with its name, the former name or names so changed during the last two years as required under clauses (a) and (c):"
+          ],
+          "obligation_text": "Every company shall— get its name, address of its registered office and the Corporate Identity Number along with\ntelephone number, fax number, if any, e-mail and website addresses, if any, printed in all its business\nletters, billheads, letter papers and in all its notices and other official publications; and",
+          "plain_language_summary": "A company must print its name, registered office address, Corporate Identity Number (CIN), and contact details on all official documents like letterheads, bills, and notices. If the name was changed in the last two years, the former name must also be included.",
+          "specific_actions": [
+            "1. Design all official stationery (letterheads, invoices, etc.) to include the company name, registered office address, CIN, phone, email, and website.",
+            "2. Ensure all notices and official publications also contain this information.",
+            "3. If the company name was changed recently, update the stationery to include the former name as well."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "12_CA_5",
+          "activity_title": "Company — Give Notice of Change of Registered Office to Registrar — Within 15 days of change",
+          "action_type": "shall be given to the Registrar within fifteen days of the\nchange, who shall record the same.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Notice of every change of the situation of the registered office",
+          "deadline_text": "within fifteen days of the\nchange",
+          "deadline_days": 15,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "change of the situation of the registered office",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Notice of every change of the situation of the registered office, verified in the manner prescribed,\nafter the date of incorporation of the company, shall be given to the Registrar within fifteen days of the\nchange, who shall record the same.",
+          "plain_language_summary": "Whenever a company changes its registered office, it must notify the Registrar of Companies within 15 days of the change. This notice must be verified as per the rules, typically by filing Form INC-22.",
+          "specific_actions": [
+            "1. Document the date of the change of the registered office.",
+            "2. Prepare the notice of change in the prescribed, verified manner.",
+            "3. File the notice with the Registrar within the 15-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: A decision to change the registered office must have been made. ENABLES: Keeps the official records of the company's address up-to-date with the Registrar."
+        },
+        {
+          "activity_id": "12_CA_6",
+          "activity_title": "Company — File RD Confirmation for Office Change with Registrar — Within 60 days of confirmation",
+          "action_type": "shall file the confirmation with the Registrar within a period of sixty days of the date of confirmation who\nshall register the same and certify the registration within a period of thirty days from the date of filing of\nsuch confirmation.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within a period of sixty days of the date of confirmation",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "receipt of application by the Regional Director",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The confirmation referred to in sub-section (5) shall be communicated within a period of thirty\ndays from the date of receipt of application by the Regional Director to the company and the company\nshall file the confirmation with the Registrar within a period of sixty days of the date of confirmation who\nshall register the same and certify the registration within a period of thirty days from the date of filing of\nsuch confirmation.",
+          "plain_language_summary": "If a company changes its registered office from one Registrar's jurisdiction to another within the same state, it must first get approval from the Regional Director (RD). After receiving the RD's confirmation, the company has 60 days to file that confirmation with the Registrar.",
+          "specific_actions": [
+            "1. Wait for the confirmation order from the Regional Director.",
+            "2. Upon receipt, note the date of the confirmation.",
+            "3. Prepare and file the confirmation order with the Registrar of Companies within 60 days."
+          ],
+          "dependency_explanation": "REQUIRES: The Regional Director must have confirmed the change of registered office. ENABLES: The Registrar will register the change and issue a new certificate, making the change effective."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_1",
+          "chain_name": "Company Lifecycle",
+          "step_no": 2,
+          "activity_id": "12_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "12_UE_1",
+          "trigger": "Incorporation of Company",
+          "category": "Incorporation",
+          "urgency_level": "critical",
+          "trigger_phrase": "on and from the fifteenth day of its\nincorporation",
+          "linked_activity_id": "12_CA_1",
+          "response_window": "on and from the fifteenth day of its\nincorporation"
+        },
+        {
+          "event_id": "12_UE_2",
+          "trigger": "Change of Registered Office",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "change of the situation of the registered office",
+          "linked_activity_id": "12_CA_5",
+          "response_window": "within fifteen days of the\nchange"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "12_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any default is made in complying with the requirements of this section, the company and every\nofficer who is in default shall be liable to a penalty of one thousand rupees for every day during which the\ndefault continues but not exceeding one lakh rupees.",
+          "penalty_summary": "The company and any officer in default face a penalty of ₹1,000 for each day the default continues, up to a maximum of ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "16",
+      "compliance_activities": [
+        {
+          "activity_id": "16_CA_1",
+          "activity_title": "Company — Change Name on Direction from Central Government — Within 3 months of direction",
+          "action_type": "shall change\nits name or new name, as the case may be, within a period of three months from the issue of such\ndirection, after adopting an ordinary resolution for the purpose;",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within a period of three months from the issue of such\ndirection",
+          "deadline_days": 90,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "issue of such\ndirection",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "16_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the company shall change\nits name or new name, as the case may be, within a period of three months from the issue of such\ndirection, after adopting an ordinary resolution for the purpose;",
+          "plain_language_summary": "If the Central Government directs a company to change its name because it is too similar to an existing company's name, the company must do so within three months. This requires passing an ordinary resolution.",
+          "specific_actions": [
+            "1. Convene a general meeting to pass an ordinary resolution for the name change.",
+            "2. Complete the name change process within three months from the date of the government's direction.",
+            "3. Proceed to notify the Registrar of the change."
+          ],
+          "dependency_explanation": "REQUIRES: A direction must be issued by the Central Government. ENABLES: Triggers the requirement to notify the Registrar of the name change (16_CA_3)."
+        },
+        {
+          "activity_id": "16_CA_2",
+          "activity_title": "Company — Change Name on Trademark Objection — Within 6 months of direction",
+          "action_type": "shall change its name or new name, as the case may be,\nwithin a period of six months from the issue of such direction, after adopting an ordinary resolution\nfor the purpose.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "within a period of six months from the issue of such direction",
+          "deadline_days": 180,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "issue of such direction",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "16_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the company shall change its name or new name, as the case may be,\nwithin a period of six months from the issue of such direction, after adopting an ordinary resolution\nfor the purpose.",
+          "plain_language_summary": "If a registered trademark owner complains and the Central Government agrees that a company's name is too similar, the government can direct the company to change its name. The company must comply within six months by passing an ordinary resolution.",
+          "specific_actions": [
+            "1. Upon receiving the direction, convene a general meeting to pass an ordinary resolution for the name change.",
+            "2. Ensure the entire name change process is completed within six months of the government's order.",
+            "3. Notify the Registrar of the change once completed."
+          ],
+          "dependency_explanation": "REQUIRES: A direction must be issued by the Central Government based on a trademark holder's application. ENABLES: Triggers the requirement to notify the Registrar of the name change (16_CA_3)."
+        },
+        {
+          "activity_id": "16_CA_3",
+          "activity_title": "Company — Give Notice of Name Change to Registrar — Within 15 days of change",
+          "action_type": "it shall within a\nperiod of fifteen days from the date of such change, give notice of the change to the Registrar along with\nthe order of the Central Government, who shall carry out necessary changes in the certificate of\nincorporation and the memorandum.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": "within a\nperiod of fifteen days from the date of such change",
+          "deadline_days": 15,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "date of such change",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "16_CA_1",
+            "16_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a company changes its name or obtains a new name under sub-section (1), it shall within a\nperiod of fifteen days from the date of such change, give notice of the change to the Registrar along with\nthe order of the Central Government, who shall carry out necessary changes in the certificate of\nincorporation and the memorandum.",
+          "plain_language_summary": "After a company changes its name following a government direction, it must inform the Registrar of Companies within 15 days. This notice must be accompanied by the government's order, so the Registrar can update the certificate of incorporation and memorandum.",
+          "specific_actions": [
+            "1. Note the effective date of the name change.",
+            "2. Prepare a notice of the change for the Registrar.",
+            "3. File the notice along with a copy of the Central Government's order within 15 days of the change."
+          ],
+          "dependency_explanation": "REQUIRES: The company must have completed the name change as directed by the Central Government (16_CA_1 or 16_CA_2). ENABLES: The Registrar will officially record the new name and update the company's constitutional documents."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "16_UE_1",
+          "trigger": "Direction from Central Government to change name",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "from the issue of such\ndirection",
+          "linked_activity_id": "16_CA_1",
+          "response_window": "within a period of three months from the issue of such\ndirection"
+        },
+        {
+          "event_id": "16_UE_2",
+          "trigger": "Company changes its name",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "from the date of such change",
+          "linked_activity_id": "16_CA_3",
+          "response_window": "within a\nperiod of fifteen days from the date of such change"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "16_PEN_1",
+          "related_activity_id": "16_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company makes default in complying with any direction given under sub-section (1), the\ncompany shall be punishable with fine of one thousand rupees for every day during which the default\n\ncontinues and every officer who is in default shall be punishable with fine which shall not be less than\nfive thousand rupees but which may extend to one lakh rupees.",
+          "penalty_summary": "If the company fails to change its name as directed, it will be fined ₹1,000 per day of default, and every officer in default will be fined between ₹5,000 and ₹1,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "19",
+      "compliance_activities": [
+        {
+          "activity_id": "19_CA_1",
+          "activity_title": "Company — Prohibition on Holding Shares in Holding Company — Ongoing",
+          "action_type": "shall,\neither by itself or through its nominees, hold any shares in its holding company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "No company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that nothing in this sub-section shall apply to a case— (a) where the subsidiary company holds such shares as the legal representative of a deceased member of the holding company; or (b) where the subsidiary company holds such shares as a trustee; or (c) where the subsidiary company is a shareholder even before it became a subsidiary company of the holding company:"
+          ],
+          "obligation_text": "No company shall,\neither by itself or through its nominees, hold any shares in its holding company and no holding company\nshall allot or transfer its shares to any of its subsidiary companies and any such allotment or transfer of\nshares of a company to its subsidiary company shall be void:",
+          "plain_language_summary": "A subsidiary company is prohibited from holding shares in its own holding company, either directly or through nominees. Similarly, a holding company cannot allot or transfer its shares to its subsidiary. Any such transaction is legally void, with limited exceptions for shares held as a legal representative, trustee, or from before the subsidiary relationship was established.",
+          "specific_actions": [
+            "1. Ensure the company does not acquire or hold shares in its holding company.",
+            "2. Verify that no nominee is holding shares in the holding company on behalf of the subsidiary.",
+            "3. Review shareholding structures to confirm compliance, especially during acquisitions or corporate restructuring."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "19_CA_2",
+          "activity_title": "Holding Company — Prohibition on Allotting Shares to Subsidiary — Ongoing",
+          "action_type": "shall allot or transfer its shares to any of its subsidiary companies",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "no holding company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "no holding company\nshall allot or transfer its shares to any of its subsidiary companies and any such allotment or transfer of\nshares of a company to its subsidiary company shall be void:",
+          "plain_language_summary": "A holding company is strictly forbidden from allotting or transferring its own shares to any of its subsidiary companies. Any attempt to do so is considered void from the outset.",
+          "specific_actions": [
+            "1. During any share allotment or transfer process, verify that the recipient is not a subsidiary company.",
+            "2. Instruct the share transfer agent and secretarial team of this absolute prohibition.",
+            "3. Ensure compliance during rights issues, private placements, or any other share issuance activity."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "22",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "51",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

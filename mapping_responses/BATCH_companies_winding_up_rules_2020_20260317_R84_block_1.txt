@@ -1,0 +1,62 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R84",
+  "rule_no": "84",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "352_CA_1",
+    "352_CA_2",
+    "352_CA_3",
+    "352_CA_4",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 84 creates a new obligation for the Company Liquidator to open a specific 'Dividend Account' for each dividend declaration, which is a procedural step not explicitly mentioned in the candidate activities. The candidates from Section 352 relate to the final transfer of unpaid/unclaimed amounts to the 'Company Liquidation Dividend and Undistributed Assets Account', which is a different account and a subsequent step. This rule details the operational account for paying out a declared dividend, a precursor to the Section 352 activities.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Open a separate dividend account — Upon declaration of a dividend",
+    "action_type": "shall also open a separate dividend account for the company under liquidation with the sanction of the Tribunal",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "The Company Liquidator",
+    "deadline_text": "upon a declaration of dividend being made",
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Declaration of a dividend",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A declaration of dividend is made in the winding up of the company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "352"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A dividend must be declared during the winding up process. The Tribunal must sanction the opening of the account. ENABLES: This account facilitates the payment of declared dividends to stakeholders and the eventual transfer of any unpaid balance to the Company Liquidation Dividend and Undistributed Assets Account as required by Section 352.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall also open a separate dividend account for the company under liquidation with the sanction of the Tribunal, in any scheduled bank, under the name ‘the Dividend Account of………….. (name of the company) in liquidation‘ into which account he shall, upon a declaration of dividend being made in the winding up of the company, deposit by transfer from special bank account, the total amount of the dividend payable upon such declaration...",
+    "plain_language_summary": "Upon declaring a dividend during liquidation, the Company Liquidator must get the Tribunal's approval to open a new, separate bank account in a scheduled bank. This account, named 'The Dividend Account of [Company Name] in liquidation', is used exclusively for paying out that specific dividend. A separate account is needed for each dividend declaration.",
+    "specific_actions": [
+      "1. Obtain sanction from the Tribunal to open a separate dividend account.",
+      "2. Open an account in a scheduled bank with the specific name 'the Dividend Account of………….. (name of the company) in liquidation'.",
+      "3. Upon declaration of a dividend, transfer the total dividend amount payable from the special bank account into this new dividend account.",
+      "4. Make all dividend payments from this account via cheques or Electronic Clearing System.",
+      "5. Transfer any unpaid balance remaining in the account to the 'Company Liquidation Dividend and Undistributed Assets Account' as per section 352."
+    ],
+    "source": "rules",
+    "source_rule": "84",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

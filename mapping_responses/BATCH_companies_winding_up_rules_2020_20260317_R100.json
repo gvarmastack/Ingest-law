@@ -1,0 +1,61 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R100",
+  "rule_no": "100",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "20_CA_1",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 100 creates a new obligation for the Company Liquidator to give notice for proving debts. Candidate 20_CA_1 is about a member paying fees for document delivery. Candidate 469_CA_1 is about laying rules before Parliament. Neither candidate matches the action or obligated party in Rule 100.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_2",
+    "activity_title": "Company Liquidator — Give Notice for Proving Debts — Within 30 days of winding up order",
+    "action_type": "shall, within a period of thirty days from the date of order of winding up, fix a certain day, and give a notice of fourteen days thereof",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "The Company Liquidator in a winding up by the Tribunal",
+    "deadline_text": "within a period of thirty days from the date of order of winding up",
+    "deadline_days": 30,
+    "frequency": "one_time",
+    "schedule_anchor": "date of order of winding up",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form No. WIN 43",
+      "filing_mode": null
+    },
+    "events": "An order of winding up is made by the Tribunal",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "20",
+      "326",
+      "327"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order of winding up must be issued by the Tribunal. The liquidator needs the statement of affairs or books of the company to identify creditors. ENABLES: This notice allows creditors to prove their debts and establish priority, which is a prerequisite for the distribution of assets.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Subject to the provisions of the Act and directions of the Tribunal, the Company Liquidator in a winding up by the Tribunal shall, within a period of thirty days from the date of order of winding up, fix a certain day, and give a notice of fourteen days thereof – (i) by advertisement in Form No. WIN 43 in one issue of a daily newspaper in the English language and one issue of a daily newspaper in the regional language widely circulating in the State or Union territory where the registered office is situated concerned to the creditors of the company to prove their debts or claims and to establish any title they may have to priority under section 326 or 327... (ii) by such mode of communication as is permitted under section 20 to every person mentioned in the statement of affairs, as a creditor...",
+    "plain_language_summary": "Following a winding-up order from the Tribunal, the Company Liquidator must, within 30 days, set a specific date for creditors to prove their debts. The Liquidator must provide 14 days' notice of this date by advertising in Form WIN 43 in English and regional newspapers, and also by directly communicating with creditors listed in the statement of affairs.",
+    "specific_actions": [
+      "1. Within 30 days of the winding up order, fix a specific day for creditors to prove their debts.",
+      "2. Publish a notice of at least 14 days in Form No. WIN 43 in one English and one regional daily newspaper.",
+      "3. Send a notice via a permitted mode under section 20 to every creditor listed in the statement of affairs who has not yet proved their debt.",
+      "4. Send a notice to any person known to be a creditor whose claim has not been admitted."
+    ],
+    "source": "rules",
+    "source_rule": "100",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "Following a winding-up order from the Tribunal, the Company Liquidator must, within 30 days, set a specific date for creditors to prove their debts. The Liquidator must provide 14 days' notice of this date by advertising in Form WIN 43 in English and regional newspapers, and also by directly communicating with creditors listed in the statement of affairs."
+}

@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "the_companies_acceptance_of_deposits_rul_R13",
+  "rule_no": "13",
+  "document": "The Companies (Acceptance of Deposits) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "73_CA_5",
+      "confidence": "high",
+      "match_reason": "Rule 13 specifies the exact deadline (on or before 30th April each year) and modifies the percentage (twenty per cent) for the obligation to deposit a sum in a deposit repayment reserve account, which is established by Section 73(2)(c) and described in candidate activity 73_CA_5. The rule directly operationalises this specific activity by providing the 'how' and 'when'.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": "on or before the 30th day of April of each year",
+        "deadline_basis": "of each year",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. On or before the 30th day of April of each year, deposit a sum as specified in clause (c) of sub-section (2) of section 73 with any scheduled bank.",
+          "2. Ensure the amount so deposited is not utilised for any purpose other than for the repayment of deposits.",
+          "3. Ensure the amount remaining deposited does not at any time fall below twenty per cent of the amount of deposits maturing during the financial year."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": "Every company referred to in sub-section (2) of section 73 and every eligible company",
+        "exemptions": [],
+        "dependencies_revealed": [
+          "section 73"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "73_CA_1",
+    "73_CA_2",
+    "73_CA_3",
+    "73_CA_4",
+    "73_CA_6",
+    "73_CA_7",
+    "76_CA_1",
+    "76_CA_2",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

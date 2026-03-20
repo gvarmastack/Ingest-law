@@ -1,0 +1,74 @@
+```json
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R32",
+  "rule_no": "32",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "The rule creates new procedural obligations (passing a special resolution via postal ballot, specific content for the notice, advertisement, and website posting) for changing objects when money is raised via prospectus. None of the provided candidate activities from sections 3, 4, 5, 7, or 8 cover this specific scenario, which is governed by Section 13 of the Act. Therefore, this is a new activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Pass Special Resolution and Issue Notice — Before changing objects for which money was raised via prospectus",
+    "action_type": "shall not change the objects for which the money so raised is to be applied unless a special resolution is passed through postal ballot",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company that has raised money from the public through a prospectus and has unutilised amounts",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Decision to change objects for which money was raised via prospectus",
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Company intends to change the objects for which money was raised through a prospectus, while having unutilised funds from that prospectus.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "13"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have unutilised money raised from a public prospectus. The process is a prerequisite for legally altering the objects under Section 13 in this specific circumstance. ENABLES: This compliance allows the company to lawfully apply the unutilised funds to the new objects.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "Where the company has raised money from public through prospectus and has any unutilised amount out of the money so raised, it shall not change the objects for which the money so raised is to be applied unless a special resolution is passed through postal ballot and the notice in respect of the resolution for altering the objects shall contain the following particulars...",
+    "plain_language_summary": "If a company raised money from the public with a prospectus and still has some of that money left, it cannot change its business objectives for using that money without shareholder approval. This requires passing a special resolution via postal ballot. The notice for this resolution must include specific details like money utilized, proposed changes, justification, and financial impact. An advertisement must be published, and the notice must be placed on the company's website.",
+    "specific_actions": [
+      "1. Draft a special resolution to alter the objects for which money was raised.",
+      "2. Prepare a detailed notice for the postal ballot, including all particulars specified in Rule 32(1)(a) through (i).",
+      "3. Publish an advertisement giving details of the resolution, timed to coincide with the dispatch of postal ballot notices.",
+      "4. Dispatch the postal ballot notices to all shareholders.",
+      "5. Place the notice on the company's website, if one exists.",
+      "6. Conduct the postal ballot process to pass the special resolution.",
+      "7. Only after the special resolution is passed, proceed with changing the objects."
+    ],
+    "source": "rules",
+    "source_rule": "32",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "13",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,95 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_accounts_rules_2014_202603_R13_chunk4of4",
+  "rule_no": "13",
+  "document": "The Companies (Accounts) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "mixed",
+  "chunk_no": 4,
+  "total_chunks": 4,
+  "total_candidates": 33,
+  "rule": {
+    "rule_no": "13",
+    "rule_title": "Companies required to appoint internal auditor",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Accounts) Rules, 2014",
+    "authorising_sections": [
+      "128",
+      "129",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "469"
+    ],
+    "rule_text_summary": "(1) The\nfollowing class of companies shall be required to appoint an internal\nauditor [which may be either an individual or a partnership firm or a\nbody corporate], namely:-\n  (a) every listed company;\n  (b) every unlisted public company having-\n  (i) paid up share capital of fifty crore rupees or more during\n\nthe preceding financial year; or\n  (ii) turnover of two hundred crore rupees or more during the\npreceding financial year; or\n  (iv) outstanding deposits of twenty five crore rupees or more\nat any point of time during the preceding financial year; and\n  (c) every private company having-\n  (i) turnover of two hundred crore rupees or more during the\npreceding financial year; or\n  (ii) outstanding loans or borrowings from banks or public\nfinancial institutions exceeding one hundred crore rupees or\nmore at any point of time during the preceding financial\nyear:\nProvided that an existing company covered under any of the\nabove criteria shall comply with the requirements of section 138\nand this rule within six months of commencement of such section.\nExplanation.- For the purposes of this rule –\n  (i) the internal auditor may or may not be an employee of the\ncompany;\n[(ii) the term “Chartered Accountant” or “Cost Accountant”\nshall mean a “Chartered Accountant” or a “Cost Accountant”,\nas the case may be, whether engaged in practice or not.]\n(2) The Audit Committee of the company or the Board shall, in\nconsultation with the Internal Auditor, formulate the scope,\nfunctioning, period",
+    "compliance_signals": [
+      "following class of companies shall be required to appoint an internal",
+      "above criteria shall comply with the requirements of section 138",
+      "(2) The Audit Committee of the company or the Board shall, in",
+      "“Provided further that nothing in this rule shall apply in",
+      "“and the report shall contain a separate section wherein a",
+      "“(1) Every company shall file the financial statements with"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within six months",
+        "amount": "six",
+        "unit": "month",
+        "basis": "of commencement of such section.\nExplanation.- For the purposes of this rule –"
+      }
+    ],
+    "form_references": [
+      "AOC-1",
+      "AOC-2",
+      "AOC-4"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that an existing company covered under any of the above criteria shall comply with the requirements of section 138 and this rule within six months of commencement of such section. Explanation.- For the purposes of this rule – (i) the internal auditor may or may not be an employee of the company; [(ii) the term “Chartered Accountant” or “Cost Accountant” shall mean a “Chartered Accountant” or a “Cost Accountant”, as the case may be, whether engaged in practice or not.]",
+      "Provided further that nothing in this rule shall apply in respect of preparation of consolidated financial statement by an intermediate wholly-owned subsidiary, other than a wholly-owned subsidiary whose immediate parent is a"
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "137_CA_2",
+      "action_type": "shall be filed with the Registrar within thirty days of the last date before which the annual general meeting should have been held",
+      "obligated_party": "company",
+      "applicable_to": "Where the annual general meeting of a company for any year has not been held",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "form_reference": {
+        "form_no": "AOC-4",
+        "filing_mode": "electronic"
+      },
+      "obligation_text": "Where the annual general meeting of a company for any year has not been held, the financial statements along with the documents required to be attached under sub-section (1), duly signed along with th"
+    },
+    {
+      "activity_id": "138_CA_1",
+      "action_type": "shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as may be decided by the Board to conduct internal audit of the functions and activities of the company.",
+      "obligated_party": "board",
+      "applicable_to": "Such class or classes of companies as may be prescribed",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Such class or classes of companies as may be prescribed shall be required to appoint an internal auditor, who shall either be a chartered accountant or a cost accountant, or such other professional as"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

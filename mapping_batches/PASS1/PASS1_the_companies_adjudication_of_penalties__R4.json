@@ -1,0 +1,70 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_adjudication_of_penalties__R4",
+  "rule_no": "4",
+  "document": "The Companies (Adjudication of Penalties) Rules, 2014",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "4",
+    "rule_title": "Appeal against the order of adjudicating officer",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Adjudication of Penalties) Rules, 2014",
+    "authorising_sections": [
+      "454",
+      "469"
+    ],
+    "rule_text_summary": "(1) Every\nappeal against the order of the adjudicating officer shall be filed in\nwriting with the Regional Director having jurisdiction in the matter\nwithin a period of sixty days from the date of receipt of the order of\nadjudicating officer by the aggrieved party, in Form ADJ setting forth\nthe grounds of appeal and shall be accompanied by a certified copy of\nthe order against which the appeal is sought:\nProvided that where the party is represented by an authorised\n\nrepresentative, a copy of such authorisation in favour of the\nrepresentative and the written consent thereto by such authorised\nrepresentative shall also be appended to the appeal:\nProvided further that an appeal in Form ADJ shall not seek relief(s)\ntherein against more than one order unless the reliefs prayed for are\nconsequential.\n(2) Every appeal filed under this rule shall be accompanied by such fee\nas provided in the Companies (Registration Offices and Fees) Rules,\n2014.",
+    "compliance_signals": [
+      "appeal against the order of the adjudicating officer shall be filed in",
+      "the grounds of appeal and shall be accompanied by a certified copy of",
+      "representative shall also be appended to the appeal:",
+      "Provided further that an appeal in Form ADJ shall not seek relief(s)",
+      "(2) Every appeal filed under this rule shall be accompanied by such fee"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within a period of sixty days",
+        "amount": "a period of sixty",
+        "unit": "day",
+        "basis": "from the date of receipt of the order of\nadjudicating officer by the aggrieved p"
+      }
+    ],
+    "form_references": [
+      "ADJ"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that where the party is represented by an authorised",
+      "Provided further that an appeal in Form ADJ shall not seek relief(s) therein against more than one order unless the reliefs prayed for are consequential. (2) Every appeal filed under this rule shall be accompanied by such fee as provided in the Companies (Registration Offices and Fees) Rules, 2014."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "454_CA_1",
+      "action_type": "shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person and shall be in such form, manner and be accompanied by such fees as may be prescribed",
+      "obligated_party": "other",
+      "applicable_to": "Every appeal under sub-section (5)",
+      "compliance_type": "event_based",
+      "deadline_text": "within sixty days",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Every appeal under sub-section (5) shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person and shall be in su"
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

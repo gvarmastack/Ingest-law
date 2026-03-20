@@ -1,0 +1,63 @@
+{
+  "batch_id": "the_companies_prospectus_and_allotment_o_R9",
+  "rule_no": "9",
+  "document": "Companies (Prospectus and Allotment of Securities) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "29_CA_1",
+      "confidence": "high",
+      "match_reason": "Rule 9A(1) mandates that every unlisted public company shall issue securities only in dematerialised form and facilitate dematerialisation of existing securities. This directly operationalises the obligation in Section 29(1A) which requires certain classes of public companies, as may be prescribed, to issue securities only in dematerialised form. Rule 9A defines this 'prescribed' class as 'unlisted public companies'. Therefore, 29_CA_1 is the specific and primary match.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": "electronic",
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Issue all new securities only in dematerialised form.",
+          "2. Facilitate the dematerialisation of all existing securities in accordance with the Depositories Act, 1996 and its regulations.",
+          "3. Secure an International Security Identification Number (ISIN) for each type of security.",
+          "4. Inform all security holders about the ISIN.",
+          "5. Ensure timely payment of fees to the depository, registrar, and share transfer agent.",
+          "6. Maintain a security deposit of not less than two years' fees with the depository, registrar, and share transfer agent.",
+          "7. Comply with all regulations, directions, or guidelines issued by SEBI or the Depository."
+        ],
+        "fee_amount": null,
+        "fee_payer": "company",
+        "applicable_to_override": "unlisted public companies",
+        "exemptions": [
+          "This rule shall not apply to an unlisted public company which is a Nidhi, a Government company or a wholly owned subsidiary."
+        ],
+        "dependencies_revealed": [
+          "section 125"
+        ],
+        "creates_variant": true
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "2_CA_1",
+    "26_CA_1",
+    "26_CA_2",
+    "26_CA_3",
+    "26_CA_4",
+    "27_CA_1",
+    "27_CA_2",
+    "27_CA_3",
+    "27_CA_4",
+    "28_CA_1",
+    "31_CA_1",
+    "31_CA_2",
+    "39_CA_1",
+    "39_CA_2"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}

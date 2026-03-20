@@ -1,0 +1,208 @@
+```json
+{
+  "batch_id": "BATCH_095_C",
+  "batch_no": 95,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [],
+  "schedules": [
+    {
+      "schedule_no": "III",
+      "compliance_activities": [
+        {
+          "activity_id": "SCH_III_CA_1",
+          "activity_title": "Company — Disclose Revenue from Operations in Notes to Accounts — Yearly",
+          "action_type": "shall be disclosed separately by way of notes to accounts to the extent applicable",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "A finance company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of Financial Statements",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Revenue under each of the above heads shall be disclosed separately by way of notes to accounts to the extent applicable.",
+          "plain_language_summary": "When preparing its financial statements, a finance company must separately disclose its revenue from 'Interest' and 'Other financial services' in the notes to the accounts. This is a mandatory disclosure requirement for financial transparency.",
+          "specific_actions": [
+            "1. Identify all revenue from operations.",
+            "2. Classify the revenue into 'Interest' and 'Other financial services'.",
+            "3. Draft a note to the accounts detailing the amounts for each revenue head.",
+            "4. Include this note in the annual financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: This disclosure is part of the overall preparation of financial statements as mandated by Section 129. ENABLES: Provides shareholders and regulators with a clear breakdown of the company's operational revenue sources."
+        },
+        {
+          "activity_id": "SCH_III_CA_2",
+          "activity_title": "Company — Disclose Additional Information in Notes to Accounts — Yearly",
+          "action_type": "shall disclose by way of notes additional information regarding aggregate expenditure and income on the following items:",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "A Company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of Financial Statements",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A Company shall disclose by way of notes additional information regarding aggregate expenditure and income on the following items:—",
+          "plain_language_summary": "Every company must provide a detailed breakdown of specific income and expenditure items in the notes to its financial statements. This includes employee benefit expenses, auditor payments, CSR spending, and any significant income or expense item exceeding 1% of revenue or ₹1,00,000.",
+          "specific_actions": [
+            "1. Compile aggregate figures for all specified items like employee benefits, depreciation, auditor payments, and CSR expenditure.",
+            "2. Identify any other income or expenditure item that crosses the materiality threshold (1% of revenue or ₹1,00,000, whichever is higher).",
+            "3. Prepare a detailed note to the accounts presenting this additional information clearly.",
+            "4. Attach the note to the annual financial statements."
+          ],
+          "dependency_explanation": "REQUIRES: This disclosure is a component of preparing compliant financial statements under Section 129. ENABLES: Ensures transparency and provides stakeholders with a deeper insight into the company's financial activities for the year."
+        },
+        {
+          "activity_id": "SCH_III_CA_3",
+          "activity_title": "Company — Disclose Foreign Currency Transactions in P&L Notes — Yearly",
+          "action_type": "shall also contain by way of a note the following information, namely:—",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of Financial Statements",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The profit and loss account shall also contain by way of a note the following information, namely:—",
+          "plain_language_summary": "A company must include a note in its Profit and Loss account detailing all foreign currency transactions for the financial year. This includes the value of imports (raw materials, components, capital goods), expenditures in foreign currency (royalty, fees, interest), consumption of imported vs. indigenous goods, dividends paid to non-resident shareholders, and earnings in foreign exchange.",
+          "specific_actions": [
+            "1. Track and calculate the C.I.F. value of all imports during the financial year.",
+            "2. Compile all expenditures made in foreign currency.",
+            "3. Calculate the value and percentage of imported vs. indigenous materials consumed.",
+            "4. Detail any dividends paid in foreign currencies to non-resident shareholders.",
+            "5. Classify and report all earnings in foreign exchange.",
+            "6. Consolidate this information into a single note for the P&L account."
+          ],
+          "dependency_explanation": "REQUIRES: This disclosure is part of the annual financial statement preparation process under Section 129. ENABLES: Provides a clear view of the company's foreign exchange exposures and international business activities."
+        },
+        {
+          "activity_id": "SCH_III_CA_4",
+          "activity_title": "Company — Follow Schedule III for Consolidated Financial Statements (CFS) — Yearly",
+          "action_type": "shall mutatis mutandis follow the requirements of this Schedule as applicable to a company in the preparation of balance sheet and statement of profit and loss",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a company is required to prepare Consolidated Financial Statements",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of Financial Statements",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a company is required to prepare Consolidated Financial Statements, i.e., consolidated balance sheet and consolidated statement of profit and loss, the company shall mutatis mutandis follow the requirements of this Schedule as applicable to a company in the preparation of balance sheet and statement of profit and loss.",
+          "plain_language_summary": "If a company must prepare Consolidated Financial Statements (CFS), it must apply the same format and disclosure rules from Schedule III that it uses for its standalone statements. This ensures consistency and comparability between the standalone and consolidated financials.",
+          "specific_actions": [
+            "1. Identify the requirement to prepare CFS based on Section 129.",
+            "2. Apply all relevant formatting and disclosure rules of Schedule III to the CFS.",
+            "3. Ensure the consolidated balance sheet and P&L statement are prepared on the same basis as the standalone financials."
+          ],
+          "dependency_explanation": "REQUIRES: The obligation to prepare Consolidated Financial Statements, which arises under Section 129(3). ENABLES: Proper and compliant preparation of the CFS, including further specific disclosures required for consolidations."
+        },
+        {
+          "activity_id": "SCH_III_CA_5",
+          "activity_title": "Company — Disclose Additional Information in CFS — Yearly",
+          "action_type": "the consolidated financial statements shall disclose the information as per the requirements specified in the applicable Accounting Standards including the following:",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a company is required to prepare Consolidated Financial Statements",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of Financial Statements",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_3",
+            "SCH_III_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "In addition, the consolidated financial statements shall disclose the information as per the requirements specified in the applicable Accounting Standards including the following:",
+          "plain_language_summary": "In addition to following the general format, a company's Consolidated Financial Statements (CFS) must disclose specific information required by Accounting Standards. This includes separately presenting the profit or loss attributable to minority interests and showing minority interests as a separate item within equity on the balance sheet.",
+          "specific_actions": [
+            "1. Calculate the portion of profit or loss attributable to minority interests.",
+            "2. Present this allocation separately in the consolidated statement of profit and loss.",
+            "3. Calculate the total value of minority interests in the consolidated balance sheet.",
+            "4. Present this amount as a separate line item within the equity section."
+          ],
+          "dependency_explanation": "REQUIRES: The preparation of Consolidated Financial Statements (SCH_III_CA_4), as mandated by Section 129. ENABLES: Provides owners of the parent company and other stakeholders with a clear picture of the financial impact of non-wholly owned subsidiaries."
+        },
+        {
+          "activity_id": "SCH_III_CA_6",
+          "activity_title": "Company — Disclose List of Unconsolidated Entities in CFS — Yearly",
+          "action_type": "shall disclose the list of subsidiaries or associates or joint ventures which have not been consolidated in the consolidated financial statements along with the reasons of not consolidating",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "An entity",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "Preparation of Financial Statements",
+          "authority": null,
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "129_CA_3"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "An entity shall disclose the list of subsidiaries or associates or joint ventures which have not been consolidated in the consolidated financial statements along with the reasons of not consolidating.",
+          "plain_language_summary": "If a company prepares Consolidated Financial Statements (CFS) but excludes certain subsidiaries, associates, or joint ventures, it must disclose a list of these excluded entities. For each excluded entity, the company must also provide the specific reason why it was not included in the consolidation.",
+          "specific_actions": [
+            "1. Identify all subsidiaries, associates, and joint ventures.",
+            "2. Determine which of these entities, if any, will not be included in the CFS.",
+            "3. Compile a list of the unconsolidated entities.",
+            "4. For each entity on the list, document the legal or accounting reason for its exclusion.",
+            "5. Include this list and the corresponding reasons as a note in the CFS."
+          ],
+          "dependency_explanation": "REQUIRES: The preparation of Consolidated Financial Statements under Section 129. ENABLES: Transparency for stakeholders regarding the scope of the consolidation and the reasons for any exclusions."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ]
+}
+```

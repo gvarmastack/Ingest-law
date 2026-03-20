@@ -1,0 +1,531 @@
+```json
+{
+  "batch_id": "BATCH_006",
+  "batch_no": 6,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "25",
+      "compliance_activities": [
+        {
+          "activity_id": "25_CA_1",
+          "activity_title": "Company/Firm — Sign document for offer of securities for sale — Before offer",
+          "action_type": "shall be sufficient if the document referred to in sub-section (1) is signed on behalf of the company or firm by two directors of the company or by not less than one-half of the partners in the firm, as the case may be.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "a person making an offer to which this section relates is a company or a firm",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "making an offer to which this section relates",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where a person making an offer to which this section relates is a company or a firm, it shall be sufficient if the document referred to in sub-section (1) is signed on behalf of the company or firm by two directors of the company or by not less than one-half of the partners in the firm, as the case may be.",
+          "plain_language_summary": "When a company or firm makes an offer of securities for sale to the public, the document containing the offer must be signed. If it's a company, two directors must sign. If it's a firm, at least half of the partners must sign. This document is treated as a prospectus issued by the company whose securities are being offered.",
+          "specific_actions": [
+            "1. Identify the entity making the offer (company or firm).",
+            "2. If a company, ensure the offer document is signed by two directors.",
+            "3. If a firm, ensure the offer document is signed by at least half of the partners.",
+            "4. Verify the document contains all required information as per Section 26, including the net consideration for the securities and where the allotment contract can be inspected."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by a company or firm to offer securities for sale to the public. ENABLES: The legal issuance of the offer document, which is deemed a prospectus."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "25_UE_1",
+          "trigger": "Offer of securities for sale to the public",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "making an offer to which this section relates",
+          "linked_activity_id": "25_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "27",
+      "compliance_activities": [
+        {
+          "activity_id": "27_CA_1",
+          "activity_title": "Company — Obtain shareholder approval for varying prospectus terms/objects — Before variation",
+          "action_type": "shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an authority given by the company in general meeting by way of special resolution",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "27_CA_2"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "A company shall not, at any time, vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued, except subject to the approval of, or except subject to an authority given by the company in general meeting by way of special resolution:",
+          "plain_language_summary": "A company is prohibited from changing the terms of contracts or the business objectives mentioned in its prospectus after raising money. To make such a change, the company must first get approval from its shareholders by passing a special resolution in a general meeting.",
+          "specific_actions": [
+            "1. Propose the variation of prospectus terms or objects to the Board.",
+            "2. Convene a general meeting of shareholders.",
+            "3. Pass a special resolution to approve the proposed variation.",
+            "4. Ensure the notice for the resolution is published as required before proceeding with the variation."
+          ],
+          "dependency_explanation": "REQUIRES: A proposal to change the terms or objects stated in the prospectus. ENABLES: The publication of the notice of the special resolution (27_CA_2) and, if approved, the variation itself."
+        },
+        {
+          "activity_id": "27_CA_2",
+          "activity_title": "Company — Publish notice of resolution for prospectus variation — Before general meeting",
+          "action_type": "shall also be published in the newspapers (one in English and one in vernacular language) in the city where the registered office of the company is situated indicating clearly the justification for such variation",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "resolution to shareholders",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "27_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that the details, as may be prescribed, of the notice in respect of such resolution to shareholders, shall also be published in the newspapers (one in English and one in vernacular language) in the city where the registered office of the company is situated indicating clearly the justification for such variation:",
+          "plain_language_summary": "When a company seeks shareholder approval to change prospectus terms, it must publish the details of the resolution notice in two newspapers. One newspaper must be in English and the other in a local language, published in the city of the company's registered office. The publication must clearly explain why the variation is necessary.",
+          "specific_actions": [
+            "1. Prepare the notice of the special resolution with a clear justification for the variation.",
+            "2. Identify one English and one vernacular newspaper circulating in the city of the registered office.",
+            "3. Publish the notice in both newspapers before the general meeting.",
+            "4. Retain copies of the newspaper advertisements as proof of compliance."
+          ],
+          "dependency_explanation": "REQUIRES: The decision to seek shareholder approval for varying prospectus terms (27_CA_1). ENABLES: The valid convening of the general meeting to pass the special resolution."
+        },
+        {
+          "activity_id": "27_CA_3",
+          "activity_title": "Company — Prohibit use of prospectus funds for trading in other listed equities — Ongoing",
+          "action_type": "shall not use any amount raised by it through prospectus for buying, trading or otherwise dealing in equity shares of any other listed company.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "such company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "amount raised by it through prospectus",
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided further that such company shall not use any amount raised by it through prospectus for buying, trading or otherwise dealing in equity shares of any other listed company.",
+          "plain_language_summary": "A company is strictly forbidden from using any money raised through a prospectus to buy, trade, or deal in the equity shares of any other company that is listed on a stock exchange. This is a continuous restriction on the use of funds.",
+          "specific_actions": [
+            "1. Segregate funds raised through the prospectus.",
+            "2. Establish internal controls to ensure these funds are used only for the objects stated in the prospectus.",
+            "3. Prohibit any investment or trading in the equity shares of other listed companies using these specific funds.",
+            "4. Ensure financial records clearly track the application of prospectus proceeds."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        },
+        {
+          "activity_id": "27_CA_4",
+          "activity_title": "Promoters/Controlling Shareholders — Provide exit offer to dissenting shareholders — Upon variation of prospectus terms",
+          "action_type": "shall be given an exit offer by promoters or controlling shareholders at such exit price, and in such manner and conditions as may be specified by the Securities and Exchange Board by making regulations in this behalf.",
+          "compliance_type": "event_based",
+          "obligated_party": "promoter",
+          "applicable_to": "promoters or controlling shareholders",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Securities and Exchange Board",
+          "form_reference": null,
+          "events": "shareholders who have not agreed to the proposal to vary the terms of contracts or objects referred to in the prospectus",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "27_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The dissenting shareholders being those shareholders who have not agreed to the proposal to vary the terms of contracts or objects referred to in the prospectus, shall be given an exit offer by promoters or controlling shareholders at such exit price, and in such manner and conditions as may be specified by the Securities and Exchange Board by making regulations in this behalf.",
+          "plain_language_summary": "If a company gets approval to change its prospectus terms, the promoters or controlling shareholders must provide an exit opportunity to any shareholders who voted against the change. This exit offer must be made at a price and in a manner specified by SEBI regulations.",
+          "specific_actions": [
+            "1. Identify the shareholders who dissented to the special resolution.",
+            "2. Determine the exit price and procedure as per prevailing SEBI regulations.",
+            "3. Make a formal exit offer to all identified dissenting shareholders.",
+            "4. Process the exit and pay the consideration to the shareholders who accept the offer."
+          ],
+          "dependency_explanation": "REQUIRES: The passing of a special resolution to vary prospectus terms (27_CA_1), which creates a class of dissenting shareholders. ENABLES: The fair exit of shareholders who do not agree with the change in the company's direction."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "27_UE_1",
+          "trigger": "Variation of prospectus terms or objects",
+          "category": "Other",
+          "urgency_level": "critical",
+          "trigger_phrase": "vary the terms of a contract referred to in the prospectus or objects for which the prospectus was issued",
+          "linked_activity_id": "27_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "28",
+      "compliance_activities": [
+        {
+          "activity_id": "28_CA_1",
+          "activity_title": "Selling Members — Authorise company and reimburse expenses for Offer for Sale — Before offer",
+          "action_type": "shall collectively authorise the company, whose shares are offered for sale to the public, to take all actions in respect of offer of sale for and on their behalf and they shall reimburse the company all expenses incurred by it on this matter.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The members, whether individuals or bodies corporate or both, whose shares are proposed to be offered to the public,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "shares are proposed to be offered to the public",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The members, whether individuals or bodies corporate or both, whose shares are proposed to be offered to the public, shall collectively authorise the company, whose shares are offered for sale to the public, to take all actions in respect of offer of sale for and on their behalf and they shall reimburse the company all expenses incurred by it on this matter.",
+          "plain_language_summary": "When existing members of a company decide to sell their shares to the public (an Offer for Sale), they must formally authorize the company to manage the process on their behalf. They are also required to repay the company for all expenses it incurs in connection with the offer.",
+          "specific_actions": [
+            "1. The selling members must collectively agree to authorize the company.",
+            "2. Execute a formal authorization document empowering the company to act on their behalf for the Offer for Sale.",
+            "3. Establish an agreement to reimburse the company for all related expenses.",
+            "4. Ensure the company is reimbursed for all costs incurred during the offer process."
+          ],
+          "dependency_explanation": "REQUIRES: A proposal by existing members to offer their shares to the public. ENABLES: The company to legally act on behalf of the selling members and manage the Offer for Sale process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "28_UE_1",
+          "trigger": "Offer for sale of shares by existing members",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "shares are proposed to be offered to the public",
+          "linked_activity_id": "28_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "29",
+      "compliance_activities": [
+        {
+          "activity_id": "29_CA_1",
+          "activity_title": "Company — Issue securities in dematerialised form for public offers — During public offer",
+          "action_type": "shall issue the securities only in dematerialised form by complying with the provisions of the Depositories Act, 1996 (22 of 1996) and the regulations made thereunder.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "every company making public offer; and such other class or classes of public companies as may be prescribed,",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "making public offer",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "every company making public offer; and such other class or classes of public companies as may be prescribed, shall issue the securities only in dematerialised form by complying with the provisions of the Depositories Act, 1996 (22 of 1996) and the regulations made thereunder.",
+          "plain_language_summary": "Every company making a public offer, and other specified public companies, must issue their securities only in electronic (dematerialised) form. This must be done in compliance with the Depositories Act, 1996, meaning physical share certificates cannot be issued for such offers.",
+          "specific_actions": [
+            "1. Enter into an agreement with a depository (NSDL/CDSL) for dematerialisation of securities.",
+            "2. Ensure all securities issued under the public offer are credited to the demat accounts of the allottees.",
+            "3. Comply with all regulations of the Depositories Act, 1996 during the issue process.",
+            "4. Do not issue any physical certificates for securities that are part of the public offer."
+          ],
+          "dependency_explanation": "REQUIRES: The company to be making a public offer of securities. ENABLES: The allotment and transfer of securities in an electronic, paperless format."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "29_UE_1",
+          "trigger": "Company making a public offer",
+          "category": "Share Allotment",
+          "urgency_level": "critical",
+          "trigger_phrase": "making public offer",
+          "linked_activity_id": "29_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "31",
+      "compliance_activities": [
+        {
+          "activity_id": "31_CA_1",
+          "activity_title": "Company — File Information Memorandum for subsequent offers under Shelf Prospectus — Prior to subsequent offer",
+          "action_type": "shall be required to file an information memorandum containing all material facts relating to new charges created, changes in the financial position of the company as have occurred between the first offer of securities or the previous offer of securities and the succeeding offer of securities and such other changes as may be prescribed, with the Registrar within the prescribed time, prior to the issue of a second or subsequent offer of securities under the shelf prospectus",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company filing a shelf prospectus",
+          "deadline_text": "prior to the issue of a second or subsequent offer of securities",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "issue of a second or subsequent offer of securities under the shelf prospectus",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that where a company or any other person has received applications for the allotment of securities along with advance payments of subscription before the making of any such change, the company or other person shall intimate the changes to such applicants and if they express a desire to withdraw their application, the company or other person shall refund all the monies received as subscription within fifteen days thereof."
+          ],
+          "obligation_text": "A company filing a shelf prospectus shall be required to file an information memorandum containing all material facts relating to new charges created, changes in the financial position of the company as have occurred between the first offer of securities or the previous offer of securities and the succeeding offer of securities and such other changes as may be prescribed, with the Registrar within the prescribed time, prior to the issue of a second or subsequent offer of securities under the shelf prospectus:",
+          "plain_language_summary": "A company that has filed a shelf prospectus for multiple offers must file an 'Information Memorandum' with the Registrar before each subsequent offer. This document must disclose all material changes since the last offer, such as new charges on assets or changes in financial position. This keeps investors updated before they invest in the new offer.",
+          "specific_actions": [
+            "1. Before launching a second or subsequent offer, identify all material changes since the previous offer.",
+            "2. Compile an Information Memorandum detailing new charges, financial position changes, and other prescribed information.",
+            "3. File the Information Memorandum with the Registrar of Companies within the prescribed time before the offer opens.",
+            "4. If applications were received before the changes, inform applicants and offer a refund if they wish to withdraw."
+          ],
+          "dependency_explanation": "REQUIRES: A company having filed a shelf prospectus and now planning a subsequent securities offer within its validity period. ENABLES: The legal launch of a second or subsequent offer of securities without filing a full new prospectus."
+        },
+        {
+          "activity_id": "31_CA_2",
+          "activity_title": "Company — Inform applicants of changes and offer refund — Upon material change post-application",
+          "action_type": "shall intimate the changes to such applicants and if they express a desire to withdraw their application, the company or other person shall refund all the monies received as subscription within fifteen days thereof.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company or any other person",
+          "deadline_text": "within fifteen days thereof",
+          "deadline_days": 15,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "has received applications for the allotment of securities along with advance payments of subscription before the making of any such change",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Provided that where a company or any other person has received applications for the allotment of securities along with advance payments of subscription before the making of any such change, the company or other person shall intimate the changes to such applicants and if they express a desire to withdraw their application, the company or other person shall refund all the monies received as subscription within fifteen days thereof.",
+          "plain_language_summary": "If a company receives applications and subscription money for a securities offer and then a material change occurs (which is then filed in an Information Memorandum), the company must inform these applicants about the changes. If an applicant wishes to withdraw their application after learning of the changes, the company must refund their entire subscription money within 15 days.",
+          "specific_actions": [
+            "1. Identify all applicants who submitted applications and money before the material change was disclosed.",
+            "2. Send a formal intimation to these applicants detailing the changes.",
+            "3. Inform them of their right to withdraw their application.",
+            "4. If an applicant expresses a desire to withdraw, process and refund their full subscription amount within 15 days."
+          ],
+          "dependency_explanation": "REQUIRES: A material change occurring after applications have been received but before allotment. ENABLES: Protection of investor interests by allowing them to reconsider their investment based on new information."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "31_UE_1",
+          "trigger": "Subsequent offer of securities under a shelf prospectus",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "issue of a second or subsequent offer of securities under the shelf prospectus",
+          "linked_activity_id": "31_CA_1",
+          "response_window": "prior to the issue of a second or subsequent offer of securities"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "32",
+      "compliance_activities": [
+        {
+          "activity_id": "32_CA_1",
+          "activity_title": "Company — File Red Herring Prospectus with Registrar — At least 3 days before offer opening",
+          "action_type": "shall file it with the Registrar at least three days prior to the opening of the subscription list and the offer.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company proposing to issue a red herring prospectus under sub-section (1)",
+          "deadline_text": "at least three days prior to the opening of the subscription list and the offer",
+          "deadline_days": 3,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": null,
+          "events": "proposing to issue a red herring prospectus",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "A company proposing to issue a red herring prospectus under sub-section (1) shall file it with the Registrar at least three days prior to the opening of the subscription list and the offer.",
+          "plain_language_summary": "A company that plans to issue a red herring prospectus (a preliminary prospectus without final price or quantum details) must file it with the Registrar of Companies. This filing must be completed at least three days before the subscription offer opens to the public.",
+          "specific_actions": [
+            "1. Prepare the red herring prospectus.",
+            "2. Determine the date for the opening of the subscription list.",
+            "3. File the red herring prospectus with the Registrar at least three full days before this opening date.",
+            "4. Retain proof of filing with the Registrar."
+          ],
+          "dependency_explanation": "REQUIRES: A decision by the company to use a red herring prospectus for a securities offer. ENABLES: The legal opening of the subscription list for the offer."
+        },
+        {
+          "activity_id": "32_CA_2",
+          "activity_title": "Company — Highlight variations in the final Prospectus — Upon closing of offer",
+          "action_type": "shall be highlighted as variations in the prospectus.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "variation between the red herring prospectus and a prospectus",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "32_CA_1"
+          ],
+          "enables": [
+            "32_CA_3"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A red herring prospectus shall carry the same obligations as are applicable to a prospectus and any variation between the red herring prospectus and a prospectus shall be highlighted as variations in the prospectus.",
+          "plain_language_summary": "Any differences between the initial red herring prospectus and the final prospectus (which contains the final price and issue size) must be clearly highlighted in the final prospectus. This ensures investors can easily see what information has changed or been finalized.",
+          "specific_actions": [
+            "1. After the offer closes and details are finalized, compare the final prospectus with the red herring prospectus.",
+            "2. Identify all variations, including price, quantum, and other details.",
+            "3. Clearly mark or describe these variations in a specific section of the final prospectus.",
+            "4. Ensure this highlighting is prominent and easy for a reader to find."
+          ],
+          "dependency_explanation": "REQUIRES: The prior filing of a red herring prospectus (32_CA_1) and the subsequent finalization of offer details. ENABLES: The preparation and filing of the final, complete prospectus (32_CA_3)."
+        },
+        {
+          "activity_id": "32_CA_3",
+          "activity_title": "Company — File final Prospectus with Registrar and SEBI — Upon closing of offer",
+          "action_type": "shall be filed with the Registrar and the Securities and Exchange Board.",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "Upon the closing of the offer of securities",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar and the Securities and Exchange Board",
+          "form_reference": null,
+          "events": "closing of the offer of securities",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "32_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Upon the closing of the offer of securities under this section, the prospectus stating therein the total capital raised, whether by way of debt or share capital, and the closing price of the securities and any other details as are not included in the red herring prospectus shall be filed with the Registrar and the Securities and Exchange Board.",
+          "plain_language_summary": "After a securities offer made via a red herring prospectus is closed, the company must file a final prospectus. This final version must include details that were missing from the red herring version, such as the total capital raised and the final price of the securities. This final prospectus must be filed with both the Registrar of Companies and the Securities and Exchange Board (SEBI).",
+          "specific_actions": [
+            "1. Upon closing the offer, determine the final issue details: total capital raised, closing price, etc.",
+            "2. Prepare the final prospectus, incorporating these details and highlighting variations from the red herring prospectus.",
+            "3. File the complete and final prospectus with the Registrar of Companies.",
+            "4. Simultaneously file the same final prospectus with the Securities and Exchange Board."
+          ],
+          "dependency_explanation": "REQUIRES: The closing of the securities offer and the highlighting of variations in the final prospectus (32_CA_2). ENABLES: The formal conclusion and documentation of the public offer process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "32_UE_1",
+          "trigger": "Issuance of a red herring prospectus",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "proposing to issue a red herring prospectus",
+          "linked_activity_id": "32_CA_1",
+          "response_window": "at least three days prior to the opening of the subscription list and the offer"
+        },
+        {
+          "event_id": "32_UE_2",
+          "trigger": "Closing of securities offer under red herring prospectus",
+          "category": "Share Allotment",
+          "urgency_level": "high",
+          "trigger_phrase": "closing of the offer of securities",
+          "linked_activity_id": "32_CA_3",
+          "response_window": "Upon the closing of the offer of securities"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "34",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "34_PEN_1",
+          "related_activity_id": null,
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "shall be liable under section 447",
+          "cross_batch": true,
+          "penalty_text": "Where a prospectus, issued, circulated or distributed under this Chapter, includes any statement which is untrue or misleading in form or context in which it is included or where any inclusion or omission of any matter is likely to mislead, every person who authorises the issue of such prospectus shall be liable under section 447:",
+          "penalty_summary": "Any person who authorizes the issue of a prospectus containing untrue or misleading statements shall be liable for fraud under Section 447."
+        }
+      ]
+    },
+    {
+      "section_no": "44",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

@@ -1,0 +1,195 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R12_chunk34of42",
+  "rule_no": "12",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 34,
+  "total_chunks": 42,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "12",
+    "rule_title": "Application form for deposit",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(1) Every application form for\nplacing a deposit with a Nidhi shall contain the following particulars,\nnamely:—\n  (a) Name of Nidhi;\n  (b) Date of incorporation of Nidhi;\n[(ba) The date of declaration or notification as Nidhi;]\n  (c) The business carried on by Nidhi with details of branches, if\nany;\n  (d) Brief particulars of the management of Nidhi (name, addresses\nand occupation of the directors, including DIN);\n  (e) Net profits of Nidhi before and after making provision for tax\nfor the preceding three financial years;\n  (f) Dividend declared by Nidhi during the preceding three\nfinancial years;\n  (g) Mode of repayment of the deposit;\n  (h) Maturity period of the deposit;\n  (i) Interest payable on the deposit;\n  (j) The rate of interest payable to the depositor in case the\ndepositor withdraws the deposit prematurely;\n  (k) The terms and conditions subject to which the deposit may be\naccepted or renewed;\n  (l) A summary of the financials of the company as per the latest\ntwo audited financial statements as given below:\n  (i) Net Owned Funds\n  (ii) Deposits accepted\n  (iv) Deposits claimed but remaining unpaid\n  (v) Loans disbursed against—\n  (a) immovable property;\n  (b) deposits; and\n  (c) gold [silver] and jewellery\n  (vi) Profit before tax\n  (ix) Dividend per share\n  (m) any other special features or terms and conditions subject to\nwhich the deposit is accepted or renewed.\n(2) The application form shall also contain the following statements,\nnamely:—\n  (a) in case of Non-p",
+    "compliance_signals": [
+      "placing a deposit with a Nidhi shall contain the following particulars,",
+      "(2) The application form shall also contain the following statements,",
+      "(3) Every Nidhi shall obtain proper introduction of new depositors",
+      "(4) For the purposes of introduction of depositors, a Nidhi shall obtain",
+      "(documents referred to serial numbers (vi), (vii) and (viii) above shall"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "FOR",
+      "SHALL",
+      "ARE",
+      "AND",
+      "OF"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "275_CA_1",
+      "action_type": "shall file a declaration within seven days from the date of appointment in the prescribed form disclosing conflict of interest or lack of independence in respect of his appointment, if any, with the Tribunal",
+      "obligated_party": "liquidator",
+      "applicable_to": "such liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within seven days from the date of appointment",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "On appointment as provisional liquidator or Company Liquidator, as the case may be, such liquidator shall file a declaration within seven days from the date of appointment in the prescribed form discl"
+    },
+    {
+      "activity_id": "276_CA_1",
+      "action_type": "shall, before passing any order under this section, provide a reasonable opportunity of being heard to the provisional liquidator or, as the case may be, Company Liquidator",
+      "obligated_party": "other",
+      "applicable_to": "The Tribunal",
+      "compliance_type": "event_based",
+      "deadline_text": "before passing any order under this section",
+      "form_reference": null,
+      "obligation_text": "The Tribunal shall, before passing any order under this section, provide a reasonable opportunity of being heard to the provisional liquidator or, as the case may be, Company Liquidator."
+    },
+    {
+      "activity_id": "277_CA_1",
+      "action_type": "shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the progress of liquidation proceedings by the Company Liquidator",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "Within three weeks from the date of passing of winding up order",
+      "form_reference": null,
+      "obligation_text": "Within three weeks from the date of passing of winding up order, the Company Liquidator shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the p"
+    },
+    {
+      "activity_id": "277_CA_2",
+      "action_type": "shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings in following areas of liquidation functions, namely:"
+    },
+    {
+      "activity_id": "277_CA_3",
+      "action_type": "shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": "on monthly basis",
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration"
+    },
+    {
+      "activity_id": "277_CA_4",
+      "action_type": "shall prepare the draft final report for consideration and approval of the winding up committee.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall prepare the draft final report for consideration and approval of the winding up committee."
+    },
+    {
+      "activity_id": "277_CA_5",
+      "action_type": "shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The final report so approved by the winding up committee",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The final report so approved by the winding up committee shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company."
+    },
+    {
+      "activity_id": "279_CA_1",
+      "action_type": "no suit or other legal proceeding shall be commenced, or if pending at the date of the winding up order, shall be proceeded with, by or against the company, except with the leave of the Tribunal",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "When a winding up order has been passed or a provisional liquidator has been appointed, no suit or other legal proceeding shall be commenced, or if pending at the date of the winding up order, shall b"
+    },
+    {
+      "activity_id": "281_CA_1",
+      "action_type": "shall, within sixty days from the order, submit to the Tribunal, a report containing the following particulars, namely:—",
+      "obligated_party": "liquidator",
+      "applicable_to": "such liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within sixty days from the order",
+      "form_reference": null,
+      "obligation_text": "Where the Tribunal has made a winding up order or appointed a Company Liquidator, such liquidator shall, within sixty days from the order, submit to the Tribunal, a report containing the following par"
+    },
+    {
+      "activity_id": "281_CA_2",
+      "action_type": "shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or formation or by any officer of the company in relation to the company since the formation thereof",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or form"
+    },
+    {
+      "activity_id": "281_CA_3",
+      "action_type": "shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company."
+    },
+    {
+      "activity_id": "282_CA_1",
+      "action_type": "direct the Company Liquidator to file a criminal complaint against persons who were involved in the commission of fraud.",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The Tribunal shall, without prejudice to the process of winding up, order for investigation under section 210, and on consideration of the report of such investigation it may pass order and give direc"
+    },
+    {
+      "activity_id": "283_CA_1",
+      "action_type": "shall, on the order of the Tribunal, forthwith take into his or its custody or control all the property, effects and actionable claims to which the company is or appears to be entitled to and take such steps and measures, as may be necessary, to protect and preserve the properties of the company.",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator or the provisional liquidator, as the case may be,",
+      "compliance_type": "one_time",
+      "deadline_text": "forthwith",
+      "form_reference": null,
+      "obligation_text": "Where a winding up order has been made or where a provisional liquidator has been appointed, the Company Liquidator or the provisional liquidator, as the case may be, shall, on the order of the Tribun"
+    },
+    {
+      "activity_id": "284_CA_1",
+      "action_type": "shall extend full cooperation to the Company Liquidator in discharge of his functions and duties.",
+      "obligated_party": "other",
+      "applicable_to": "The promoters, directors, officers and employees, who are or have been in employment of the company or acting or associated with the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "The promoters, directors, officers and employees, who are or have been in employment of the company or acting or associated with the company shall extend full cooperation to the Company Liquidator in "
+    },
+    {
+      "activity_id": "287_CA_1",
+      "action_type": "shall convene a meeting of creditors and contributories, as ascertained from the books and documents, of the company within thirty days from the date of order of winding up for enabling the Tribunal to determine the persons who may be members of the advisory committee.",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days from the date of order of winding up",
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall convene a meeting of creditors and contributories, as ascertained from the books and documents, of the company within thirty days from the date of order of winding up for "
+    }
+  ]
+}

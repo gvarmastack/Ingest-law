@@ -1,0 +1,693 @@
+{
+  "BATCH_ID": "RULE_BATCH_006",
+  "BATCH_NO": 6,
+  "TOTAL_BATCHES": 135,
+  "document_name": "Companies (Transfer of Pending Proceedings) Rules, 2016",
+  "doc_stem": "companies-transfer-of-pending-proceedings-rules-2016-20260317-161749",
+  "authorising_sections": [
+    "434",
+    "239"
+  ],
+  "rule_count": 7,
+  "rules": [
+    {
+      "rule_no": "1",
+      "rule_title": "Short title and Commencement",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "These rules may be called the\nCompanies (Transfer of Pending Proceedings) Rules, 2016."
+        },
+        {
+          "subsection_no": "2",
+          "text": "They shall come into force with effect from the 15th December,\n2016, except rule 4, which shall come into force from 1st April, 2017."
+        }
+      ],
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "skip"
+    },
+    {
+      "rule_no": "2",
+      "rule_title": "Definitions",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "1",
+          "text": "In these rules, unless the context otherwise\nrequires-",
+          "clauses": [
+            {
+              "clause_no": "a",
+              "text": "“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of\n2016);"
+            },
+            {
+              "clause_no": "b",
+              "text": "“Tribunal” means the National Company Law Tribunal\nconstituted under section 408 of the Companies Act, 2013."
+            }
+          ]
+        },
+        {
+          "subsection_no": "2",
+          "text": "Words and expressions used in these rules and not defined, but\ndefined in the Companies Act, 1956 (1 of 1956) (herein referred to as\nthe Act), the Companies Act, 2013 (18 of 2013) or the Companies (Court)\nRules, 1959 or the Code shall have the meanings respectively assigned\nto them in the respective Act or rules or the Code, as the case may be."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "408"
+        ],
+        "compliance_signals": [
+          "Rules, 1959 or the Code shall have the meanings respectively assigned"
+        ]
+      },
+      "_candidates": [],
+      "_sibling_ids": [],
+      "_sections_used": [],
+      "_pool_source": "skip"
+    },
+    {
+      "rule_no": "3",
+      "rule_title": "Transfer of pending proceedings relating to cases other than Winding up",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "All proceedings under the Act, including proceedings\n\nrelating to arbitration, compromise, arrangements and reconstruction,\nother than proceedings relating to winding up on the date of coming\ninto force of these rules shall stand transferred to the Benches of the\nTribunal exercising respective territorial jurisdiction:\nProvided that all those proceedings which are reserved for orders for\nallowing or otherwise of such proceedings shall not be transferred."
+        }
+      ],
+      "provisos": [
+        "Provided that all those proceedings which are reserved for orders for allowing or otherwise of such proceedings shall not be transferred."
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "into force of these rules shall stand transferred to the Benches of the",
+          "allowing or otherwise of such proceedings shall not be transferred."
+        ],
+        "provisos": [
+          "Provided that all those proceedings which are reserved for orders for allowing or otherwise of such proceedings shall not be transferred."
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "434_CA_1",
+          "activity_title": "Aggrieved Person — File Appeal against Company Law Board Order — Within 60 days of communication",
+          "obligation_text": "any person aggrieved by any decision or order of the Company Law Board made before such date may file an appeal to the High Court within sixty days from the date of communication of the decision or or",
+          "plain_language_summary": "A person who is unhappy with a decision from the former Company Law Board can file an appeal with the High Court. This appeal must be filed within 60 ",
+          "specific_actions": [
+            "1. Identify the date of communication of the Company Law Board's order.",
+            "2. Prepare the appeal on a question of law arising from the order.",
+            "3. File the appeal with the appropriate High Court within the 60-day deadline."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "434",
+          "_broken": false
+        },
+        {
+          "activity_id": "434_CA_2",
+          "activity_title": "Company — Make Reference to Tribunal for Abated Proceedings — Within 180 days of Act's commencement",
+          "obligation_text": "Provided that a company in respect of which such appeal or reference or inquiry stands abated under this clause may make a reference to the Tribunal under this Act within one hundred and eighty days f",
+          "plain_language_summary": "If a company had a case pending before the BIFR or AAIFR that was abated (stopped) due to this Act, it can file a new reference with the National Comp",
+          "specific_actions": [
+            "1. Determine if the company had an appeal, reference, or inquiry that abated under this section.",
+            "2. Prepare the reference to be filed with the NCLT as per the Act's provisions.",
+            "3. File the reference with the NCLT within 180 days of the commencement of the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "434",
+          "_broken": false
+        },
+        {
+          "activity_id": "239_CA_1",
+          "activity_title": "Company — Do Not Dispose of Books and Papers Without CG Permission — After amalgamation/acquisition",
+          "obligation_text": "The books and papers of a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter shall not be disposed of without the prior permission of th",
+          "plain_language_summary": "After a company is amalgamated or its shares are acquired by another company, its books and papers cannot be destroyed or disposed of. The company mus",
+          "specific_actions": [
+            "1. Securely preserve all books and papers of the amalgamated or acquired company.",
+            "2. Do not dispose of, destroy, or alter any of these records.",
+            "3. If disposal is required, file an application with the Central Government seeking prior permission."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "239",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "230_CA_1",
+        "230_CA_2",
+        "230_CA_3",
+        "230_CA_4",
+        "230_CA_5",
+        "230_CA_6",
+        "230_CA_7"
+      ],
+      "_sections_used": [
+        "434",
+        "239"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "4",
+      "rule_title": "Pending proceeding relating to voluntary winding up.– All proceedings relating to voluntary winding up of a company where notice of the resolution by advertisement has been given under subsection (1) of section 485 of the Act but the company has not been dissolved before the 1st day of April, 2017 shall continue to be dealt with in accordance with provisions of the Act.] 5",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "[Transfer of pending proceedings of Winding up on the ground\nof inability to pay debts.— (1) All petitions relating to winding up of a\ncompany under clause (e) of section 433 of the Act on the ground of\ninability to pay its debts pending before a High Court, and, where the\npetition has not been served on the respondent under rule 26 of the\nCompanies (Court) Rules, 1959 shall be transferred to the Bench of the\nTribunal established under sub-section (4) of section 419 of the\nCompanies Act, 2013 exercising territorial jurisdiction to be dealt with\nin accordance with Part II of the Code:\nProvided that the petitioner shall submit all information, other than\ninformation forming part of the records transferred in accordance\nwith rule 7, required for admission of the petition under sections 7, 8\nor 9 of the Code, as the case may be, including details of the proposed\ninsolvency professional to the Tribunal upto 15th day of July, 2017,\nfailing which the petition shall stand abated:\nProvided further that any party or parties to the petitions shall, after\nthe 15th day of July, 2017, be eligible to file fresh applications under\nsections 7, 8 or 9 of the Code, as the case may be, in accordance with\n\nthe provisions of the Code:\nProvided also that where a petition relating to winding up of a\ncompany is not transferred to the Tribunal under this rule and\nremains in the High Court and where there is another petition under\nclause (e) of section 433 of the Act for winding up against the same\ncompany pending as on 15th December, 2016, such other petition shall\nnot be transferred to the Tribunal, even if the petition has not been\nserved on the respondent.]"
+        }
+      ],
+      "provisos": [
+        "Provided that the petitioner shall submit all information, other than information forming part of the records transferred in accordance with rule 7, required for admission of the petition under sections 7, 8 or 9 of the Code, as the case may be, including details of the proposed insolvency professional to the Tribunal upto 15th day of July, 2017, failing which the petition shall stand abated:",
+        "Provided further that any party or parties to the petitions shall, after the 15th day of July, 2017, be eligible to file fresh applications under sections 7, 8 or 9 of the Code, as the case may be, in accordance with",
+        "Provided also that where a petition relating to winding up of a company is not transferred to the Tribunal under this rule and remains in the High Court and where there is another petition under clause (e) of section 433 of the Act for winding up against the same company pending as on 15th December, 2016, such other petition shall not be transferred to the Tribunal, even if the petition has not been served on the respondent.]"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "433",
+          "419",
+          "7"
+        ],
+        "compliance_signals": [
+          "Companies (Court) Rules, 1959 shall be transferred to the Bench of the",
+          "Provided that the petitioner shall submit all information, other than",
+          "failing which the petition shall stand abated:",
+          "Provided further that any party or parties to the petitions shall, after",
+          "company pending as on 15th December, 2016, such other petition shall"
+        ],
+        "provisos": [
+          "Provided that the petitioner shall submit all information, other than information forming part of the records transferred in accordance with rule 7, required for admission of the petition under sections 7, 8 or 9 of the Code, as the case may be, including details of the proposed insolvency professional to the Tribunal upto 15th day of July, 2017, failing which the petition shall stand abated:",
+          "Provided further that any party or parties to the petitions shall, after the 15th day of July, 2017, be eligible to file fresh applications under sections 7, 8 or 9 of the Code, as the case may be, in accordance with",
+          "Provided also that where a petition relating to winding up of a company is not transferred to the Tribunal under this rule and remains in the High Court and where there is another petition under clause (e) of section 433 of the Act for winding up against the same company pending as on 15th December, 2016, such other petition shall not be transferred to the Tribunal, even if the petition has not been served on the respondent.]"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "419_CA_1",
+          "activity_title": "NCLT President — Constitute Special Benches for specific cases — As required",
+          "obligation_text": "The President shall, for the disposal of any case relating to rehabilitation, restructuring, reviving 1***, of companies, constitute one or more Special Benches consisting of three or more Members, ma",
+          "plain_language_summary": "The President of the NCLT is required to create Special Benches to handle cases concerning the rehabilitation, restructuring, or revival of companies.",
+          "specific_actions": [
+            "1. Identify cases related to corporate rehabilitation, restructuring, or revival.",
+            "2. Select at least three Members to form a Special Bench.",
+            "3. Ensure that the majority of the selected members for the bench are Judicial Members."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "419",
+          "_broken": false
+        },
+        {
+          "activity_id": "7_CA_1",
+          "activity_title": "Promoters/Subscribers — File incorporation documents with Registrar — At incorporation",
+          "obligation_text": "There shall be filed with the Registrar within whose jurisdiction the registered office of a company is proposed to be situated, the following documents and information for registration, namely:—",
+          "plain_language_summary": "To incorporate a new company, a set of specific documents must be filed with the Registrar of Companies for the jurisdiction where the registered offi",
+          "specific_actions": [
+            "1. Prepare the Memorandum and Articles of Association, duly signed by all subscribers.",
+            "2. Obtain a declaration of compliance from a professional (CA, CS, etc.) and a director/manager.",
+            "3. Collect affidavits from all subscribers and first directors regarding non-conviction and accuracy of information."
+          ],
+          "obligated_party": "promoter",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "12_CA_1",
+            "173_CA_1",
+            "139_CA_1",
+            "10A_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "7",
+          "_broken": true
+        },
+        {
+          "activity_id": "7_CA_2",
+          "activity_title": "Company — Maintain copies of original incorporation documents — Until dissolution",
+          "obligation_text": "The company shall maintain and preserve at its registered office copies of all documents and information as originally filed under sub-section (1) till its dissolution under this Act.",
+          "plain_language_summary": "A company must keep and safeguard copies of all the documents and information that were originally filed for its incorporation at its registered offic",
+          "specific_actions": [
+            "1. After incorporation, gather copies of all documents filed with the Registrar under Section 7(1).",
+            "2. Store these copies securely at the company's registered office.",
+            "3. Ensure these documents are preserved and accessible throughout the company's existence."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "7",
+          "_broken": false
+        },
+        {
+          "activity_id": "7_CA_3",
+          "activity_title": "Company — Respond to Tribunal notice before adverse order — On receipt of notice",
+          "obligation_text": "the company shall be given a reasonable opportunity of being heard in the matter;",
+          "plain_language_summary": "If an application is made to the National Company Law Tribunal (NCLT) alleging that the company was incorporated based on false information or fraud, ",
+          "specific_actions": [
+            "1. Upon receiving a notice from the Tribunal, review the allegations made in the application.",
+            "2. Prepare a formal response and gather evidence to counter the allegations.",
+            "3. Engage legal counsel to represent the company in the Tribunal proceedings."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "7",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "373_CA_1",
+        "10_CA_1",
+        "17_CA_1",
+        "366_CA_1",
+        "420_CA_1",
+        "15_CA_1",
+        "416_CA_1",
+        "374_CA_1",
+        "374_CA_2",
+        "374_CA_3",
+        "374_CA_4",
+        "5_CA_1",
+        "5_CA_2",
+        "5_CA_3",
+        "417_CA_1",
+        "375_CA_1"
+      ],
+      "_sections_used": [
+        "433",
+        "419",
+        "7"
+      ],
+      "_pool_source": "rule_refs"
+    },
+    {
+      "rule_no": "6",
+      "rule_title": "Transfer of pending proceedings of Winding up matters on the grounds other than inability to pay debts",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "All petitions filed under\nclauses (a) and (f) of section 433 of the Companies Act, 1956 pending\nbefore a High Court and where the petition has not been served on the\nrespondent as required under rule 26 of the Companies (Court) Rules,\n1959 shall be transferred to the Bench of the Tribunal exercising\nterritorial jurisdiction and such petitions shall be treated as petitions\nunder the provisions of the Companies Act, 2013 (18 of 2013)."
+        }
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "433"
+        ],
+        "compliance_signals": [
+          "1959 shall be transferred to the Bench of the Tribunal exercising",
+          "territorial jurisdiction and such petitions shall be treated as petitions"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "434_CA_1",
+          "activity_title": "Aggrieved Person — File Appeal against Company Law Board Order — Within 60 days of communication",
+          "obligation_text": "any person aggrieved by any decision or order of the Company Law Board made before such date may file an appeal to the High Court within sixty days from the date of communication of the decision or or",
+          "plain_language_summary": "A person who is unhappy with a decision from the former Company Law Board can file an appeal with the High Court. This appeal must be filed within 60 ",
+          "specific_actions": [
+            "1. Identify the date of communication of the Company Law Board's order.",
+            "2. Prepare the appeal on a question of law arising from the order.",
+            "3. File the appeal with the appropriate High Court within the 60-day deadline."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "434",
+          "_broken": false
+        },
+        {
+          "activity_id": "434_CA_2",
+          "activity_title": "Company — Make Reference to Tribunal for Abated Proceedings — Within 180 days of Act's commencement",
+          "obligation_text": "Provided that a company in respect of which such appeal or reference or inquiry stands abated under this clause may make a reference to the Tribunal under this Act within one hundred and eighty days f",
+          "plain_language_summary": "If a company had a case pending before the BIFR or AAIFR that was abated (stopped) due to this Act, it can file a new reference with the National Comp",
+          "specific_actions": [
+            "1. Determine if the company had an appeal, reference, or inquiry that abated under this section.",
+            "2. Prepare the reference to be filed with the NCLT as per the Act's provisions.",
+            "3. File the reference with the NCLT within 180 days of the commencement of the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "434",
+          "_broken": false
+        },
+        {
+          "activity_id": "239_CA_1",
+          "activity_title": "Company — Do Not Dispose of Books and Papers Without CG Permission — After amalgamation/acquisition",
+          "obligation_text": "The books and papers of a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter shall not be disposed of without the prior permission of th",
+          "plain_language_summary": "After a company is amalgamated or its shares are acquired by another company, its books and papers cannot be destroyed or disposed of. The company mus",
+          "specific_actions": [
+            "1. Securely preserve all books and papers of the amalgamated or acquired company.",
+            "2. Do not dispose of, destroy, or alter any of these records.",
+            "3. If disposal is required, file an application with the Central Government seeking prior permission."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "239",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "230_CA_1",
+        "230_CA_2",
+        "230_CA_3",
+        "230_CA_4",
+        "230_CA_5",
+        "230_CA_6",
+        "230_CA_7"
+      ],
+      "_sections_used": [
+        "434",
+        "239"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "7",
+      "rule_title": "Transfer of Records",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": null,
+          "text": "Pursuant to the transfer of cases as per these\nrules the relevant records shall also be transferred by the respective\nHigh Courts to the National Company Law Tribunal Benches having\njurisdiction forthwith over the cases so transferred."
+        }
+      ],
+      "compliance_data": {
+        "compliance_signals": [
+          "rules the relevant records shall also be transferred by the respective"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "434_CA_1",
+          "activity_title": "Aggrieved Person — File Appeal against Company Law Board Order — Within 60 days of communication",
+          "obligation_text": "any person aggrieved by any decision or order of the Company Law Board made before such date may file an appeal to the High Court within sixty days from the date of communication of the decision or or",
+          "plain_language_summary": "A person who is unhappy with a decision from the former Company Law Board can file an appeal with the High Court. This appeal must be filed within 60 ",
+          "specific_actions": [
+            "1. Identify the date of communication of the Company Law Board's order.",
+            "2. Prepare the appeal on a question of law arising from the order.",
+            "3. File the appeal with the appropriate High Court within the 60-day deadline."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "434",
+          "_broken": false
+        },
+        {
+          "activity_id": "434_CA_2",
+          "activity_title": "Company — Make Reference to Tribunal for Abated Proceedings — Within 180 days of Act's commencement",
+          "obligation_text": "Provided that a company in respect of which such appeal or reference or inquiry stands abated under this clause may make a reference to the Tribunal under this Act within one hundred and eighty days f",
+          "plain_language_summary": "If a company had a case pending before the BIFR or AAIFR that was abated (stopped) due to this Act, it can file a new reference with the National Comp",
+          "specific_actions": [
+            "1. Determine if the company had an appeal, reference, or inquiry that abated under this section.",
+            "2. Prepare the reference to be filed with the NCLT as per the Act's provisions.",
+            "3. File the reference with the NCLT within 180 days of the commencement of the Act."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "434",
+          "_broken": false
+        },
+        {
+          "activity_id": "239_CA_1",
+          "activity_title": "Company — Do Not Dispose of Books and Papers Without CG Permission — After amalgamation/acquisition",
+          "obligation_text": "The books and papers of a company which has been amalgamated with, or whose shares have been acquired by, another company under this Chapter shall not be disposed of without the prior permission of th",
+          "plain_language_summary": "After a company is amalgamated or its shares are acquired by another company, its books and papers cannot be destroyed or disposed of. The company mus",
+          "specific_actions": [
+            "1. Securely preserve all books and papers of the amalgamated or acquired company.",
+            "2. Do not dispose of, destroy, or alter any of these records.",
+            "3. If disposal is required, file an application with the Central Government seeking prior permission."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "239",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "230_CA_1",
+        "230_CA_2",
+        "230_CA_3",
+        "230_CA_4",
+        "230_CA_5",
+        "230_CA_6",
+        "230_CA_7"
+      ],
+      "_sections_used": [
+        "434",
+        "239"
+      ],
+      "_pool_source": "doc_refs"
+    },
+    {
+      "rule_no": "8",
+      "rule_title": "Fees not to be paid",
+      "chapter_no": "",
+      "chapter_title": "",
+      "subsections": [
+        {
+          "subsection_no": "2",
+          "text": "All cases where opinion has been forwarded by Board for\nIndustrial and Financial Reconstruction, for winding up of a\ncompany to a High Court and where no appeal is pending, the\nproceedings for winding up initiated under the Act, pursuant\nto section 20 of the Sick Industrial Companies (Special\nProvisions) Act, 1985 shall continue to be dealt with by such\nHigh Court in accordance with the provisions of the Act.”\n*Substituted by the Companies (Transfer of Pending\nProceedings) Amendment Rules, 2017 vide Notification No.\nG.S.R. 175(E) dated the 28th February, 2017. Prior to\n\nsubstitution, the words as under: “sixty days“.[↩]"
+        }
+      ],
+      "provisos": [
+        "Provided that the petitioner shall submit all information, other than information forming part of the records transferred in accordance with Rule 7, required for admission of the petition under sections 7, 8 or 9 of the Code, as the case may be, including details of the proposed insolvency professional to the Tribunal within [six months]* from date of this notification, failing which the petition shall abate. (2) All cases where opinion has been forwarded by Board for Industrial and Financial Reconstruction, for winding up of a company to a High Court and where no appeal is pending, the proceedings for winding up initiated under the Act, pursuant to section 20 of the Sick Industrial Companies (Special Provisions) Act, 1985 shall continue to be dealt with by such High Court in accordance with the provisions of the Act.” *Substituted by the Companies (Transfer of Pending Proceedings) Amendment Rules, 2017 vide Notification No. G.S.R. 175(E) dated the 28th February, 2017. Prior to"
+      ],
+      "compliance_data": {
+        "act_section_refs": [
+          "433",
+          "419",
+          "7",
+          "20"
+        ],
+        "compliance_signals": [
+          "2016, no fee shall be payable in respect of any proceedings transferred",
+          "date of commencement of this rule, shall continue with and",
+          "(Court) Rules, 1959 shall be transferred to the Bench of the",
+          "shall be treated as applications under sections 7, 8 or 9 of the",
+          "Provided that the petitioner shall submit all information,",
+          "petition shall abate.",
+          "Provisions) Act, 1985 shall continue to be dealt with by such"
+        ],
+        "provisos": [
+          "Provided that the petitioner shall submit all information, other than information forming part of the records transferred in accordance with Rule 7, required for admission of the petition under sections 7, 8 or 9 of the Code, as the case may be, including details of the proposed insolvency professional to the Tribunal within [six months]* from date of this notification, failing which the petition shall abate. (2) All cases where opinion has been forwarded by Board for Industrial and Financial Reconstruction, for winding up of a company to a High Court and where no appeal is pending, the proceedings for winding up initiated under the Act, pursuant to section 20 of the Sick Industrial Companies (Special Provisions) Act, 1985 shall continue to be dealt with by such High Court in accordance with the provisions of the Act.” *Substituted by the Companies (Transfer of Pending Proceedings) Amendment Rules, 2017 vide Notification No. G.S.R. 175(E) dated the 28th February, 2017. Prior to"
+        ]
+      },
+      "_candidates": [
+        {
+          "activity_id": "419_CA_1",
+          "activity_title": "NCLT President — Constitute Special Benches for specific cases — As required",
+          "obligation_text": "The President shall, for the disposal of any case relating to rehabilitation, restructuring, reviving 1***, of companies, constitute one or more Special Benches consisting of three or more Members, ma",
+          "plain_language_summary": "The President of the NCLT is required to create Special Benches to handle cases concerning the rehabilitation, restructuring, or revival of companies.",
+          "specific_actions": [
+            "1. Identify cases related to corporate rehabilitation, restructuring, or revival.",
+            "2. Select at least three Members to form a Special Bench.",
+            "3. Ensure that the majority of the selected members for the bench are Judicial Members."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "as_prescribed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "419",
+          "_broken": false
+        },
+        {
+          "activity_id": "7_CA_1",
+          "activity_title": "Promoters/Subscribers — File incorporation documents with Registrar — At incorporation",
+          "obligation_text": "There shall be filed with the Registrar within whose jurisdiction the registered office of a company is proposed to be situated, the following documents and information for registration, namely:—",
+          "plain_language_summary": "To incorporate a new company, a set of specific documents must be filed with the Registrar of Companies for the jurisdiction where the registered offi",
+          "specific_actions": [
+            "1. Prepare the Memorandum and Articles of Association, duly signed by all subscribers.",
+            "2. Obtain a declaration of compliance from a professional (CA, CS, etc.) and a director/manager.",
+            "3. Collect affidavits from all subscribers and first directors regarding non-conviction and accuracy of information."
+          ],
+          "obligated_party": "promoter",
+          "compliance_type": "one_time",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "12_CA_1",
+            "173_CA_1",
+            "139_CA_1",
+            "10A_CA_1"
+          ],
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "section_no": "7",
+          "_broken": true
+        },
+        {
+          "activity_id": "7_CA_2",
+          "activity_title": "Company — Maintain copies of original incorporation documents — Until dissolution",
+          "obligation_text": "The company shall maintain and preserve at its registered office copies of all documents and information as originally filed under sub-section (1) till its dissolution under this Act.",
+          "plain_language_summary": "A company must keep and safeguard copies of all the documents and information that were originally filed for its incorporation at its registered offic",
+          "specific_actions": [
+            "1. After incorporation, gather copies of all documents filed with the Registrar under Section 7(1).",
+            "2. Store these copies securely at the company's registered office.",
+            "3. Ensure these documents are preserved and accessible throughout the company's existence."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "ongoing",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1"
+          ],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "7",
+          "_broken": false
+        },
+        {
+          "activity_id": "7_CA_3",
+          "activity_title": "Company — Respond to Tribunal notice before adverse order — On receipt of notice",
+          "obligation_text": "the company shall be given a reasonable opportunity of being heard in the matter;",
+          "plain_language_summary": "If an application is made to the National Company Law Tribunal (NCLT) alleging that the company was incorporated based on false information or fraud, ",
+          "specific_actions": [
+            "1. Upon receiving a notice from the Tribunal, review the allegations made in the application.",
+            "2. Prepare a formal response and gather evidence to counter the allegations.",
+            "3. Engage legal counsel to represent the company in the Tribunal proceedings."
+          ],
+          "obligated_party": "company",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "7",
+          "_broken": false
+        },
+        {
+          "activity_id": "20_CA_1",
+          "activity_title": "Member - Pay Fees for Specific Document Delivery Mode - Event-based",
+          "obligation_text": "Provided that a member may request for delivery of any document through a particular mode, for which he shall pay such fees as may be determined by the company in its annual general meeting.",
+          "plain_language_summary": "If a member requests that the company send them documents using a specific method (e.g., a particular courier), that member must pay a fee for this sp",
+          "specific_actions": [
+            "1. Make a formal request to the company for document delivery via a specific mode.",
+            "2. Ascertain the fee determined by the company for this service.",
+            "3. Pay the required fee to the company."
+          ],
+          "obligated_party": "other",
+          "compliance_type": "event_based",
+          "frequency": "one_time",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "form_reference": null,
+          "section_no": "20",
+          "_broken": false
+        }
+      ],
+      "_sibling_ids": [
+        "375_CA_1",
+        "13_CA_1",
+        "13_CA_2",
+        "13_CA_3",
+        "13_CA_4",
+        "13_CA_5",
+        "13_CA_6",
+        "13_CA_7",
+        "373_CA_1",
+        "15_CA_1",
+        "374_CA_1",
+        "374_CA_2",
+        "374_CA_3",
+        "374_CA_4",
+        "417_CA_1",
+        "10_CA_1",
+        "17_CA_1",
+        "366_CA_1",
+        "420_CA_1",
+        "416_CA_1",
+        "5_CA_1",
+        "5_CA_2",
+        "5_CA_3"
+      ],
+      "_sections_used": [
+        "433",
+        "419",
+        "7",
+        "20"
+      ],
+      "_pool_source": "rule_refs"
+    }
+  ]
+}

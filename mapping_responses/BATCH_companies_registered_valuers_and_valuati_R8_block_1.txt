@@ -1,0 +1,65 @@
+```json
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R8",
+  "rule_no": "8",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "247_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 8 specifies exactly HOW a valuation must be conducted and what the report must contain. This directly operationalises the candidate activity 247_CA_3, which states the valuer 'shall make the valuation in accordance with such rules as may be prescribed'. Rule 8 IS the prescribed rules for conducting the valuation. Other candidates like CA_1 (fair valuation) and CA_2 (due diligence) are general duties, whereas CA_3 is the specific mandate that this rule fulfills.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Comply with the valuation standards as notified or modified under rule 18.",
+          "2. Until valuation standards are notified, make valuations as per internationally accepted valuation standards or valuation standards adopted by any registered valuers organisation.",
+          "3. If obtaining inputs from another registered valuer, fully disclose the details of the inputs and the particulars of the other registered valuer in the report.",
+          "4. State the background information of the asset being valued in the report.",
+          "5. State the purpose of valuation and appointing authority in the report.",
+          "6. State the identity of the valuer and any other experts involved in the valuation in the report.",
+          "7. Disclose any valuer interest or conflict of interest in the report.",
+          "8. State the date of appointment, valuation date, and date of report.",
+          "9. State the inspections and/or investigations undertaken.",
+          "10. State the nature and sources of the information used or relied upon.",
+          "11. State the procedures adopted in carrying out the valuation and valuation standards followed.",
+          "12. State any restrictions on the use of the report.",
+          "13. State the major factors that were taken into account during the valuation.",
+          "14. State the conclusion of the valuation.",
+          "15. State any caveats, limitations, and disclaimers to explain limitations faced, but not to limit responsibility."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that until the valuation standards are notified or modified by the Central Government, a valuer shall make valuations as per- (a) internationally accepted valuation [standards; or] (b) valuation standards adopted by any registered valuers organisation."
+        ],
+        "dependencies_revealed": [
+          "rule 18"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

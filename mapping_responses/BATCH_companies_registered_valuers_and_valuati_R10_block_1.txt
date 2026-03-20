@@ -1,0 +1,47 @@
+```json
+{
+  "batch_id": "companies_registered_valuers_and_valuati_R10",
+  "rule_no": "10",
+  "document": "The Companies (Registered Valuers and Valuation) Rules,",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "247_CA_3",
+      "confidence": "high",
+      "match_reason": "Rule 10 explicitly states that a valuer shall conduct valuation 'as per these rules'. Candidate activity 247_CA_3 is the obligation to 'make the valuation in accordance with such rules as may be prescribed'. Rule 10 directly operationalises this specific mandate by confirming that these are the rules to be followed. Other candidates like 247_CA_1 (impartial valuation) and 247_CA_2 (due diligence) are general duties, not the specific procedural link that Rule 10 provides.",
+      "enrichment": {
+        "form_no": null,
+        "filing_mode": null,
+        "deadline_days": null,
+        "deadline_text": null,
+        "deadline_basis": null,
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Conduct valuation required under the Act as per The Companies (Registered Valuers and Valuation) Rules, 2017."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [],
+        "dependencies_revealed": [],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "247_CA_1",
+    "247_CA_2",
+    "247_CA_4",
+    "247_CA_5",
+    "247_CA_6",
+    "458_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

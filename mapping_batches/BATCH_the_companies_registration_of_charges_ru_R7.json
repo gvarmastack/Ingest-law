@@ -1,0 +1,78 @@
+{
+  "batch_id": "the_companies_registration_of_charges_ru_R7",
+  "rule_no": "7",
+  "document": "The Companies (Registration of Charges) Rules, 2014",
+  "sections_searched": [
+    "77",
+    "81",
+    "469"
+  ],
+  "total_candidates": 3,
+  "rule": {
+    "rule_no": "7",
+    "rule_title": "Register of charges to be kept by the Registrar",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Registration of Charges) Rules, 2014",
+    "authorising_sections": [
+      "77",
+      "469"
+    ],
+    "full_text": "(1) The\nparticulars of charges maintained on the Ministry of Corporate Affairs\nportal (www.mca.gov.in/MCA21)shall be deemed to be the register of\ncharges for the purposes of Section 81 of the Act.\n(2) The register shall be open to inspection by any person on payment\nof fee.",
+    "compliance_signals": [
+      "(2) The register shall be open to inspection by any person on payment"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "77_CA_1",
+      "action_type": "to register the particulars of the charge signed by the company and the charge-holder together with the instruments, if any, creating such charge in such form, on payment of such fees and in such mann",
+      "obligated_party": "company",
+      "applicable_to": "every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether t",
+      "compliance_type": "one_time",
+      "deadline_text": "within thirty days of its creation",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "It shall be the duty of every company creating a charge within or outside India, on its property or assets or any of its undertakings, whether tangible or otherwise, and situated in or outside India, to register the particulars of the charge signed b",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "81_CA_1",
+      "action_type": "shall, in respect of every company, keep a register containing particulars of the charges registered under this Chapter in such form and in such manner as may be prescribed.",
+      "obligated_party": "other",
+      "applicable_to": "The Registrar",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Registrar shall, in respect of every company, keep a register containing particulars of the charges registered under this Chapter in such form and in such manner as may be prescribed.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 832
+}

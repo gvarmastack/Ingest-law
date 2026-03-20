@@ -1,0 +1,77 @@
+{
+  "pass": 1,
+  "batch_id": "the_companies_significant_beneficial_own_R3",
+  "rule_no": "3",
+  "document": "The Companies (Significant Beneficial Owners) Rules, 2018",
+  "pool_source": "authorising_sections",
+  "rule_party": "unknown",
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "3",
+    "rule_title": "Declaration of significant beneficial ownership under section 90",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Significant Beneficial Owners) Rules, 2018",
+    "authorising_sections": [
+      "90",
+      "469",
+      "2"
+    ],
+    "rule_text_summary": "(1) On the date of commencement of the Companies (Significant\nBeneficial Owners) Amendment Rules, 2019, every individual who is a\nsignificant beneficial owner in a reporting company, shall file a\ndeclaration in Form No. BEN-1 to the reporting company within\nninety days from such commencement.\n(2) Every individual, who subsequently becomes a significant\nbeneficial owner, or where his significant beneficial ownership\nundergoes any change shall file a declaration in Form No. BEN-1 to\nthe reporting company, within thirty days of acquiring such\nsignificant beneficial ownership or any change therein.\nExplanation.- Where an individual becomes a significant beneficial\n\nowner, or where his significant beneficial ownership undergoes any\nchange, within ninety days of the commencement of the Companies\n(Significant Beneficial Owners) Amendment Rules, 2019, it shall be\ndeemed that such individual became the significant beneficial owner\nor any change therein happened on the date of expiry of ninety days\nfrom the date of commencement of said rules, and the period of thirty\ndays for filing will be reckoned accordingly.",
+    "compliance_signals": [
+      "significant beneficial owner in a reporting company, shall file a",
+      "undergoes any change shall file a declaration in Form No. BEN-1 to",
+      "(Significant Beneficial Owners) Amendment Rules, 2019, it shall be"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "1",
+        "deadline_text": "within\nninety days",
+        "amount": "ninety",
+        "unit": "day",
+        "basis": "from such commencement."
+      },
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "of acquiring such\nsignificant beneficial ownership or any change therein.\nExplan"
+      },
+      {
+        "sub_rule_no": "2",
+        "deadline_text": "within ninety days",
+        "amount": "ninety",
+        "unit": "day",
+        "basis": "of the commencement of the Companies\n(Significant Beneficial Owners) Amendment R"
+      }
+    ],
+    "form_references": [
+      "NO"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    },
+    {
+      "activity_id": "2_CA_1",
+      "action_type": "shall, within a period of two years from such commencement, align its financial year as per the provisions of this clause",
+      "obligated_party": "company",
+      "applicable_to": "a company or body corporate, existing on the commencement of this Act,",
+      "compliance_type": "one_time",
+      "deadline_text": "within a period of two years from such commencement",
+      "form_reference": null,
+      "obligation_text": "Provided further that a company or body corporate, existing on the commencement of this Act, shall, within a period of two years from such commencement, align its financial year as per the provisions "
+    }
+  ]
+}

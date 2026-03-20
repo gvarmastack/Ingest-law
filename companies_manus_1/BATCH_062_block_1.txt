@@ -1,0 +1,520 @@
+```json
+{
+  "batch_id": "BATCH_062",
+  "batch_no": 62,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "277",
+      "compliance_activities": [
+        {
+          "activity_id": "277_CA_1",
+          "activity_title": "Company Liquidator — Apply for Winding Up Committee — Within 3 weeks of winding up order",
+          "action_type": "shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the progress of liquidation proceedings by the Company Liquidator",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": "Within three weeks from the date of passing of winding up order",
+          "deadline_days": 21,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "passing of winding up order",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Within three weeks from the date of passing of winding up order, the Company Liquidator shall make an application to the Tribunal for constitution of a winding up committee to assist and monitor the progress of liquidation proceedings by the Company Liquidator in carrying out the function as provided in sub-section (5) and such winding up committee shall comprise of the following persons, namely:—",
+          "plain_language_summary": "After a winding up order is passed, the Company Liquidator must apply to the Tribunal within three weeks to form a winding up committee. [1, 5] This committee's role is to assist and oversee the liquidator's work during the liquidation process. This is a mandatory step to ensure proper governance over the winding up.",
+          "specific_actions": [
+            "1. Note the date of the Tribunal's winding up order.",
+            "2. Prepare an application for the constitution of a winding up committee.",
+            "3. File the application with the Tribunal within the 21-day deadline."
+          ],
+          "dependency_explanation": "REQUIRES: A winding up order must have been passed by the Tribunal. ENABLES: The formation of the winding up committee which oversees the subsequent liquidation activities."
+        },
+        {
+          "activity_id": "277_CA_2",
+          "activity_title": "Company Liquidator — Convene Winding Up Committee Meetings — Ongoing",
+          "action_type": "shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Winding Up Committee",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "277_CA_1"
+          ],
+          "enables": [
+            "277_CA_3"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall be the convener of the meetings of the winding up committee which shall assist and monitor the liquidation proceedings in following areas of liquidation functions, namely:—",
+          "plain_language_summary": "The Company Liquidator is responsible for calling and organizing the meetings of the winding up committee. This committee assists and monitors all key aspects of the liquidation, such as taking over assets, selling them, and finalizing the list of creditors. [1, 7]",
+          "specific_actions": [
+            "1. Schedule regular meetings of the winding up committee.",
+            "2. Prepare the agenda for the meetings covering all liquidation functions.",
+            "3. Ensure minutes of the meetings are recorded accurately."
+          ],
+          "dependency_explanation": "REQUIRES: The winding up committee must be constituted (277_CA_1). ENABLES: The submission of monthly progress reports to the Tribunal (277_CA_3)."
+        },
+        {
+          "activity_id": "277_CA_3",
+          "activity_title": "Company Liquidator — Submit Monthly Report to Tribunal — Monthly",
+          "action_type": "shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration",
+          "compliance_type": "periodic",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": "on monthly basis",
+          "deadline_days": null,
+          "frequency": "monthly",
+          "schedule_anchor": "meetings of the committee",
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "meetings of the committee",
+          "event_type": "scheduled",
+          "depends_on": [
+            "277_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall place before the Tribunal a report along with minutes of the meetings of the committee on monthly basis duly signed by the members present in the meeting for consideration till the final report for dissolution of the company is submitted before the Tribunal.",
+          "plain_language_summary": "The Company Liquidator must submit a monthly report to the Tribunal. [1, 7] This report must include the minutes of the winding up committee meetings and be signed by the members who were present. This continues until the final dissolution report is submitted.",
+          "specific_actions": [
+            "1. Convene the winding up committee meeting.",
+            "2. Prepare a report on the liquidation progress.",
+            "3. Get the minutes signed by the committee members present.",
+            "4. File the report and signed minutes with the Tribunal every month."
+          ],
+          "dependency_explanation": "REQUIRES: Meetings of the winding up committee must be held (277_CA_2). ENABLES: Provides the Tribunal with ongoing oversight of the liquidation process."
+        },
+        {
+          "activity_id": "277_CA_4",
+          "activity_title": "Company Liquidator — Prepare Draft Final Report — At conclusion of winding up",
+          "action_type": "shall prepare the draft final report for consideration and approval of the winding up committee.",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Winding Up Committee",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [
+            "277_CA_5"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall prepare the draft final report for consideration and approval of the winding up committee.",
+          "plain_language_summary": "The Company Liquidator is required to prepare a draft final report on the winding up process. [1, 9] This report must then be presented to the winding up committee for their review and approval before it can be finalized.",
+          "specific_actions": [
+            "1. Conclude all liquidation activities.",
+            "2. Compile all information and outcomes into a draft final report.",
+            "3. Submit the draft report to the winding up committee for their consideration."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the liquidation proceedings. ENABLES: Submission of the final report to the Tribunal for dissolution (277_CA_5)."
+        },
+        {
+          "activity_id": "277_CA_5",
+          "activity_title": "Company Liquidator — Submit Final Report to Tribunal — After committee approval",
+          "action_type": "shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company.",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The final report so approved by the winding up committee",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "approved by the winding up committee",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "277_CA_4"
+          ],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The final report so approved by the winding up committee shall be submitted by the Company Liquidator before the Tribunal for passing of a dissolution order in respect of the company.",
+          "plain_language_summary": "Once the winding up committee approves the final report, the Company Liquidator must submit it to the Tribunal. [1, 9] This submission is the final step to request the Tribunal to issue an order for the company's dissolution.",
+          "specific_actions": [
+            "1. Obtain formal approval of the final report from the winding up committee.",
+            "2. File the approved final report with the Tribunal.",
+            "3. Request the Tribunal to pass a dissolution order for the company."
+          ],
+          "dependency_explanation": "REQUIRES: The final report must be approved by the winding up committee (277_CA_4). ENABLES: The legal dissolution of the company by the Tribunal."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [
+        {
+          "event_id": "277_SE_1",
+          "event_name": "Monthly Winding Up Committee Meeting Held",
+          "category": "Board Meeting",
+          "calendar_anchor": "Winding up order date",
+          "recurrence_rule": "On a monthly basis until the final report is submitted",
+          "trigger_phrase": "on monthly basis",
+          "linked_activity_id": "277_CA_3"
+        }
+      ],
+      "unscheduled_events": [
+        {
+          "event_id": "277_UE_1",
+          "trigger": "Tribunal passes winding up order",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "from the date of passing of winding up order",
+          "linked_activity_id": "277_CA_1",
+          "response_window": "Within three weeks"
+        },
+        {
+          "event_id": "277_UE_2",
+          "trigger": "Final report approved by winding up committee",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "so approved by the winding up committee",
+          "linked_activity_id": "277_CA_5",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "279",
+      "compliance_activities": [
+        {
+          "activity_id": "279_CA_1",
+          "activity_title": "Company — Do not commence or proceed with legal proceedings without Tribunal leave — After winding up order",
+          "action_type": "no suit or other legal proceeding shall be commenced, or if pending at the date of the winding up order, shall be proceeded with, by or against the company, except with the leave of the Tribunal",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "When a winding up order has been passed or a provisional liquidator has been appointed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that any application to the Tribunal seeking leave under this section shall be disposed of by the Tribunal within sixty days.",
+            "Nothing in sub-section (1) shall apply to any proceeding pending in appeal before the Supreme Court or a High Court."
+          ],
+          "obligation_text": "When a winding up order has been passed or a provisional liquidator has been appointed, no suit or other legal proceeding shall be commenced, or if pending at the date of the winding up order, shall be proceeded with, by or against the company, except with the leave of the Tribunal and subject to such terms as the Tribunal may impose:",
+          "plain_language_summary": "Once a winding up order is passed or a provisional liquidator is appointed, no new legal cases can be started by or against the company, and any pending cases must be halted. [3, 10, 12] To proceed with any legal action, specific permission (leave) must be obtained from the Tribunal. This rule does not apply to appeals already pending before the Supreme Court or a High Court.",
+          "specific_actions": [
+            "1. Identify all pending legal proceedings involving the company at the time of the winding up order.",
+            "2. Cease all activity in pending legal proceedings.",
+            "3. Do not initiate any new legal proceedings by or against the company.",
+            "4. If necessary to commence or continue a proceeding, apply to the Tribunal for leave."
+          ],
+          "dependency_explanation": "REQUIRES: A winding up order must have been passed or a provisional liquidator appointed. ENABLES: Centralizes control over all litigation involving the company with the Tribunal, protecting company assets from being dissipated through scattered lawsuits. [3]"
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "279_UE_1",
+          "trigger": "Winding up order passed or provisional liquidator appointed",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "When a winding up order has been passed or a provisional liquidator has been appointed",
+          "linked_activity_id": "279_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "280",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "281",
+      "compliance_activities": [
+        {
+          "activity_id": "281_CA_1",
+          "activity_title": "Company Liquidator — Submit Report to Tribunal — Within 60 days of winding up order",
+          "action_type": "shall, within sixty days from the order, submit to the Tribunal, a report containing the following particulars, namely:—",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "such liquidator",
+          "deadline_text": "within sixty days from the order",
+          "deadline_days": 60,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where the Tribunal has made a winding up order or appointed a Company Liquidator",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the valuation of the assets shall be obtained from registered valuers for this purpose;"
+          ],
+          "obligation_text": "Where the Tribunal has made a winding up order or appointed a Company Liquidator, such liquidator shall, within sixty days from the order, submit to the Tribunal, a report containing the following particulars, namely:—",
+          "plain_language_summary": "When a winding up order is made, the Company Liquidator must submit a detailed report to the Tribunal within 60 days. [6, 14, 17] This report must include comprehensive details about the company's assets (valued by registered valuers), liabilities, capital structure, debts due, and other specified information to give the Tribunal a complete picture of the company's affairs.",
+          "specific_actions": [
+            "1. Note the date of the winding up order to track the 60-day deadline.",
+            "2. Appoint registered valuers to get the company's assets valued.",
+            "3. Compile all required particulars, including asset details, liabilities, list of contributories, and legal cases.",
+            "4. Prepare and submit the comprehensive report to the Tribunal within 60 days."
+          ],
+          "dependency_explanation": "REQUIRES: A winding up order must have been passed by the Tribunal. ENABLES: Provides the Tribunal with the necessary information to oversee the liquidation process effectively."
+        },
+        {
+          "activity_id": "281_CA_2",
+          "activity_title": "Company Liquidator — Report on Fraud and Company Formation — Within 60 days of winding up order",
+          "action_type": "shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or formation or by any officer of the company in relation to the company since the formation thereof",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall include in his report the manner in which the company was promoted or formed and whether in his opinion any fraud has been committed by any person in its promotion or formation or by any officer of the company in relation to the company since the formation thereof and any other matters which, in his opinion, it is desirable to bring to the notice of the Tribunal.",
+          "plain_language_summary": "As part of the main report to the Tribunal, the Company Liquidator must also report on how the company was formed and promoted. [14, 18] Crucially, the liquidator must state their opinion on whether any fraud has been committed by anyone involved in the company's promotion, formation, or management since its inception.",
+          "specific_actions": [
+            "1. Investigate the promotion and formation history of the company.",
+            "2. Review company records and conduct inquiries to assess for any fraudulent activities.",
+            "3. Formulate an opinion on the existence of fraud.",
+            "4. Include this opinion and any other important matters in the report submitted to the Tribunal under this section."
+          ],
+          "dependency_explanation": "REQUIRES: This report is a component of the main report to be submitted under 281_CA_1. ENABLES: Allows the Tribunal to identify and take action against fraudulent activities related to the company."
+        },
+        {
+          "activity_id": "281_CA_3",
+          "activity_title": "Company Liquidator — Report on Business Viability — Within 60 days of winding up order",
+          "action_type": "shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The Company Liquidator",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "281_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The Company Liquidator shall also make a report on the viability of the business of the company or the steps which, in his opinion, are necessary for maximising the value of the assets of the company.",
+          "plain_language_summary": "The Company Liquidator must also report to the Tribunal on whether the company's business is viable or what steps should be taken to get the maximum possible value from its assets. [14, 18] This helps the Tribunal decide the best course of action for the company's assets.",
+          "specific_actions": [
+            "1. Assess the current state of the company's business operations.",
+            "2. Evaluate the potential for continuing the business or parts of it.",
+            "3. Identify strategies to maximize the value of the company's assets (e.g., sale as a going concern vs. piecemeal sale).",
+            "4. Include this assessment and recommendations in the report to the Tribunal."
+          ],
+          "dependency_explanation": "REQUIRES: This is part of the overall reporting duty to the Tribunal (281_CA_1). ENABLES: Informs the Tribunal's decisions on the strategy for handling the company's assets."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "281_UE_1",
+          "trigger": "Tribunal makes a winding up order or appoints a Company Liquidator",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where the Tribunal has made a winding up order or appointed a Company Liquidator",
+          "linked_activity_id": "281_CA_1",
+          "response_window": "within sixty days"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "283",
+      "compliance_activities": [
+        {
+          "activity_id": "283_CA_1",
+          "activity_title": "Company Liquidator — Take Custody of Company Property — Forthwith on Tribunal order",
+          "action_type": "shall, on the order of the Tribunal, forthwith take into his or its custody or control all the property, effects and actionable claims to which the company is or appears to be entitled to and take such steps and measures, as may be necessary, to protect and preserve the properties of the company.",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator or the provisional liquidator, as the case may be,",
+          "deadline_text": "forthwith",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "Where a winding up order has been made or where a provisional liquidator has been appointed",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "Where a winding up order has been made or where a provisional liquidator has been appointed, the Company Liquidator or the provisional liquidator, as the case may be, shall, on the order of the Tribunal, forthwith take into his or its custody or control all the property, effects and actionable claims to which the company is or appears to be entitled to and take such steps and measures, as may be necessary, to protect and preserve the properties of the company.",
+          "plain_language_summary": "Upon receiving an order from the Tribunal after a winding up order is made, the Company Liquidator must immediately take control of all company property, assets, and claims. [15] The liquidator is also responsible for taking all necessary actions to protect and preserve these assets.",
+          "specific_actions": [
+            "1. Obtain the order from the Tribunal to take custody of assets.",
+            "2. Immediately identify and locate all properties, effects, and actionable claims of the company.",
+            "3. Take physical or legal control of all identified assets.",
+            "4. Implement measures to secure and preserve the value of the assets (e.g., insurance, security)."
+          ],
+          "dependency_explanation": "REQUIRES: A winding up order must have been made and the Tribunal must issue an order for the liquidator to take custody. ENABLES: The liquidator to manage and eventually liquidate the company's assets for distribution."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "283_UE_1",
+          "trigger": "Winding up order made or provisional liquidator appointed",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "Where a winding up order has been made or where a provisional liquidator has been appointed",
+          "linked_activity_id": "283_CA_1",
+          "response_window": "forthwith"
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "284",
+      "compliance_activities": [
+        {
+          "activity_id": "284_CA_1",
+          "activity_title": "Promoters, Directors, Officers, Employees — Cooperate with Company Liquidator — Ongoing",
+          "action_type": "shall extend full cooperation to the Company Liquidator in discharge of his functions and duties.",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "The promoters, directors, officers and employees, who are or have been in employment of the company or acting or associated with the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Company Liquidator",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The promoters, directors, officers and employees, who are or have been in employment of the company or acting or associated with the company shall extend full cooperation to the Company Liquidator in discharge of his functions and duties.",
+          "plain_language_summary": "All past and present promoters, directors, officers, and employees of a company in liquidation have a legal duty to fully cooperate with the Company Liquidator. [4, 11, 13] This cooperation is essential for the liquidator to perform their duties, such as identifying assets and investigating the company's affairs. Failure to cooperate without a reasonable cause can lead to imprisonment or a fine.",
+          "specific_actions": [
+            "1. Respond promptly to all requests for information from the Company Liquidator.",
+            "2. Provide access to all company records, books, and documents.",
+            "3. Attend meetings as required by the liquidator.",
+            "4. Assist in identifying and locating company assets."
+          ],
+          "dependency_explanation": "REQUIRES: The company must be in winding up with an appointed Company Liquidator. ENABLES: The effective and efficient conduct of the liquidation proceedings by the Company Liquidator."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "284_PEN_1",
+          "related_activity_id": "284_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": 50000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "Where any person, without reasonable cause, fails to discharge his obligations under sub-section (1), he shall be punishable with imprisonment which may extend to six months or with fine which may extend to fifty thousand rupees, or with both.",
+          "penalty_summary": "Any person who fails to cooperate with the Company Liquidator without reasonable cause may face imprisonment up to 6 months, a fine up to ₹50,000, or both. [11, 13]"
+        }
+      ]
+    },
+    {
+      "section_no": "291",
+      "compliance_activities": [
+        {
+          "activity_id": "291_CA_1",
+          "activity_title": "Appointed Professional — Disclose Conflict of Interest to Tribunal — Forthwith upon appointment",
+          "action_type": "shall disclose forthwith to the Tribunal in the prescribed form any conflict of interest or lack of independence in respect of his appointment.",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "Any person appointed under this section",
+          "deadline_text": "forthwith",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "appointed under this section",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Any person appointed under this section shall disclose forthwith to the Tribunal in the prescribed form any conflict of interest or lack of independence in respect of his appointment.",
+          "plain_language_summary": "Any professional, such as a chartered accountant or lawyer, appointed to assist the Company Liquidator must immediately inform the Tribunal if they have any conflict of interest or lack of independence regarding their appointment. This disclosure must be made in the prescribed form.",
+          "specific_actions": [
+            "1. Upon appointment, immediately assess for any potential conflicts of interest or lack of independence.",
+            "2. If any conflict or lack of independence exists, prepare the disclosure in the prescribed form.",
+            "3. File the disclosure form with the Tribunal without any delay."
+          ],
+          "dependency_explanation": "REQUIRES: A professional must be appointed by the Company Liquidator with the Tribunal's sanction to assist in the liquidation. ENABLES: Ensures transparency and integrity in the professional assistance provided to the liquidator."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "291_UE_1",
+          "trigger": "Professional appointed to assist Company Liquidator",
+          "category": "Other",
+          "urgency_level": "high",
+          "trigger_phrase": "appointed under this section",
+          "linked_activity_id": "291_CA_1",
+          "response_window": "forthwith"
+        }
+      ],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

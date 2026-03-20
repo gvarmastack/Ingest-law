@@ -1,0 +1,475 @@
+{
+  "batch_id": "BATCH_019",
+  "batch_no": 19,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "91",
+      "compliance_activities": [
+        {
+          "activity_id": "91_CA_1",
+          "activity_title": "Company — Provide Notice Before Closing Register of Members/Debenture Holders — At least 7 days prior to closure",
+          "action_type": "close the register of members or the register of debenture-holders or the register of other security holders for any period or periods not exceeding in the aggregate forty-five days in each year, but not exceeding thirty days at any one time, subject to giving of previous notice of at least seven days or such lesser period as may be specified by Securities and Exchange Board for listed companies or the companies which intend to get their securities listed, in such manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "at least seven days",
+          "deadline_days": 7,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Securities and Exchange Board",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "before closing the register of members or debenture-holders",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A company may close the register of members or the register of debenture-holders or the register of other security holders for any period or periods not exceeding in the aggregate forty-five days in each year, but not exceeding thirty days at any one time, subject to giving of previous notice of at least seven days or such lesser period as may be specified by Securities and Exchange Board for listed companies or the companies which intend to get their securities listed, in such manner as may be prescribed.",
+          "plain_language_summary": "A company can close its register of members, debenture holders, or other security holders for a maximum of 45 days in a year, and for not more than 30 days at a single time. To do this, the company must give at least seven days' prior notice in the prescribed manner. Failure to provide proper notice results in a daily penalty.",
+          "specific_actions": [
+            "1. Determine the period for closing the register, ensuring it does not exceed 30 days at once or 45 days total in a year.",
+            "2. Issue a notice of closure at least 7 days in advance (or a shorter period if specified by SEBI for listed companies).",
+            "3. Close the register for the specified period.",
+            "4. Re-open the register after the period expires."
+          ],
+          "dependency_explanation": "Standalone obligation with no prerequisites or downstream dependencies identified in this section."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "91_UE_1",
+          "trigger": "Closure of Register of Members/Debenture Holders",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "close the register of members or the register of debenture-holders or the register of other security holders",
+          "linked_activity_id": "91_CA_1",
+          "response_window": "at least seven days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "91_PEN_1",
+          "related_activity_id": "91_CA_1",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": 5000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If the register of members or of debenture-holders or of other security holders is closed without giving the notice as provided in sub-section (1), or after giving shorter notice than that so provided, or for a continuous or an aggregate period in excess of the limits specified in that sub-section, the company and every officer of the company who is in default shall be liable to a penalty of five thousand rupees for every day subject to a maximum of one lakh rupees during which the register is kept closed.",
+          "penalty_summary": "The company and every defaulting officer are liable for a penalty of ₹5,000 per day, up to a maximum of ₹1,00,000, for improper closure of the register."
+        }
+      ]
+    },
+    {
+      "section_no": "92",
+      "compliance_activities": [
+        {
+          "activity_id": "92_CA_1",
+          "activity_title": "Company — Prepare Annual Return — Yearly",
+          "action_type": "shall prepare a return (hereinafter referred to as the annual return) in the prescribed form containing the particulars as they stood on the close of the financial year regarding—",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "close of the financial year",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "on the close of the financial year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "92_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that in relation to One Person Company and small company, the annual return shall be signed by the company secretary, or where there is no company secretary, by the director of the company."
+          ],
+          "obligation_text": "Every company shall prepare a return (hereinafter referred to as the annual return) in the prescribed form containing the particulars as they stood on the close of the financial year regarding—",
+          "plain_language_summary": "Every company is required to prepare an annual return each year in the prescribed format. This return must contain specific details about the company's structure, finances, and management as of the financial year's closing date. This preparation is a prerequisite for filing the return with the Registrar.",
+          "specific_actions": [
+            "1. Gather all required particulars as listed in Section 92(1) (a) through (k) as of the financial year-end.",
+            "2. Draft the annual return in the prescribed form (e.g., MGT-7).",
+            "3. Ensure the return is signed by a director and the company secretary (or a PCS), or by a director for OPC/small companies if no CS is present."
+          ],
+          "dependency_explanation": "REQUIRES: The financial year must have closed. ENABLES: This prepared return is required for filing with the Registrar as per activity 92_CA_4."
+        },
+        {
+          "activity_id": "92_CA_2",
+          "activity_title": "Listed/Prescribed Company — Certify Annual Return by PCS — Yearly",
+          "action_type": "shall be certified by a company secretary in practice in the prescribed form, stating that the annual return discloses the facts correctly and adequately and that the company has complied with all the provisions of this Act",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "a listed company or, by a company having such paid-up capital and turnover as may be prescribed",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "close of the financial year",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "92_CA_1"
+          ],
+          "enables": [
+            "92_CA_4"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The annual return, filed by a listed company or, by a company having such paid-up capital and turnover as may be prescribed, shall be certified by a company secretary in practice in the prescribed form, stating that the annual return discloses the facts correctly and adequately and that the company has complied with all the provisions of this Act.",
+          "plain_language_summary": "For listed companies and other companies meeting certain capital and turnover thresholds, the annual return must be certified by a practicing Company Secretary (PCS). The PCS must confirm in the prescribed form that the return is accurate and that the company has followed all legal provisions. A PCS faces a significant fine for incorrect certification.",
+          "specific_actions": [
+            "1. After preparing the annual return (92_CA_1), provide it to a Company Secretary in Practice.",
+            "2. Obtain the certification from the PCS in the prescribed form.",
+            "3. Attach the certification to the annual return before filing."
+          ],
+          "dependency_explanation": "REQUIRES: The annual return must be prepared (92_CA_1). ENABLES: This certification is mandatory for the filing of the annual return (92_CA_4) for applicable companies."
+        },
+        {
+          "activity_id": "92_CA_3",
+          "activity_title": "Company — Include Extract of Annual Return in Board's Report — Yearly",
+          "action_type": "shall form part of the Board‘s report",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "yearly",
+          "schedule_anchor": "close of the financial year",
+          "authority": null,
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "92_CA_1",
+            "134_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "An extract of the annual return in such form as may be prescribed shall form part of the Board‘s report.",
+          "plain_language_summary": "Every company must include an extract of its annual return, in the format prescribed, as part of its Board's Report. This ensures that key information from the annual return is presented to the members along with the financial statements.",
+          "specific_actions": [
+            "1. Prepare the annual return (92_CA_1).",
+            "2. Prepare an extract of the annual return in the prescribed format (e.g., MGT-9, though now omitted by rules, the Act's requirement stands).",
+            "3. Attach this extract as an annexure to the Board's Report prepared under Section 134."
+          ],
+          "dependency_explanation": "REQUIRES: The annual return must be prepared (92_CA_1) and the Board's Report must be in preparation (134_CA_1). ENABLES: Completes a mandatory component of the Board's Report."
+        },
+        {
+          "activity_id": "92_CA_4",
+          "activity_title": "Company — File Annual Return with Registrar — Within 60 days of AGM",
+          "action_type": "shall file with the Registrar a copy of the annual return, within sixty days from the date on which the annual general meeting is held or where no annual general meeting is held in any year within sixty days from the date on which the annual general meeting should have been held together with the statement specifying the reasons for not holding the annual general meeting, with such fees or additional fees as may be prescribed, within the time as specified, under section 403",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company",
+          "deadline_text": "within sixty days",
+          "deadline_days": 60,
+          "frequency": "yearly",
+          "schedule_anchor": "annual general meeting date",
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "from the date on which the annual general meeting is held or where no annual general meeting is held in any year within sixty days from the date on which the annual general meeting should have been held",
+          "event_type": "scheduled",
+          "depends_on": [
+            "92_CA_1",
+            "96_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Every company shall file with the Registrar a copy of the annual return, within sixty days from the date on which the annual general meeting is held or where no annual general meeting is held in any year within sixty days from the date on which the annual general meeting should have been held together with the statement specifying the reasons for not holding the annual general meeting, with such fees or additional fees as may be prescribed, within the time as specified, under section 403.",
+          "plain_language_summary": "Every company must file its annual return with the Registrar of Companies within 60 days of its Annual General Meeting (AGM). If no AGM is held, the filing must be done within 60 days from the last day the AGM should have been held, along with a statement explaining why. Failure to file within the specified period attracts significant fines and potential imprisonment for officers.",
+          "specific_actions": [
+            "1. Note the date of the AGM, as the 60-day countdown starts from here.",
+            "2. Ensure the annual return is prepared (92_CA_1) and certified if required (92_CA_2).",
+            "3. If no AGM was held, prepare a statement explaining the reasons.",
+            "4. File the annual return (and statement, if applicable) with the Registrar electronically with the required fees."
+          ],
+          "dependency_explanation": "REQUIRES: The annual return must be prepared (92_CA_1) and the AGM must have been held (96_CA_1) or the due date for the AGM must have passed. ENABLES: This filing completes a key part of the annual compliance cycle."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 8,
+          "activity_id": "92_CA_4",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "92_SE_1",
+          "event_name": "Financial Year Close",
+          "category": "Financial Year Close",
+          "calendar_anchor": "close of the financial year",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "on the close of the financial year",
+          "linked_activity_id": "92_CA_1"
+        },
+        {
+          "event_id": "92_SE_2",
+          "event_name": "Annual General Meeting Held",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "annual general meeting date",
+          "recurrence_rule": "Every financial year",
+          "trigger_phrase": "from the date on which the annual general meeting is held",
+          "linked_activity_id": "92_CA_4"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": [
+        {
+          "penalty_id": "92_PEN_1",
+          "related_activity_id": "92_CA_4",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": 6,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company fails to file its annual return under sub-section (4), before the expiry of the period specified under section 403 with additional fees, the company shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to five lakhs rupees and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months or with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees, or with both.",
+          "penalty_summary": "If a company fails to file its annual return, the company is fined between ₹50,000 and ₹5,00,000, and every defaulting officer faces imprisonment up to 6 months, a fine between ₹50,000 and ₹5,00,000, or both."
+        },
+        {
+          "penalty_id": "92_PEN_2",
+          "related_activity_id": "92_CA_2",
+          "defaulting_party": "company_secretary",
+          "fine_min_inr": 50000,
+          "fine_max_inr": 500000,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company secretary in practice certifies the annual return otherwise than in conformity with the requirements of this section or the rules made thereunder, he shall be punishable with fine which shall not be less than fifty thousand rupees but which may extend to five lakh rupees.",
+          "penalty_summary": "A Company Secretary in Practice who provides an incorrect certification for an annual return is liable for a fine between ₹50,000 and ₹5,00,000."
+        }
+      ]
+    },
+    {
+      "section_no": "94",
+      "compliance_activities": [
+        {
+          "activity_id": "94_CA_1",
+          "activity_title": "Company — Keep Registers and Annual Returns at Registered Office — Ongoing",
+          "action_type": "shall be kept at the registered office of the company",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": null,
+          "event_type": "none",
+          "depends_on": [
+            "88_CA_1",
+            "92_CA_1"
+          ],
+          "enables": [
+            "94_CA_2"
+          ],
+          "urgency_level": "medium",
+          "exceptions": [
+            "Provided that such registers or copies of return may also be kept at any other place in India in which more than one-tenth of the total number of members entered in the register of members reside, if approved by a special resolution passed at a general meeting of the company and the Registrar has been given a copy of the proposed special resolution in advance"
+          ],
+          "obligation_text": "The registers required to be kept and maintained by a company under section 88 and copies of the annual return filed under section 92 shall be kept at the registered office of the company:",
+          "plain_language_summary": "A company must keep its statutory registers (like the register of members under Sec 88) and copies of filed annual returns (Sec 92) at its registered office. As an exception, these documents can be kept at another location in India if more than 10% of members reside there, but this requires a special resolution and prior notification to the Registrar.",
+          "specific_actions": [
+            "1. Maintain all registers required under Section 88.",
+            "2. Keep copies of all annual returns filed under Section 92.",
+            "3. Ensure these documents are physically located at the company's registered office.",
+            "4. If keeping them elsewhere, pass a special resolution and file it with the Registrar in advance."
+          ],
+          "dependency_explanation": "REQUIRES: The registers must be maintained (88_CA_1) and annual returns prepared/filed (92_CA_1). ENABLES: This makes the documents available for inspection as required by 94_CA_2."
+        },
+        {
+          "activity_id": "94_CA_2",
+          "activity_title": "Company — Allow Inspection of Registers and Returns — During business hours",
+          "action_type": "shall be open for inspection by any member, debenture-holder, other security holder or beneficial owner, during business hours without payment of any fees and by any other person on payment of such fees as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The registers and their indices, except when they are closed under the provisions of this Act, and the copies of all the returns",
+          "deadline_text": "during business hours",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "on request for inspection",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "94_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The registers and their indices, except when they are closed under the provisions of this Act, and the copies of all the returns shall be open for inspection by any member, debenture-holder, other security holder or beneficial owner, during business hours without payment of any fees and by any other person on payment of such fees as may be prescribed.",
+          "plain_language_summary": "The company must allow its registers and copies of returns to be inspected during business hours. Members, debenture-holders, and beneficial owners can inspect for free, while any other person can inspect upon paying a prescribed fee. Refusing inspection leads to a daily penalty.",
+          "specific_actions": [
+            "1. Ensure registers and returns are accessible at the designated location during business hours.",
+            "2. Allow members, debenture-holders, security holders, and beneficial owners to inspect free of charge.",
+            "3. Allow any other person to inspect upon payment of the prescribed fee.",
+            "4. Do not refuse a valid inspection request."
+          ],
+          "dependency_explanation": "REQUIRES: The registers and returns must be kept and maintained as per 94_CA_1. ENABLES: Fulfills the statutory right of stakeholders to access company records."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "94_UE_1",
+          "trigger": "Request for Inspection of Registers/Returns",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "open for inspection",
+          "linked_activity_id": "94_CA_2",
+          "response_window": "during business hours"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "94_PEN_1",
+          "related_activity_id": "94_CA_2",
+          "defaulting_party": "officer_in_default",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If any inspection or the making of any extract or copy required under this section is refused, the company and every officer of the company who is in default shall be liable, for each such default, to a penalty of one thousand rupees for every day subject to a maximum of one lakh rupees during which the refusal or default continues.",
+          "penalty_summary": "For refusing inspection or copies, the company and every defaulting officer are liable for a penalty of ₹1,000 per day, up to a maximum of ₹1,00,000, for as long as the default continues."
+        }
+      ]
+    },
+    {
+      "section_no": "96",
+      "compliance_activities": [
+        {
+          "activity_id": "96_CA_1",
+          "activity_title": "Company (not OPC) — Hold Annual General Meeting — Yearly",
+          "action_type": "shall in each year hold in addition to any other meetings, a general meeting as its annual general meeting and shall specify the meeting as such in the notices calling it, and not more than fifteen months shall elapse between the date of one annual general meeting of a company and that of the next",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every company other than a One Person Company",
+          "deadline_text": "not more than fifteen months shall elapse between the date of one annual general meeting of a company and that of the next",
+          "deadline_days": 450,
+          "frequency": "yearly",
+          "schedule_anchor": "date of previous annual general meeting",
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "each year",
+          "event_type": "scheduled",
+          "depends_on": [],
+          "enables": [
+            "92_CA_4",
+            "137_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [
+            "Provided that in case of the first annual general meeting, it shall be held within a period of nine months from the date of closing of the first financial year of the company and in any other case, within a period of six months, from the date of closing of the financial year:",
+            "Provided further that if a company holds its first annual general meeting as aforesaid, it shall not be necessary for the company to hold any annual general meeting in the year of its incorporation:",
+            "Provided also that the Registrar may, for any special reason, extend the time within which any annual general meeting, other than the first annual general meeting, shall be held, by a period not exceeding three months."
+          ],
+          "obligation_text": "Every company other than a One Person Company shall in each year hold in addition to any other meetings, a general meeting as its annual general meeting and shall specify the meeting as such in the notices calling it, and not more than fifteen months shall elapse between the date of one annual general meeting of a company and that of the next:",
+          "plain_language_summary": "Every company, except a One Person Company, must hold an Annual General Meeting (AGM) every year. The gap between two AGMs cannot exceed 15 months. The first AGM must be held within 9 months of the first financial year's close, and subsequent AGMs within 6 months of the financial year's close. The Registrar can grant an extension of up to 3 months for non-first AGMs.",
+          "specific_actions": [
+            "1. Determine the deadline for the AGM: within 6 months from FY close (or 9 months for the first AGM) and not more than 15 months from the previous AGM.",
+            "2. Issue a notice clearly specifying the meeting as the 'Annual General Meeting'.",
+            "3. Hold the meeting within the statutory timelines.",
+            "4. If an extension is needed, apply to the Registrar for special reasons before the due date."
+          ],
+          "dependency_explanation": "REQUIRES: Completion of the financial year and audit of accounts. ENABLES: The holding of the AGM is a critical trigger for filing the Annual Return (92_CA_4) and Financial Statements (137_CA_1) with the Registrar."
+        },
+        {
+          "activity_id": "96_CA_2",
+          "activity_title": "Company — Call and Hold AGM during specified hours and location — Per AGM",
+          "action_type": "shall be called during business hours, that is, between 9 a.m. and 6 p.m. on any day that is not a National Holiday and shall be held either at the registered office of the company or at some other place within the city, town or village in which the registered office of the company is situate",
+          "compliance_type": "periodic",
+          "obligated_party": "company",
+          "applicable_to": "Every annual general meeting",
+          "deadline_text": "during business hours, that is, between 9 a.m. and 6 p.m. on any day that is not a National Holiday",
+          "deadline_days": null,
+          "frequency": "per_meeting",
+          "schedule_anchor": "annual general meeting date",
+          "authority": "Central Government",
+          "form_reference": null,
+          "events": "Every annual general meeting",
+          "event_type": "scheduled",
+          "depends_on": [
+            "96_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that the Central Government may exempt any company from the provisions of this subsection subject to such conditions as it may impose."
+          ],
+          "obligation_text": "Every annual general meeting shall be called during business hours, that is, between 9 a.m. and 6 p.m. on any day that is not a National Holiday and shall be held either at the registered office of the company or at some other place within the city, town or village in which the registered office of the company is situate:",
+          "plain_language_summary": "The AGM must be called to take place during business hours (9 a.m. to 6 p.m.) on a day that is not a National Holiday. The meeting's venue must be the company's registered office or another location within the same city, town, or village. The Central Government has the power to grant exemptions from this rule.",
+          "specific_actions": [
+            "1. When planning the AGM, select a date that is not a National Holiday.",
+            "2. Set the meeting time to start between 9 a.m. and 6 p.m.",
+            "3. Choose a venue that is either the registered office or another place within the same city/town/village.",
+            "4. Ensure the notice of the AGM reflects these details correctly."
+          ],
+          "dependency_explanation": "REQUIRES: The decision to hold an AGM (96_CA_1). ENABLES: Ensures the AGM is held in a legally compliant manner regarding time and place."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_2",
+          "chain_name": "Annual Compliance Cycle",
+          "step_no": 6,
+          "activity_id": "96_CA_1",
+          "is_chain_start": false,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [
+        {
+          "event_id": "96_SE_1",
+          "event_name": "Annual General Meeting",
+          "category": "Annual General Meeting",
+          "calendar_anchor": "close of financial year",
+          "recurrence_rule": "Every financial year, within 6 months of FY close and not more than 15 months from previous AGM",
+          "trigger_phrase": "shall in each year hold...a general meeting as its annual general meeting",
+          "linked_activity_id": "96_CA_1"
+        }
+      ],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}

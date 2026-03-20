@@ -1,0 +1,218 @@
+{
+  "pass": 1,
+  "batch_id": "nidhi_rules_2014_20260317_161615_R21_chunk32of37",
+  "rule_no": "21",
+  "document": "New Delhi, the 31st March, 2014",
+  "pool_source": "full_pool_fallback",
+  "rule_party": "unknown",
+  "chunk_no": 32,
+  "total_chunks": 37,
+  "total_candidates": 622,
+  "rule": {
+    "rule_no": "21",
+    "rule_title": "Filing of half yearly return",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "New Delhi, the 31st March, 2014",
+    "authorising_sections": [
+      "406",
+      "620A"
+    ],
+    "rule_text_summary": "(None) Every company covered under rule\n2 shall file half yearly return with the Registrar in Form NDH-3 along\nwith such fee as provided in Companies (Registration Offices and Fees)\nRules, 2014 within thirty days from the conclusion of each half year\nduly certified by a company secretary in practice or chartered\naccountant in practice or cost accountant in practice.",
+    "compliance_signals": [
+      "2 shall file half yearly return with the Registrar in Form NDH-3 along"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "",
+        "deadline_text": "within thirty days",
+        "amount": "thirty",
+        "unit": "day",
+        "basis": "from the conclusion of each half year\nduly certified by a company secretary in p"
+      }
+    ],
+    "form_references": [
+      "NDH-3"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "304_CA_1",
+      "action_type": "passes a resolution requiring the company to be wound up voluntarily",
+      "obligated_party": "company",
+      "applicable_to": "the company in general meeting",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "if the company in general meeting passes a resolution requiring the company to be wound up voluntarily as a result of the expiry of the period for its duration, if any, fixed by its articles or on the"
+    },
+    {
+      "activity_id": "304_CA_2",
+      "action_type": "passes a special resolution that the company be wound up voluntarily",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "if the company passes a special resolution that the company be wound up voluntarily."
+    },
+    {
+      "activity_id": "305_CA_1",
+      "action_type": "shall, at a meeting of the Board, make a declaration verified by an affidavit to the effect that they have made a full inquiry into the affairs of the company and they have formed an opinion that the company has no debt or whether it will be able to pay its debts in full from the proceeds of assets sold in voluntary winding up",
+      "obligated_party": "board",
+      "applicable_to": "its director or directors, or in case the company has more than two directors, the majority of its directors",
+      "compliance_type": "one_time",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Where it is proposed to wind up a company voluntarily, its director or directors, or in case the company has more than two directors, the majority of its directors, shall, at a meeting of the Board, m"
+    },
+    {
+      "activity_id": "305_CA_2",
+      "action_type": "it is delivered to the Registrar for registration before that date",
+      "obligated_party": "board",
+      "applicable_to": "its director or directors, or in case the company has more than two directors, the majority of its directors",
+      "compliance_type": "one_time",
+      "deadline_text": "within five weeks immediately preceding the date of the passing of the resolution for winding up the company and it is delivered to the Registrar for registration before that date",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "it is made within five weeks immediately preceding the date of the passing of the resolution for winding up the company and it is delivered to the Registrar for registration before that date;"
+    },
+    {
+      "activity_id": "309_CA_1",
+      "action_type": "shall from the commencement of the winding up cease to carry on its business except as far as required for the beneficial winding up of its business",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "one_time",
+      "deadline_text": "from the commencement of the winding up",
+      "form_reference": null,
+      "obligation_text": "In the case of a voluntary winding up, the company shall from the commencement of the winding up cease to carry on its business except as far as required for the beneficial winding up of its business:"
+    },
+    {
+      "activity_id": "325_CA_1",
+      "action_type": "shall be entitled to represent the workmen and enforce such charge",
+      "obligated_party": "liquidator",
+      "applicable_to": "the liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "the liquidator shall be entitled to represent the workmen and enforce such charge;"
+    },
+    {
+      "activity_id": "325_CA_2",
+      "action_type": "shall be applied rateably for the discharge of workmen‘s dues",
+      "obligated_party": "liquidator",
+      "applicable_to": "any amount realised by the liquidator by way of enforcement of such charge",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "any amount realised by the liquidator by way of enforcement of such charge shall be applied rateably for the discharge of workmen‘s dues; and"
+    },
+    {
+      "activity_id": "325_CA_3",
+      "action_type": "shall be liable to pay his portion of the expenses incurred by the liquidator, including a provisional liquidator, if any, for the preservation of the security before its realisation by the secured creditor",
+      "obligated_party": "other",
+      "applicable_to": "he",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Provided that if a secured creditor, instead of relinquishing his security and proving his debts, proceeds to realise his security, he shall be liable to pay his portion of the expenses incurred by th"
+    },
+    {
+      "activity_id": "327_CA_1",
+      "action_type": "shall be paid in priority to all other debts,—",
+      "obligated_party": "company",
+      "applicable_to": "a company in winding up",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "In a winding up, subject to the provisions of section 326, there shall be paid in priority to all other debts,—"
+    },
+    {
+      "activity_id": "327_CA_2",
+      "action_type": "shall be discharged forthwith so far as the assets are sufficient to meet them",
+      "obligated_party": "company",
+      "applicable_to": "a company in winding up",
+      "compliance_type": "event_based",
+      "deadline_text": "forthwith",
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "Subject to the retention of such sums as may be necessary for the costs and expenses of the winding up, the debts under this section shall be discharged forthwith so far as the assets are sufficient t"
+    },
+    {
+      "activity_id": "330_CA_1",
+      "action_type": "shall be void.",
+      "obligated_party": "company",
+      "applicable_to": "a company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "Any transfer or assignment by a company of all its properties or assets to trustees for the benefit of all its creditors shall be void."
+    },
+    {
+      "activity_id": "333_CA_1",
+      "action_type": "give notice to the applicant that he intends to apply to the Tribunal for leave to disclaim",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of twenty-eight days after the receipt of the application or such extended period as may be allowed by the Tribunal",
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall not be entitled to disclaim any property in any case where an application in writing has been made to him by any person interested in the property requiring him to decide "
+    },
+    {
+      "activity_id": "334_CA_1",
+      "action_type": "any transfer of shares in the company, not being a transfer made to or with the sanction of the Company Liquidator, and any alteration in the status of the members of the company, made after the commencement of the winding up, shall be void.",
+      "obligated_party": "company",
+      "applicable_to": "any transfer of shares in the company... and any alteration in the status of the members of the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "In the case of a voluntary winding up, any transfer of shares in the company, not being a transfer made to or with the sanction of the Company Liquidator, and any alteration in the status of the membe"
+    },
+    {
+      "activity_id": "334_CA_2",
+      "action_type": "any disposition of the property, including actionable claims, of the company, and any transfer of shares in the company or alteration in the status of its members, made after the commencement of the winding up, shall, unless the Tribunal otherwise orders, be void.",
+      "obligated_party": "company",
+      "applicable_to": "any disposition of the property... and any transfer of shares... or alteration in the status of its members",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "In the case of a winding up by the Tribunal, any disposition of the property, including actionable claims, of the company, and any transfer of shares in the company or alteration in the status of its "
+    },
+    {
+      "activity_id": "336_CA_1",
+      "action_type": "does not, to the best of his knowledge and belief, fully and truly disclose to the Company Liquidator all the property, movable and immovable, of the company, and how and to whom and for what consideration and when the company disposed of any part thereof, except such part as has been disposed of in the ordinary course of the business of the company",
+      "obligated_party": "officer_in_default",
+      "applicable_to": "any person, who is or has been an officer of a company which, at the time of the commission of the alleged offence, is being wound up, whether by the Tribunal or voluntarily, or which is subsequently ordered to be wound up by the Tribunal or which subsequently passes a resolution for voluntary winding up",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "If any person, who is or has been an officer of a company which, at the time of the commission of the alleged offence, is being wound up, whether by the Tribunal or voluntarily, or which is subsequent"
+    },
+    {
+      "activity_id": "336_CA_2",
+      "action_type": "does not deliver up to the Company Liquidator, or as he directs, all such part of the movable and immovable property of the company as is in his custody or under his control and which he is required by law to deliver up",
+      "obligated_party": "officer_in_default",
+      "applicable_to": "any person, who is or has been an officer of a company which, at the time of the commission of the alleged offence, is being wound up, whether by the Tribunal or voluntarily, or which is subsequently ordered to be wound up by the Tribunal or which subsequently passes a resolution for voluntary winding up",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "If any person, who is or has been an officer of a company which, at the time of the commission of the alleged offence, is being wound up, whether by the Tribunal or voluntarily, or which is subsequent"
+    },
+    {
+      "activity_id": "336_CA_3",
+      "action_type": "does not deliver up to the Company Liquidator, or as he directs, all such books and papers of the company as are in his custody or under his control and which he is required by law to deliver up",
+      "obligated_party": "officer_in_default",
+      "applicable_to": "any person, who is or has been an officer of a company which, at the time of the commission of the alleged offence, is being wound up, whether by the Tribunal or voluntarily, or which is subsequently ordered to be wound up by the Tribunal or which subsequently passes a resolution for voluntary winding up",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "form_reference": null,
+      "obligation_text": "If any person, who is or has been an officer of a company which, at the time of the commission of the alleged offence, is being wound up, whether by the Tribunal or voluntarily, or which is subsequent"
+    }
+  ]
+}

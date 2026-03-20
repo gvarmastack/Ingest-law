@@ -1,0 +1,72 @@
+```json
+{
+  "batch_id": "the_iepf_accounting_audit_transfer_and_r_R5",
+  "rule_no": "5",
+  "document": "The Investor Education and Protection Fund Authority",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "96_CA_1",
+    "96_CA_2",
+    "125_CA_1",
+    "125_CA_2",
+    "125_CA_3",
+    "125_CA_4",
+    "137_CA_1",
+    "137_CA_2",
+    "236_CA_1",
+    "236_CA_2",
+    "236_CA_3",
+    "236_CA_4"
+  ],
+  "no_match_reason": "Rule 5 creates a new obligation for companies to furnish a statement of amounts credited to the IEPF. This specific obligation does not exist in any of the provided candidate activities, which relate to general company management, AGMs, financial statement filing, or minority squeeze-out procedures. The rule operationalizes the crediting of amounts to the fund under Section 125, but the obligation to file this specific statement is created by the rule itself.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Furnish Statement of Amounts Credited to IEPF — Within 60 days of notification",
+    "action_type": "shall furnish a statement to the Authority in Form No. IEPF – 1A along with excel template",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any company required to credit amounts to the IEPF under clauses (a) to (n) of sub-section (2) of section 125 of the Act",
+    "deadline_text": "within sixty days of notification of these amended rule",
+    "deadline_days": 60,
+    "frequency": "one_time",
+    "schedule_anchor": "notification of amended rules",
+    "authority": "Investor Education and Protection Fund Authority",
+    "form_reference": {
+      "form_no": "Form No. IEPF – 1A",
+      "filing_mode": "electronic"
+    },
+    "events": "Notification of the amended IEPF rules requiring statement submission.",
+    "event_type": "scheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "125"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must have amounts that are due to be credited to the IEPF as per Section 125(2) of the Act. ENABLES: This filing allows the IEPF Authority to reconcile the amounts remitted by the company.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Any amount required to be credited by the companies to the Fund as provided under clauses (a) to (n) of sub-section (2) of section 125 of the Act shall be remitted online along with a Statement in Form No. IEPF-1 containing details of such transfer to the Authority within a period of thirty days of such amounts becoming due to be credited to the Fund.",
+    "plain_language_summary": "A company must submit a statement in Form IEPF-1A, with an excel template, to the IEPF Authority. This statement details the amounts credited to the Fund. The filing must be completed within 60 days from the notification of the amended rules.",
+    "specific_actions": [
+      "1. Identify all amounts required to be credited to the IEPF under Section 125(2) of the Act.",
+      "2. Prepare the statement of such amounts in Form No. IEPF-1A.",
+      "3. Complete the accompanying excel template with the required details.",
+      "4. Remit the amount to the Fund via Electronic Fund Transfer or other specified manner.",
+      "5. Submit the Form No. IEPF-1A and excel template to the Authority within 60 days of the rule's notification."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Investor Education and Protection Fund Authority",
+    "authorising_section": "124",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

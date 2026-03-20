@@ -1,0 +1,443 @@
+{
+  "batch_id": "BATCH_002",
+  "batch_no": 2,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "5",
+      "compliance_activities": [
+        {
+          "activity_id": "5_CA_1",
+          "activity_title": "Company — Include regulations for management in Articles of Association — At incorporation",
+          "action_type": "shall contain the regulations for management of the company",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "formation of a company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The articles of a company shall contain the regulations for management of the company.",
+          "plain_language_summary": "A company's Articles of Association must include the rules and regulations for its internal management. This is a foundational requirement at the time of incorporation, defining how the company will be governed.",
+          "specific_actions": [
+            "1. Draft the Articles of Association (AoA) for the company.",
+            "2. Ensure the AoA includes all necessary regulations for the company's management.",
+            "3. Ensure the AoA is in the format specified in Schedule I (Tables F, G, H, I, J) as applicable.",
+            "4. File the drafted AoA with the Registrar as part of the incorporation process."
+          ],
+          "dependency_explanation": "REQUIRES: This is a foundational step for incorporation. ENABLES: The creation of a legally valid corporate governance structure, which is a prerequisite for filing incorporation documents under Section 7."
+        },
+        {
+          "activity_id": "5_CA_2",
+          "activity_title": "Company — Give notice of entrenchment provisions to Registrar — On formation or amendment",
+          "action_type": "shall give notice to the Registrar of such provisions in such form and manner as may be prescribed",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "Where the articles contain provisions for entrenchment, whether made on formation or by amendment",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "Where the articles contain provisions for entrenchment, whether made on formation or by amendment, the company shall give notice to the Registrar of such provisions in such form and manner as may be prescribed.",
+          "plain_language_summary": "If a company includes 'entrenchment' provisions in its Articles of Association, which make certain articles harder to change than a special resolution, it must notify the Registrar. This notice must be given in the prescribed format, whether the provisions are included at the time of formation or added later by amendment.",
+          "specific_actions": [
+            "1. Identify if the company's Articles contain entrenchment provisions.",
+            "2. If yes, prepare a notice to the Registrar in the prescribed form.",
+            "3. File the notice with the Registrar.",
+            "4. Ensure this is done both at incorporation (if applicable) and upon any subsequent amendment that adds such provisions."
+          ],
+          "dependency_explanation": "REQUIRES: The Articles of Association must contain entrenchment provisions. ENABLES: The Registrar having a formal record of the special conditions required to alter the company's articles."
+        },
+        {
+          "activity_id": "5_CA_3",
+          "activity_title": "Company — Ensure Articles are in prescribed format from Schedule I — At incorporation",
+          "action_type": "shall be in respective forms specified in Tables, F, G, H, I and J in Schedule I as may be applicable to such company",
+          "compliance_type": "one_time",
+          "obligated_party": "company",
+          "applicable_to": "The articles of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "formation of a company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "The articles of a company shall be in respective forms specified in Tables, F, G, H, I and J in Schedule I as may be applicable to such company.",
+          "plain_language_summary": "A company's Articles of Association must follow the specific format laid out in the tables (F, G, H, I, or J) of Schedule I of the Companies Act. The correct table depends on the type of company being incorporated. This ensures standardization and compliance from the outset.",
+          "specific_actions": [
+            "1. Determine the type of company being formed (e.g., limited by shares, limited by guarantee).",
+            "2. Select the corresponding model articles table (F, G, H, I, or J) from Schedule I.",
+            "3. Draft the company's Articles of Association based on the selected model form.",
+            "4. File the correctly formatted Articles with the Registrar during incorporation."
+          ],
+          "dependency_explanation": "REQUIRES: This is a foundational step for incorporation. ENABLES: Successful filing of incorporation documents under Section 7, as non-compliant articles may be rejected."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "5_UE_1",
+          "trigger": "Inclusion of entrenchment provisions in Articles",
+          "category": "Other",
+          "urgency_level": "medium",
+          "trigger_phrase": "Where the articles contain provisions for entrenchment, whether made on formation or by amendment",
+          "linked_activity_id": "5_CA_2",
+          "response_window": null
+        }
+      ],
+      "penalties": []
+    },
+    {
+      "section_no": "7",
+      "compliance_activities": [
+        {
+          "activity_id": "7_CA_1",
+          "activity_title": "Promoters/Subscribers — File incorporation documents with Registrar — At incorporation",
+          "action_type": "shall be filed with the Registrar within whose jurisdiction the registered office of a company is proposed to be situated, the following documents and information for registration, namely:—",
+          "compliance_type": "one_time",
+          "obligated_party": "promoter",
+          "applicable_to": "There",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar of Companies",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "registration",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "12_CA_1",
+            "173_CA_1",
+            "139_CA_1",
+            "10A_CA_1"
+          ],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "There shall be filed with the Registrar within whose jurisdiction the registered office of a company is proposed to be situated, the following documents and information for registration, namely:—",
+          "plain_language_summary": "To incorporate a new company, a set of specific documents must be filed with the Registrar of Companies for the jurisdiction where the registered office will be located. This includes the signed Memorandum and Articles, declarations of compliance, affidavits from subscribers and directors, and various personal and address particulars. This filing is the first and most critical step to legally create the company.",
+          "specific_actions": [
+            "1. Prepare the Memorandum and Articles of Association, duly signed by all subscribers.",
+            "2. Obtain a declaration of compliance from a professional (CA, CS, etc.) and a director/manager.",
+            "3. Collect affidavits from all subscribers and first directors regarding non-conviction and accuracy of information.",
+            "4. Compile all required particulars and proofs of identity for subscribers and directors.",
+            "5. File the complete set of documents and information with the relevant Registrar of Companies."
+          ],
+          "dependency_explanation": "REQUIRES: This is the starting point for a company's legal existence. ENABLES: The Registrar to issue a Certificate of Incorporation and Corporate Identity Number (CIN), which then allows the company to establish a registered office (Sec 12), hold its first board meeting (Sec 173), and commence business (Sec 10A)."
+        },
+        {
+          "activity_id": "7_CA_2",
+          "activity_title": "Company — Maintain copies of original incorporation documents — Until dissolution",
+          "action_type": "shall maintain and preserve at its registered office copies of all documents and information as originally filed under sub-section (1) till its dissolution under this Act",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "The company",
+          "deadline_text": "till its dissolution",
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "incorporation of a company",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "7_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The company shall maintain and preserve at its registered office copies of all documents and information as originally filed under sub-section (1) till its dissolution under this Act.",
+          "plain_language_summary": "A company must keep and safeguard copies of all the documents and information that were originally filed for its incorporation at its registered office. This obligation is continuous and lasts for the entire life of the company, from incorporation until its official dissolution.",
+          "specific_actions": [
+            "1. After incorporation, gather copies of all documents filed with the Registrar under Section 7(1).",
+            "2. Store these copies securely at the company's registered office.",
+            "3. Ensure these documents are preserved and accessible throughout the company's existence.",
+            "4. Do not dispose of these documents until the company is formally dissolved."
+          ],
+          "dependency_explanation": "REQUIRES: The company must first be incorporated by filing the documents mentioned in 7_CA_1. ENABLES: Compliance with record-keeping requirements and provides a permanent record of the company's formation basis."
+        },
+        {
+          "activity_id": "7_CA_3",
+          "activity_title": "Company — Respond to Tribunal notice before adverse order — On receipt of notice",
+          "action_type": "shall be given a reasonable opportunity of being heard in the matter",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "the company",
+          "deadline_text": "reasonable opportunity",
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": null,
+          "events": "on an application made to it",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "critical",
+          "exceptions": [],
+          "obligation_text": "the company shall be given a reasonable opportunity of being heard in the matter;",
+          "plain_language_summary": "If an application is made to the National Company Law Tribunal (NCLT) alleging that the company was incorporated based on false information or fraud, the company must be given a fair chance to present its case. The Tribunal cannot pass adverse orders, such as ordering winding up or removing the company's name, without first giving the company a reasonable opportunity to be heard.",
+          "specific_actions": [
+            "1. Upon receiving a notice from the Tribunal, review the allegations made in the application.",
+            "2. Prepare a formal response and gather evidence to counter the allegations.",
+            "3. Engage legal counsel to represent the company in the Tribunal proceedings.",
+            "4. Ensure the company's case is presented effectively during the hearing."
+          ],
+          "dependency_explanation": "REQUIRES: An application must be filed with the Tribunal alleging fraudulent incorporation. ENABLES: The company to defend itself against potentially severe orders like dissolution or unlimited liability for members."
+        }
+      ],
+      "compliance_chains": [
+        {
+          "chain_id": "CHAIN_1",
+          "chain_name": "Company Lifecycle",
+          "step_no": 1,
+          "activity_id": "7_CA_1",
+          "is_chain_start": true,
+          "is_chain_end": false,
+          "cross_batch": true
+        }
+      ],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "7_UE_1",
+          "trigger": "Company Incorporation",
+          "category": "Incorporation",
+          "urgency_level": "critical",
+          "trigger_phrase": "registration",
+          "linked_activity_id": "7_CA_1",
+          "response_window": null
+        },
+        {
+          "event_id": "7_UE_2",
+          "trigger": "Application to Tribunal for fraudulent incorporation",
+          "category": "Court Order",
+          "urgency_level": "critical",
+          "trigger_phrase": "on an application made to it",
+          "linked_activity_id": "7_CA_3",
+          "response_window": "reasonable opportunity"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "7_PEN_1",
+          "related_activity_id": "7_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "liable for action under section 447",
+          "cross_batch": false,
+          "penalty_text": "If any person furnishes any false or incorrect particulars of any information or suppresses any material information, of which he is aware in any of the documents filed with the Registrar in relation to the registration of a company, he shall be liable for action under section 447.",
+          "penalty_summary": "Any person who knowingly provides false information or hides material facts during company registration shall be liable for fraud under Section 447."
+        },
+        {
+          "penalty_id": "7_PEN_2",
+          "related_activity_id": "7_CA_1",
+          "defaulting_party": "promoter",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "shall each be liable for action under section 447",
+          "cross_batch": false,
+          "penalty_text": "the promoters, the persons named as the first directors of the company and the persons making declaration under clause (b) of subsection (1) shall each be liable for action under section 447.",
+          "penalty_summary": "If a company is found to be incorporated through fraud or false information, the promoters, first directors, and persons who made the compliance declaration are all individually liable for fraud under Section 447."
+        }
+      ]
+    },
+    {
+      "section_no": "10",
+      "compliance_activities": [
+        {
+          "activity_id": "10_CA_1",
+          "activity_title": "Member — Pay monies due to the company under MoA/AoA — When payable",
+          "action_type": "shall be a debt due from him to the company",
+          "compliance_type": "event_based",
+          "obligated_party": "other",
+          "applicable_to": "any member",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "company",
+          "form_reference": null,
+          "events": "All monies payable by any member to the company under the memorandum or articles",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "All monies payable by any member to the company under the memorandum or articles shall be a debt due from him to the company.",
+          "plain_language_summary": "Any money that a member owes to the company as specified in the Memorandum or Articles of Association is considered a legal debt. This means the company has the right to legally recover these funds from the member, for example, money due on shares.",
+          "specific_actions": [
+            "1. Identify any amount payable by a member as per the company's Memorandum or Articles.",
+            "2. If the member fails to pay, treat the amount as a formal debt.",
+            "3. The company can then initiate legal proceedings to recover this debt from the member.",
+            "4. The member is obligated to settle this debt as they would any other legal financial obligation."
+          ],
+          "dependency_explanation": "REQUIRES: The member must owe money to the company under a specific provision of the Memorandum or Articles. ENABLES: The company to enforce payment from its members for dues like call money on shares."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "15",
+      "compliance_activities": [
+        {
+          "activity_id": "15_CA_1",
+          "activity_title": "Company — Note alterations in every copy of MoA/AoA — Upon alteration",
+          "action_type": "shall be noted in every copy of the memorandum or articles, as the case may be",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "Every alteration made in the memorandum or articles of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "ongoing",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "Every alteration made in the memorandum or articles of a company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "low",
+          "exceptions": [],
+          "obligation_text": "Every alteration made in the memorandum or articles of a company shall be noted in every copy of the memorandum or articles, as the case may be.",
+          "plain_language_summary": "Whenever any change is made to a company's Memorandum or Articles of Association, that change must be recorded in every copy of the document. This ensures that any copy issued or referred to is the most current and accurate version, preventing reliance on outdated information.",
+          "specific_actions": [
+            "1. After an alteration to the MoA or AoA is legally effective, identify all physical and digital copies.",
+            "2. Update the master copy of the MoA/AoA to reflect the alteration.",
+            "3. Ensure that any new copy issued henceforth includes this alteration.",
+            "4. Avoid issuing any old, unaltered copies of the documents."
+          ],
+          "dependency_explanation": "REQUIRES: An alteration must have been legally made to the Memorandum or Articles. ENABLES: Compliance with Section 17, which requires providing updated copies to members upon request."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "15_UE_1",
+          "trigger": "Alteration of Memorandum or Articles",
+          "category": "Other",
+          "urgency_level": "low",
+          "trigger_phrase": "Every alteration made in the memorandum or articles of a company",
+          "linked_activity_id": "15_CA_1",
+          "response_window": null
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "15_PEN_1",
+          "related_activity_id": "15_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": "penalty of one thousand rupees for every copy of the memorandum or articles issued without such alteration",
+          "cross_batch": false,
+          "penalty_text": "If a company makes any default in complying with the provisions of sub-section (1), the company and every officer who is in default shall be liable to a penalty of one thousand rupees for every copy of the memorandum or articles issued without such alteration.",
+          "penalty_summary": "The company and any defaulting officer will be fined ₹1,000 for each outdated copy of the Memorandum or Articles they issue after an alteration has been made."
+        }
+      ]
+    },
+    {
+      "section_no": "17",
+      "compliance_activities": [
+        {
+          "activity_id": "17_CA_1",
+          "activity_title": "Company — Send copies of MoA/AoA to member on request — Within 7 days of request",
+          "action_type": "shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents, namely:—",
+          "compliance_type": "event_based",
+          "obligated_party": "company",
+          "applicable_to": "A company",
+          "deadline_text": "within seven days of the request",
+          "deadline_days": 7,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "on being so requested by a member",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "A company shall, on being so requested by a member, send to him within seven days of the request and subject to the payment of such fees as may be prescribed, a copy of each of the following documents, namely:—",
+          "plain_language_summary": "If a member of a company requests copies of the Memorandum, Articles, or key agreements/resolutions, the company must send them within seven days. The company can charge a prescribed fee for this service. This ensures members have timely access to the company's foundational governance documents.",
+          "specific_actions": [
+            "1. Acknowledge the member's request for documents.",
+            "2. Collect the prescribed fee from the member, if applicable.",
+            "3. Gather the latest copies of the requested documents (MoA, AoA, specified agreements/resolutions).",
+            "4. Dispatch the documents to the member within the 7-day deadline.",
+            "5. Maintain a record of the request and its fulfillment."
+          ],
+          "dependency_explanation": "REQUIRES: A formal request must be made by a member of the company. ENABLES: Members to exercise their right to inspect and be aware of the company's governing rules and major decisions."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "17_UE_1",
+          "trigger": "Request for documents by a member",
+          "category": "Application Received",
+          "urgency_level": "medium",
+          "trigger_phrase": "on being so requested by a member",
+          "linked_activity_id": "17_CA_1",
+          "response_window": "within seven days of the request"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "17_PEN_1",
+          "related_activity_id": "17_CA_1",
+          "defaulting_party": "company",
+          "fine_min_inr": null,
+          "fine_max_inr": 100000,
+          "per_day_fine_inr": 1000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "If a company makes any default in complying with the provisions of this section, the company and every officer of the company who is in default shall be liable for each default, to a penalty of one thousand rupees for each day during which such default continues or one lakh rupees, whichever is less.",
+          "penalty_summary": "For failing to provide documents on request, the company and defaulting officers face a penalty of ₹1,000 per day of default, capped at a total of ₹1,00,000."
+        }
+      ]
+    }
+  ],
+  "schedules": []
+}

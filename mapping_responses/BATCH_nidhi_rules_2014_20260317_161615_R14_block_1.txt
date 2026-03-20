@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "nidhi_rules_2014_20260317_161615_R14",
+  "rule_no": "14",
+  "document": "New Delhi, the 31st March, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [],
+  "no_match_reason": "No candidate activities were provided for matching.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Nidhi Company — Invest in Unencumbered Term Deposits — Ongoing",
+    "action_type": "shall invest and continue to keep invested, in unencumbered term deposits with a Scheduled commercial bank (other than a co-operative bank or a regional rural bank), or post office deposits in its own name an amount which shall not be less than ten per cent of the deposits outstanding at the close of business on the last working day of the second preceding month",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Every Nidhi",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": "Calculated based on deposits outstanding at the close of business on the last working day of the second preceding month.",
+    "authority": "Regional Director",
+    "form_reference": {
+      "form_no": "Form NDH-2",
+      "filing_mode": null
+    },
+    "events": "Maintaining the required investment level as a percentage of deposits.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "406"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be operating as a Nidhi company under Section 406. ENABLES: This ongoing investment ensures the Nidhi company maintains its required financial reserves, a prerequisite for its continued operation. It also enables the possibility of applying for a temporary withdrawal under the rule's proviso.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Provided that in cases of unforeseen commitments, temporary withdrawal may be permitted with the prior approval of the Regional Director [by making application in Form NDH-2 alongwith fee specified in the Companies (the Registration Offices and Fees) Rules, 2014] for the purpose of repayment to depositors, subject to such conditions and time limit which may be specified by the Regional Director to ensure restoration of the prescribed limit of ten per cent."
+    ],
+    "obligation_text": "Every Nidhi shall invest and continue to keep invested, in unencumbered term deposits with a Scheduled commercial bank (other than a co-operative bank or a regional rural bank), or post office deposits in its own name an amount which shall not be less than ten per cent of the deposits outstanding at the close of business on the last working day of the second preceding month:",
+    "plain_language_summary": "Every Nidhi company must continuously maintain an investment in unencumbered term deposits (with a scheduled commercial bank or post office) equal to at least 10% of its total deposits outstanding as of the last working day of the second preceding month. Temporary withdrawal for repaying depositors is possible only with prior approval from the Regional Director by applying in Form NDH-2.",
+    "specific_actions": [
+      "1. Calculate the total deposits outstanding at the close of business on the last working day of the second preceding month.",
+      "2. Determine the required investment amount, which must be at least 10% of the calculated deposits.",
+      "3. Invest the required amount in unencumbered term deposits with a Scheduled commercial bank (excluding co-operative or regional rural banks) or in post office deposits.",
+      "4. Ensure the investment is held in the Nidhi company's own name.",
+      "5. Continuously monitor and maintain this investment level."
+    ],
+    "source": "rules",
+    "source_rule": "14",
+    "source_document": "New Delhi, the 31st March, 2014",
+    "authorising_section": "406",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

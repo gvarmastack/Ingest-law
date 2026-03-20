@@ -1,0 +1,73 @@
+{
+  "batch_id": "the_companies_appointment_and_qualificat_R12",
+  "rule_no": "12",
+  "document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "149_CA_1",
+    "149_CA_2",
+    "149_CA_3",
+    "149_CA_4",
+    "149_CA_5",
+    "149_CA_6",
+    "149_CA_7",
+    "150_CA_1",
+    "150_CA_2",
+    "152_CA_1",
+    "152_CA_2",
+    "152_CA_3",
+    "153_CA_1",
+    "154_CA_1",
+    "160_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the appointment, qualification, and general duties of directors. Rule 12 creates a specific, separate obligation for an individual who already has a DIN to report changes in their personal particulars, an action not covered by any of the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_157_(QD_1",
+    "activity_title": "Individual — Intimate Change in DIN Particulars to Central Government — Within 30 days of change",
+    "action_type": "shall, in the event of any change in his particulars as stated in Form DIR-3, intimate such change(s) to the Central Government within a period of thirty days of such change(s) in Form DIR-6",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "Every individual who has been allotted a Director Identification Number",
+    "deadline_text": "within a period of thirty days of such change(s)",
+    "deadline_days": 30,
+    "frequency": "event_based",
+    "schedule_anchor": "Date of change in particulars",
+    "authority": "Central Government",
+    "form_reference": {
+      "form_no": "Form DIR-6",
+      "filing_mode": "electronic"
+    },
+    "events": "Any change in the particulars submitted in the original DIN application (Form DIR-3)",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "153"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An individual must have already been allotted a Director Identification Number (DIN) under Section 153. ENABLES: This ensures the Central Government's DIN database remains accurate and up-to-date.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Every individual who has been allotted a Director Identification Number under these rules shall, in the event of any change in his particulars as stated in Form DIR-3, intimate such change(s) to the Central Government within a period of thirty days of such change(s) in Form DIR-6.",
+    "plain_language_summary": "If any personal details of a director (like address or phone number) change from what was provided in their original DIN application (Form DIR-3), they must inform the Central Government within 30 days. This is done by submitting Form DIR-6 electronically, which must be digitally signed by a practicing professional.",
+    "specific_actions": [
+      "1. Download Form DIR-6 from the portal upon a change in personal particulars.",
+      "2. Fill in the relevant changes in Form DIR-6.",
+      "3. Attach a duly scanned copy of the proof of the changed particulars.",
+      "4. Ensure the form is digitally signed by a chartered accountant in practice, a company secretary in practice, or a cost accountant in practice.",
+      "5. Submit the verified and signed Form DIR-6 electronically within 30 days of the change."
+    ],
+    "source": "rules",
+    "source_rule": "12",
+    "source_document": "Companies (Appointment and Qualification of Directors) Rules, 2014.",
+    "authorising_section": "157",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If any personal details of a director (like address or phone number) change from what was provided in their original DIN application (Form DIR-3), they must inform the Central Government within 30 days. This is done by submitting Form DIR-6 electronically, which must be digitally signed by a practicing professional."
+}

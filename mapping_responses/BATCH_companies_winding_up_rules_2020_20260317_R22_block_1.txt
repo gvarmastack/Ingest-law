@@ -1,0 +1,55 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R22",
+  "rule_no": "22",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activity 469_CA_1 is about laying rules before Parliament, which is a government action. Rule 22 imposes obligations on the Company Liquidator and other persons related to the company, which is a completely different subject matter. Therefore, there is no match.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Take Custody of Company Assets, Books, and Papers — Upon Winding Up Order",
+    "action_type": "shall, forthwith take into his custody or under his control all the properties and effects, actionable claims and the books and papers of the company",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator upon a winding up order being made",
+    "deadline_text": "forthwith",
+    "deadline_days": 0,
+    "frequency": "one_time",
+    "schedule_anchor": "On a winding up order being made",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "A winding up order is made for the company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up order must be made by the Tribunal. ENABLES: This action allows the liquidator to proceed with the winding-up process by securing the company's assets and records.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "On a winding up order being made, the Company Liquidator shall, forthwith take into his custody or under his control all the properties and effects, actionable claims and the books and papers of the company, and it shall be the duty of all persons having custody of any of the properties, books and papers, cash or any other assets of the company, to deliver possession thereof to the Company Liquidator.",
+    "plain_language_summary": "Immediately after a winding-up order is issued, the Company Liquidator must take control of all company property, assets, books, and records. Anyone holding these items must hand them over to the Liquidator. If there is non-cooperation, the Liquidator can apply to the Tribunal for an order to compel cooperation.",
+    "specific_actions": [
+      "1. Identify all properties, effects, actionable claims, books, and papers of the company.",
+      "2. Immediately take all identified assets and records into custody or control.",
+      "3. Demand delivery of any company assets or records from any person who has custody of them (e.g., promoters, KMP, auditors).",
+      "4. If any person fails to cooperate or deliver assets, make an application to the Tribunal for an order compelling them to do so."
+    ],
+    "source": "rules",
+    "source_rule": "22",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

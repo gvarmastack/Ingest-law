@@ -1,0 +1,61 @@
+```json
+{
+  "batch_id": "the_companies_compromises_arrangements_a_R7",
+  "rule_no": "7",
+  "document": "The Companies (Compromises, Arrangements and Amalgamations) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "confirmed",
+  "maps_to": [
+    {
+      "activity_id": "230_CA_2",
+      "confidence": "high",
+      "match_reason": "Rule 7 specifies the procedural requirements for the notice of the meeting mentioned in Section 230(3). It details the advertisement method (newspapers, website), the form to be used (CAA.2), and the timing (not less than 30 days before the meeting). Candidate activity 230_CA_2 is the core obligation from the Act to send a notice of the meeting. Rule 7 directly operationalises how this notice is to be publicised and disseminated, making it the most specific and primary match.",
+      "enrichment": {
+        "form_no": "Form No. CAA. 2",
+        "filing_mode": null,
+        "deadline_days": 30,
+        "deadline_text": "not less than thirty days before the date fixed for the meeting",
+        "deadline_basis": "before the date fixed for the meeting",
+        "deadline_source": "Rules",
+        "signatories": [],
+        "attachments": [],
+        "procedure_steps": [
+          "1. Advertise the notice of the meeting in Form No. CAA. 2 in at least one English newspaper and in at least one vernacular newspaper with wide circulation in the State of the company's registered office.",
+          "2. Place the notice on the company's website, if any, not less than thirty days before the date fixed for the meeting.",
+          "3. For listed companies, also place the notice on the website of SEBI and the recognized stock exchange where the securities are listed, not less than thirty days before the date fixed for the meeting."
+        ],
+        "fee_amount": null,
+        "fee_payer": null,
+        "applicable_to_override": null,
+        "exemptions": [
+          "Provided that where separate meetings of classes of creditors or members are to be held, a joint advertisement for such meetings may be given."
+        ],
+        "dependencies_revealed": [
+          "section 230"
+        ],
+        "creates_variant": false
+      }
+    }
+  ],
+  "does_not_apply_to": [
+    "230_CA_1",
+    "230_CA_3",
+    "230_CA_4",
+    "230_CA_5",
+    "230_CA_6",
+    "230_CA_7",
+    "233_CA_1",
+    "233_CA_2",
+    "233_CA_3",
+    "233_CA_4",
+    "233_CA_5",
+    "233_CA_6",
+    "233_CA_7",
+    "235_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": false,
+  "new_activity": null
+}
+```

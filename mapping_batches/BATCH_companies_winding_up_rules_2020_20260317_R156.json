@@ -1,0 +1,58 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R156",
+  "rule_no": "156",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "333",
+    "469"
+  ],
+  "total_candidates": 2,
+  "rule": {
+    "rule_no": "156",
+    "rule_title": "Application for disclaimer",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(1) An application for leave to\ndisclaim any part of the property of a company pursuant to subsection (1) of section 333 shall be made by an application supported by\nan affidavit setting out the full facts relating to the property, the\nparties interested, the nature of their interests, and stating whether\nthe company is solvent and whether any notice has been served on the\nliquidator by any person referred to in sub-section (4) of the said\nsection requiring him to elect whether or not he will disclaim.\n(2) The notice and application referred to in sub-rule (1) shall be in\nForms WIN 76 to 82 with such variations as may be necessary.",
+    "compliance_signals": [
+      "disclaim any part of the property of a company pursuant to subsection (1) of section 333 shall be made by an application supported by",
+      "(2) The notice and application referred to in sub-rule (1) shall be in"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "333_CA_1",
+      "action_type": "give notice to the applicant that he intends to apply to the Tribunal for leave to disclaim",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": "within a period of twenty-eight days after the receipt of the application or such extended period as may be allowed by the Tribunal",
+      "deadline_days": 28,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall not be entitled to disclaim any property in any case where an application in writing has been made to him by any person interested in the property requiring him to decide whether he will or will not disclaim and the Compa",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 734
+}

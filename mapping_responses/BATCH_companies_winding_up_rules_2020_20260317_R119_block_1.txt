@@ -1,0 +1,58 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R119",
+  "rule_no": "119",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate activity 469_CA_1 relates to the government's obligation to lay rules before Parliament, which is not a private party compliance obligation. Rule 119 imposes a specific filing duty on the Company Liquidator, which is a private party.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — File List of Creditors with Tribunal — Within 30 days of proof submission date",
+    "action_type": "shall, within thirty days from the date fixed for the submission of proofs under rule 100 or such further time as the Tribunal may allow, file in the Tribunal a list of the creditors, in Form WIN 50",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": "within thirty days from the date fixed for the submission of proofs under rule 100",
+    "deadline_days": 30,
+    "frequency": "one_time",
+    "schedule_anchor": "from the date fixed for the submission of proofs under rule 100",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 50",
+      "filing_mode": null
+    },
+    "events": "After the date fixed for submission of proofs by creditors.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [
+      "rule_100"
+    ],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A date must have been fixed for the submission of proofs by creditors under Rule 100, and that date must have passed. ENABLES: Filing this list allows the Tribunal to have a formal record of admitted and rejected claims, which is a crucial step in the winding-up process for determining creditor entitlements.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall, within thirty days from the date fixed for the submission of proofs under rule 100 or such further time as the Tribunal may allow, file in the Tribunal a list of the creditors, in Form WIN 50, who submitted to him proofs of their claims in pursuance of the advertisement and the notice referred to in rule 100, mentioning the amounts of debt for which they claimed to be creditors, distinguishing in such list the proofs admitted wholly, the proofs admitted or rejected in part, and the proofs wholly rejected, and the proofs, with the memorandum of admission or rejection of the same in whole or in part, as the case may be, endorsed thereon, shall be filed in Tribunal along with the certificate.",
+    "plain_language_summary": "The Company Liquidator must file a detailed list of creditors (Form WIN 50) with the Tribunal. This must be done within 30 days after the deadline for creditors to submit their claims. The list must specify which claims were fully accepted, partially accepted/rejected, or fully rejected.",
+    "specific_actions": [
+      "1. Compile a list of all creditors who submitted proofs of their claims following the advertisement and notice under Rule 100.",
+      "2. For each creditor, distinguish whether their proof of claim is admitted wholly, admitted in part, rejected in part, or wholly rejected.",
+      "3. Prepare the list in Form WIN 50.",
+      "4. Endorse each proof with a memorandum of admission or rejection.",
+      "5. File Form WIN 50, the endorsed proofs, and a certificate with the Tribunal within 30 days from the date fixed for submission of proofs (or as extended by the Tribunal)."
+    ],
+    "source": "rules",
+    "source_rule": "119",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

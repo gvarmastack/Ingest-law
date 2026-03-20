@@ -1,0 +1,51 @@
+{
+  "pass": 1,
+  "batch_id": "nclt_rules_2016_20260317_161727_R78",
+  "rule_no": "78",
+  "document": "The National Company Law Tribunal Rules, 2016",
+  "pool_source": "authorising_sections",
+  "rule_party": "auditor",
+  "total_candidates": 1,
+  "rule": {
+    "rule_no": "78",
+    "rule_title": "Application under Section 140",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The National Company Law Tribunal Rules, 2016",
+    "authorising_sections": [
+      "469"
+    ],
+    "rule_text_summary": "(1) An application may be filed\nby the director on behalf of the company or the aggrieved auditor to\nthe Tribunal in Form NCLT-1 and shall be accompanied by such\ndocuments as are mentioned in Annexure-B.\n(2) Where the Tribunal is satisfied on an application of the company or\nthe aggrieved person that the rights conferred by the provisions of\nsection 140 are being abused by the auditor, then, the copy of the\nrepresentation need not be sent and the representation need not be\n\nread out at the meeting.\n(3) If the application is made by the Central Government and the\nTribunal is satisfied that any change of the auditor is required, it shall\nwithin fifteen days of receipt of such application make an order that\nthe auditor shall not function as an auditor and the Central\nGovernment may appoint another auditor in his place.",
+    "compliance_signals": [
+      "the Tribunal in Form NCLT-1 and shall be accompanied by such",
+      "Tribunal is satisfied that any change of the auditor is required, it shall",
+      "the auditor shall not function as an auditor and the Central"
+    ],
+    "deadlines": [
+      {
+        "sub_rule_no": "3",
+        "deadline_text": "within fifteen days",
+        "amount": "fifteen",
+        "unit": "day",
+        "basis": "of receipt of such application make an order that\nthe auditor shall not function"
+      }
+    ],
+    "form_references": [
+      "NCLT-1"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while "
+    }
+  ]
+}

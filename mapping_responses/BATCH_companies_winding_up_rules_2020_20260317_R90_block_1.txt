@@ -1,0 +1,54 @@
+```json
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R90",
+  "rule_no": "90",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": "Candidate activity 469_CA_1 is about laying rules before Parliament, which is a government action. Rule 90 imposes a specific compliance obligation on the Company Liquidator to claim tax refunds, which is a private party action not present in the candidate list.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company Liquidator — Claim Refunds of Taxes — During winding up process",
+    "action_type": "shall claim such refunds of income-tax or other taxes as may be due",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "During the course of winding up, it is determined that refunds of income-tax or other taxes are due to the company.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The Company Liquidator must be appointed and in the process of winding up the company. ENABLES: Claiming these refunds makes the funds available for distribution to creditors and stakeholders as per the winding-up process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The Company Liquidator shall claim such refunds of income-tax or other taxes as may be due.",
+    "plain_language_summary": "During the company's winding-up process, the appointed Company Liquidator is required to identify and claim any due refunds for income tax or other taxes on behalf of the company.",
+    "specific_actions": [
+      "1. Review the company's tax records to identify any potential refunds due from income tax or other tax authorities.",
+      "2. Prepare and file the necessary applications or claims with the relevant tax authorities to seek the refunds.",
+      "3. Follow up with the tax authorities to ensure the processing and receipt of the claimed refund amounts."
+    ],
+    "source": "rules",
+    "source_rule": "90",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

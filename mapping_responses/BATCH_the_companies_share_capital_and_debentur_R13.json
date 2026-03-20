@@ -1,0 +1,79 @@
+{
+  "batch_id": "the_companies_share_capital_and_debentur_R13",
+  "rule_no": "13",
+  "document": "The Companies (Share Capital and Debentures) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "42_CA_1",
+    "42_CA_2",
+    "42_CA_3",
+    "42_CA_4",
+    "42_CA_5",
+    "42_CA_6",
+    "56_CA_1",
+    "56_CA_2",
+    "56_CA_3",
+    "56_CA_4",
+    "56_CA_5"
+  ],
+  "no_match_reason": "Rule 13 details the comprehensive procedure for issuing shares on a preferential basis, referencing sections 62 and 42. However, none of the provided candidate activities from these sections specifically state 'issue shares on a preferential basis in the manner prescribed by rules'. The candidates cover related but distinct actions like allotment deadlines (42_CA_2), filing returns (42_CA_5), and payment methods (42_CA_1). Rule 13 creates a new, detailed procedural obligation for the *entire process* of a preferential offer, which is not captured by any single candidate activity.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_62_(CD_2",
+    "activity_title": "Company — Comply with Conditions for Preferential Share Issue — When issuing shares on a preferential basis",
+    "action_type": "shall comply with conditions laid down in section 42 of the Act and the specific requirements of this rule",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "Any company issuing shares on a preferential basis",
+    "deadline_text": "completed within a period of twelve months from the date of passing of the special resolution",
+    "deadline_days": 365,
+    "frequency": "event_based",
+    "schedule_anchor": "date of passing of the special resolution",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Issuing shares or other securities on a preferential basis",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "62",
+      "42"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: Authorization via a special resolution in a general meeting as per Section 62(1)(c) and compliance with the underlying conditions of Section 42. ENABLES: The legal allotment of shares under a preferential offer.",
+    "urgency_level": "high",
+    "exceptions": [
+      "in case of any preferential offer made by a company to one or more existing members only, the provisions of sub-rule (1) and proviso to sub-rule (3) of rule 14 of Companies (Prospectus and Allotment of Securities) Rules, 2014 shall not apply.",
+      "the price of shares to be issued on a preferential basis by a listed company shall not be required to be determined by the valuation report of a registered valuer."
+    ],
+    "obligation_text": "If authorized by a special resolution passed in a general meeting, shares may be issued by any company in any manner whatsoever including by way of a preferential offer, to any persons whether or not those persons include the persons referred to in clause (a) or clause (b) of sub-section (1) of section 62 and such issue on preferential basis should also comply with conditions laid down in section 42 of the Act.",
+    "plain_language_summary": "To issue shares on a preferential basis, a company must first get approval from its members via a special resolution. The issue must comply with the conditions of Section 42 (private placement) and this rule. Key requirements include getting a valuation report from a registered valuer to determine the price (unless listed), making specific disclosures in the explanatory statement, and completing the allotment within 12 months of the special resolution.",
+    "specific_actions": [
+      "1. Ensure the articles of association authorize the preferential issue.",
+      "2. Pass a special resolution of the members to authorize the issue.",
+      "3. For unlisted companies, obtain a valuation report from a registered valuer to determine the issue price.",
+      "4. Include all disclosures required by sub-rule (2)(d) in the explanatory statement for the special resolution.",
+      "5. Ensure the allotment is completed within twelve months from the date of passing the special resolution.",
+      "6. If the allotment is not completed within 12 months, pass another special resolution to complete the allotment.",
+      "7. Comply with all applicable provisions of Section 42 of the Act."
+    ],
+    "source": "rules",
+    "source_rule": "13",
+    "source_document": "The Companies (Share Capital and Debentures) Rules, 2014",
+    "authorising_section": "62",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "To issue shares on a preferential basis, a company must first get approval from its members via a special resolution. The issue must comply with the conditions of Section 42 (private placement) and this rule. Key requirements include getting a valuation report from a registered valuer to determine the price (unless listed), making specific disclosures in the explanatory statement, and completing the allotment within 12 months of the special resolution."
+}

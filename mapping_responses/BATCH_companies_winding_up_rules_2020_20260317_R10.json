@@ -1,0 +1,57 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R10",
+  "rule_no": "10",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_1",
+    "activity_title": "Contributory — Amend and File Winding Up Petition on Substitution — Within 7 days of Tribunal order",
+    "action_type": "shall, within seven days from the making of the order, amend the petition accordingly, and file two legible and clean copies thereof together with an affidavit in duplicate setting out the grounds, on which he supports the petition",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "A contributory substituted as petitioner in a winding up petition by the Tribunal",
+    "deadline_text": "within seven days from the making of the order",
+    "deadline_days": 7,
+    "frequency": "one_time",
+    "schedule_anchor": "date of Tribunal order substituting the contributory",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": "physical"
+    },
+    "events": "Tribunal makes an order substituting a contributory as petitioner in a winding up petition",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A Tribunal order substituting a contributory as the petitioner in an existing winding up petition. ENABLES: The amended petition to be treated as the primary petition for the winding up of the company.",
+    "urgency_level": "high",
+    "exceptions": [],
+    "obligation_text": "such contributory shall, within seven days from the making of the order, amend the petition accordingly, and file two legible and clean copies thereof together with an affidavit in duplicate setting out the grounds, on which he supports the petition",
+    "plain_language_summary": "When the Tribunal substitutes a contributory as the new petitioner in a winding up case, that contributory must amend the petition, file two clean copies, and submit a supporting affidavit within seven days of the order.",
+    "specific_actions": [
+      "1. Receive the order from the Tribunal substituting the contributory as the petitioner.",
+      "2. Make the necessary amendments to the winding up petition as directed by the Tribunal.",
+      "3. Prepare two legible and clean copies of the amended petition.",
+      "4. Prepare an affidavit in duplicate that sets out the grounds for supporting the petition.",
+      "5. File the two copies of the amended petition and the duplicate affidavit with the Tribunal within seven days of the order."
+    ],
+    "source": "rules",
+    "source_rule": "10",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "When the Tribunal substitutes a contributory as the new petitioner in a winding up case, that contributory must amend the petition, file two clean copies, and submit a supporting affidavit within seven days of the order."
+}

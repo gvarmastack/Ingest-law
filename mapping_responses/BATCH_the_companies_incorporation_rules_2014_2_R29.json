@@ -1,0 +1,75 @@
+{
+  "batch_id": "the_companies_incorporation_rules_2014_2_R29",
+  "rule_no": "29",
+  "document": "The Companies (Incorporation) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "3_CA_1",
+    "3_CA_2",
+    "3_CA_3",
+    "3_CA_4",
+    "4_CA_1",
+    "4_CA_2",
+    "4_CA_3",
+    "4_CA_4",
+    "5_CA_1",
+    "5_CA_2",
+    "5_CA_3",
+    "7_CA_1",
+    "7_CA_2",
+    "7_CA_3",
+    "8_CA_1"
+  ],
+  "no_match_reason": "Rule 29(2) creates a specific obligation for a company to file an application for a change of name. None of the candidate activities from sections 3, 4, 5, 7, or 8 cover the procedural act of applying for a name change after incorporation. The candidates relate to initial naming conventions, memorandum contents, and incorporation filing, not subsequent alterations.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_13_(R2_1",
+    "activity_title": "Company — Apply for Change of Name — Following special resolution",
+    "action_type": "shall be filed in Form No. INC.24 along with the fee for change in the name of the company",
+    "compliance_type": "event_based",
+    "obligated_party": "company",
+    "applicable_to": "A company seeking to change its name.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": "Approval of name change by special resolution.",
+    "authority": "Registrar",
+    "form_reference": {
+      "form_no": "Form No. INC.24",
+      "filing_mode": "electronic"
+    },
+    "events": "Company decides to change its name and has passed the required special resolution.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "13"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A special resolution must be passed by the company to approve the name change as per Section 13 of the Companies Act, 2013. ENABLES: Successful filing and approval results in the issuance of a new certificate of incorporation (Form No. INC.25), officially recognizing the company's new name.",
+    "urgency_level": "high",
+    "exceptions": [
+      "The change of name shall not be allowed to a company which has not filed annual returns or financial statements or has failed to pay or repay matured deposits or debentures or interest thereon.",
+      "The change of name shall be allowed upon filing necessary documents or payment or repayment of matured deposits or debentures or interest thereon as the case may be."
+    ],
+    "obligation_text": "An application shall be filed in Form No. INC.24 along with the fee for change in the name of the company and a new certificate of incorporation in Form No. INC.25 shall be issued to the company consequent upon change of name.",
+    "plain_language_summary": "To change its name, a company must file an application with the Registrar using Form INC.24 and pay the required fee. This can only be done after passing a special resolution and ensuring all statutory filings and payments (like deposits/debentures) are up to date. Upon approval, the Registrar will issue a new certificate of incorporation in Form INC.25.",
+    "specific_actions": [
+      "1. Ensure the company has not defaulted on filing annual returns, financial statements, or repaying matured deposits/debentures.",
+      "2. Prepare the application for change of name in Form No. INC.24.",
+      "3. Arrange for the payment of the prescribed application fee.",
+      "4. File Form No. INC.24 along with the fee with the Registrar."
+    ],
+    "source": "rules",
+    "source_rule": "29",
+    "source_document": "The Companies (Incorporation) Rules, 2014",
+    "authorising_section": "13",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "To change its name, a company must file an application with the Registrar using Form INC.24 and pay the required fee. This can only be done after passing a special resolution and ensuring all statutory filings and payments (like deposits/debentures) are up to date. Upon approval, the Registrar will issue a new certificate of incorporation in Form INC.25."
+}

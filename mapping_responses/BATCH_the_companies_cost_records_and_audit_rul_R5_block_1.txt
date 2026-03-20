@@ -1,0 +1,64 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R5",
+  "rule_no": "5",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "Rule 5(a) creates a new obligation for companies to maintain specific records for repairs and maintenance expenditure. None of the candidate activities, which relate to the appointment of a cost auditor, the conduct of the audit, and the submission of the audit report, cover the specific act of maintaining these underlying cost records. Therefore, this is a new, rules-based obligation.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Maintain Records of Repairs and Maintenance Expenditure — Ongoing",
+    "action_type": "shall be maintained under different heads",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Incurring expenditure on repairs and maintenance.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148. ENABLES: Proper maintenance of these records is a prerequisite for the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Proper records showing the expenditure incurred by the workshop, tool room and on repairs and maintenance in the various cost centres or departments shall be maintained under different heads.",
+    "plain_language_summary": "A company must keep detailed records of all money spent on repairs and maintenance. These records need to be organized by different categories (heads) and show the costs for various departments or cost centers like the workshop and tool room.",
+    "specific_actions": [
+      "1. Establish a system for recording all expenditure related to repairs and maintenance.",
+      "2. Categorize the expenditure for different cost centers or departments, such as the workshop and tool room.",
+      "3. Maintain these records under distinct heads as required by the rule.",
+      "4. Ensure the records capture both direct and indirect costs as defined in sub-rules (b) through (f).",
+      "5. Treat each type of repair and maintenance as a distinct activity if it is material and identifiable."
+    ],
+    "source": "rules",
+    "source_rule": "5",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

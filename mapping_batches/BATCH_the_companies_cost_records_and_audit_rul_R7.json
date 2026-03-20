@@ -1,0 +1,172 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R7",
+  "rule_no": "7",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "sections_searched": [
+    "148",
+    "469"
+  ],
+  "total_candidates": 7,
+  "rule": {
+    "rule_no": "7",
+    "rule_title": "Overheads",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_sections": [
+      "469",
+      "148"
+    ],
+    "full_text": "(1) Cause and Effect – Cause is the process or operation or activity\nand effect is the incurrence of cost and\n(2) Benefits received – overheads are to be apportioned to the\nvarious cost objects in proportion to the benefits received by\nthem.\n    (o) The variable production overheads shall be absorbed to products\nor services based on actual capacity utilisation.\n    (p) The fixed production overheads shall be absorbed based on the\nnormal capacity.\n[(q) In case of leased assets, if the lease is an operating lease, the\nentire rentals shall be included in the respective overheads. If the\nlease is a financial lease, the finance cost portion shall be segregated\nand treated as part of finance costs.]\n[(r) Selling and Distribution Overheads, the benefits of which are\nexpected to be derived over a long period, shall be amortized on a\nrational basis.]\n\n[(s) Any demurrage or detention charges or penalty levied by the\ntransportation or other authorities in respect of distribution activity\nshall not form part of Selling and Distribution Overheads.]",
+    "compliance_signals": [
+      "(a) Proper records shall be maintained for various items of indirect",
+      "reference. These expenses shall be analysed, classified and grouped",
+      "(b) Overheads representing procurement of resources shall be",
+      "(c) Overheads other than those referred to above shall be determined",
+      "(d) Any abnormal cost where it is material and quantifiable shall not",
+      "(e) Finance costs incurred in connection with procured or selfgenerated resources shall not form part of overheads.",
+      "(f) Overheads shall not include imputed cost.",
+      "(g) Overhead variances attributable to normal reasons shall be treated",
+      "reasons shall be excluded from overheads.",
+      "receivable with respect to overheads shall be reduced from cost of the",
+      "authorities or other third parties shall not form part of the overheads.",
+      "quantifiable, shall be deducted from the total overhead to arrive at the",
+      "balance recovery shall be treated as other income.",
+      "measurement of the overheads shall be made only if, it is required by",
+      "economically feasible manner shall be the guiding principle. The cost",
+      "which can be traced directly to a cost object shall be directly assigned.",
+      "[(m) Overheads shall be classified according to functions, viz., works,",
+      "Manufacturing Overheads, shall be the indirect costs involved in the",
+      "overheads shall be the aggregate of cost of resources consumed in",
+      "organisation. Selling and Distribution overheads shall be the aggregate",
+      "(n) Assignment of overheads to the cost objects shall be based on",
+      "(o) The variable production overheads shall be absorbed to products",
+      "(p) The fixed production overheads shall be absorbed based on the",
+      "entire rentals shall be included in the respective overheads. If the",
+      "lease is a financial lease, the finance cost portion shall be segregated",
+      "expected to be derived over a long period, shall be amortized on a",
+      "shall not form part of Selling and Distribution Overheads.]"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "PART"
+    ],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "148_CA_1",
+      "action_type": "shall be conducted by a Cost Accountant in practice who shall be appointed by the Board",
+      "obligated_party": "board",
+      "applicable_to": "the Board",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The audit under sub-section (2) shall be conducted by a Cost Accountant in practice who shall be appointed by the Board on such remuneration as may be determined by the members in such manner as may be prescribed:",
+      "depends_on": [],
+      "enables": [
+        "148_CA_2"
+      ]
+    },
+    {
+      "activity_id": "148_CA_2",
+      "action_type": "shall comply with the cost auditing standards",
+      "obligated_party": "auditor",
+      "applicable_to": "the auditor conducting the cost audit",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided further that the auditor conducting the cost audit shall comply with the cost auditing standards.",
+      "depends_on": [
+        "148_CA_1"
+      ],
+      "enables": [
+        "148_CA_3"
+      ]
+    },
+    {
+      "activity_id": "148_CA_3",
+      "action_type": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "it shall be the duty of the company to give all assistance and facilities to the cost auditor appointed under this section for auditing the cost records of the company:",
+      "depends_on": [
+        "148_CA_1"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "148_CA_4",
+      "action_type": "shall be submitted by the cost accountant in practice to the Board of Directors of the company",
+      "obligated_party": "auditor",
+      "applicable_to": "the cost accountant in practice",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Provided that the report on the audit of cost records shall be submitted by the cost accountant in practice to the Board of Directors of the company.",
+      "depends_on": [
+        "148_CA_2"
+      ],
+      "enables": [
+        "148_CA_5"
+      ]
+    },
+    {
+      "activity_id": "148_CA_5",
+      "action_type": "shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along wi",
+      "obligated_party": "company",
+      "applicable_to": "A company",
+      "compliance_type": "event_based",
+      "deadline_text": "within thirty days",
+      "deadline_days": 30,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "A company shall within thirty days from the date of receipt of a copy of the cost audit report prepared in pursuance of a direction under sub-section (2) furnish the Central Government with such report along with full information and explanation on e",
+      "depends_on": [
+        "148_CA_4"
+      ],
+      "enables": [
+        "148_CA_6"
+      ]
+    },
+    {
+      "activity_id": "148_CA_6",
+      "action_type": "shall furnish the same within such time as may be specified by that Government",
+      "obligated_party": "company",
+      "applicable_to": "the company",
+      "compliance_type": "event_based",
+      "deadline_text": "within such time as may be specified by that Government",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "If, after considering the cost audit report referred to under this section and the information and explanation furnished by the company under sub-section (6), the Central Government is of the opinion that any further information or explanation is nec",
+      "depends_on": [
+        "148_CA_5"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 2003
+}

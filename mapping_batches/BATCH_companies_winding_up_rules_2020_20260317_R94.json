@@ -1,0 +1,134 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R94",
+  "rule_no": "94",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "sections_searched": [
+    "294",
+    "469"
+  ],
+  "total_candidates": 6,
+  "rule": {
+    "rule_no": "94",
+    "rule_title": "Registry to send copy of account to auditor",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Winding Up) Rules, 2020",
+    "authorising_sections": [
+      "469"
+    ],
+    "full_text": "(None) As soon as the\naccounts are filed, the Registry shall forward to the auditor one copy\nthereof for purposes of audit with a requisition in Form WIN 42\nrequesting that the accounts may be audited and a certificate of audit\nbe submitted to the Tribunal not later than one month from the date of\nreceipt of the copy of the account as required under sub-section (3) of\nsection 294:\n\nProvided that the accounts need not be got audited where the total\ntransaction during the period is for ten thousand rupees or less.\n    Proviso: Provided that the accounts need not be got audited where the total transaction during the period is for ten thousand rupees or less.",
+    "compliance_signals": [
+      "accounts are filed, the Registry shall forward to the auditor one copy"
+    ],
+    "deadlines": [],
+    "form_references": [
+      "WIN"
+    ],
+    "fee_schedule": [],
+    "provisos": [
+      "Provided that the accounts need not be got audited where the total transaction during the period is for ten thousand rupees or less."
+    ]
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "294_CA_1",
+      "action_type": "shall maintain proper and regular books of account including accounts of receipts and payments made by him in such form and manner as may be prescribed",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Company Liquidator shall maintain proper and regular books of account including accounts of receipts and payments made by him in such form and manner as may be prescribed.",
+      "depends_on": [],
+      "enables": [
+        "294_CA_2"
+      ]
+    },
+    {
+      "activity_id": "294_CA_2",
+      "action_type": "shall, at such times as may be prescribed but not less than twice in each year during his tenure of office, present to the Tribunal an account of the receipts and payments as such liquidator in the pr",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "periodic",
+      "deadline_text": "not less than twice in each year",
+      "deadline_days": 182,
+      "form_reference": {
+        "form_no": "as_prescribed",
+        "filing_mode": "as_prescribed"
+      },
+      "obligation_text": "The Company Liquidator shall, at such times as may be prescribed but not less than twice in each year during his tenure of office, present to the Tribunal an account of the receipts and payments as such liquidator in the prescribed form in duplicate,",
+      "depends_on": [
+        "294_CA_1"
+      ],
+      "enables": [
+        "294_CA_3"
+      ]
+    },
+    {
+      "activity_id": "294_CA_3",
+      "action_type": "shall be filed by the Company Liquidator with the Tribunal, and the other copy shall be delivered to the Registrar which shall be open to inspection by any creditor, contributory or person interested",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "When the accounts of the company have been audited, one copy thereof shall be filed by the Company Liquidator with the Tribunal, and the other copy shall be delivered to the Registrar which shall be open to inspection by any creditor, contributory or",
+      "depends_on": [
+        "294_CA_2"
+      ],
+      "enables": [
+        "294_CA_4",
+        "294_CA_5"
+      ]
+    },
+    {
+      "activity_id": "294_CA_4",
+      "action_type": "shall forward a copy thereof— (a) to the Central Government, if that Government is a member of the Government company; or (b) to any State Government, if that Government is a member of the Government ",
+      "obligated_party": "liquidator",
+      "applicable_to": "the Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Where an account referred to in sub-section (4) relates to a Government company, the Company Liquidator shall forward a copy thereof—\n(a) to the Central Government, if that Government is a member of the Government company; or\n(b) to any State Governm",
+      "depends_on": [
+        "294_CA_3"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "294_CA_5",
+      "action_type": "shall cause the accounts when audited, or a summary thereof, to be printed, and shall send a printed copy of the accounts or summary thereof by post to every creditor and every contributory",
+      "obligated_party": "liquidator",
+      "applicable_to": "The Company Liquidator",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "The Company Liquidator shall cause the accounts when audited, or a summary thereof, to be printed, and shall send a printed copy of the accounts or summary thereof by post to every creditor and every contributory:",
+      "depends_on": [
+        "294_CA_3"
+      ],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1486
+}

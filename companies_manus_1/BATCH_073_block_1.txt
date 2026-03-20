@@ -1,0 +1,347 @@
+```json
+{
+  "batch_id": "BATCH_073",
+  "batch_no": 73,
+  "law_name": "THE COMPANIES ACT, 2013",
+  "sections": [
+    {
+      "section_no": "350",
+      "compliance_activities": [
+        {
+          "activity_id": "350_CA_1",
+          "activity_title": "Company Liquidator — Deposit monies into a scheduled bank — As prescribed",
+          "action_type": "shall, in such manner and at such times as may be prescribed, deposit the monies received by him in his capacity as such in a scheduled bank to the credit of a special bank account opened by him in that behalf",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "Every Company Liquidator of a company",
+          "deadline_text": null,
+          "deadline_days": null,
+          "frequency": "as_prescribed",
+          "schedule_anchor": null,
+          "authority": "Tribunal",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "receipt of monies in the capacity of a liquidator",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [
+            "Provided that if the Tribunal considers that it is advantageous for the creditors or contributories or the company, it may permit the account to be opened in such other bank specified by it."
+          ],
+          "obligation_text": "Every Company\nLiquidator of a company shall, in such manner and at such times as may be prescribed, deposit the monies\nreceived by him in his capacity as such in a scheduled bank to the credit of a special bank account opened\nby him in that behalf:",
+          "plain_language_summary": "The Company Liquidator is required to deposit all money received during the liquidation process into a special bank account opened for this purpose in a scheduled bank. This must be done in the manner and at the times prescribed. The Tribunal can permit opening the account in another bank if it benefits creditors or the company.",
+          "specific_actions": [
+            "1. Open a special bank account in a scheduled bank for the purpose of liquidation.",
+            "2. Deposit all monies received as a liquidator into this account.",
+            "3. Follow the prescribed manner and timelines for making these deposits.",
+            "4. If advantageous, apply to the Tribunal for permission to open the account in a different bank."
+          ],
+          "dependency_explanation": "REQUIRES: The individual must be appointed as the Company Liquidator and have received funds on behalf of the company. ENABLES: Proper and transparent handling of company funds during liquidation."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "350_UE_1",
+          "trigger": "Receipt of monies by Company Liquidator",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "monies received by him in his capacity as such",
+          "linked_activity_id": "350_CA_1",
+          "response_window": "as may be prescribed"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "350_PEN_1",
+          "related_activity_id": "350_CA_1",
+          "defaulting_party": "liquidator",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "pay interest on the amount so retained in excess, at the rate of twelve per cent. per annum and also pay such penalty as may be determined by the Tribunal; be liable to pay any expenses occasioned by reason of his default; and also be liable to have all or such part of his remuneration, as the Tribunal may consider just and proper, disallowed, or may also be removed from his office.",
+          "cross_batch": false,
+          "penalty_text": "If any Company Liquidator at any time retains for more than ten days a sum exceeding five thousand rupees or such other amount as the Tribunal may, on the application of the Company Liquidator, authorise him to retain, then, unless he explains the retention to the satisfaction of the Tribunal, he shall— (a) pay interest on the amount so retained in excess, at the rate of twelve per cent. per annum and also pay such penalty as may be determined by the Tribunal; (b) be liable to pay any expenses occasioned by reason of his default; and (c) also be liable to have all or such part of his remuneration, as the Tribunal may consider just and proper, disallowed, or may also be removed from his office.",
+          "penalty_summary": "If the liquidator retains over ₹5,000 for more than ten days without authorization, they must pay 12% annual interest on the excess amount, pay a penalty determined by the Tribunal, cover default-related expenses, and may face disallowance of remuneration or removal from office."
+        }
+      ]
+    },
+    {
+      "section_no": "352",
+      "compliance_activities": [
+        {
+          "activity_id": "352_CA_1",
+          "activity_title": "Liquidator — Deposit unpaid dividends and undistributed assets — Forthwith after 6 months",
+          "action_type": "shall forthwith deposit the said money into a separate special account to be known as the Company Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the liquidator",
+          "deadline_text": "forthwith",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "dividends payable to any creditor but which had remained unpaid for six months after the date on which they were declared; or assets refundable to any contributory which have remained undistributed for six months after the date on which they become refundable",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "the liquidator shall forthwith deposit the said money into a separate special account to be known as the\nCompany Liquidation Dividend and Undistributed Assets Account maintained in a scheduled bank.",
+          "plain_language_summary": "If any declared dividends or refundable assets remain unpaid or undistributed for six months, the liquidator must immediately deposit these funds into a special bank account called the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+          "specific_actions": [
+            "1. Track dividends declared and assets that have become refundable.",
+            "2. Identify any amounts that remain unpaid or undistributed for six months from their due date.",
+            "3. Immediately deposit these specific amounts into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+            "4. Obtain a receipt from the bank for the deposit."
+          ],
+          "dependency_explanation": "REQUIRES: Dividends or assets must have remained unpaid/undistributed for a period of six months. ENABLES: The filing of a statement with the Registrar regarding these deposited sums (352_CA_3)."
+        },
+        {
+          "activity_id": "352_CA_2",
+          "activity_title": "Liquidator — Deposit final unpaid dividends/assets — On dissolution",
+          "action_type": "shall, on the dissolution of the company, pay into the Company Liquidation Dividend and Undistributed Assets Account any money representing unpaid dividends or undistributed assets in his hands at the date of dissolution.",
+          "compliance_type": "one_time",
+          "obligated_party": "liquidator",
+          "applicable_to": "The liquidator",
+          "deadline_text": "on the dissolution of the company",
+          "deadline_days": 0,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "dissolution of the company",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [
+            "352_CA_3"
+          ],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "The liquidator shall, on the dissolution of the company, pay into the Company Liquidation\nDividend and Undistributed Assets Account any money representing unpaid dividends or undistributed\nassets in his hands at the date of dissolution.",
+          "plain_language_summary": "At the time of the company's dissolution, the liquidator must pay any remaining money from unpaid dividends or undistributed assets into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+          "specific_actions": [
+            "1. At the date of dissolution, identify any remaining funds representing unpaid dividends or undistributed assets.",
+            "2. Pay these funds into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+            "3. Obtain a receipt from the bank for this final payment."
+          ],
+          "dependency_explanation": "REQUIRES: The company's dissolution process must be complete. ENABLES: The filing of a statement with the Registrar regarding these deposited sums (352_CA_3)."
+        },
+        {
+          "activity_id": "352_CA_3",
+          "activity_title": "Liquidator — Furnish statement to Registrar — When making payment to special account",
+          "action_type": "shall, when making any payment referred to in sub-sections (1) and (2), furnish to the Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in such payment, the nature of the sums, the names and last known addresses of the persons entitled to participate therein, the amount to which each is entitled and the nature of his claim thereto, and such other particulars as may be prescribed.",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "The liquidator",
+          "deadline_text": "when making any payment referred to in sub-sections (1) and (2)",
+          "deadline_days": 0,
+          "frequency": "event_based",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": {
+            "form_no": "as_prescribed",
+            "filing_mode": "as_prescribed"
+          },
+          "events": "making any payment referred to in sub-sections (1) and (2)",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "352_CA_1",
+            "352_CA_2"
+          ],
+          "enables": [],
+          "urgency_level": "medium",
+          "exceptions": [],
+          "obligation_text": "The liquidator shall, when making any payment referred to in sub-sections (1) and (2), furnish to\nthe Registrar, a statement in the prescribed form, setting forth, in respect of all sums included in such\npayment, the nature of the sums, the names and last known addresses of the persons entitled to participate\ntherein, the amount to which each is entitled and the nature of his claim thereto, and such other particulars\nas may be prescribed.",
+          "plain_language_summary": "Whenever the liquidator deposits money into the 'Company Liquidation Dividend and Undistributed Assets Account', they must also provide the Registrar with a detailed statement. This statement, in the prescribed form, must list the names of the people entitled to the money, their addresses, the amount each is owed, and the nature of their claim.",
+          "specific_actions": [
+            "1. Prepare a statement in the prescribed form.",
+            "2. For each sum being deposited, detail the nature of the sum, the name and address of the entitled person, the amount, and the claim details.",
+            "3. Furnish this statement to the Registrar at the same time the payment is made to the special account."
+          ],
+          "dependency_explanation": "REQUIRES: A payment must be made into the Company Liquidation Dividend and Undistributed Assets Account under activities 352_CA_1 or 352_CA_2. ENABLES: The Registrar to have a record of unclaimed funds and process future claims from entitled persons."
+        },
+        {
+          "activity_id": "352_CA_4",
+          "activity_title": "Company Liquidator (Voluntary) — Indicate and pay sum into special account — Within 14 days of filing statement",
+          "action_type": "shall, when filing a statement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable under sub-sections (1) and (2) of this section during the six months preceding the date on which the said statement is prepared, and shall, within fourteen days of the date of filing the said statement, pay that sum into the Company Liquidation Dividend and Undistributed Assets Account.",
+          "compliance_type": "event_based",
+          "obligated_party": "liquidator",
+          "applicable_to": "the Company Liquidator",
+          "deadline_text": "within fourteen days of the date of filing the said statement",
+          "deadline_days": 14,
+          "frequency": "event_based",
+          "schedule_anchor": null,
+          "authority": null,
+          "form_reference": null,
+          "events": "filing a statement in pursuance of sub-section (1) of section 348",
+          "event_type": "unscheduled",
+          "depends_on": [
+            "348_CA_1"
+          ],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "Where a company is being wound up voluntarily, the Company Liquidator shall, when filing a\nstatement in pursuance of sub-section (1) of section 348, indicate the sum of money which is payable\nunder sub-sections (1) and (2) of this section during the six months preceding the date on which the said\nstatement is prepared, and shall, within fourteen days of the date of filing the said statement, pay that sum\ninto the Company Liquidation Dividend and Undistributed Assets Account.",
+          "plain_language_summary": "In a voluntary winding up, when the liquidator files the periodic statement under Section 348, they must specify the total amount of unpaid dividends and undistributed assets that became payable in the preceding six months. Within 14 days of filing that statement, the liquidator must deposit this specified amount into the 'Company Liquidation Dividend and Undistributed Assets Account'.",
+          "specific_actions": [
+            "1. When preparing the statement under Section 348, calculate the total sum of money payable as unpaid dividends or undistributed assets from the previous six months.",
+            "2. Indicate this sum in the statement being filed.",
+            "3. After filing the statement, pay the calculated sum into the 'Company Liquidation Dividend and Undistributed Assets Account' within 14 days."
+          ],
+          "dependency_explanation": "REQUIRES: The filing of a statement under Section 348(1) (cross-batch dependency). ENABLES: Timely transfer of unclaimed funds during a voluntary liquidation process."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "352_UE_1",
+          "trigger": "Unpaid dividends or undistributed assets remain for 6 months",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "dividends payable to any creditor but which had remained unpaid for six months after the date on which they were declared; or assets refundable to any contributory which have remained undistributed for six months after the date on which they become refundable",
+          "linked_activity_id": "352_CA_1",
+          "response_window": "forthwith"
+        },
+        {
+          "event_id": "352_UE_2",
+          "trigger": "Dissolution of the company",
+          "category": "Winding Up",
+          "urgency_level": "critical",
+          "trigger_phrase": "on the dissolution of the company",
+          "linked_activity_id": "352_CA_2",
+          "response_window": "on the dissolution of the company"
+        },
+        {
+          "event_id": "352_UE_3",
+          "trigger": "Filing of statement under Section 348(1)",
+          "category": "Winding Up",
+          "urgency_level": "high",
+          "trigger_phrase": "when filing a statement in pursuance of sub-section (1) of section 348",
+          "linked_activity_id": "352_CA_4",
+          "response_window": "within fourteen days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "352_PEN_1",
+          "related_activity_id": "352_CA_1",
+          "defaulting_party": "liquidator",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": null,
+          "imprisonment_months": null,
+          "other_consequence": "pay interest on the amount so retained at the rate of twelve per cent. per annum and also pay such penalty as may be determined by the Registrar: be liable to pay any expenses occasioned by reason of his default; and where the winding up is by the Tribunal, also be liable to have all or such part of his remuneration, as the Tribunal may consider just and proper, to be disallowed, and to be removed from his office by the Tribunal.",
+          "cross_batch": false,
+          "penalty_text": "Any liquidator retaining any money which should have been paid by him into the Company\nLiquidation Dividend and Undistributed Assets Account under this section shall— (a) pay interest on the amount so retained at the rate of twelve per cent. per annum and also pay such penalty as may be determined by the Registrar: (b) be liable to pay any expenses occasioned by reason of his default; and (c) where the winding up is by the Tribunal, also be liable to have all or such part of his remuneration, as the Tribunal may consider just and proper, to be disallowed, and to be removed from his office by the Tribunal.",
+          "penalty_summary": "A liquidator who fails to deposit money into the special account must pay 12% annual interest on the retained amount, a penalty determined by the Registrar, cover default-related expenses, and may face disallowance of remuneration or removal from office by the Tribunal."
+        }
+      ]
+    },
+    {
+      "section_no": "353",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "354",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "355",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    },
+    {
+      "section_no": "356",
+      "compliance_activities": [
+        {
+          "activity_id": "356_CA_1",
+          "activity_title": "Applicant — File certified copy of void dissolution order with Registrar — Within 30 days",
+          "action_type": "shall be the duty of the Company Liquidator or the person on whose application the order was made, within thirty days after the making of the order or such further time as the Tribunal may allow, to file a certified copy of the order with the Registrar who shall register the same",
+          "compliance_type": "one_time",
+          "obligated_party": "other",
+          "applicable_to": "the Company Liquidator or the person on whose application the order was made",
+          "deadline_text": "within thirty days after the making of the order or such further time as the Tribunal may allow",
+          "deadline_days": 30,
+          "frequency": "one_time",
+          "schedule_anchor": null,
+          "authority": "Registrar",
+          "form_reference": null,
+          "events": "the making of the order",
+          "event_type": "unscheduled",
+          "depends_on": [],
+          "enables": [],
+          "urgency_level": "high",
+          "exceptions": [],
+          "obligation_text": "It shall be the duty of the Company Liquidator or the person on whose application the order was\nmade, within thirty days after the making of the order or such further time as the Tribunal may allow, to\nfile a certified copy of the order with the Registrar who shall register the same, and if the Company\nLiquidator or the person fails so to do, the Company Liquidator or the person shall be punishable with\nfine which may extend to ten thousand rupees for every day during which the default continues.",
+          "plain_language_summary": "When the Tribunal makes an order declaring a company's dissolution void, it is the duty of the person who applied for the order (either the Company Liquidator or another interested person) to file a certified copy of that order with the Registrar. This filing must be done within 30 days of the order, unless the Tribunal grants more time.",
+          "specific_actions": [
+            "1. Obtain a certified copy of the Tribunal's order declaring the dissolution void.",
+            "2. File the certified copy with the Registrar of Companies.",
+            "3. Ensure the filing is completed within 30 days of the order date, or within the extended period allowed by the Tribunal.",
+            "4. Pay the applicable filing fees."
+          ],
+          "dependency_explanation": "REQUIRES: The Tribunal must have passed an order declaring the company's dissolution void. ENABLES: The Registrar to update the company's status from 'dissolved' back to 'active', allowing further proceedings to take place as if the company had not been dissolved."
+        }
+      ],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [
+        {
+          "event_id": "356_UE_1",
+          "trigger": "Tribunal order declaring dissolution void",
+          "category": "Court Order",
+          "urgency_level": "high",
+          "trigger_phrase": "the making of the order",
+          "linked_activity_id": "356_CA_1",
+          "response_window": "within thirty days"
+        }
+      ],
+      "penalties": [
+        {
+          "penalty_id": "356_PEN_1",
+          "related_activity_id": "356_CA_1",
+          "defaulting_party": "other",
+          "fine_min_inr": null,
+          "fine_max_inr": null,
+          "per_day_fine_inr": 10000,
+          "imprisonment_months": null,
+          "other_consequence": null,
+          "cross_batch": false,
+          "penalty_text": "if the Company\nLiquidator or the person fails so to do, the Company Liquidator or the person shall be punishable with\nfine which may extend to ten thousand rupees for every day during which the default continues.",
+          "penalty_summary": "Failure to file the Tribunal's order with the Registrar results in a daily fine of up to ₹10,000 for every day the default continues."
+        }
+      ]
+    },
+    {
+      "section_no": "357",
+      "compliance_activities": [],
+      "compliance_chains": [],
+      "scheduled_events": [],
+      "unscheduled_events": [],
+      "penalties": []
+    }
+  ],
+  "schedules": []
+}
+```

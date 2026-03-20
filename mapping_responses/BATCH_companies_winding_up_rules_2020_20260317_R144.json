@@ -1,0 +1,62 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R144",
+  "rule_no": "144",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "300_CA_1",
+    "300_CA_2",
+    "300_CA_3",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_27",
+    "activity_title": "Company Liquidator — Take Appointment for Examination — When date is not fixed in the order",
+    "action_type": "shall take an appointment from the Tribunal, or the person or authority before whom the examination is to be held as to the date of the examination",
+    "compliance_type": "event_based",
+    "obligated_party": "liquidator",
+    "applicable_to": "Company Liquidator",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "event_based",
+    "schedule_anchor": null,
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 64",
+      "filing_mode": null
+    },
+    "events": "An order for examination under section 300 is made without a fixed date for the examination.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "300"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: An order for examination under section 300 must have been made by the Tribunal. ENABLES: This action sets the date for the examination to proceed.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "where the date of the examination has not been fixed by the order, the Company Liquidator shall take an appointment from the Tribunal, or the person or authority before whom the examination is to be held as to the date of the examination, and the order directing examination shall be in Form WIN 64.",
+    "plain_language_summary": "If the Tribunal issues an examination order under section 300 but doesn't specify the date, the Company Liquidator must schedule an appointment with the Tribunal (or the designated authority) to fix the examination date. The examination order itself will be in Form WIN 64.",
+    "specific_actions": [
+      "1. Receive the order for examination under section 300.",
+      "2. Verify if the date of examination is fixed in the order.",
+      "3. If the date is not fixed, contact the Tribunal or the designated examination authority to schedule an appointment.",
+      "4. Obtain a confirmed date for the examination.",
+      "5. Ensure the order directing the examination is in Form WIN 64."
+    ],
+    "source": "rules",
+    "source_rule": "144",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "If the Tribunal issues an examination order under section 300 but doesn't specify the date, the Company Liquidator must schedule an appointment with the Tribunal (or the designated authority) to fix the examination date. The examination order itself will be in Form WIN 64."
+}

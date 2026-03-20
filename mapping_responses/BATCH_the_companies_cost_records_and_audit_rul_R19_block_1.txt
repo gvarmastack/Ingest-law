@@ -1,0 +1,63 @@
+```json
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R19",
+  "rule_no": "19",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": "The candidate activities relate to the appointment of a cost auditor, the conduct of the cost audit, and the submission of the cost audit report. Rule 19, however, creates a new, distinct obligation for the company regarding the methodology for valuing work-in-progress and finished stock within its cost records. This is a substantive record-keeping requirement, not a procedural step for the audit itself. Therefore, it does not map to any of the provided candidates.",
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": null,
+    "activity_title": "Company — Determine and Indicate Method for Valuing Work-in-Progress and Finished Stock — Ongoing",
+    "action_type": "shall be appropriate and shall be indicated in the cost records",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under Section 148",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Ongoing maintenance of cost records.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to the requirement to maintain cost records under Section 148 of the Companies Act, 2013. ENABLES: Proper compliance with this rule ensures the cost records are complete and auditable, facilitating the cost audit process.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "The method followed for determining the cost of work-in-progress and finished stock of the goods and for services under delivery or inprocess shall be appropriate and shall be indicated in the cost records so as to reveal the cost element that have been taken into account in such computation. All conversion costs incurred in bringing the inventories to their present location and condition shall be taken into account while computing the cost of work-in-progress and finished stock. The method adopted for determining the cost of work-in progress and finished goods shall be followed consistently.",
+    "plain_language_summary": "The company must use an appropriate method to calculate the cost of its work-in-progress and finished goods. This method, including all conversion costs, must be clearly described in the cost records and applied consistently over time.",
+    "specific_actions": [
+      "1. Select an appropriate method for determining the cost of work-in-progress and finished stock.",
+      "2. Ensure the method accounts for all conversion costs incurred to bring inventories to their present location and condition.",
+      "3. Clearly indicate and describe the chosen method within the company's cost records.",
+      "4. Consistently apply the same valuation method in all subsequent periods."
+    ],
+    "source": "rules",
+    "source_rule": "19",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null
+  }
+}
+```

@@ -1,0 +1,42 @@
+2026-03-19 16:33:51,062  INFO      ════════════════════════════════════════════════════════════
+2026-03-19 16:33:51,063  INFO      Manus Batch Compliance Extractor
+2026-03-19 16:33:51,063  INFO      ════════════════════════════════════════════════════════════
+2026-03-19 16:33:51,098  INFO      --only: processing 425 batch(es)
+2026-03-19 16:33:51,098  INFO      ============================================================
+2026-03-19 16:33:51,098  INFO      Mode: mapping_pass1  |  Batches to process: 425
+2026-03-19 16:33:51,098  INFO      ============================================================
+2026-03-19 16:33:51,098  INFO      
+────────────────────────────────────────────────────────────
+2026-03-19 16:33:51,098  INFO      Mapping: PASS1_the_companies_accounting_standards_rules_R1
+2026-03-19 16:33:51,098  INFO        Pass:1  Rule:1  Candidates:5
+2026-03-19 16:33:51,099  INFO        Creating Manus task for the_companies_accounting_standards_rules_R1 (pass 1, rule 1)...
+2026-03-19 16:33:54,458  INFO        [the_companies_accounting_standards_rules_R1] Task: nPfyuL8R9tUt3Wbjcfkny4  -> https://manus.im/app/nPfyuL8R9tUt3Wbjcfkny4
+2026-03-19 16:34:12,352  INFO        [PASS1_the_companies_accounting_standards_rules_R1] ✓ Completed in 17s | Credits: 3
+2026-03-19 16:34:12,764  INFO        [PASS1_the_companies_accounting_standards_rules_R1] Saved -> C:\Users\Dell\Desktop\complkaro_ai\mapping_responses\PASS1\PASS1_the_companies_accounting_standards_rules_R1.json
+2026-03-19 16:34:12,765  INFO        ✓ PASS1_the_companies_accounting_standards_rules_R1 done (1 total)
+2026-03-19 16:34:13,480  INFO      
+────────────────────────────────────────────────────────────
+2026-03-19 16:34:13,480  INFO      Mapping: PASS1_the_companies_accounting_standards_rules_R2
+2026-03-19 16:34:13,481  INFO        Pass:1  Rule:2  Candidates:5
+2026-03-19 16:34:13,481  INFO        Creating Manus task for the_companies_accounting_standards_rules_R2 (pass 1, rule 2)...
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1517, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1348, in main
+    run_mapping_mode(args, system_prompt, api_key)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1308, in run_mapping_mode
+    result = process_mapping_batch(
+        batch_file    = bf,
+    ...<3 lines>...
+        responses_dir = responses_dir,
+    )
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 1217, in process_mapping_batch
+    task_id = create_mapping_task(batch_data, system_prompt, agent_profile, api_key)
+  File "C:\Users\Dell\Desktop\complkaro_ai\rules_extractor.py", line 358, in create_mapping_task
+    resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.manus.ai/v1/tasks

@@ -1,0 +1,116 @@
+{
+  "batch_id": "the_companies_inspection_investigation_a_R5",
+  "rule_no": "5",
+  "document": "The Companies (Inspection, Investigation and Inquiry) Rules,",
+  "sections_searched": [
+    "210",
+    "211",
+    "214",
+    "217",
+    "469"
+  ],
+  "total_candidates": 6,
+  "rule": {
+    "rule_no": "5",
+    "rule_title": "Security",
+    "chapter_no": "",
+    "chapter_title": "",
+    "document_name": "The Companies (Inspection, Investigation and Inquiry) Rules,",
+    "authorising_sections": [
+      "211",
+      "214",
+      "210",
+      "217",
+      "469"
+    ],
+    "full_text": "(1) The Central Government may before appointing an inspector under\nsub-section (3) of Section 210, require the applicant to give a security\nnot exceeding twenty-five thousand rupees for payment of the costs\nand expenses of investigation as per the criteria given below—\nS. No Turnover as per Amount\nprevious year of\nbalance sheet (Rs.) security\n(Rs.)\n1 Turnover up to Rs. 50 Rs. 10,000\ncrore\n2 Turnover more than Rs. 15,000\nRs. 50 crore and up to\n200 crore\n3 Turnover more than Rs. 25,000\nRs. 200 crore\n(2) The security shall be refunded to the applicant if the investigation\nresults in prosecution.",
+    "compliance_signals": [
+      "(2) The security shall be refunded to the applicant if the investigation"
+    ],
+    "deadlines": [],
+    "form_references": [],
+    "fee_schedule": [],
+    "provisos": []
+  },
+  "candidate_activities": [
+    {
+      "activity_id": "210_CA_1",
+      "action_type": "shall order an investigation into the affairs of that company.",
+      "obligated_party": "other",
+      "applicable_to": "the Central Government",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Where an order is passed by a court or the Tribunal in any proceedings before it that the affairs of a company ought to be investigated, the Central Government shall order an investigation into the affairs of that company.",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "214_CA_1",
+      "action_type": "shall be refunded to the applicant if the investigation results in prosecution.",
+      "obligated_party": "other",
+      "applicable_to": "the applicant",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Where an investigation is ordered by the Central Government in pursuance of clause (b) of sub-section (1) of section 210, or in pursuance of an order made by the Tribunal under section 213, the Central Government may before appointing an inspector un",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "217_CA_1",
+      "action_type": "to preserve and to produce to an inspector or any person authorised by him in this behalf all books and papers of, or relating to, the company or, as the case may be, relating to the other body corpor",
+      "obligated_party": "other",
+      "applicable_to": "all officers and other employees and agents including the former officers, employees and agents of a company which is un",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions contained in this Chapter... to preserve and to produc",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "217_CA_2",
+      "action_type": "otherwise to give to the inspector all assistance in connection with the investigation which they are reasonably able to give",
+      "obligated_party": "other",
+      "applicable_to": "all officers and other employees and agents including the former officers, employees and agents of a company which is un",
+      "compliance_type": "event_based",
+      "deadline_text": null,
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "It shall be the duty of all officers and other employees and agents including the former officers, employees and agents of a company which is under investigation in accordance with the provisions contained in this Chapter... otherwise to give to the ",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "217_CA_3",
+      "action_type": "shall, on and from the date on which he is so convicted, be deemed to have vacated his office as such and on such vacation of office, shall be disqualified from holding an office in any company",
+      "obligated_party": "director",
+      "applicable_to": "a director or an officer of the company has been convicted of an offence under this section",
+      "compliance_type": "event_based",
+      "deadline_text": "on and from the date on which he is so convicted",
+      "deadline_days": 0,
+      "form_reference": null,
+      "obligation_text": "If a director or an officer of the company has been convicted of an offence under this section, the director or the officer shall, on and from the date on which he is so convicted, be deemed to have vacated his office as such and on such vacation of ",
+      "depends_on": [],
+      "enables": []
+    },
+    {
+      "activity_id": "469_CA_1",
+      "action_type": "shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days",
+      "obligated_party": "other",
+      "applicable_to": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act,",
+      "compliance_type": "event_based",
+      "deadline_text": "as soon as may be after it is made",
+      "deadline_days": null,
+      "form_reference": null,
+      "obligation_text": "Every rule made under this section and every regulation made by Securities and Exchange Board under this Act, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty day",
+      "depends_on": [],
+      "enables": []
+    }
+  ],
+  "estimated_tokens": 1416
+}

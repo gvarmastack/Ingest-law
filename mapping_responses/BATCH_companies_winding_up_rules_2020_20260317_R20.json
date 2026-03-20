@@ -1,0 +1,58 @@
+{
+  "batch_id": "companies_winding_up_rules_2020_20260317_R20",
+  "rule_no": "20",
+  "document": "The Companies (Winding Up) Rules, 2020",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_469_(UR_46",
+    "activity_title": "Petitioner — Advertise Winding Up Order — Within 14 days of order",
+    "action_type": "shall, within fourteen days of the date of the order, be advertised by the petitioner",
+    "compliance_type": "event_based",
+    "obligated_party": "individual",
+    "applicable_to": "The petitioner in a winding up proceeding",
+    "deadline_text": "within fourteen days of the date of the order",
+    "deadline_days": 14,
+    "frequency": "one_time",
+    "schedule_anchor": "date of the winding up order",
+    "authority": "Tribunal",
+    "form_reference": {
+      "form_no": "Form WIN 14",
+      "filing_mode": null
+    },
+    "events": "Tribunal issues an order for the winding up of a company",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: A winding up order must have been issued by the Tribunal. ENABLES: This advertisement informs the public and creditors about the winding up order.",
+    "urgency_level": "high",
+    "exceptions": [
+      "Save as otherwise ordered by the Tribunal"
+    ],
+    "obligation_text": "Save as otherwise ordered by the Tribunal, the order for the winding up of a company by the Tribunal shall, within fourteen days of the date of the order, be advertised by the petitioner in a newspaper in the English language and a newspaper in vernacular language widely circulating in the State or the Union territory where the registered office of the company is situated and shall be served by the petitioner upon such person, if any, and in such manner as the Tribunal may direct, and the advertisement shall be in Form WIN 14.",
+    "plain_language_summary": "The petitioner must advertise the Tribunal's winding up order within 14 days. The advertisement must be in Form WIN 14 and published in one English and one local language newspaper where the company's registered office is located. The petitioner must also serve the order as directed by the Tribunal.",
+    "specific_actions": [
+      "1. Obtain the winding up order from the Tribunal.",
+      "2. Prepare the advertisement in Form WIN 14.",
+      "3. Publish the advertisement in an English newspaper and a vernacular newspaper widely circulating in the state/UT of the company's registered office within 14 days of the order date.",
+      "4. Serve the order upon any person as directed by the Tribunal."
+    ],
+    "source": "rules",
+    "source_rule": "20",
+    "source_document": "The Companies (Winding Up) Rules, 2020",
+    "authorising_section": "469",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "The petitioner must advertise the Tribunal's winding up order within 14 days. The advertisement must be in Form WIN 14 and published in one English and one local language newspaper where the company's registered office is located. The petitioner must also serve the order as directed by the Tribunal."
+}

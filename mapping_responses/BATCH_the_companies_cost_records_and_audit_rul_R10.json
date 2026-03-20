@@ -1,0 +1,67 @@
+{
+  "batch_id": "the_companies_cost_records_and_audit_rul_R10",
+  "rule_no": "10",
+  "document": "The Companies (Cost Records and Audit) Rules, 2014",
+  "jurisdiction": "central",
+  "state_name": null,
+  "result": "new_activity",
+  "maps_to": [],
+  "does_not_apply_to": [
+    "148_CA_1",
+    "148_CA_2",
+    "148_CA_3",
+    "148_CA_4",
+    "148_CA_5",
+    "148_CA_6",
+    "469_CA_1"
+  ],
+  "no_match_reason": null,
+  "creates_new_activity": true,
+  "new_activity": {
+    "activity_id": "RULE_148_(RA_2",
+    "activity_title": "Company — Maintain Records for Royalty and Technical Know-how Payments — Ongoing",
+    "action_type": "shall maintain adequate records showing royalty or technical know-how fee",
+    "compliance_type": "ongoing",
+    "obligated_party": "company",
+    "applicable_to": "Companies required to maintain cost records under the Act.",
+    "deadline_text": null,
+    "deadline_days": null,
+    "frequency": "ongoing",
+    "schedule_anchor": null,
+    "authority": null,
+    "form_reference": {
+      "form_no": null,
+      "filing_mode": null
+    },
+    "events": "Making payments for royalty or technical know-how to collaborators or technology suppliers.",
+    "event_type": "unscheduled",
+    "depends_on_rules": [],
+    "depends_on_act_sections": [
+      "148"
+    ],
+    "enables_rules": [],
+    "dependency_explanation": "REQUIRES: The company must be subject to cost records maintenance under Section 148. ENABLES: Proper maintenance of these records facilitates the cost audit process and ensures accurate cost statements.",
+    "urgency_level": "medium",
+    "exceptions": [],
+    "obligation_text": "Adequate records shall be maintained showing royalty or technical know-how fee including other recurring or non-recurring payments of similar nature, if any, made for the goods or services under reference to collaborators or technology suppliers in terms of agreements entered into with them.",
+    "plain_language_summary": "A company must keep detailed records of all payments made for royalty and technical know-how to its collaborators or suppliers, as per their agreements. This rule specifies how to account for these costs, including amortization of lump-sum payments, and what costs to include or exclude.",
+    "specific_actions": [
+      "1. Maintain records of all royalty or technical know-how fee payments made to collaborators or suppliers.",
+      "2. Amortise any lump-sum or one-time payments based on the estimated output or benefit derived from the related asset.",
+      "3. Ensure finance costs, imputed costs, penalties, and damages are not included in the royalty and technical know-how fee amount.",
+      "4. Reduce the cost by any subsidy, grant, or incentive received related to the royalty or fee.",
+      "5. Deduct any material and quantifiable credits or recoveries to determine the net amount of the fee.",
+      "6. Assign the fee directly to a cost object if traceable; otherwise, assign it on a reasonable basis.",
+      "7. Document any changes in cost accounting principles for measuring these fees, ensuring the change is required by law or results in a more appropriate presentation."
+    ],
+    "source": "rules",
+    "source_rule": "10",
+    "source_document": "The Companies (Cost Records and Audit) Rules, 2014",
+    "authorising_section": "148",
+    "jurisdiction": "central",
+    "state_name": null,
+    "depends_on": [],
+    "enables": []
+  },
+  "new_activity_note": "A company must keep detailed records of all payments made for royalty and technical know-how to its collaborators or suppliers, as per their agreements. This rule specifies how to account for these costs, including amortization of lump-sum payments, and what costs to include or exclude."
+}
